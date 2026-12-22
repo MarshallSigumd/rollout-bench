@@ -1,0 +1,17 @@
+{
+  "scenarios": [
+    {
+      "name": "pressure_c1", "groups": 8, "samples_per_prompt": 1,
+      "concurrency": 1, "prompt_tokens": 256, "output_tokens": [128]
+    },
+    {
+      "name": "pressure_c8", "groups": 8, "samples_per_prompt": 1,
+      "concurrency": 8, "prompt_tokens": 256, "output_tokens": [128]
+    },
+    {
+      "name": "pressure_shared", "groups": 8, "samples_per_prompt": 1,
+      "concurrency": 8, "prompt_tokens": 256, "shared_prefix_tokens": 160,
+      "output_tokens": [128]
+    }
+  ]
+}

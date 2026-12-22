@@ -1,0 +1,18 @@
+{
+  "scenarios": [
+    {
+      "name": "short", "groups": 4, "samples_per_prompt": 1,
+      "concurrency": 2, "prompt_tokens": 96, "output_tokens": [16]
+    },
+    {
+      "name": "shared_mixed", "groups": 2, "samples_per_prompt": 4,
+      "concurrency": 4, "prompt_tokens": 192, "shared_prefix_tokens": 96,
+      "output_tokens": [8, 16, 16, 40]
+    },
+    {
+      "name": "tool_turns", "groups": 2, "samples_per_prompt": 2,
+      "concurrency": 2, "prompt_tokens": 128, "shared_prefix_tokens": 48,
+      "output_tokens": [8, 24], "turns": 3, "tool_wait_ms": 50
+    }
+  ]
+}

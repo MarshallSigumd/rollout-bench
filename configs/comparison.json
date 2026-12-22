@@ -1,0 +1,26 @@
+{
+  "scenarios": [
+    {
+      "name": "quiet_c2", "groups": 8, "samples_per_prompt": 1,
+      "concurrency": 2, "prompt_tokens": 272, "output_tokens": [128]
+    },
+    {
+      "name": "uniform_c8", "groups": 8, "samples_per_prompt": 1,
+      "concurrency": 8, "prompt_tokens": 272, "output_tokens": [128]
+    },
+    {
+      "name": "mixed_c8", "groups": 8, "samples_per_prompt": 1,
+      "concurrency": 8, "prompt_tokens": 272, "output_tokens": [192, 64, 192, 64, 128, 256, 64, 64]
+    },
+    {
+      "name": "shared_c8", "groups": 8, "samples_per_prompt": 1,
+      "concurrency": 8, "prompt_tokens": 272, "shared_prefix_tokens": 176,
+      "output_tokens": [128]
+    },
+    {
+      "name": "tool_c8", "groups": 8, "samples_per_prompt": 1,
+      "concurrency": 8, "prompt_tokens": 272, "output_tokens": [96, 32],
+      "turns": 2, "tool_wait_ms": 25
+    }
+  ]
+}

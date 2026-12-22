@@ -1,0 +1,118 @@
+# RolloutBench
+
+在一张 GPU 上复现强化学习采样阶段的推理负载，观察同题多次采样、长短回答混排和工具等待怎样影响 KV Cache、吞吐与整批完成时间。项目覆盖从构造输入、运行真实模型到导出原始数据和复核结果的流程。每条轨迹只负责生成，奖励计算和策略更新在测试范围之外。
+
+本地使用 **vLLM 0.12.0 V1、Qwen2.5-0.5B-Instruct 和 SmolLM2-135M-Instruct、FP16、单卡同步调度**。所有场景都可固定输入、输出预算和随机种子。服务只监听回环地址，测试结束后自动释放。
+
+| 毕设交付项 | 查看实现 | 复现入口 |
+| --- | --- | --- |
+| ② 测试环境与性能采集 | [负载与计时](docs/methods.md) · [重算量核验](docs/scheduler.md) | `Run.cmd` |
+| ③ KV 调度优化原型 | [块预留、前缀共享与回填](docs/admission.md) · [准入算法](rollout_bench/admission.py) | `Run.cmd --suite comparison --only mixed_c8` |
+| ④ 优化前后对照实验 | [实验方案](configs/comparison.json) · [成对指标复算](rollout_bench/compare.py) | `Experiment.cmd` |
+
+## 在已经配置好的 Windows 电脑上运行
+
+双击 `Run.cmd` 启动快速测试。看到 `Report` 后，打开 `results` 下对应目录的 `report.html`，查看每个场景的吞吐、首 token 等待、活跃 KV 峰值和轨迹时间线。点击场景名可以找到逐请求 CSV 和原始 token ID。
+
+也可以在项目目录的 PowerShell 中执行以下命令。
+
+```powershell
+# 3 个场景，16 条轨迹，24 个模型请求，固定生成 416 个 token
+.\Run.cmd --suite smoke
+
+# 分别关闭和开启 vLLM 的自动前缀缓存
+.\Run.cmd --suite pressure --apc both
+
+# 使用同一个推理服务，在相同实际块容量下交替跑基线和 KV 准入策略
+.\Run.cmd --model qwen --suite comparison --strategy both --repeat 4 --warmup 4
+
+# 两个模型、五个场景、两种策略、四轮重复，自动校验并生成对照表
+.\Experiment.cmd 4
+
+# 只改变并发度，重复三次
+.\Run.cmd --suite study --only serial_c1 baseline_c4 burst_c8 --repeat 3
+
+# 同一组多轮轨迹，比较有无工具等待
+.\Run.cmd --suite study --only tool_fast tool_slow --apc both --repeat 3
+
+# 全部 10 个研究场景
+.\Run.cmd --suite study --repeat 3
+```
+
+每次运行生成一个新的 UTC 时间戳目录。完整实验的原始数据和 `tables.md` 存放在 `results/paired-*`。在 Windows 上用 Python 3.10 及以上版本复核最近一次单模型实验，不需要 GPU，也不需要重新加载模型。
+
+```powershell
+$latest = Get-ChildItem -Directory .\results | Where-Object { Test-Path (Join-Path $_.FullName 'summary.json') } | Sort-Object Name -Descending | Select-Object -First 1
+python -m rollout_bench.check $latest.FullName
+Start-Process (Join-Path $latest.FullName 'report.html')
+```
+
+## 第一次在其他机器上安装
+
+本地脚本面向 NVIDIA GPU、Linux x86-64、Python 3.12 和 venv，需安装 curl、sha256sum，且 `nvidia-smi` 在 Linux 内可用。Windows 脚本默认使用 WSL2 的 `Ubuntu-24.04`。安装时预留足够空间容纳 PyTorch、CUDA 运行库、vLLM 和约 1.26 GB 的模型权重。首次联网安装后，测试使用本地模型。
+
+- Windows 在项目目录双击 `Setup.cmd`，完成后运行 `Run.cmd`。两者应在同一 Windows 和 WSL 用户下执行。
+- Linux 或其他 WSL 发行版在项目根目录运行以下命令。使用与 Windows 入口相同的 Python 代码。
+
+```bash
+bash scripts/setup.sh
+bash scripts/run.sh --suite smoke
+bash scripts/run.sh --suite pressure --apc both
+bash scripts/experiment.sh 4
+```
+
+虚拟环境和模型保存在 Linux 的 `~/.local/share/rollout-bench/`。可在安装和运行前设置相同的 `ROLLOUT_HOME` 改变路径。安装脚本读取[依赖锁](requirements.lock)，下载 [Qwen 固定版本](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/tree/7ae557604adf67be50417f59c2c2f167def9a775) 和 [SmolLM2 固定版本](https://huggingface.co/HuggingFaceTB/SmolLM2-135M-Instruct/tree/12fd25f77366fa6b3b4b768ec3050bf629380bac)，按 [Qwen 清单](scripts/model.sha256)和 [SmolLM2 清单](scripts/smol.sha256) 校验 SHA-256。本仓库不分发权重。
+
+## 连接已有 vLLM 服务
+
+客户端只用 Python 标准库。提供独占服务的根地址，服务需要支持 `/version`、`/v1/models`、`/tokenize` 和返回 token ID 的流式 `/v1/completions`。在同一服务上通过 `/metrics` 抓取指标。默认不采集远端主机的整卡显存。客户端和服务在同一台机器上时，可指定 `--gpu 0`。如需认证，将密钥设在环境变量 `VLLM_API_KEY`。
+
+```bash
+python -m rollout_bench --url http://127.0.0.1:8000 --suite smoke
+python -m rollout_bench --url http://127.0.0.1:8000 --model my-model --suite study --only long_shared
+```
+
+仅对确认启动了 `--enable-prompt-tokens-details` 的 vLLM 0.12.0 服务追加 `--details-enabled`，该版本会省略零命中的明细。普通远端服务可采集抢占计数、KV 采样占比等公开指标。精确的重调量及活跃块峰值依赖本地调度器探针。
+
+## 选择实验
+
+| 计划 | 对照方法 | 优先观察 |
+| --- | --- | --- |
+| [快速自检](configs/smoke.json) | 独立短答、共享前缀混合长短、三轮工具交互 | 成功请求数、输出 ID 数、跨轮历史 |
+| [并发与长度](configs/study.json) | 固定 16 条轨迹比较并发 1、4、8。固定平均长度 64 比较等长和混合输出 | 输出吞吐、P95、整批耗时 |
+| [前缀与交互](configs/study.json) | 比较单题单采样与双采样、1024 token 输入中共享 0 或 768、工具等待 0 或 250 ms | 前缀命中、历史补算、轨迹时延 |
+| [缓存压力](configs/pressure.json) | 固定 256 输入和 128 输出，比较独立串行、独立并发 8、共享 160 token 并发 8 | 抢占次数、重调 token、活跃 KV 峰值 |
+| [优化前后对照](configs/comparison.json) | 每场固定 8 条轨迹、首轮 272 输入、整批 1024 输出，分别测试低压、等长、混合、共享和多轮 | 重调 token、计入等待的 P95、吞吐比、整批用时 |
+
+`--apc both` 先关后开前缀缓存，分别启动服务。报告按场景和重复序号匹配输入计划，比较两种设置的整批耗时及吞吐。研究时建议交换执行顺序、重复测量，记录其他显卡负载。小模型和缩小的 KV 池用于制造可控压力，不能代表多机训练速度。
+
+| 参数 | 用途 |
+| --- | --- |
+| `--config PATH` | 使用自己的 JSON，与 `--suite` 任选一个 |
+| `--only NAME ...` | 仅执行指定场景 |
+| `--repeat N`、`--seed N` | 同一输入重复测量，默认 1 次、种子 42 |
+| `--allow-eos` | 允许模型提前结束，按实际 token 计数。默认忽略 EOS 以控制工作量 |
+| `--interval 0.1`、`--warmup 2` | 采样周期以秒为单位，每次启动服务先预热两次 |
+| `--apc on/off/both` | 本地服务的前缀缓存开关，默认 on |
+| `--strategy baseline/kv/both` | 直接发出请求、KV 预留准入、两组交替对照。comparison 默认 both，其他默认 baseline |
+| `--model qwen/smol` | 本地模型选择。外接服务时此参数改为服务端模型 ID |
+| `--kv-mib N` | 显式指定 KV 预算。不指定时 pressure 和 comparison 用 149 块，其他场景用 512 块，均含一个保留块 |
+| `--no-probe` | 使用原生调度器，可评估探针开销 |
+| `--out PATH` | 指定输出父目录，默认 `results` |
+
+## 阅读结果和代码
+
+[测量方法与文件说明](docs/methods.md) 解释指标口径、预热隔离、样例手算和实验设计。[调度器观测说明](docs/scheduler.md) 解释抢占恢复时如何精确统计重复调度的位置。
+
+- [负载生成](rollout_bench/workloads.py) 构造受控算术与库存任务。[多轮调度](rollout_bench/runner.py) 负责同题多采样、工具等待以及历史拼接。
+- [流式客户端](rollout_bench/client.py) 记录首个和末个 token 到达时间。[监控器](rollout_bench/telemetry.py) 抓取 Prometheus 和显卡数据。
+- [本地服务管理](rollout_bench/local.py) 只启动本轮使用的服务。[指标复核](rollout_bench/check.py) 支持离线重复验算。
+
+在项目根目录运行 `python -m unittest discover -s tests -v`，可在无 GPU 的环境中验证接口、计时、异常处理、计数器与报告生成。测试中的内存数据和临时 HTTP 服务只用于验证程序逻辑。
+
+## 常见情况
+
+- **启动失败**。先看对应运行目录的 `apc-on.log` 或 `apc-off.log`。在 Ubuntu 内运行 `nvidia-smi` 查看显存余量。显存不足时可先关闭其他 GPU 任务，或连接独立服务。KV 预算只控制缓存，显卡还需要容纳权重和临时计算区。
+- **短测的采样峰值偏低**。100 ms 的轮询可能错过短峰。优先查看每次调度更新的 `kv_active_mib_peak`，将 `kv_usage_peak` 用作采样参考。
+- **前缀命中显示横线**。查看 `prefix_queries_tokens` 和 `warnings`。未执行前缀查找、未提供指标或计数器发生重置时，无法计算有效比例。
+- **终端返回非零**。检查 `requests.csv` 的 `error` 和启动日志。出现失败时保留当场数据，停止继续测试，避免未完成请求污染下一场。
