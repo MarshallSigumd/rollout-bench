@@ -11,6 +11,7 @@ from pathlib import Path
 from statistics import median
 
 from .bench import csv_file
+from .overview import build_overview
 from .telemetry import cache_accounting
 from .workloads import Scenario
 
@@ -212,7 +213,7 @@ def _markdown(records):
                  " / ".join(_fmt(r["kv_admission_" + k], 1, 1) for k in ("deferrals", "backfills"))] for r in rows))
         warned = sum(r["warned_pairs"] for r in rows)
         if warned:
-            lines.extend([f"本组有 {warned} 对包含采集警告，详见 `pairs.csv` 的 warnings 列。", ""])
+            lines.extend([f"本组有 {warned} 对包含采集警告，详见 `pairs.csv` 的 `baseline_warnings` 和 `kv_warnings` 列。", ""])
     return "\n".join(lines)
 
 
@@ -230,6 +231,7 @@ def compare(paths: list[Path], out: Path):
     csv_file(out / "pairs.csv", pairs)
     csv_file(out / "aggregate.csv", records)
     (out / "tables.md").write_text(markdown, encoding="utf-8", newline="\n")
+    build_overview(out, paths, pairs, records)
     return pairs, records
 
 

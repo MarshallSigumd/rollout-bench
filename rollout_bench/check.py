@@ -8,6 +8,7 @@ import hashlib
 import json
 import math
 from pathlib import Path
+from statistics import quantiles
 
 from .scheduler_stats import read_stats
 from .telemetry import cache_accounting
@@ -29,6 +30,18 @@ def _csv(path):
 def _require(condition, reason):
     if not condition:
         raise ValueError(reason)
+
+
+def _check_delays(calls, row):
+    """Rebuild tails from individual responses. Older trials lack ready_latency_ms."""
+    _require(max(float(call["end_s"]) for call in calls) == row["makespan_s"],
+             "last completion differs from makespan")
+    for metric in ("ttft_ms", "latency_ms", "client_queue_ms", "ready_latency_ms"):
+        if metric == "ready_latency_ms" and metric not in calls[0] and metric + "_p95" not in row:
+            continue
+        values = [float(call[metric]) for call in calls]
+        p95 = quantiles(values, n=100, method="inclusive")[94] if len(values) > 1 else values[0]
+        _require(math.isclose(p95, row[metric + "_p95"], abs_tol=1e-6), f"incorrect {metric} P95")
 
 
 def check_window(root, meta, row, spec):
@@ -67,6 +80,13 @@ def check_window(root, meta, row, spec):
             start, end = float(call["start_s"]), float(call["end_s"])
             _require(0 <= start < end <= row["makespan_s"], "invalid request timeline")
             _require(0 <= float(call["ttft_ms"]) <= (end - start) * 1000 + .001, "invalid TTFT")
+            ready_at = 0.0 if turn == 1 else previous_end + spec["tool_wait_ms"] / 1000
+            for label, elapsed in (("latency_ms", end - start),
+                                   ("client_queue_ms", start - ready_at),
+                                   ("ready_latency_ms", end - ready_at)):
+                if label in call:
+                    _require(math.isclose(float(call[label]), elapsed * 1000, abs_tol=.001),
+                             f"incorrect {label} for {key}")
             if turn > 1:
                 _require(start + .0001 >= previous_end + spec["tool_wait_ms"] / 1000,
                          "tool delay is shorter than configured")
@@ -75,6 +95,7 @@ def check_window(root, meta, row, spec):
             if turn < turns:
                 history = length + len(ids)
                 length = history + len(tr["observations"][turn - 1])
+    _check_delays(calls, row)
     running = 0
     for _, change in sorted(events):
         running += change

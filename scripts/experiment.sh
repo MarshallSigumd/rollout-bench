@@ -24,4 +24,4 @@ for model in qwen smol; do
   runs+=("${found[0]}")
 done
 "$python_bin" -m rollout_bench.compare "${runs[@]}" --out "$out"
-echo "Comparison: $out/tables.md"
+echo "Comparison: $out/index.html"

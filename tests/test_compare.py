@@ -66,8 +66,12 @@ class ComparisonTests(unittest.TestCase):
         with (self.out / "pairs.csv").open(encoding="utf-8-sig", newline="") as stream:
             rows = list(csv.DictReader(stream))
             self.assertEqual(len(rows), 9)
-            self.assertEqual(float(rows[0]["throughput_ratio"]), 1.2)
-            self.assertEqual(rows[-1]["baseline_prefix_hit_rate"], "")
+        overview = (self.out / "index.html").read_text(encoding="utf-8")
+        self.assertIn("9 对实测", overview)
+        self.assertIn("<strong>72</strong>", overview)
+        self.assertIn('value="request_reuse_rate"', overview)
+        self.assertEqual(float(rows[0]["throughput_ratio"]), 1.2)
+        self.assertEqual(rows[-1]["baseline_prefix_hit_rate"], "")
         text = (self.out / "tables.md").read_text(encoding="utf-8")
         for content in ("0.833×", "就绪 P95", "27.125 MiB", "—", "前缀缓存关"):
             self.assertIn(content, text)

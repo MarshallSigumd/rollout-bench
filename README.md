@@ -4,11 +4,17 @@
 
 本地使用 **vLLM 0.12.0 V1、Qwen2.5-0.5B-Instruct 和 SmolLM2-135M-Instruct、FP16、单卡同步调度**。所有场景都可固定输入、输出预算和随机种子。服务只监听回环地址，测试结束后自动释放。
 
+**先看实测结果**　[中文分析报告](docs/results.md) · [正式实验附表](experiments/tables.md) · [独立复测附表](experiments/replication/tables.md) · [逐对 CSV](experiments/pairs.csv)
+
+在 RTX 3060 Laptop GPU 上，正式实验的 40 对测量共完成 768 个请求。KV 准入将抢占从 56 次降至 0，避免了 9,843 个 token 的抢占重算。仅 11 对测量的吞吐提高。报告分析了长请求的排队以及多轮历史复用的代价。
+
+在本地双击 [experiments/index.html](experiments/index.html)，可以切换 12 项指标并打开两种模型的轨迹时间线。GitHub 网页可直接阅读 Markdown 报告。图表在下载完整项目后离线使用，无需 GPU。
+
 | 毕设交付项 | 查看实现 | 复现入口 |
 | --- | --- | --- |
 | ② 测试环境与性能采集 | [负载与计时](docs/methods.md) · [重算量核验](docs/scheduler.md) | `Run.cmd` |
 | ③ KV 调度优化原型 | [块预留、前缀共享与回填](docs/admission.md) · [准入算法](rollout_bench/admission.py) | `Run.cmd --suite comparison --only mixed_c8` |
-| ④ 优化前后对照实验 | [实验方案](configs/comparison.json) · [成对指标复算](rollout_bench/compare.py) | `Experiment.cmd` |
+| ④ 优化前后对照实验 | [实验方案](configs/comparison.json) · [分析报告](docs/results.md) · [成对指标复算](rollout_bench/compare.py) | `Experiment.cmd` |
 
 ## 在已经配置好的 Windows 电脑上运行
 
@@ -39,7 +45,18 @@
 .\Run.cmd --suite study --repeat 3
 ```
 
-每次运行生成一个新的 UTC 时间戳目录。完整实验的原始数据和 `tables.md` 存放在 `results/paired-*`。在 Windows 上用 Python 3.10 及以上版本复核最近一次单模型实验，不需要 GPU，也不需要重新加载模型。
+每次运行生成一个新的 UTC 时间戳目录。完整实验的原始数据、`index.html` 和 `tables.md` 存放在 `results/paired-*`。归档在 `experiments/` 的实测记录保持不变。使用 Python 3.10 及以上版本即可在 Windows 上离线复核。
+
+```powershell
+# 核验随项目交付的原始记录
+python -m rollout_bench.check experiments/smoke experiments/pressure experiments/qwen experiments/smol
+python -m rollout_bench.check experiments/replication/qwen experiments/replication/smol
+
+# 重新计算正式实验的逐对结果、图表和统计附表
+python -m rollout_bench.compare experiments/qwen experiments/smol --out results/recomputed
+```
+
+执行过单模型测试后，也可以复核最近一次运行并打开报告。
 
 ```powershell
 $latest = Get-ChildItem -Directory .\results | Where-Object { Test-Path (Join-Path $_.FullName 'summary.json') } | Sort-Object Name -Descending | Select-Object -First 1

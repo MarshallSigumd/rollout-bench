@@ -1,0 +1,183 @@
+{
+  "created_utc": "2026-12-22T14:55:28.478608+00:00",
+  "rollout_bench": "0.1.0",
+  "python": "3.12.3",
+  "os": "Linux",
+  "platform": "x86_64",
+  "config_file": "comparison.json",
+  "seed": 42,
+  "repetitions": 4,
+  "strategy": "both",
+  "warmup_requests": 4,
+  "sample_interval_s": 0.1,
+  "timeout_s": 120,
+  "fixed_length": true,
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "scenarios": [
+    {
+      "name": "quiet_c2",
+      "groups": 8,
+      "samples_per_prompt": 1,
+      "concurrency": 2,
+      "prompt_tokens": 272,
+      "output_tokens": [
+        128
+      ],
+      "turns": 1,
+      "tool_wait_ms": 0,
+      "shared_prefix_tokens": 0
+    },
+    {
+      "name": "uniform_c8",
+      "groups": 8,
+      "samples_per_prompt": 1,
+      "concurrency": 8,
+      "prompt_tokens": 272,
+      "output_tokens": [
+        128
+      ],
+      "turns": 1,
+      "tool_wait_ms": 0,
+      "shared_prefix_tokens": 0
+    },
+    {
+      "name": "mixed_c8",
+      "groups": 8,
+      "samples_per_prompt": 1,
+      "concurrency": 8,
+      "prompt_tokens": 272,
+      "output_tokens": [
+        192,
+        64,
+        192,
+        64,
+        128,
+        256,
+        64,
+        64
+      ],
+      "turns": 1,
+      "tool_wait_ms": 0,
+      "shared_prefix_tokens": 0
+    },
+    {
+      "name": "shared_c8",
+      "groups": 8,
+      "samples_per_prompt": 1,
+      "concurrency": 8,
+      "prompt_tokens": 272,
+      "output_tokens": [
+        128
+      ],
+      "turns": 1,
+      "tool_wait_ms": 0,
+      "shared_prefix_tokens": 176
+    },
+    {
+      "name": "tool_c8",
+      "groups": 8,
+      "samples_per_prompt": 1,
+      "concurrency": 8,
+      "prompt_tokens": 272,
+      "output_tokens": [
+        96,
+        32
+      ],
+      "turns": 2,
+      "tool_wait_ms": 25,
+      "shared_prefix_tokens": 0
+    }
+  ],
+  "servers": {
+    "apc-on-baseline": {
+      "model": "SmolLM2-135M-Instruct",
+      "version": "0.12.0",
+      "max_context": 2048,
+      "prompt_details_enabled": true,
+      "gpu": "0",
+      "scheduler_probe": true,
+      "scheduler_file": "apc-on-scheduler.jsonl",
+      "flags": [
+        "--dtype",
+        "half",
+        "--enforce-eager",
+        "--gpu-memory-utilization",
+        "0.45",
+        "--max-model-len",
+        "2048",
+        "--max-num-seqs",
+        "16",
+        "--max-num-batched-tokens",
+        "2048",
+        "--block-size",
+        "16",
+        "--kv-cache-memory-bytes",
+        "54927360",
+        "--enable-prefix-caching",
+        "--no-async-scheduling",
+        "--enable-prompt-tokens-details",
+        "--disable-uvicorn-access-log",
+        "--generation-config",
+        "vllm",
+        "--seed",
+        "42",
+        "--scheduler-cls",
+        "rollout_bench.scheduler.MeasuredScheduler"
+      ]
+    },
+    "apc-on-kv": {
+      "model": "SmolLM2-135M-Instruct",
+      "version": "0.12.0",
+      "max_context": 2048,
+      "prompt_details_enabled": true,
+      "gpu": "0",
+      "scheduler_probe": true,
+      "scheduler_file": "apc-on-scheduler.jsonl",
+      "flags": [
+        "--dtype",
+        "half",
+        "--enforce-eager",
+        "--gpu-memory-utilization",
+        "0.45",
+        "--max-model-len",
+        "2048",
+        "--max-num-seqs",
+        "16",
+        "--max-num-batched-tokens",
+        "2048",
+        "--block-size",
+        "16",
+        "--kv-cache-memory-bytes",
+        "54927360",
+        "--enable-prefix-caching",
+        "--no-async-scheduling",
+        "--enable-prompt-tokens-details",
+        "--disable-uvicorn-access-log",
+        "--generation-config",
+        "vllm",
+        "--seed",
+        "42",
+        "--scheduler-cls",
+        "rollout_bench.scheduler.MeasuredScheduler"
+      ]
+    }
+  },
+  "mode": "local",
+  "packages": {
+    "vllm": "0.12.0",
+    "torch": "2.9.0",
+    "transformers": "4.57.3",
+    "nvidia-cuda-runtime-cu12": "12.8.90"
+  },
+  "model_revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "hardware": {
+    "gpu_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "driver": "621.47",
+    "memory_mib": "6144",
+    "initial_free_mib": "4645"
+  },
+  "kv_mib": 52.3828125,
+  "kv_budget_bytes": 54927360,
+  "apc": "on"
+}
