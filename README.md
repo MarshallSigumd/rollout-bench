@@ -4,7 +4,13 @@
 
 本地使用 **vLLM 0.12.0 V1、Qwen2.5-0.5B-Instruct 和 SmolLM2-135M-Instruct、FP16、单卡同步调度**。所有场景都可固定输入、输出预算和随机种子。服务只监听回环地址，测试结束后自动释放。
 
-**先看实测结果**　[中文分析报告](docs/results.md) · [正式实验附表](experiments/tables.md) · [独立复测附表](experiments/replication/tables.md) · [逐对 CSV](experiments/pairs.csv)
+**长短混合负载的三策略实验**　[分析报告](docs/results.md) · [调度设计](docs/admission.md) · [交互图表和同轮时间线](experiments/triple/index.html) · [统计附表](experiments/triple/tables.md) · [逐组 CSV](experiments/triple/triples.csv)
+
+双击 `Triple.cmd` 可在同一推理服务上依次比较原始基线、当前 KV 准入、改进的长请求优先调度。分别让最长的请求排第六、第一和最后，观察整批吞吐、抢占重算及短请求等待。每种负载轮换六种策略执行顺序。
+
+在最初的 `mixed_c8` 场景，Qwen 和 SmolLM2 相对当前准入的吞吐提升中位数分别为 **27.50% 和 26.32%**，相对原始基线分别提升 **2.65% 和 2.69%**。两个模型的 12 组三方对照中，改进调度均为零抢占、零抢占重算。64 token 短请求的就绪到完成时延增至当前准入的约 2.3 倍。若关注整批完成速度，优先查看 `span` 的时间线。
+
+**此前的五场景双策略实验**　[正式实验附表](experiments/tables.md) · [独立复测附表](experiments/replication/tables.md) · [逐对 CSV](experiments/pairs.csv)
 
 在 RTX 3060 Laptop GPU 上，正式实验的 40 对测量共完成 768 个请求。KV 准入将抢占从 56 次降至 0，避免了 9,843 个 token 的抢占重算。仅 11 对测量的吞吐提高。报告分析了长请求的排队以及多轮历史复用的代价。
 
@@ -15,6 +21,7 @@
 | ② 测试环境与性能采集 | [负载与计时](docs/methods.md) · [重算量核验](docs/scheduler.md) | `Run.cmd` |
 | ③ KV 调度优化原型 | [块预留、前缀共享与回填](docs/admission.md) · [准入算法](rollout_bench/admission.py) | `Run.cmd --suite comparison --only mixed_c8` |
 | ④ 优化前后对照实验 | [实验方案](configs/comparison.json) · [分析报告](docs/results.md) · [成对指标复算](rollout_bench/compare.py) | `Experiment.cmd` |
+| ④ 混合负载三策略实验 | [三种排列](configs/mixed.json) · [三组复核与统计](rollout_bench/triple.py) | `Triple.cmd` |
 
 ## 在已经配置好的 Windows 电脑上运行
 
@@ -35,6 +42,12 @@
 # 两个模型、五个场景、两种策略、四轮重复，自动校验并生成对照表
 .\Experiment.cmd 4
 
+# 两个模型、三种排列、三种策略、六轮重复
+.\Triple.cmd 6
+
+# 只重测最初出现吞吐下降的混合负载
+.\Run.cmd --model qwen --suite mixed --only mixed_c8 --strategy triple --repeat 6 --warmup 4
+
 # 只改变并发度，重复三次
 .\Run.cmd --suite study --only serial_c1 baseline_c4 burst_c8 --repeat 3
 
@@ -45,7 +58,7 @@
 .\Run.cmd --suite study --repeat 3
 ```
 
-每次运行生成一个新的 UTC 时间戳目录。完整实验的原始数据、`index.html` 和 `tables.md` 存放在 `results/paired-*`。归档在 `experiments/` 的实测记录保持不变。使用 Python 3.10 及以上版本即可在 Windows 上离线复核。
+每次运行生成一个新的 UTC 时间戳目录。双组和三组实验的原始数据、`index.html` 和 `tables.md` 分别存放在 `results/paired-*` 和 `results/triple-*`。归档在 `experiments/` 的实测记录保持不变。使用 Python 3.10 及以上版本即可在 Windows 上离线复核。
 
 ```powershell
 # 核验随项目交付的原始记录
@@ -54,6 +67,9 @@ python -m rollout_bench.check experiments/replication/qwen experiments/replicati
 
 # 重新计算正式实验的逐对结果、图表和统计附表
 python -m rollout_bench.compare experiments/qwen experiments/smol --out results/recomputed
+
+# 从三组实验的原始请求、探针日志和计数器重建图表和附表
+python -m rollout_bench.triple experiments/triple/qwen experiments/triple/smol --out results/recomputed-triple
 ```
 
 执行过单模型测试后，也可以复核最近一次运行并打开报告。
@@ -76,6 +92,7 @@ bash scripts/setup.sh
 bash scripts/run.sh --suite smoke
 bash scripts/run.sh --suite pressure --apc both
 bash scripts/experiment.sh 4
+bash scripts/triple.sh 6
 ```
 
 虚拟环境和模型保存在 Linux 的 `~/.local/share/rollout-bench/`。可在安装和运行前设置相同的 `ROLLOUT_HOME` 改变路径。安装脚本读取[依赖锁](requirements.lock)，下载 [Qwen 固定版本](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/tree/7ae557604adf67be50417f59c2c2f167def9a775) 和 [SmolLM2 固定版本](https://huggingface.co/HuggingFaceTB/SmolLM2-135M-Instruct/tree/12fd25f77366fa6b3b4b768ec3050bf629380bac)，按 [Qwen 清单](scripts/model.sha256)和 [SmolLM2 清单](scripts/smol.sha256) 校验 SHA-256。本仓库不分发权重。
@@ -100,6 +117,7 @@ python -m rollout_bench --url http://127.0.0.1:8000 --model my-model --suite stu
 | [前缀与交互](configs/study.json) | 比较单题单采样与双采样、1024 token 输入中共享 0 或 768、工具等待 0 或 250 ms | 前缀命中、历史补算、轨迹时延 |
 | [缓存压力](configs/pressure.json) | 固定 256 输入和 128 输出，比较独立串行、独立并发 8、共享 160 token 并发 8 | 抢占次数、重调 token、活跃 KV 峰值 |
 | [优化前后对照](configs/comparison.json) | 每场固定 8 条轨迹、首轮 272 输入、整批 1024 输出，分别测试低压、等长、混合、共享和多轮 | 重调 token、计入等待的 P95、吞吐比、整批用时 |
+| [长短混合三策略](configs/mixed.json) | 同一长度分布，改变 256 token 预算所在的位置 | 最长轨迹启动、短请求时延、末两条轨迹完成间隔、吞吐与重算 |
 
 `--apc both` 先关后开前缀缓存，分别启动服务。报告按场景和重复序号匹配输入计划，比较两种设置的整批耗时及吞吐。研究时建议交换执行顺序、重复测量，记录其他显卡负载。小模型和缩小的 KV 池用于制造可控压力，不能代表多机训练速度。
 
@@ -111,9 +129,10 @@ python -m rollout_bench --url http://127.0.0.1:8000 --model my-model --suite stu
 | `--allow-eos` | 允许模型提前结束，按实际 token 计数。默认忽略 EOS 以控制工作量 |
 | `--interval 0.1`、`--warmup 2` | 采样周期以秒为单位，每次启动服务先预热两次 |
 | `--apc on/off/both` | 本地服务的前缀缓存开关，默认 on |
-| `--strategy baseline/kv/both` | 直接发出请求、KV 预留准入、两组交替对照。comparison 默认 both，其他默认 baseline |
+| `--strategy baseline/kv/span` | 单独选择直接发出、按队列顺序预留 KV、长请求优先预留 KV |
+| `--strategy both/triple` | 双组交替或三组轮换。comparison 默认 both，mixed 默认 triple，其他套件默认 baseline |
 | `--model qwen/smol` | 本地模型选择。外接服务时此参数改为服务端模型 ID |
-| `--kv-mib N` | 显式指定 KV 预算。不指定时 pressure 和 comparison 用 149 块，其他场景用 512 块，均含一个保留块 |
+| `--kv-mib N` | 显式指定 KV 预算。不指定时 pressure、comparison 和 mixed 用 149 块，其他套件用 512 块，均含一个保留块 |
 | `--no-probe` | 使用原生调度器，可评估探针开销 |
 | `--out PATH` | 指定输出父目录，默认 `results` |
 
@@ -129,6 +148,7 @@ python -m rollout_bench --url http://127.0.0.1:8000 --model my-model --suite stu
 
 ## 常见情况
 
+- **已在运行**。同一 Linux 环境的同一 GPU 编号只能有一个本项目的临时服务。看到 `already running` 时等待该次实验完成。服务进程持有内核文件锁，退出后自动释放，磁盘上的空锁文件可以保留。为避免意外中断，建议在终端用 Ctrl+C 结束运行。
 - **启动失败**。先看对应运行目录的 `apc-on.log` 或 `apc-off.log`。在 Ubuntu 内运行 `nvidia-smi` 查看显存余量。显存不足时可先关闭其他 GPU 任务，或连接独立服务。KV 预算只控制缓存，显卡还需要容纳权重和临时计算区。
 - **短测的采样峰值偏低**。100 ms 的轮询可能错过短峰。优先查看每次调度更新的 `kv_active_mib_peak`，将 `kv_usage_peak` 用作采样参考。
 - **前缀命中显示横线**。查看 `prefix_queries_tokens` 和 `warnings`。未执行前缀查找、未提供指标或计数器发生重置时，无法计算有效比例。

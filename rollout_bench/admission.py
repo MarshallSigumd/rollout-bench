@@ -100,3 +100,28 @@ class Admission:
             "admission_reserved_peak": self.reserved_peak,
             "admission_shared_peak": self.shared_peak,
         }
+
+
+class SpanAdmission(Admission):
+    """Run longer budgets early while retaining the existing capacity check."""
+
+    def __init__(self, usable_blocks: int, block_size: int, share_prefix: bool):
+        super().__init__(usable_blocks, block_size, share_prefix)
+        self.priority_moves = 0
+
+    def choose(self, ready: list[State], active: list[State]) -> int | None:
+        # Stable ties keep arrival order. Resume tools in their original order.
+        # Only the current request's declared budget is visible to the policy.
+        def priority(i):
+            state = ready[i]
+            return (0, 0) if state.turn > 1 else (1, -state.trajectory.budgets[0])
+
+        order = sorted(range(len(ready)), key=priority)
+        chosen = super().choose([ready[i] for i in order], active)
+        if chosen is None:
+            return None
+        self.priority_moves += int(order[chosen] != chosen)
+        return order[chosen]
+
+    def stats(self) -> dict:
+        return {**super().stats(), "admission_priority_moves": self.priority_moves}

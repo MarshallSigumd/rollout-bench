@@ -1,0 +1,16 @@
+{
+  "scenarios": [
+    {
+      "name": "mixed_c8", "groups": 8, "samples_per_prompt": 1,
+      "concurrency": 8, "prompt_tokens": 272, "output_tokens": [192, 64, 192, 64, 128, 256, 64, 64]
+    },
+    {
+      "name": "mixed_front_c8", "groups": 8, "samples_per_prompt": 1,
+      "concurrency": 8, "prompt_tokens": 272, "output_tokens": [256, 192, 64, 192, 64, 128, 64, 64]
+    },
+    {
+      "name": "mixed_tail_c8", "groups": 8, "samples_per_prompt": 1,
+      "concurrency": 8, "prompt_tokens": 272, "output_tokens": [192, 64, 192, 64, 128, 64, 64, 256]
+    }
+  ]
+}

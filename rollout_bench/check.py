@@ -65,13 +65,21 @@ def check_window(root, meta, row, spec):
     keys = {(tr["id"], turn) for tr in planned for turn in range(1, turns + 1)}
     _require(len(keys) == len(calls) and keys == set(outputs) == set(records), "trajectory/turn key mismatch")
     events = []
-    for tr in planned:
+    pattern = spec["output_tokens"]
+    for index, tr in enumerate(planned):
         length = len(tr["prompt_ids"])
         _require(length == spec["prompt_tokens"], "first prompt length mismatch")
+        _require(tr["budgets"] == [pattern[(index + t) % len(pattern)] for t in range(turns)],
+                 "planned budgets differ from scenario")
         previous_end, history = 0, 0
         for turn in range(1, turns + 1):
             key = tr["id"], turn
             call, ids = records[key], outputs[key]
+            _require(int(call["budget"]) == tr["budgets"][turn - 1], "wrong request budget")
+            if meta["mode"] == "local":
+                seed = (meta["seed"] + index) % (2**31)
+                _require(tr["seed"] == seed and int(call["seed"]) == (seed + 1_000_003 * (turn - 1)) % (2**31),
+                         "sampling seed differs from plan")
             _require(not call["error"] and int(call["input_tokens"]) == length, "input or stream error")
             _require(int(call["output_tokens"]) == len(ids) > 0, "output ID count mismatch")
             _require(int(call["history_tokens"]) == history, "history size mismatch")
@@ -124,7 +132,7 @@ def check_window(root, meta, row, spec):
         for key, value in cache_accounting(row).items():
             if key in row:
                 _require(row[key] == value, f"incorrect {key}")
-    if row.get("strategy") == "kv":
+    if row.get("strategy") in ("kv", "span"):
         _require(row["admission_admitted"] == len(calls), "missing KV admission decision")
         _require(0 < row["admission_reserved_peak"] <= row["admission_usable_blocks"],
                  "invalid reservation peak")
@@ -149,7 +157,8 @@ def check_run(root: Path):
     variants = set(meta["servers"])
     if meta["mode"] == "local":
         modes = ("off", "on") if meta["apc"] == "both" else (meta["apc"],)
-        suffix = {"baseline": [""], "kv": ["-kv"], "both": ["-baseline", "-kv"]}
+        suffix = {"baseline": [""], "kv": ["-kv"], "both": ["-baseline", "-kv"],
+                  "span": ["-span"], "triple": ["-baseline", "-kv", "-span"]}
         _require(variants == {"apc-" + m + s for m in modes for s in suffix[meta.get("strategy", "baseline")]},
                  "missing APC or admission variant")
     expected = {(name, variant, rep) for name in specs for variant in variants
@@ -160,6 +169,9 @@ def check_run(root: Path):
         try:
             name = row["scenario"]
             expected.remove((name, row["variant"], row["repeat"]))
+            if meta["mode"] == "local":
+                policy = row["variant"].split("-")[2:] or ["baseline"]
+                _require(policy == [row.get("strategy", "baseline")], "strategy differs from variant")
             _require(row["cache_salt"] not in salts, "reused cache namespace")
             salts.add(row["cache_salt"])
             _require(hashes.setdefault(name, row["plan_sha256"]) == row["plan_sha256"],

@@ -186,11 +186,12 @@ def measure(scenario: Scenario, client: Client, seed: int, salt: str, fixed: boo
     monitor.start()
     admission = None
     try:
-        if strategy == "kv":
-            from .admission import Admission
+        if strategy in ("kv", "span"):
+            from .admission import Admission, SpanAdmission
             geometry = monitor.cache_config()
-            admission = Admission(geometry["kv_blocks_per_engine"] - 1,
-                                  geometry["kv_block_tokens"], geometry["prefix_caching_enabled"])
+            policy = SpanAdmission if strategy == "span" else Admission
+            admission = policy(geometry["kv_blocks_per_engine"] - 1,
+                               geometry["kv_block_tokens"], geometry["prefix_caching_enabled"])
         elif strategy != "baseline":
             raise ValueError(f"unknown strategy {strategy!r}")
         rows, tokens, seconds = dispatch(scenario, client, states, salt, fixed, admission)

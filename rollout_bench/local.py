@@ -74,7 +74,7 @@ def server(args, out, apc):
     ]
     if not args.no_probe:
         flags.extend(["--scheduler-cls", "rollout_bench.scheduler.MeasuredScheduler"])
-    cmd = [sys.executable, "-m", "vllm.entrypoints.openai.api_server",
+    cmd = [sys.executable, "-m", "rollout_bench.guard", str(os.getpid()), str(HOME), str(args.gpu),
            "--model", str(args.model_dir), "--served-model-name", args.model_dir.name,
            "--host", "127.0.0.1", "--port", str(port), *flags]
     print(f"Starting {args.model_dir.name} on GPU {args.gpu}, {label}, "
@@ -123,7 +123,7 @@ def main():
     if not (args.model_dir / "model.safetensors").is_file():
         parser.error("model missing, run bash scripts/setup.sh")
     size = block_bytes(json.loads((args.model_dir / "config.json").read_text()))
-    blocks = 149 if args.suite in ("pressure", "comparison") else 512
+    blocks = 149 if args.suite in ("pressure", "comparison", "mixed") else 512
     args.kv_bytes = size * blocks if args.kv_mib is None else args.kv_mib * 2**20
     if args.kv_bytes < 129 * size or args.startup_timeout <= 0:
         parser.error("KV must fit 2048 tokens plus a reserved block, and startup timeout must be >0")

@@ -106,6 +106,8 @@ def _pair_table(rows):
 
 
 def _policy_table(rows):
+    if any(r.get("strategy") == "span" for r in rows):
+        return _three_policy_table(rows)
     pairs = defaultdict(dict)
     for row in rows:
         if not row["failed_requests"] and row.get("strategy"):
@@ -137,6 +139,33 @@ def _policy_table(rows):
             "吞吐变化取配对比值的中位数。就绪时延包含客户端等待，箭头左右分别为两组中位数。</p>"
             + _table(["场景", "APC", "吞吐胜场", "吞吐变化", "整批用时 / s", "就绪 P95 / ms",
                       "抢占次数", "重调 token"], table))
+
+
+def _three_policy_table(rows):
+    indexed = defaultdict(dict)
+    for row in rows:
+        if not row["failed_requests"]:
+            key = (row["scenario"], row.get("prefix_caching_enabled"), row["repeat"])
+            indexed[key][row["strategy"]] = row
+    valid = defaultdict(list)
+    arms = ("baseline", "kv", "span")
+    for (name, apc, _), part in indexed.items():
+        if set(part) == set(arms) and len({(r["plan_sha256"], r["output_tokens"])
+                                         for r in part.values()}) == 1:
+            valid[name, apc].append(part)
+    if not valid:
+        return ""
+    table = []
+    for (name, apc), group in valid.items():
+        rates = [fmt(median(g[a]["output_tokens_s"] for g in group)) for a in arms]
+        gains = [median(100 * (g["span"]["output_tokens_s"] / g[a]["output_tokens_s"] - 1)
+                        for g in group) for a in arms[:2]]
+        label = "开" if apc else ("关" if apc is False else "未知")
+        table.append([escape(name), label, len(group), *rates, *(f"{v:+.1f}%" for v in gains)])
+    return ("<h2>三策略吞吐对照</h2><p>各策略以 token/s 展示中位数。变化先在同一轮内比较，再取中位数。"
+            "只计三组均成功且输入计划和输出量一致的轮次。</p>"
+            + _table(["场景", "APC", "轮数", "原始基线", "当前准入", "改进调度",
+                      "改进对基线", "改进对当前"], table))
 
 
 def build_report(out: Path, meta: dict, rows: list[dict]):
@@ -191,7 +220,7 @@ function showTarget(){
 }
 window.addEventListener("hashchange",showTarget);showTarget();
 </script></body></html>""")
-    (out / "report.html").write_text(html, encoding="utf-8")
+    (out / "report.html").write_text(html, encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":

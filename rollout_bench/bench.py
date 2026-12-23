@@ -40,13 +40,13 @@ def csv_file(path: Path, rows: list[dict]):
 
 def options(parser):
     source = parser.add_mutually_exclusive_group()
-    source.add_argument("--suite", choices=["smoke", "study", "pressure", "comparison"], default="smoke")
+    source.add_argument("--suite", choices=["smoke", "study", "pressure", "comparison", "mixed"], default="smoke")
     source.add_argument("--config", type=Path, help="use a custom scenario JSON file")
     parser.add_argument("--only", nargs="+", help="subset of scenario names")
     parser.add_argument("--out", type=Path, default=Path("results"), help="parent of new run")
     parser.add_argument("--seed", type=int, default=42)
-    parser.add_argument("--strategy", choices=["baseline", "kv", "both"],
-                        help="KV admission policy (default both for comparison, baseline otherwise)")
+    parser.add_argument("--strategy", choices=["baseline", "kv", "both", "span", "triple"],
+                        help="admission policy (mixed: triple, comparison: both, others: baseline)")
     parser.add_argument("--repeat", type=int, default=1)
     parser.add_argument("--warmup", type=int, default=2, help="untimed model calls per server")
     parser.add_argument("--interval", type=float, default=0.1, help="telemetry period in seconds")
@@ -61,7 +61,7 @@ def _positive(x):
 
 def new_run(args, environment: dict):
     if not getattr(args, "strategy", None):
-        args.strategy = "both" if args.suite == "comparison" else "baseline"
+        args.strategy = {"comparison": "both", "mixed": "triple"}.get(args.suite, "baseline")
     if args.warmup < 0 or args.repeat < 1 or not _positive(args.interval) or not _positive(args.timeout):
         raise ValueError("require warmup >= 0, repeat >= 1 and finite positive interval and timeout")
     config = args.config or Path(__file__).resolve().parents[1] / "configs" / f"{args.suite}.json"
@@ -88,11 +88,18 @@ def new_run(args, environment: dict):
     return out, meta, scenarios
 
 
+TRIPLE_ORDERS = ((0, 1, 2), (1, 2, 0), (2, 0, 1), (2, 1, 0), (0, 2, 1), (1, 0, 2))
+
+
 def _schedule(args, scenarios, policies):
     for repeat in range(1, args.repeat + 1):
         # In a pair use one live engine and alternate which policy runs first.
         for i, spec in enumerate(scenarios):
-            order = policies if (repeat + i) % 2 else policies[::-1]
+            if len(policies) == 3:
+                indices = TRIPLE_ORDERS[(repeat - 1 + i) % len(TRIPLE_ORDERS)]
+                order = [policies[index] for index in indices]
+            else:
+                order = policies if (repeat + i) % 2 else policies[::-1]
             for label, policy in order:
                 yield repeat, spec, label, policy
 
@@ -106,9 +113,9 @@ def run_windows(args, out, meta, scenarios, label, url, *, model=None, api_key=N
         "scheduler_file": label + "-scheduler.jsonl" if scheduler_log else None,
         **(server_options or {}),
     }
-    policies = ([(label + "-baseline", "baseline"), (label + "-kv", "kv")]
-                if args.strategy == "both" else [(label if args.strategy == "baseline" else label + "-kv",
-                                                   args.strategy)])
+    names = {"both": ("baseline", "kv"), "triple": ("baseline", "kv", "span")}
+    policies = [(label if args.strategy == "baseline" else f"{label}-{name}", name)
+                for name in names.get(args.strategy, (args.strategy,))]
     for variant, _ in policies:
         meta["servers"][variant] = server
     json_file(out / "manifest.json", meta)
