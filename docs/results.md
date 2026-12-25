@@ -1,5 +1,9 @@
 # 长短混合 Rollout 中，先启动最长请求能否提升吞吐？
 
+> **第三轮更新**　[真实负载与四策略实测](round3.md) · [测量和核验方法](round3-methods.md) · [交互看板](../experiments/round3/index.html) · [第四轮任务书](round4-plan.md)
+>
+> 保留本页历史实验及其原始数据。新增的前缀亲和调度在 Qwen 四题交错的四轮等量实验中比长请求优先快 106.26%，但在相同输入按题排列时慢 8.14%。第三轮分别检查命中、重复预填充、实际并行、工具历史补算和步速，用这些证据区分稳定收益与运行波动。下文保持前两轮口径。
+
 [三策略交互图表](../experiments/triple/index.html) · [六组统计附表](../experiments/triple/tables.md) · [逐轮对照](../experiments/triple/triples.csv) · [分组汇总](../experiments/triple/aggregate.csv) · [调度实现](../rollout_bench/admission.py)
 
 **在最初出现吞吐下降的 `mixed_c8` 上，长请求优先使吞吐恢复到基线以上，并保持零抢占和零抢占重算。** 两个模型各跑 6 轮，改进方案在 12 轮中都快于另外两组。相对当前准入的提升约为 26% 至 28%，相对原始基线的提升约为 2.7%。代价是部分短请求推迟完成。

@@ -1,0 +1,138 @@
+{
+  "created_utc": "2026-12-24T18:56:06.212382+00:00",
+  "model": "smol",
+  "model_revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "pool": 148,
+  "kv_budget_bytes": 54927360,
+  "apc": "on",
+  "gpu": {
+    "gpu_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "driver": "621.47",
+    "memory_mib": "6144",
+    "initial_free_mib": "5007"
+  },
+  "seed": 42,
+  "repeats": 2,
+  "cases": [
+    {
+      "name": "fanout",
+      "description": "同题八采样，长前缀交错",
+      "kind": "math",
+      "groups": 2,
+      "samples_per_prompt": 8,
+      "concurrency": 8,
+      "prompt_tokens": 1024,
+      "output_tokens": [
+        128
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    {
+      "name": "four",
+      "description": "四题各四次，长前缀交错",
+      "kind": "math",
+      "groups": 4,
+      "samples_per_prompt": 4,
+      "concurrency": 8,
+      "prompt_tokens": 1024,
+      "output_tokens": [
+        128
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    {
+      "name": "grouped",
+      "description": "同一批输入，按题排列",
+      "kind": "math",
+      "groups": 4,
+      "samples_per_prompt": 4,
+      "concurrency": 8,
+      "prompt_tokens": 1024,
+      "output_tokens": [
+        128
+      ],
+      "ordering": "grouped",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    {
+      "name": "random",
+      "description": "同一批输入，随机打散",
+      "kind": "math",
+      "groups": 4,
+      "samples_per_prompt": 4,
+      "concurrency": 8,
+      "prompt_tokens": 1024,
+      "output_tokens": [
+        128
+      ],
+      "ordering": "random",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    {
+      "name": "verify",
+      "description": "读首答后反馈，二轮独立改答",
+      "kind": "feedback",
+      "groups": 4,
+      "samples_per_prompt": 2,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        192,
+        192
+      ],
+      "ordering": "interleaved",
+      "fixed": false,
+      "tool_wait_ms": 80
+    }
+  ],
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "interval_s": 0.2,
+  "warmups": 4,
+  "packages": {
+    "vllm": "0.12.0",
+    "torch": "2.9.0",
+    "transformers": "4.57.3",
+    "nvidia-cuda-runtime-cu12": "12.8.90"
+  },
+  "python": "3.12.3",
+  "plans_hash": "0c724ec5ec292c941ea3632847d10b6b0e275cfabaee670dfc9931f93ff0d386",
+  "swap_kib": 0,
+  "flags": [
+    "--dtype",
+    "half",
+    "--enforce-eager",
+    "--gpu-memory-utilization",
+    "0.45",
+    "--max-model-len",
+    "2048",
+    "--max-num-seqs",
+    "16",
+    "--max-num-batched-tokens",
+    "2048",
+    "--block-size",
+    "16",
+    "--kv-cache-memory-bytes",
+    "54927360",
+    "--enable-prefix-caching",
+    "--no-async-scheduling",
+    "--enable-prompt-tokens-details",
+    "--disable-uvicorn-access-log",
+    "--generation-config",
+    "vllm",
+    "--seed",
+    "42",
+    "--swap-space",
+    "0",
+    "--scheduler-cls",
+    "rollout_bench.round3_probe.StepScheduler"
+  ],
+  "service_model": "SmolLM2-135M-Instruct",
+  "max_context": 2048
+}

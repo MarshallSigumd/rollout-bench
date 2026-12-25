@@ -1,0 +1,104 @@
+{
+  "runs": [
+    {
+      "id": "qwen-core",
+      "model": "qwen",
+      "pool": 148,
+      "apc": "on",
+      "repeats": 4,
+      "only": [
+        "fanout",
+        "four",
+        "grouped",
+        "random"
+      ]
+    },
+    {
+      "id": "qwen-real",
+      "model": "qwen",
+      "pool": 148,
+      "apc": "on",
+      "repeats": 2,
+      "only": [
+        "compact",
+        "medium",
+        "independent",
+        "natural",
+        "natural_long",
+        "tool_now",
+        "tool_wait",
+        "mixed_c8",
+        "varied",
+        "reading",
+        "multi_eos"
+      ]
+    },
+    {
+      "id": "qwen-repeat",
+      "model": "qwen",
+      "pool": 148,
+      "apc": "on",
+      "repeats": 2,
+      "only": [
+        "verify",
+        "four_repeat",
+        "grouped_repeat",
+        "small",
+        "wide",
+        "g64"
+      ]
+    },
+    {
+      "id": "smol-core",
+      "model": "smol",
+      "pool": 148,
+      "apc": "on",
+      "repeats": 2,
+      "only": [
+        "fanout",
+        "four",
+        "grouped",
+        "random",
+        "verify"
+      ]
+    },
+    {
+      "id": "qwen-mid",
+      "model": "qwen",
+      "pool": 212,
+      "apc": "on",
+      "repeats": 2,
+      "only": [
+        "four_repeat"
+      ]
+    },
+    {
+      "id": "qwen-room",
+      "model": "qwen",
+      "pool": 511,
+      "apc": "on",
+      "repeats": 2,
+      "only": [
+        "four_repeat"
+      ]
+    },
+    {
+      "id": "qwen-noapc",
+      "model": "qwen",
+      "pool": 148,
+      "apc": "off",
+      "repeats": 2,
+      "only": [
+        "four_repeat"
+      ]
+    },
+    {
+      "id": "qwen-contest",
+      "model": "qwen",
+      "pool": 148,
+      "apc": "on",
+      "repeats": 2,
+      "only": ["contest"]
+    }
+  ]
+}

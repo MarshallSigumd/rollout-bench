@@ -1,8 +1,28 @@
 # RolloutBench
 
-在一张 GPU 上复现强化学习采样阶段的推理负载，观察同题多次采样、长短回答混排和工具等待怎样影响 KV Cache、吞吐与整批完成时间。项目覆盖从构造输入、运行真实模型到导出原始数据和复核结果的流程。每条轨迹只负责生成，奖励计算和策略更新在测试范围之外。
+在一张 GPU 上复现强化学习采样阶段的推理负载，观察同题多次采样、长短回答混排和工具等待怎样影响 KV Cache、吞吐与整批完成时间。第三轮加入可验证答案、组内相对奖励与真实首答反馈。测试覆盖推理及采样环节，不包含训练和参数更新。
 
 本地使用 **vLLM 0.12.0 V1、Qwen2.5-0.5B-Instruct 和 SmolLM2-135M-Instruct、FP16、单卡同步调度**。所有场景都可固定输入、输出预算和随机种子。服务只监听回环地址，测试结束后自动释放。
+
+## 第三轮 · 真实采样与前缀亲和调度
+
+[分析报告](docs/round3.md) · [实验方法与复现](docs/round3-methods.md) · [四策略交互看板](experiments/round3/index.html) · [全量附表](experiments/round3/tables.md) · [诊断 CSV](experiments/round3/diagnostics.csv) · [第四轮任务书](docs/round4-plan.md)
+
+Qwen 的主实验中，四题各采样四次，首轮输入 1,024 token，每条输出 128 token，并发上限 8，KV 可用 148 块。前缀亲和在交错顺序下相对原始基线的配对吞吐提升中位数为 **105.04%**。原始基线和新策略的预填充计算量中位数分别为 16,104 和 4,240 token。换成按题排列的同一批输入，吞吐变化为 **−14.38%**。这些是四次等量重复的局部结果。自然结束的样本只做工作量和质量诊断。
+
+第三轮共 272 个窗口、4,288 次模型调用、522,404 个输出 token。56 组等量实验中，新策略在 41 组超过基线、34 组超过长请求优先，相对这两者的配对吞吐变化中位数分别为 +36.43% 和 +3.03%。另 12 组自然停止实验完整保留，前缀亲和有 91 次达到长度上限，基线为 89 次。详见[逐组数据](experiments/round3/pairs.csv)。
+
+在 Windows 下载完整项目后可直接打开 `experiments/round3/index.html`，选择场景、重复序号与时间线指标。GitHub 网页可直接阅读分析和附表。完整重测运行 `Round3.cmd`，会依次启动本地模型，新数据写入 `results` 下独立目录。测试前建议查看[运行清单](configs/round3_campaign.json)。
+
+```powershell
+# 在项目根目录无 GPU 核验第三轮归档，含逐步重放与看板复算
+python -m rollout_bench.campaign3 --check experiments/round3
+
+# 只重测主实验，默认全量工作不变
+.\Round3.cmd --jobs qwen-core
+```
+
+## 历史研究
 
 **长短混合负载的三策略实验**　[分析报告](docs/results.md) · [调度设计](docs/admission.md) · [交互图表和同轮时间线](experiments/triple/index.html) · [统计附表](experiments/triple/tables.md) · [逐组 CSV](experiments/triple/triples.csv)
 
@@ -22,6 +42,7 @@
 | ③ KV 调度优化原型 | [块预留、前缀共享与回填](docs/admission.md) · [准入算法](rollout_bench/admission.py) | `Run.cmd --suite comparison --only mixed_c8` |
 | ④ 优化前后对照实验 | [实验方案](configs/comparison.json) · [分析报告](docs/results.md) · [成对指标复算](rollout_bench/compare.py) | `Experiment.cmd` |
 | ④ 混合负载三策略实验 | [三种排列](configs/mixed.json) · [三组复核与统计](rollout_bench/triple.py) | `Triple.cmd` |
+| ②③④ 真实负载与四策略实验 | [真实题库](data/round3/README.md) · [逐步探针](rollout_bench/round3_probe.py) · [前缀亲和](rollout_bench/affinity.py) · [逐组复核](rollout_bench/campaign3.py) | `Round3.cmd` |
 
 ## 在已经配置好的 Windows 电脑上运行
 

@@ -1,0 +1,240 @@
+{
+  "created_utc": "2026-12-24T18:37:37.971567+00:00",
+  "model": "qwen",
+  "model_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "pool": 148,
+  "kv_budget_bytes": 29294592,
+  "apc": "on",
+  "gpu": {
+    "gpu_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "driver": "621.47",
+    "memory_mib": "6144",
+    "initial_free_mib": "4999"
+  },
+  "seed": 42,
+  "repeats": 2,
+  "cases": [
+    {
+      "name": "compact",
+      "description": "短前缀交错",
+      "kind": "math",
+      "groups": 4,
+      "samples_per_prompt": 4,
+      "concurrency": 8,
+      "prompt_tokens": 256,
+      "output_tokens": [
+        128
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    {
+      "name": "medium",
+      "description": "中等前缀交错",
+      "kind": "math",
+      "groups": 4,
+      "samples_per_prompt": 4,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        128
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    {
+      "name": "independent",
+      "description": "独立问题，无同题采样",
+      "kind": "math",
+      "groups": 8,
+      "samples_per_prompt": 1,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        64
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    {
+      "name": "natural",
+      "description": "原始数学题，自然结束",
+      "kind": "math",
+      "groups": 4,
+      "samples_per_prompt": 4,
+      "concurrency": 8,
+      "prompt_tokens": 0,
+      "output_tokens": [
+        256
+      ],
+      "ordering": "interleaved",
+      "fixed": false,
+      "tool_wait_ms": 0
+    },
+    {
+      "name": "natural_long",
+      "description": "带解题示例，自然结束",
+      "kind": "math",
+      "groups": 4,
+      "samples_per_prompt": 4,
+      "concurrency": 8,
+      "prompt_tokens": 1024,
+      "output_tokens": [
+        256
+      ],
+      "ordering": "interleaved",
+      "fixed": false,
+      "tool_wait_ms": 0
+    },
+    {
+      "name": "tool_now",
+      "description": "两轮计算器，即时返回",
+      "kind": "tool",
+      "groups": 4,
+      "samples_per_prompt": 2,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        32,
+        64
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    {
+      "name": "tool_wait",
+      "description": "两轮计算器，等待 250 ms",
+      "kind": "tool",
+      "groups": 4,
+      "samples_per_prompt": 2,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        32,
+        64
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 250
+    },
+    {
+      "name": "mixed_c8",
+      "description": "第二轮长短混排对照",
+      "kind": "synthetic",
+      "groups": 8,
+      "samples_per_prompt": 1,
+      "concurrency": 8,
+      "prompt_tokens": 272,
+      "output_tokens": [
+        192,
+        64,
+        192,
+        64,
+        128,
+        256,
+        64,
+        64
+      ],
+      "ordering": "grouped",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    {
+      "name": "varied",
+      "description": "长前缀，混合生成预算",
+      "kind": "math",
+      "groups": 4,
+      "samples_per_prompt": 4,
+      "concurrency": 8,
+      "prompt_tokens": 1024,
+      "output_tokens": [
+        128,
+        64,
+        192,
+        64
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    {
+      "name": "reading",
+      "description": "阅读长文后作答",
+      "kind": "reading",
+      "groups": 4,
+      "samples_per_prompt": 4,
+      "concurrency": 8,
+      "prompt_tokens": 1024,
+      "output_tokens": [
+        128
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    {
+      "name": "multi_eos",
+      "description": "两轮自然结束，工具等待 250 ms",
+      "kind": "tool",
+      "groups": 4,
+      "samples_per_prompt": 2,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        64,
+        192
+      ],
+      "ordering": "interleaved",
+      "fixed": false,
+      "tool_wait_ms": 250
+    }
+  ],
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "interval_s": 0.2,
+  "warmups": 4,
+  "packages": {
+    "vllm": "0.12.0",
+    "torch": "2.9.0",
+    "transformers": "4.57.3",
+    "nvidia-cuda-runtime-cu12": "12.8.90"
+  },
+  "python": "3.12.3",
+  "plans_hash": "e5f66155da78ea084f1ac05ab3bf01af66aa24043a2968e7336c362838d2d1ca",
+  "swap_kib": 0,
+  "flags": [
+    "--dtype",
+    "half",
+    "--enforce-eager",
+    "--gpu-memory-utilization",
+    "0.45",
+    "--max-model-len",
+    "2048",
+    "--max-num-seqs",
+    "16",
+    "--max-num-batched-tokens",
+    "2048",
+    "--block-size",
+    "16",
+    "--kv-cache-memory-bytes",
+    "29294592",
+    "--enable-prefix-caching",
+    "--no-async-scheduling",
+    "--enable-prompt-tokens-details",
+    "--disable-uvicorn-access-log",
+    "--generation-config",
+    "vllm",
+    "--seed",
+    "42",
+    "--swap-space",
+    "0",
+    "--scheduler-cls",
+    "rollout_bench.round3_probe.StepScheduler"
+  ],
+  "service_model": "Qwen2.5-0.5B-Instruct",
+  "max_context": 2048
+}

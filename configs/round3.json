@@ -1,0 +1,429 @@
+{
+  "cases": [
+    {
+      "name": "fanout",
+      "description": "同题八采样，长前缀交错",
+      "kind": "math",
+      "groups": 2,
+      "samples_per_prompt": 8,
+      "concurrency": 8,
+      "prompt_tokens": 1024,
+      "output_tokens": [
+        128
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    {
+      "name": "four",
+      "description": "四题各四次，长前缀交错",
+      "kind": "math",
+      "groups": 4,
+      "samples_per_prompt": 4,
+      "concurrency": 8,
+      "prompt_tokens": 1024,
+      "output_tokens": [
+        128
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    {
+      "name": "grouped",
+      "description": "同一批输入，按题排列",
+      "kind": "math",
+      "groups": 4,
+      "samples_per_prompt": 4,
+      "concurrency": 8,
+      "prompt_tokens": 1024,
+      "output_tokens": [
+        128
+      ],
+      "ordering": "grouped",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    {
+      "name": "random",
+      "description": "同一批输入，随机打散",
+      "kind": "math",
+      "groups": 4,
+      "samples_per_prompt": 4,
+      "concurrency": 8,
+      "prompt_tokens": 1024,
+      "output_tokens": [
+        128
+      ],
+      "ordering": "random",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    {
+      "name": "compact",
+      "description": "短前缀交错",
+      "kind": "math",
+      "groups": 4,
+      "samples_per_prompt": 4,
+      "concurrency": 8,
+      "prompt_tokens": 256,
+      "output_tokens": [
+        128
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    {
+      "name": "medium",
+      "description": "中等前缀交错",
+      "kind": "math",
+      "groups": 4,
+      "samples_per_prompt": 4,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        128
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    {
+      "name": "independent",
+      "description": "独立问题，无同题采样",
+      "kind": "math",
+      "groups": 8,
+      "samples_per_prompt": 1,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        64
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    {
+      "name": "natural",
+      "description": "原始数学题，自然结束",
+      "kind": "math",
+      "groups": 4,
+      "samples_per_prompt": 4,
+      "concurrency": 8,
+      "prompt_tokens": 0,
+      "output_tokens": [
+        256
+      ],
+      "ordering": "interleaved",
+      "fixed": false,
+      "tool_wait_ms": 0
+    },
+    {
+      "name": "natural_long",
+      "description": "带解题示例，自然结束",
+      "kind": "math",
+      "groups": 4,
+      "samples_per_prompt": 4,
+      "concurrency": 8,
+      "prompt_tokens": 1024,
+      "output_tokens": [
+        256
+      ],
+      "ordering": "interleaved",
+      "fixed": false,
+      "tool_wait_ms": 0
+    },
+    {
+      "name": "tool_now",
+      "description": "两轮计算器，即时返回",
+      "kind": "tool",
+      "groups": 4,
+      "samples_per_prompt": 2,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        32,
+        64
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    {
+      "name": "tool_wait",
+      "description": "两轮计算器，等待 250 ms",
+      "kind": "tool",
+      "groups": 4,
+      "samples_per_prompt": 2,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        32,
+        64
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 250
+    },
+    {
+      "name": "mixed_c8",
+      "description": "第二轮长短混排对照",
+      "kind": "synthetic",
+      "groups": 8,
+      "samples_per_prompt": 1,
+      "concurrency": 8,
+      "prompt_tokens": 272,
+      "output_tokens": [
+        192,
+        64,
+        192,
+        64,
+        128,
+        256,
+        64,
+        64
+      ],
+      "ordering": "grouped",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    {
+      "name": "varied",
+      "description": "长前缀，混合生成预算",
+      "kind": "math",
+      "groups": 4,
+      "samples_per_prompt": 4,
+      "concurrency": 8,
+      "prompt_tokens": 1024,
+      "output_tokens": [
+        128,
+        64,
+        192,
+        64
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    {
+      "name": "reading",
+      "description": "阅读长文后作答",
+      "kind": "reading",
+      "groups": 4,
+      "samples_per_prompt": 4,
+      "concurrency": 8,
+      "prompt_tokens": 1024,
+      "output_tokens": [
+        128
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    {
+      "name": "small",
+      "description": "低并发短上下文",
+      "kind": "math",
+      "groups": 2,
+      "samples_per_prompt": 4,
+      "concurrency": 2,
+      "prompt_tokens": 128,
+      "output_tokens": [
+        32
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    {
+      "name": "wide",
+      "description": "十六题，每题两次",
+      "kind": "math",
+      "groups": 16,
+      "samples_per_prompt": 2,
+      "concurrency": 16,
+      "prompt_tokens": 768,
+      "output_tokens": [
+        64
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    {
+      "name": "c4",
+      "description": "长前缀，并发四",
+      "kind": "math",
+      "groups": 4,
+      "samples_per_prompt": 4,
+      "concurrency": 4,
+      "prompt_tokens": 1024,
+      "output_tokens": [
+        128
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    {
+      "name": "c2",
+      "description": "长前缀，并发二",
+      "kind": "math",
+      "groups": 4,
+      "samples_per_prompt": 4,
+      "concurrency": 2,
+      "prompt_tokens": 1024,
+      "output_tokens": [
+        128
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    {
+      "name": "c16",
+      "description": "长前缀，并发十六",
+      "kind": "math",
+      "groups": 4,
+      "samples_per_prompt": 4,
+      "concurrency": 16,
+      "prompt_tokens": 1024,
+      "output_tokens": [
+        128
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    {
+      "name": "g32",
+      "description": "长前缀，输出三十二",
+      "kind": "math",
+      "groups": 4,
+      "samples_per_prompt": 4,
+      "concurrency": 8,
+      "prompt_tokens": 1024,
+      "output_tokens": [
+        32
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    {
+      "name": "g64",
+      "description": "长前缀，输出六十四",
+      "kind": "math",
+      "groups": 4,
+      "samples_per_prompt": 4,
+      "concurrency": 8,
+      "prompt_tokens": 1024,
+      "output_tokens": [
+        64
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    {
+      "name": "g256",
+      "description": "长前缀，输出二百五十六",
+      "kind": "math",
+      "groups": 4,
+      "samples_per_prompt": 4,
+      "concurrency": 8,
+      "prompt_tokens": 1024,
+      "output_tokens": [
+        256
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    {
+      "name": "p128",
+      "description": "短前缀，输入一百二十八",
+      "kind": "math",
+      "groups": 4,
+      "samples_per_prompt": 4,
+      "concurrency": 8,
+      "prompt_tokens": 128,
+      "output_tokens": [
+        128
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    {
+      "name": "multi_eos",
+      "description": "两轮自然结束，工具等待 250 ms",
+      "kind": "tool",
+      "groups": 4,
+      "samples_per_prompt": 2,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        64,
+        192
+      ],
+      "ordering": "interleaved",
+      "fixed": false,
+      "tool_wait_ms": 250
+    },
+    {
+      "name": "verify",
+      "description": "读首答后反馈，二轮独立改答",
+      "kind": "feedback",
+      "groups": 4,
+      "samples_per_prompt": 2,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [192, 192],
+      "ordering": "interleaved",
+      "fixed": false,
+      "tool_wait_ms": 80
+    },
+    {
+      "name": "four_repeat",
+      "description": "四题交错独立复测",
+      "kind": "math",
+      "groups": 4,
+      "samples_per_prompt": 4,
+      "concurrency": 8,
+      "prompt_tokens": 1024,
+      "output_tokens": [128],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    {
+      "name": "grouped_repeat",
+      "description": "按题排列独立复测",
+      "kind": "math",
+      "groups": 4,
+      "samples_per_prompt": 4,
+      "concurrency": 8,
+      "prompt_tokens": 1024,
+      "output_tokens": [128],
+      "ordering": "grouped",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    {
+      "name": "contest",
+      "description": "竞赛数学，同题双采样，自然结束",
+      "kind": "contest",
+      "groups": 8,
+      "samples_per_prompt": 2,
+      "concurrency": 4,
+      "prompt_tokens": 0,
+      "output_tokens": [256],
+      "ordering": "random",
+      "fixed": false,
+      "tool_wait_ms": 0
+    }
+  ]
+}

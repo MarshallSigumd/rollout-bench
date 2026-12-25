@@ -73,7 +73,7 @@ def _request(state: State, client: Client, salt: str, fixed: bool, zero: float):
 
 
 def dispatch(scenario: Scenario, client: Client, states: list[State], salt: str, fixed: bool,
-             admission=None):
+             admission=None, *, trace=None, chat_observations=False, react=None):
     """Resume a ready agent first. A waiting tool consumes no inference slot."""
     ready = list(states)
     sleeping = []
@@ -81,6 +81,8 @@ def dispatch(scenario: Scenario, client: Client, states: list[State], salt: str,
     rows, token_trace = [], []
     with ThreadPoolExecutor(max_workers=scenario.concurrency) as pool:
         zero = time.perf_counter()
+        if trace is not None:
+            trace.update(zero=zero, decisions=[])
         while ready or inflight or sleeping:
             while len(inflight) < scenario.concurrency:
                 # Resumed turns always precede untouched trajectories in both policies.
@@ -90,7 +92,16 @@ def dispatch(scenario: Scenario, client: Client, states: list[State], salt: str,
                     ready.sort(key=lambda s: (s.turn == 1, s.ready))
                 if not ready:
                     break
+                if trace is not None:
+                    before = time.perf_counter_ns()
                 index = admission.choose(ready, list(inflight.values())) if admission else 0
+                if trace is not None:
+                    after = time.perf_counter_ns()
+                    trace["decisions"].append(dict(
+                        ns=after, cost_ns=after-before, waiting=len(ready),
+                        active=[s.trajectory.id for s in inflight.values()],
+                        index=index, chosen=ready[index].trajectory.id if index is not None else None,
+                        turn=ready[index].turn if index is not None else None))
                 if index is None:
                     if not inflight:
                         raise RuntimeError("KV admission stalled with no active request")
@@ -115,7 +126,13 @@ def dispatch(scenario: Scenario, client: Client, states: list[State], salt: str,
                     continue
                 state.prompt.extend(ids)
                 state.history = len(state.prompt)
-                state.prompt.extend(state.observations[state.turn - 1])
+                observation = (react(row, ids) if react is not None
+                               else state.observations[state.turn - 1])
+                # A chat observation starts with the assistant's closing
+                # delimiter. Natural generation may already include that ID.
+                if chat_observations and observation and ids[-1] == observation[0]:
+                    observation = observation[1:]
+                state.prompt.extend(observation)
                 state.turn += 1
                 state.ready = end + scenario.tool_wait_ms / 1000
                 heapq.heappush(sleeping, (state.ready, state.trajectory.id, state))

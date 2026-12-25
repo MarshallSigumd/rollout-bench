@@ -72,7 +72,12 @@ def server(args, out, apc):
         "--no-async-scheduling", "--enable-prompt-tokens-details", "--disable-uvicorn-access-log",
         "--generation-config", "vllm", "--seed", str(args.seed % 2**31),
     ]
-    if not args.no_probe:
+    if getattr(args, "step_probe", False):
+        # V1 here uses recompute. Avoid reserving a nominal 4 GiB of CPU
+        # swap on small WSL guests. Keep all previous suites unchanged.
+        flags.extend(["--swap-space", "0", "--scheduler-cls",
+                      "rollout_bench.round3_probe.StepScheduler"])
+    elif not args.no_probe:
         flags.extend(["--scheduler-cls", "rollout_bench.scheduler.MeasuredScheduler"])
     cmd = [sys.executable, "-m", "rollout_bench.guard", str(os.getpid()), str(HOME), str(args.gpu),
            "--model", str(args.model_dir), "--served-model-name", args.model_dir.name,
@@ -86,6 +91,8 @@ def server(args, out, apc):
                    VLLM_USE_V1="1", TOKENIZERS_PARALLELISM="false", ROLLOUT_SCHED_LOG=str(probe),
                    PYTHONPATH=str(Path(__file__).resolve().parents[1]), PYTHONDONTWRITEBYTECODE="1")
         env.pop("VLLM_API_KEY", None)
+        if getattr(args, "step_probe", False):
+            env["ROLLOUT_STEP_LOG"] = str(probe.with_name("steps.jsonl"))
         p = subprocess.Popen(cmd, stdout=stream, stderr=subprocess.STDOUT, env=env,
                              start_new_session=True)
         try:
@@ -105,7 +112,7 @@ def server(args, out, apc):
                 except subprocess.TimeoutExpired:
                     os.killpg(p.pid, signal.SIGKILL)
                     p.wait()
-            if probe.is_file():
+            if probe.is_file() and not getattr(args, "step_probe", False):
                 shutil.copyfile(probe, out / f"{label}-scheduler.jsonl")
 
 

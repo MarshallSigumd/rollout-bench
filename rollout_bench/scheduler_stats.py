@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+from io import BytesIO
 from pathlib import Path
 
 
@@ -30,7 +31,7 @@ class ReplayCounter:
         return self.tokens.pop(request_id, 0)
 
 
-def read_stats(path: Path, start: int, expected_requests: int | None = None,
+def read_stats(path: Path | bytes, start: int, expected_requests: int | None = None,
                end: int | None = None) -> dict:
     """Read one isolated, drained measurement window beginning at a byte offset."""
     result = dict.fromkeys((
@@ -42,7 +43,7 @@ def read_stats(path: Path, start: int, expected_requests: int | None = None,
     ))
     result["scheduler_warnings"] = []
     try:
-        with path.open("rb") as log:
+        with (BytesIO(path) if isinstance(path, bytes) else path.open("rb")) as log:
             log.seek(start)
             if end is not None and end < start:
                 raise ValueError("invalid scheduler window offsets")

@@ -1,0 +1,8 @@
+{"source_line": 4, "unique_id": "test/number_theory/572.json", "subject": "Number Theory", "level": 3, "question": "Count all positive integers that divide 196 with no remainder.", "reference": "9"}
+{"source_line": 80, "unique_id": "test/prealgebra/192.json", "subject": "Prealgebra", "level": 1, "question": "Which real exponent x makes (2^3)(3^x) equal to 72?", "reference": "2"}
+{"source_line": 260, "unique_id": "test/intermediate_algebra/149.json", "subject": "Intermediate Algebra", "level": 1, "question": "Multiply 5 + sqrt(3) by its conjugate 5 - sqrt(3).", "reference": "22"}
+{"source_line": 441, "unique_id": "test/algebra/2080.json", "subject": "Algebra", "level": 3, "question": "What constant does the expression (u+4)(u-1) - (u-3)(u+6) reduce to?", "reference": "14"}
+{"source_line": 349, "unique_id": "test/counting_and_probability/116.json", "subject": "Counting & Probability", "level": 2, "question": "How many subsets of size 28 can be chosen from 31 distinct objects?", "reference": "4495"}
+{"source_line": 193, "unique_id": "test/geometry/221.json", "subject": "Geometry", "level": 3, "question": "An isosceles triangle has a base of 32 and two sides of 34. How long is the median drawn from its apex to the base?", "reference": "30"}
+{"source_line": 47, "unique_id": "test/precalculus/285.json", "subject": "Precalculus", "level": 2, "question": "Find the least positive integer n for which every complex zero z of z^4 + z^2 + 1 satisfies z^n = 1.", "reference": "6"}
+{"source_line": 264, "unique_id": "test/geometry/483.json", "subject": "Geometry", "level": 4, "question": "In a regular polygon the interior angle is 6.5 times the corresponding exterior angle. Determine the side count.", "reference": "15"}
