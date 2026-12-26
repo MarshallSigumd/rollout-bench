@@ -1,0 +1,34 @@
+{
+  "scenarios": [
+    {
+      "name": "fanout_c32", "groups": 1, "samples_per_prompt": 32,
+      "concurrency": 32, "prompt_tokens": 4608, "output_tokens": [512]
+    },
+    {
+      "name": "shared_c16", "groups": 4, "samples_per_prompt": 8,
+      "concurrency": 16, "prompt_tokens": 4608, "output_tokens": [512]
+    },
+    {
+      "name": "shared_c32", "groups": 4, "samples_per_prompt": 8,
+      "concurrency": 32, "prompt_tokens": 4608, "output_tokens": [512]
+    },
+    {
+      "name": "independent_c32", "groups": 32, "samples_per_prompt": 1,
+      "concurrency": 32, "prompt_tokens": 4608, "output_tokens": [512]
+    },
+    {
+      "name": "mixed_c32", "groups": 8, "samples_per_prompt": 8,
+      "concurrency": 32, "prompt_tokens": 4608, "shared_prefix_tokens": 2048,
+      "output_tokens": [768, 256, 768, 256, 512, 1024, 256, 256]
+    },
+    {
+      "name": "long_c32", "groups": 4, "samples_per_prompt": 8,
+      "concurrency": 32, "prompt_tokens": 6656, "output_tokens": [1536]
+    },
+    {
+      "name": "tool_c32", "groups": 4, "samples_per_prompt": 8,
+      "concurrency": 32, "prompt_tokens": 5120, "output_tokens": [768, 1024],
+      "turns": 2, "tool_wait_ms": 250
+    }
+  ]
+}

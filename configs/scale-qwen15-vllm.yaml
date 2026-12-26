@@ -1,0 +1,33 @@
+# vLLM 0.12.0 V1 · 单卡大规模配置，与第四轮冻结配置分开使用。
+# 在仓库根目录的两个 WSL 终端中分别激活原有环境
+# source ~/.local/share/rollout-bench/venv/bin/activate
+# 终端一（本地已下载）
+# vllm serve ~/.local/share/rollout-bench/models/Qwen2.5-1.5B-Instruct-AWQ --config configs/scale-qwen15-vllm.yaml
+# 新环境可直接用 vllm serve --config configs/scale-qwen15-vllm.yaml 下载下方指定版本。
+# 终端二（默认等长生成，去掉 --only shared_c32 即运行全部配置）
+# python -m rollout_bench --config configs/scale-qwen15.json --gpu 0 --details-enabled --timeout 1800 --only shared_c32
+# model.safetensors SHA-256 5b29ed6f80e422c3ae7d40dc76fd8983501bbd7489cf84a72a5c5fe20bcf2813
+model: Qwen/Qwen2.5-1.5B-Instruct-AWQ
+revision: 3ecffa0ceb27851800f45519bab9c457a04405e1
+served-model-name: Qwen2.5-1.5B-Instruct-AWQ
+host: 127.0.0.1
+port: 8000
+dtype: half
+kv-cache-dtype: auto
+max-model-len: 8192
+max-num-seqs: 32
+max-num-batched-tokens: 4096
+enable-chunked-prefill: true
+# FP16 KV 每 token 占 28 KiB，每块 16 token。1,536 个可用块和 1 个保留块共 672.4375 MiB。
+# 显式指定 KV 字节数。gpu-memory-utilization 不是整个进程的显存硬上限。
+block-size: 16
+kv-cache-memory-bytes: 705101824
+gpu-memory-utilization: 0.45
+swap-space: 0
+enable-prefix-caching: true
+enable-prompt-tokens-details: true
+enforce-eager: true
+no-async-scheduling: true
+disable-uvicorn-access-log: true
+generation-config: vllm
+seed: 42
