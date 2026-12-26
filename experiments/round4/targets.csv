@@ -1,0 +1,12 @@
+﻿job,scenario,control,measure,valid,planned,ratio,direction,threshold,passed
+main-qwen,four,affinity,output_tokens_s_pct,10,10,1.0023307634865057,min,0.95,True
+main-qwen,random,affinity,output_tokens_s_pct,10,10,1.0159069595062942,min,0.95,True
+main-qwen,fanout,affinity,output_tokens_s_pct,10,10,1.0134586804484345,min,0.95,True
+main-qwen,four,baseline,output_tokens_s_pct,10,10,1.9770815247559672,min,1.5,True
+main-qwen,grouped,baseline,output_tokens_s_pct,10,10,0.9979643319679288,min,0.95,True
+main-qwen,compact,baseline,output_tokens_s_pct,10,10,1.0344369056816887,min,0.95,True
+main-qwen,independent,baseline,output_tokens_s_pct,10,10,1.0191731452921817,min,0.95,True
+capacity511,four,baseline,output_tokens_s_pct,2,2,0.993546150531083,min,0.95,True
+main-qwen,mixed_c8,span,short_p95_ms_pct,10,10,0.6778005390848227,max,0.85,True
+main-qwen,mixed_c8,span,output_tokens_s_pct,10,10,0.9761450874176558,min,0.95,True
+main-qwen,multi_eos,affinity,history_miss_pct,10,10,0.08510638297872353,max,0.85,True

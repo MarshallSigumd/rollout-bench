@@ -1,0 +1,132 @@
+{
+  "settings": {
+    "jobs": [
+      {
+        "job": "extra-qwen",
+        "design": "refinement",
+        "cases": [
+          "tool_wait",
+          "grouped",
+          "tool_now",
+          "tool_long",
+          "multi_eos"
+        ],
+        "repeats": 6
+      },
+      {
+        "job": "extra-smol",
+        "design": "refinement",
+        "cases": [
+          "tool_wait",
+          "grouped",
+          "tool_long",
+          "multi_eos"
+        ],
+        "repeats": 3,
+        "model": "smol"
+      },
+      {
+        "job": "extra-room",
+        "design": "refinement",
+        "cases": [
+          "tool_wait",
+          "grouped",
+          "tool_long"
+        ],
+        "repeats": 3,
+        "pool": 212
+      }
+    ],
+    "first_repeat": 11,
+    "reference": "adaptive",
+    "criteria": {
+      "short_tool_min_vs_affinity": 0.95,
+      "grouped_min_vs_adaptive": 0.95,
+      "grouped_preemption_max_ratio": 0.5,
+      "natural_history_miss_vs_affinity": 0.85
+    }
+  },
+  "cases": {
+    "grouped": {
+      "name": "grouped",
+      "description": "同一批输入，按题排列",
+      "kind": "math",
+      "groups": 4,
+      "samples_per_prompt": 4,
+      "concurrency": 8,
+      "prompt_tokens": 1024,
+      "output_tokens": [
+        128
+      ],
+      "ordering": "grouped",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    "multi_eos": {
+      "name": "multi_eos",
+      "description": "两轮自然结束，工具等待 250 ms",
+      "kind": "tool",
+      "groups": 4,
+      "samples_per_prompt": 2,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        64,
+        192
+      ],
+      "ordering": "interleaved",
+      "fixed": false,
+      "tool_wait_ms": 250
+    },
+    "tool_long": {
+      "name": "tool_long",
+      "description": "计算器两轮，生成上限 64 和 192，固定长度",
+      "kind": "tool",
+      "groups": 4,
+      "samples_per_prompt": 2,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        64,
+        192
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 250
+    },
+    "tool_now": {
+      "name": "tool_now",
+      "description": "两轮计算器，即时返回",
+      "kind": "tool",
+      "groups": 4,
+      "samples_per_prompt": 2,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        32,
+        64
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    "tool_wait": {
+      "name": "tool_wait",
+      "description": "两轮计算器，等待 250 ms",
+      "kind": "tool",
+      "groups": 4,
+      "samples_per_prompt": 2,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        32,
+        64
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 250
+    }
+  },
+  "adaptive": "3e0e62bc533243acf05c83d06142d0b8995bc730933f82344f5acce7e2b39680",
+  "balanced": "60650d6f5bcdd8c2fa1c81cbeb225032787409bb8048f15ebff1e05f21d9c4ae"
+}

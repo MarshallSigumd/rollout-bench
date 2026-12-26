@@ -1,0 +1,7 @@
+method,calls,mae,underestimated,under_tokens,released_blocks,short_calls,missing_blocks,min_free_after,deferrals,fits,conflicts
+cap,288,44.378,0,0,0,0,0,,193,0,0
+p50,288,36.753,105,4134,660,102,275,12,193,49,11
+p75,288,41.017,26,812,154,22,46,11,193,12,3
+p90,288,44.003,6,54,18,6,6,19,193,0,0
+p95,288,44.212,6,24,18,6,6,19,193,0,0
+actual,,,,,,,,,193,57,0

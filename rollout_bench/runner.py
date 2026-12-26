@@ -79,6 +79,7 @@ def dispatch(scenario: Scenario, client: Client, states: list[State], salt: str,
     sleeping = []
     inflight = {}
     rows, token_trace = [], []
+    timed_choice = getattr(admission, "choose_at", None)
     with ThreadPoolExecutor(max_workers=scenario.concurrency) as pool:
         zero = time.perf_counter()
         if trace is not None:
@@ -94,7 +95,10 @@ def dispatch(scenario: Scenario, client: Client, states: list[State], salt: str,
                     break
                 if trace is not None:
                     before = time.perf_counter_ns()
-                index = admission.choose(ready, list(inflight.values())) if admission else 0
+                if timed_choice:
+                    index = timed_choice(ready, list(inflight.values()), now-zero, len(sleeping))
+                else:
+                    index = admission.choose(ready, list(inflight.values())) if admission else 0
                 if trace is not None:
                     after = time.perf_counter_ns()
                     trace["decisions"].append(dict(
@@ -102,8 +106,10 @@ def dispatch(scenario: Scenario, client: Client, states: list[State], salt: str,
                         active=[s.trajectory.id for s in inflight.values()],
                         index=index, chosen=ready[index].trajectory.id if index is not None else None,
                         turn=ready[index].turn if index is not None else None))
+                    if timed_choice:
+                        trace["decisions"][-1].update(at_s=now-zero, detail=admission.last)
                 if index is None:
-                    if not inflight:
+                    if not inflight and not (timed_choice and sleeping):
                         raise RuntimeError("KV admission stalled with no active request")
                     break
                 state = ready.pop(index)

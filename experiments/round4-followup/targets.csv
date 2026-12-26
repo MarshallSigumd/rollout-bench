@@ -1,0 +1,12 @@
+﻿job,scenario,control,measure,valid,planned,ratio,direction,threshold,passed
+extra-qwen,tool_wait,affinity,output_tokens_s_pct,6,6,1.0187379268743424,min,0.95,True
+extra-qwen,grouped,adaptive,output_tokens_s_pct,6,6,0.8213487842085041,min,0.95,False
+extra-qwen,grouped,adaptive,preemptions,6,6,0.3333333333333333,max,0.5,True
+extra-qwen,multi_eos,affinity,history_miss_pct,6,6,0.08465845464725641,max,0.85,True
+extra-smol,tool_wait,affinity,output_tokens_s_pct,3,3,0.9673821525538107,min,0.95,True
+extra-smol,grouped,adaptive,output_tokens_s_pct,3,3,0.7887575981979584,min,0.95,False
+extra-smol,grouped,adaptive,preemptions,3,3,0.26785714285714285,max,0.5,True
+extra-smol,multi_eos,affinity,history_miss_pct,3,3,0.0842105263157894,max,0.85,True
+extra-room,tool_wait,affinity,output_tokens_s_pct,3,3,1.064387576908028,min,0.95,True
+extra-room,grouped,adaptive,output_tokens_s_pct,3,3,1.0362906749258025,min,0.95,True
+extra-room,grouped,adaptive,preemptions,0,3,,max,0.5,

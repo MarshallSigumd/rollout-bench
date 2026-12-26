@@ -1,0 +1,130 @@
+{
+  "created_utc": "2026-12-26T07:41:12.557469+00:00",
+  "model": "smol",
+  "model_revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "design": "refinement",
+  "probe": "block",
+  "pool": 148,
+  "kv_budget_bytes": 54927360,
+  "apc": "on",
+  "gpu": {
+    "gpu_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "driver": "621.47",
+    "memory_mib": "6144",
+    "initial_free_mib": "3702"
+  },
+  "seed": 42,
+  "repeats": 3,
+  "cases": [
+    {
+      "name": "tool_wait",
+      "description": "两轮计算器，等待 250 ms",
+      "kind": "tool",
+      "groups": 4,
+      "samples_per_prompt": 2,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        32,
+        64
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 250
+    },
+    {
+      "name": "grouped",
+      "description": "同一批输入，按题排列",
+      "kind": "math",
+      "groups": 4,
+      "samples_per_prompt": 4,
+      "concurrency": 8,
+      "prompt_tokens": 1024,
+      "output_tokens": [
+        128
+      ],
+      "ordering": "grouped",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    {
+      "name": "tool_long",
+      "description": "计算器两轮，生成上限 64 和 192，固定长度",
+      "kind": "tool",
+      "groups": 4,
+      "samples_per_prompt": 2,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        64,
+        192
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 250
+    },
+    {
+      "name": "multi_eos",
+      "description": "两轮自然结束，工具等待 250 ms",
+      "kind": "tool",
+      "groups": 4,
+      "samples_per_prompt": 2,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        64,
+        192
+      ],
+      "ordering": "interleaved",
+      "fixed": false,
+      "tool_wait_ms": 250
+    }
+  ],
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "interval_s": 0.2,
+  "warmups": 4,
+  "packages": {
+    "vllm": "0.12.0",
+    "torch": "2.9.0",
+    "transformers": "4.57.3",
+    "nvidia-cuda-runtime-cu12": "12.8.90"
+  },
+  "python": "3.12.3",
+  "plans_hash": "334bc0e5084e94f934b02315f9ada5fee2ad4d8231137407fe4a4146837e09df",
+  "host_kib": {
+    "MemTotal": 6071288,
+    "SwapTotal": 0
+  },
+  "flags": [
+    "--dtype",
+    "half",
+    "--enforce-eager",
+    "--gpu-memory-utilization",
+    "0.45",
+    "--max-model-len",
+    "2048",
+    "--max-num-seqs",
+    "16",
+    "--max-num-batched-tokens",
+    "2048",
+    "--block-size",
+    "16",
+    "--kv-cache-memory-bytes",
+    "54927360",
+    "--enable-prefix-caching",
+    "--no-async-scheduling",
+    "--enable-prompt-tokens-details",
+    "--disable-uvicorn-access-log",
+    "--generation-config",
+    "vllm",
+    "--seed",
+    "42",
+    "--swap-space",
+    "0",
+    "--scheduler-cls",
+    "rollout_bench.round4_probe.BlockScheduler"
+  ],
+  "service_model": "SmolLM2-135M-Instruct",
+  "max_context": 2048
+}

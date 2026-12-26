@@ -72,7 +72,13 @@ def server(args, out, apc):
         "--no-async-scheduling", "--enable-prompt-tokens-details", "--disable-uvicorn-access-log",
         "--generation-config", "vllm", "--seed", str(args.seed % 2**31),
     ]
-    if getattr(args, "step_probe", False):
+    if getattr(args, "round4_probe", None):
+        flags.extend(["--swap-space", "0"])
+        if args.round4_probe != "stock":
+            cls = {"end": "rollout_bench.scheduler.MeasuredScheduler",
+                   "block": "rollout_bench.round4_probe.BlockScheduler"}[args.round4_probe]
+            flags.extend(["--scheduler-cls", cls])
+    elif getattr(args, "step_probe", False):
         # V1 here uses recompute. Avoid reserving a nominal 4 GiB of CPU
         # swap on small WSL guests. Keep all previous suites unchanged.
         flags.extend(["--swap-space", "0", "--scheduler-cls",

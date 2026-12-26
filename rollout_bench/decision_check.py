@@ -29,8 +29,13 @@ def _replay(plan, case, repeat, strategy, pool, apc, raw):
     spec = scenario(case)
     _require(raw["strategy"] == strategy and raw["repeat"] == repeat and apc in ("on", "off"),
              "wrong experiment arm")
-    cls = POLICIES[strategy]
-    policy = cls(pool, 16, apc == "on") if cls else None
+    timed = strategy not in POLICIES
+    if timed:
+        from .study4 import policy4
+        policy = policy4(strategy, pool, apc, spec, overlap=raw.get("overlap", False))
+    else:
+        cls = POLICIES[strategy]
+        policy = cls(pool, 16, apc == "on") if cls else None
     ready = states_for(plan, repeat)
     expected = {(s.trajectory.id, t) for s in ready for t in range(1, spec.turns + 1)}
     _require(len(expected) == len(plan) * spec.turns and
@@ -88,14 +93,23 @@ def _replay(plan, case, repeat, strategy, pool, apc, raw):
         if sleeping:
             _require(round(sleeping[0][0] * 1e9) + tolerance >= floor_ns, "missed ready tool")
 
-        index = policy.choose(ready, list(active.values())) if policy else 0
+        if timed:
+            at = _number(decision["at_s"])
+            _require(floor_ns-tolerance <= round((at+zero)*1e9) <= when-cost+tolerance,
+                     "adaptive clock outside decision")
+            _require(all(s.ready <= at+zero+1e-8 for s in ready) and
+                     (not sleeping or sleeping[0][0] >= at+zero-1e-8), "wrong visible set")
+            index = policy.choose_at(ready, list(active.values()), at, len(sleeping))
+            _require(packed(decision["detail"]) == packed(policy.last), "decision detail")
+        else:
+            index = policy.choose(ready, list(active.values())) if policy else 0
         _require(decision["index"] == index and (index is None or
                  type(decision["index"]) is int), "wrong choice or deferral")
         prior = when
         must_retain = False
         deferred = index is None
         if index is None:
-            _require(active and decision["chosen"] is None and decision["turn"] is None,
+            _require((active or (timed and sleeping)) and decision["chosen"] is None and decision["turn"] is None,
                      "invalid deferral")
             continue
         s = ready.pop(index)

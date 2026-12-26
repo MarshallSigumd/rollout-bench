@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="600" viewBox="0 0 1100 600" role="img" aria-labelledby="caption">
+<title id="caption">同一个 Adaptive，换一个对照，收益有多大？</title>
+<style>text{font-family:"Segoe UI","Microsoft YaHei","Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect width="100%" height="100%" rx="14" fill="#f7fafb"/>
+<text x="36" y="48" font-size="26" fill="#11323b" text-anchor="start" font-weight="700">同一个 Adaptive，换一个对照，收益有多大？</text>
+<text x="36" y="81" font-size="16" fill="#506571" text-anchor="start" font-weight="400">Qwen  ·  148 块  ·  每个条件 10 组等量配对  ·  点为吞吐变化中位数，线为按批次重采样的 95% 区间</text>
+<text x="36" y="194" font-size="17" fill="#11323b" text-anchor="start" font-weight="700">四题交错</text>
+<line x1="34.00" y1="211" x2="1066.00" y2="211" stroke="#dbe6eb" stroke-width="1" stroke-linecap="round"/>
+<text x="36" y="240" font-size="17" fill="#11323b" text-anchor="start" font-weight="700">两题八采样</text>
+<line x1="34.00" y1="257" x2="1066.00" y2="257" stroke="#dbe6eb" stroke-width="1" stroke-linecap="round"/>
+<text x="36" y="286" font-size="17" fill="#11323b" text-anchor="start" font-weight="700">随机打散</text>
+<line x1="34.00" y1="303" x2="1066.00" y2="303" stroke="#dbe6eb" stroke-width="1" stroke-linecap="round"/>
+<text x="36" y="332" font-size="17" fill="#11323b" text-anchor="start" font-weight="700">按题排列</text>
+<line x1="34.00" y1="349" x2="1066.00" y2="349" stroke="#dbe6eb" stroke-width="1" stroke-linecap="round"/>
+<text x="36" y="378" font-size="17" fill="#11323b" text-anchor="start" font-weight="700">短前缀</text>
+<line x1="34.00" y1="395" x2="1066.00" y2="395" stroke="#dbe6eb" stroke-width="1" stroke-linecap="round"/>
+<text x="36" y="424" font-size="17" fill="#11323b" text-anchor="start" font-weight="700">无同题</text>
+<line x1="34.00" y1="441" x2="1066.00" y2="441" stroke="#dbe6eb" stroke-width="1" stroke-linecap="round"/>
+<text x="36" y="470" font-size="17" fill="#11323b" text-anchor="start" font-weight="700">长短混排</text>
+<line x1="34.00" y1="487" x2="1066.00" y2="487" stroke="#dbe6eb" stroke-width="1" stroke-linecap="round"/>
+<text x="36" y="516" font-size="17" fill="#11323b" text-anchor="start" font-weight="700">固定两轮工具</text>
+<line x1="34.00" y1="533" x2="1066.00" y2="533" stroke="#dbe6eb" stroke-width="1" stroke-linecap="round"/>
+<text x="210" y="122" font-size="18" fill="#11323b" text-anchor="start" font-weight="700">相对 Baseline</text>
+<text x="210.0" y="153" font-size="13" fill="#506571" text-anchor="middle" font-weight="400">-25%</text>
+<line x1="210.00" y1="165" x2="210.00" y2="532" stroke="#dee7eb" stroke-width="1" stroke-linecap="round"/>
+<text x="266.9230769230769" y="153" font-size="13" fill="#506571" text-anchor="middle" font-weight="400">0%</text>
+<line x1="266.92" y1="165" x2="266.92" y2="532" stroke="#506571" stroke-width="1.6" stroke-linecap="round"/>
+<text x="323.8461538461538" y="153" font-size="13" fill="#506571" text-anchor="middle" font-weight="400">25%</text>
+<line x1="323.85" y1="165" x2="323.85" y2="532" stroke="#dee7eb" stroke-width="1" stroke-linecap="round"/>
+<text x="380.7692307692308" y="153" font-size="13" fill="#506571" text-anchor="middle" font-weight="400">50%</text>
+<line x1="380.77" y1="165" x2="380.77" y2="532" stroke="#dee7eb" stroke-width="1" stroke-linecap="round"/>
+<text x="437.6923076923077" y="153" font-size="13" fill="#506571" text-anchor="middle" font-weight="400">75%</text>
+<line x1="437.69" y1="165" x2="437.69" y2="532" stroke="#dee7eb" stroke-width="1" stroke-linecap="round"/>
+<text x="494.61538461538464" y="153" font-size="13" fill="#506571" text-anchor="middle" font-weight="400">100%</text>
+<line x1="494.62" y1="165" x2="494.62" y2="532" stroke="#dee7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="460.46" y1="188" x2="500.31" y2="188" stroke="#027467" stroke-width="3" stroke-linecap="round"/>
+<circle cx="489.40" cy="188" r="6" fill="#027467" stroke="#fff" stroke-width="1.5"/>
+<text x="603" y="194" font-size="17" fill="#027467" text-anchor="end" font-weight="700">+97.71%</text>
+<line x1="432.88" y1="234" x2="470.54" y2="234" stroke="#027467" stroke-width="3" stroke-linecap="round"/>
+<circle cx="460.99" cy="234" r="6" fill="#027467" stroke="#fff" stroke-width="1.5"/>
+<text x="603" y="240" font-size="17" fill="#027467" text-anchor="end" font-weight="700">+85.23%</text>
+<line x1="328.57" y1="280" x2="390.41" y2="280" stroke="#027467" stroke-width="3" stroke-linecap="round"/>
+<circle cx="356.00" cy="280" r="6" fill="#027467" stroke="#fff" stroke-width="1.5"/>
+<text x="603" y="286" font-size="17" fill="#027467" text-anchor="end" font-weight="700">+39.12%</text>
+<line x1="252.30" y1="326" x2="273.30" y2="326" stroke="#ae431d" stroke-width="3" stroke-linecap="round"/>
+<circle cx="266.46" cy="326" r="6" fill="#ae431d" stroke="#fff" stroke-width="1.5"/>
+<text x="603" y="332" font-size="17" fill="#ae431d" text-anchor="end" font-weight="700">-0.20%</text>
+<line x1="270.14" y1="372" x2="283.58" y2="372" stroke="#027467" stroke-width="3" stroke-linecap="round"/>
+<circle cx="274.76" cy="372" r="6" fill="#027467" stroke="#fff" stroke-width="1.5"/>
+<text x="603" y="378" font-size="17" fill="#027467" text-anchor="end" font-weight="700">+3.44%</text>
+<line x1="251.23" y1="418" x2="285.98" y2="418" stroke="#027467" stroke-width="3" stroke-linecap="round"/>
+<circle cx="271.29" cy="418" r="6" fill="#027467" stroke="#fff" stroke-width="1.5"/>
+<text x="603" y="424" font-size="17" fill="#027467" text-anchor="end" font-weight="700">+1.92%</text>
+<line x1="257.77" y1="464" x2="294.95" y2="464" stroke="#ae431d" stroke-width="3" stroke-linecap="round"/>
+<circle cx="264.76" cy="464" r="6" fill="#ae431d" stroke="#fff" stroke-width="1.5"/>
+<text x="603" y="470" font-size="17" fill="#ae431d" text-anchor="end" font-weight="700">-0.95%</text>
+<line x1="270.25" y1="510" x2="294.60" y2="510" stroke="#027467" stroke-width="3" stroke-linecap="round"/>
+<circle cx="278.68" cy="510" r="6" fill="#027467" stroke="#fff" stroke-width="1.5"/>
+<text x="603" y="516" font-size="17" fill="#027467" text-anchor="end" font-weight="700">+5.16%</text>
+<text x="672" y="122" font-size="18" fill="#11323b" text-anchor="start" font-weight="700">相对 Affinity</text>
+<text x="672.0" y="153" font-size="13" fill="#506571" text-anchor="middle" font-weight="400">-25%</text>
+<line x1="672.00" y1="165" x2="672.00" y2="532" stroke="#dee7eb" stroke-width="1" stroke-linecap="round"/>
+<text x="731.2" y="153" font-size="13" fill="#506571" text-anchor="middle" font-weight="400">-15%</text>
+<line x1="731.20" y1="165" x2="731.20" y2="532" stroke="#dee7eb" stroke-width="1" stroke-linecap="round"/>
+<text x="790.4" y="153" font-size="13" fill="#506571" text-anchor="middle" font-weight="400">-5%</text>
+<line x1="790.40" y1="165" x2="790.40" y2="532" stroke="#dee7eb" stroke-width="1" stroke-linecap="round"/>
+<text x="820.0" y="153" font-size="13" fill="#506571" text-anchor="middle" font-weight="400">0%</text>
+<line x1="820.00" y1="165" x2="820.00" y2="532" stroke="#506571" stroke-width="1.6" stroke-linecap="round"/>
+<text x="879.2" y="153" font-size="13" fill="#506571" text-anchor="middle" font-weight="400">10%</text>
+<line x1="879.20" y1="165" x2="879.20" y2="532" stroke="#dee7eb" stroke-width="1" stroke-linecap="round"/>
+<text x="938.4" y="153" font-size="13" fill="#506571" text-anchor="middle" font-weight="400">20%</text>
+<line x1="938.40" y1="165" x2="938.40" y2="532" stroke="#dee7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="806.25" y1="188" x2="863.40" y2="188" stroke="#027467" stroke-width="3" stroke-linecap="round"/>
+<circle cx="821.38" cy="188" r="6" fill="#027467" stroke="#fff" stroke-width="1.5"/>
+<text x="1065" y="194" font-size="17" fill="#027467" text-anchor="end" font-weight="700">+0.23%</text>
+<line x1="793.81" y1="234" x2="841.16" y2="234" stroke="#027467" stroke-width="3" stroke-linecap="round"/>
+<circle cx="827.97" cy="234" r="6" fill="#027467" stroke="#fff" stroke-width="1.5"/>
+<text x="1065" y="240" font-size="17" fill="#027467" text-anchor="end" font-weight="700">+1.35%</text>
+<line x1="819.00" y1="280" x2="866.48" y2="280" stroke="#027467" stroke-width="3" stroke-linecap="round"/>
+<circle cx="829.42" cy="280" r="6" fill="#027467" stroke="#fff" stroke-width="1.5"/>
+<text x="1065" y="286" font-size="17" fill="#027467" text-anchor="end" font-weight="700">+1.59%</text>
+<line x1="839.82" y1="326" x2="947.67" y2="326" stroke="#027467" stroke-width="3" stroke-linecap="round"/>
+<circle cx="877.66" cy="326" r="6" fill="#027467" stroke="#fff" stroke-width="1.5"/>
+<text x="1065" y="332" font-size="17" fill="#027467" text-anchor="end" font-weight="700">+9.74%</text>
+<line x1="832.00" y1="372" x2="883.71" y2="372" stroke="#027467" stroke-width="3" stroke-linecap="round"/>
+<circle cx="849.42" cy="372" r="6" fill="#027467" stroke="#fff" stroke-width="1.5"/>
+<text x="1065" y="378" font-size="17" fill="#027467" text-anchor="end" font-weight="700">+4.97%</text>
+<line x1="786.07" y1="418" x2="837.02" y2="418" stroke="#ae431d" stroke-width="3" stroke-linecap="round"/>
+<circle cx="814.44" cy="418" r="6" fill="#ae431d" stroke="#fff" stroke-width="1.5"/>
+<text x="1065" y="424" font-size="17" fill="#ae431d" text-anchor="end" font-weight="700">-0.94%</text>
+<line x1="786.89" y1="464" x2="814.43" y2="464" stroke="#ae431d" stroke-width="3" stroke-linecap="round"/>
+<circle cx="800.10" cy="464" r="6" fill="#ae431d" stroke="#fff" stroke-width="1.5"/>
+<text x="1065" y="470" font-size="17" fill="#ae431d" text-anchor="end" font-weight="700">-3.36%</text>
+<line x1="702.18" y1="510" x2="787.81" y2="510" stroke="#ae431d" stroke-width="3" stroke-linecap="round"/>
+<circle cx="720.26" cy="510" r="6" fill="#ae431d" stroke="#fff" stroke-width="1.5"/>
+<text x="1065" y="516" font-size="17" fill="#ae431d" text-anchor="end" font-weight="700">-16.85%</text>
+<text x="36" y="574" font-size="15" fill="#506571" text-anchor="start" font-weight="400">两栏横轴尺度不同。零线右侧表示更快，左侧表示更慢。自然停止样本不参与这张图。</text>
+</svg>

@@ -1,0 +1,151 @@
+{
+  "jobs": [
+    {
+      "job": "cal-stock",
+      "design": "calibration",
+      "cases": [
+        "four",
+        "grouped"
+      ],
+      "probe": "stock",
+      "repeats": 2
+    },
+    {
+      "job": "cal-end",
+      "design": "calibration",
+      "cases": [
+        "four",
+        "grouped"
+      ],
+      "probe": "end",
+      "repeats": 2
+    },
+    {
+      "job": "cal-block",
+      "design": "calibration",
+      "cases": [
+        "four",
+        "grouped"
+      ],
+      "probe": "block",
+      "repeats": 2
+    },
+    {
+      "job": "dev",
+      "design": "pilot",
+      "cases": [
+        "mixed_c8",
+        "tool_wait",
+        "multi_eos",
+        "four",
+        "verify",
+        "verify_example"
+      ],
+      "repeats": 1
+    },
+    {
+      "job": "independent-test",
+      "design": "main",
+      "cases": [
+        "heldout"
+      ],
+      "repeats": 2
+    },
+    {
+      "job": "main-qwen",
+      "design": "main",
+      "cases": [
+        "four",
+        "grouped",
+        "fanout",
+        "random",
+        "mixed_c8",
+        "tool_wait",
+        "multi_eos",
+        "compact",
+        "independent"
+      ],
+      "repeats": 10
+    },
+    {
+      "job": "components",
+      "design": "ablation",
+      "cases": [
+        "four",
+        "grouped",
+        "mixed_c8",
+        "tool_wait",
+        "multi_eos"
+      ],
+      "repeats": 3
+    },
+    {
+      "job": "format",
+      "design": "main",
+      "cases": [
+        "verify",
+        "verify_example"
+      ],
+      "repeats": 2
+    },
+    {
+      "job": "transfer",
+      "design": "main",
+      "model": "smol",
+      "cases": [
+        "four",
+        "grouped",
+        "mixed_c8",
+        "tool_wait",
+        "multi_eos"
+      ],
+      "repeats": 2
+    },
+    {
+      "job": "capacity212",
+      "design": "main",
+      "pool": 212,
+      "cases": [
+        "four"
+      ],
+      "repeats": 2
+    },
+    {
+      "job": "capacity511",
+      "design": "main",
+      "pool": 511,
+      "cases": [
+        "four"
+      ],
+      "repeats": 2
+    },
+    {
+      "job": "apc-off",
+      "design": "main",
+      "apc": "off",
+      "cases": [
+        "four"
+      ],
+      "repeats": 2
+    },
+    {
+      "job": "capacity128",
+      "design": "main",
+      "pool": 128,
+      "cases": [
+        "four"
+      ],
+      "repeats": 2
+    }
+  ],
+  "targets": {
+    "high_affinity_ratio": 0.95,
+    "interleaved_baseline_ratio": 1.5,
+    "negative_baseline_ratio": 0.95,
+    "mixed_short_p95_span_ratio": 0.85,
+    "mixed_speed_span_ratio": 0.95,
+    "natural_miss_affinity_ratio": 0.85,
+    "capacity_tok_s": 250,
+    "main_repeats": 10
+  }
+}

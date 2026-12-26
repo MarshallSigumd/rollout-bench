@@ -1,0 +1,2295 @@
+﻿window,budget,cached_tokens,client_queue_ms,end_s,error,feedback,finish_reason,first_hash,first_text,group,history_refill_tokens,history_tokens,input_tokens,latency_ms,output_tokens,ready_latency_ms,sample,seed,start_s,tpot_ms,trajectory,ttft_ms,turn,reward,relative_reward,prefill,decode,replay,replay_prefill,preemptions,released,resume_cached,bypassed
+01-verify-baseline,192,16,0.19793100000242703,3.144097975000477,,format,length,7f65cc43c0170c2aaac609f2e6df279edd3abf1bde72e7b1f15e378ac26b70e8,"To find the total number of bolts, we can follow these steps:
+
+1. Determine how many bolts of white fiber are needed.
+2. Calculate the total number of bolts needed by adding the number of blue bolts and white bolts together.
+
+Step 1: Determine the number of bolts of white fiber needed.
+Since it takes half the amount of white fiber as blue fiber, the number of bolts of white fiber is:
+\[ \text{White bolts} = \frac{\text{Blue bolts}}{2} = \frac{2}{2} = 1 \]
+
+Step 2: Calculate the total number of bolts.
+The total number of bolts is the sum of the blue bolts and the white bolts:
+\[ \text{Total bolts} = \text{Blue bolts} + \text{White bolts} = 2 + 1 = 3 \]
+
+So, the total number of bolts needed is 3. 
+
+The final answer is",g0000,0,0,512,3143.9000440004747,192,3144.097975000477,0,42,0.00019793100000242703,15.664214041886387,g0000-s000,151.77496999967843,1,,,496,191,0,0,0,12,0,
+01-verify-baseline,192,0,0.46160200054146117,3.119734193000113,,format,length,50a274ea34211edc03e52ab3b91ae4594238b13ebc43f6b0e5f2bc4f3d6e011a,"First, calculate the total cost of the house including the repairs:
+\[ \text{Total cost} = \text{Original cost} + \text{Repairs} = 80,000 + 50,000 = 130,000 \]
+
+Next, determine the increase in value of the house due to the repairs:
+\[ \text{Increase in value} = \text{Total cost} \times \frac{150}{100} = 130,000 \times 1.5 = 195,000 \]
+
+Now, subtract the original cost from the increase in value to find the profit:
+\[ \text{Profit} = \text{Increase in value} - \text{Original cost} = 195,000 - 80,000 = 115,00",g0001,0,0,512,3119.2725909995715,192,3119.734193000113,0,44,0.00046160200054146117,16.09201772774818,g0001-s000,45.536213000559655,1,,,512,191,0,0,0,43,0,
+01-verify-baseline,192,16,1.1488549998830422,3.144719539000107,,format,length,ce223cde3ecf9aeef54c72a8ed1a64d4ec7eb1bc3c07275c1c9f63f3204b926f,"To determine how many total meters James runs a week, let's break down the problem step by step.
+
+1. **Number of sprints per week**: James runs 3 sprints 3 times a week.
+   \[
+   3 \text{ sprints/week} \times 3 \text{ times/week} = 9 \text{ sprints/week}
+   \]
+
+2. **Distance of each sprint**: Each sprint is 60 meters.
+   \[
+   60 \text{ meters/sprint}
+   \]
+
+3. **Total distance run per week**: Multiply the number of sprints by the distance of each sprint.
+   \[
+   9 \text{ sprints/week} \times 60 \text{ meters/sprint} = 540 \text{ meters/week}
+   \]
+
+Therefore, the total distance James runs in a week is \(\boxed",g0002,0,0,512,3143.570684000224,192,3144.719539000107,0,46,0.0011488549998830422,15.667727141361585,g0002-s000,150.90115900056844,1,,,496,191,0,0,0,43,0,
+01-verify-baseline,192,16,1.603215000614,4.925721188000352,,format,length,6e3eade99ceffb87ba544d25dbe44689acfa4ee11694f962ea3ce8fcdc738473,"Let's break down the costs step by step:
+
+1. The regular cost of one glass is $5.
+2. Every second glass costs 60% of the price of one regular glass. So, the cost of one second glass is:
+   $5 \times 0.60 = $3.
+
+3. Since Kylar wants to buy 16 glasses, we need to calculate the total cost for 16 glasses. This can be done as follows:
+   - Number of seconds in 16 glasses: \(16 \div 2 = 8\).
+   - Total cost for seconds: \(8 \times $3 = $<<8*3=24>>24\).
+
+4. The regular cost for 16 glasses is:
+   - $5 \times 16 = $<<5*16=80>>80.
+
+5. The total cost for 16",g0003,0,0,512,4924.117972999738,192,4925.721188000352,0,48,0.001603215000614,24.978658151833994,g0003-s000,152.8670889993009,1,,,704,271,288,208,1,12,304,
+01-verify-baseline,192,496,2.3988610000742483,3.855616664000081,,format,stop,d09f5c0d642ba8caced9a2249eebaf90d2031baeb2a555b3d4a021f44cf057a1,"Let's break it down step by step:
+
+1. Blue fiber required for the robe: 2 bolts
+2. White fiber required for the robe: half as much as blue fiber, which is \( 2 \div 2 = 1 \) bolt
+
+Now, to find the total number of bolts, we add the two amounts together:
+
+\( 2 \text{ bolts (blue)} + 1 \text{ bolt (white)} = 3 \text{ bolts} \)
+
+So, it takes a total of 3 bolts.",g0000,0,0,512,3853.217803000007,113,3855.616664000081,1,43,0.0023988610000742483,33.06394552678934,g0000-s001,149.95422799984226,1,,,16,176,64,0,1,38,512,
+01-verify-baseline,192,496,3.045911999834061,5.547604193000552,,format,length,77506748c0c8c01f6b7de8c49aa36962574669a85e6d2036fb27a3e3d57e5d9f,"Let's break down the problem step by step:
+
+1. **Initial Investment**: Josh bought a house for $80,000. This is the cost of the house minus the repair costs, which are $50,000.
+   \[
+   \text{Initial Investment} = 80,000 - 50,000 = 30,000
+   \]
+
+2. **Value After 150% Increase**: The value of the house increased by 150% after repairs. This means the value of the house is 150% of its initial cost.
+   \[
+   \text{New Value} = 30,000 \times 1.50 = 45,000
+   \]
+
+3. **Profit Calculation**: The profit is the difference between the new value of the house and the initial",g0001,0,0,512,5544.558281000718,192,5547.604193000552,1,45,0.003045911999834061,28.247142664921554,g0001-s001,149.2605260000346,1,,,208,239,240,192,1,12,320,
+01-verify-baseline,192,496,6.331853000119736,4.421753046000049,,format,stop,e98741cf9e814a7970486e80517db93c77810c9cc930cd229cc01fe97f153aac,"To calculate how many meters James runs in a week, let's break it down step by step:
+
+1. James runs 3 times a week.
+2. Each sprint is 60 meters long.
+3. He runs 3 sprints in one week.
+
+Now, let's calculate the total distance for one week:
+
+3 sprints/week × 60 meters/sprint = 180 meters/week
+
+So, in a week, James runs a total of 180 meters.
+
+Therefore, the answer is 180 meters.",g0002,0,0,512,4415.421192999929,115,4421.753046000049,1,47,0.006331853000119736,37.449792596490035,g0002-s001,146.07283900022594,1,,,16,221,107,0,3,39,1584,
+01-verify-baseline,192,496,10.56281100045453,6.524384258999817,,format,length,f30a2072aeb1074c91d6164fb383bf1e31eb4015f3b3b6316b447cfe71c94dcf,"First, let's determine how many glasses Kylar needs to buy. Since he wants to buy 16 glasses, and each glass costs $5, we calculate the total cost as follows:
+
+\[
+16 \text{ glasses} \times \$5 \text{ per glass} = \$80
+\]
+
+Now, let's consider the cost of the glasses. We know that every second glass costs only 60% of the price. The price of the first glass is $5, so the price of the second glass is:
+
+\[
+5 \text{ dollars} \times 0.60 = \$3 \text{ dollars}
+\]
+
+The price of the third glass is:
+
+\[
+5 \text{ dollars} \times 0.60 = \$3 \text{ dollars}
+\]
+
+We can see that the prices of the glasses form an arithmetic sequence where the first term \(a_1\)",g0003,0,0,512,6513.821447999362,192,6524.384258999817,1,49,0.01056281100045453,33.36045179057406,g0003-s001,141.88387500053068,1,,,16,270,79,0,2,43,1024,
+01-verify-baseline,192,512,0.2543179998610867,7.170978187000401,,,stop,,,g0001,192,704,740,3970.9896760004995,179,3971.2439940003605,0,1000047,3.1999885109999013,18.481548365170045,g0001-s000,677.1480179995706,2,0,0.0,228,178,0,0,0,57,0,
+01-verify-baseline,192,16,1.0784289997900487,5.6626381659998515,,,stop,,,g0000,688,704,740,2437.461761999657,19,2438.540190999447,0,1000045,3.2251764040001945,38.328727222202964,g0000-s000,1747.4375299998428,2,0,0.0,760,31,49,36,1,47,704,
+01-verify-baseline,192,16,0.7851890004531015,7.944339573999969,,,stop,,,g0002,688,704,740,4718.834845999481,131,4719.620034999934,0,1000049,3.2255047280004874,17.25966789999802,g0002-s000,2475.010829000894,2,0,0.0,724,130,0,0,0,23,0,
+01-verify-baseline,192,32,0.19099600012850715,8.507899625999926,,,stop,,,g0000,593,625,660,4572.091965999789,107,4572.2829619999175,1,1000046,3.935807660000137,18.32770844340251,g0000-s001,2629.282453999622,2,0,0.0,648,123,37,20,1,47,640,
+01-verify-baseline,192,512,0.25843799994618166,9.276941451999846,,,stop,,,g0002,115,627,662,4774.929967999924,138,4775.18840599987,1,1000050,4.502011483999922,15.25358288321128,g0002-s001,2685.1025790001586,2,0,0.0,150,137,0,0,0,49,0,
+01-verify-baseline,192,16,1.7568200000823708,10.578639469000336,,,stop,,,g0003,688,704,740,5571.161460999974,173,5572.918281000057,0,1000051,5.007478008000362,15.032866627909117,g0003-s000,2985.287148999305,2,0,0.0,724,172,0,0,0,25,0,
+01-verify-baseline,192,16,0.2352539995627012,11.504547438999907,,,length,,,g0001,688,704,740,5876.707991999865,192,5876.943245999428,1,1000048,5.627839447000042,15.460394560212185,g0001-s001,2923.1492210001306,2,0,0.0,724,203,12,0,1,58,768,
+01-verify-baseline,192,512,2.044240000032005,11.888040675000411,,,stop,,,g0003,192,704,740,5281.612176000635,175,5283.656416000667,1,1000052,6.606428498999776,14.905449563219468,g0003-s001,2687.9622309998012,2,0,0.0,228,174,0,0,0,58,0,
+01-verify-kv,192,0,0.13372100056585623,2.852442137000253,,format,length,7f65cc43c0170c2aaac609f2e6df279edd3abf1bde72e7b1f15e378ac26b70e8,"To find the total number of bolts, we can follow these steps:
+
+1. Determine how many bolts of white fiber are needed.
+2. Calculate the total number of bolts needed by adding the number of blue bolts and white bolts together.
+
+Step 1: Determine the number of bolts of white fiber needed.
+Since it takes half the amount of white fiber as blue fiber, the number of bolts of white fiber is:
+\[ \text{White bolts} = \frac{\text{Blue bolts}}{2} = \frac{2}{2} = 1 \]
+
+Step 2: Calculate the total number of bolts.
+The total number of bolts is the sum of the blue bolts and the white bolts:
+\[ \text{Total bolts} = \text{Blue bolts} + \text{White bolts} = 2 + 1 = 3 \]
+
+So, the total number of bolts needed is 3. 
+
+The final answer is",g0000,0,0,512,2852.308415999687,192,2852.442137000253,0,42,0.00013372100056585623,14.76404352879923,g0000-s000,32.038181999269,1,,,512,191,0,0,0,43,0,
+01-verify-kv,192,16,0.4909490007776185,2.8689597890006553,,format,length,50a274ea34211edc03e52ab3b91ae4594238b13ebc43f6b0e5f2bc4f3d6e011a,"First, calculate the total cost of the house including the repairs:
+\[ \text{Total cost} = \text{Original cost} + \text{Repairs} = 80,000 + 50,000 = 130,000 \]
+
+Next, determine the increase in value of the house due to the repairs:
+\[ \text{Increase in value} = \text{Total cost} \times \frac{150}{100} = 130,000 \times 1.5 = 195,000 \]
+
+Now, subtract the original cost from the increase in value to find the profit:
+\[ \text{Profit} = \text{Increase in value} - \text{Original cost} = 195,000 - 80,000 = 115,00",g0001,0,0,512,2868.4688399998777,192,2868.9597890006553,0,44,0.0004909490007776185,14.512522214660715,g0001-s000,94.96232899982715,1,,,496,191,0,0,0,13,0,
+01-verify-kv,192,16,0.8429590006926446,2.8674655439999697,,format,length,ce223cde3ecf9aeef54c72a8ed1a64d4ec7eb1bc3c07275c1c9f63f3204b926f,"To determine how many total meters James runs a week, let's break down the problem step by step.
+
+1. **Number of sprints per week**: James runs 3 sprints 3 times a week.
+   \[
+   3 \text{ sprints/week} \times 3 \text{ times/week} = 9 \text{ sprints/week}
+   \]
+
+2. **Distance of each sprint**: Each sprint is 60 meters.
+   \[
+   60 \text{ meters/sprint}
+   \]
+
+3. **Total distance run per week**: Multiply the number of sprints by the distance of each sprint.
+   \[
+   9 \text{ sprints/week} \times 60 \text{ meters/sprint} = 540 \text{ meters/week}
+   \]
+
+Therefore, the total distance James runs in a week is \(\boxed",g0002,0,0,512,2866.622584999277,192,2867.4655439999697,0,46,0.0008429590006926446,14.513395691100943,g0002-s000,94.50344099968788,1,,,496,191,0,0,0,43,0,
+01-verify-kv,192,496,1.183799000500585,1.7251031300002069,,format,stop,d09f5c0d642ba8caced9a2249eebaf90d2031baeb2a555b3d4a021f44cf057a1,"Let's break it down step by step:
+
+1. Blue fiber required for the robe: 2 bolts
+2. White fiber required for the robe: half as much as blue fiber, which is \( 2 \div 2 = 1 \) bolt
+
+Now, to find the total number of bolts, we add the two amounts together:
+
+\( 2 \text{ bolts (blue)} + 1 \text{ bolt (white)} = 3 \text{ bolts} \)
+
+So, it takes a total of 3 bolts.",g0000,0,0,512,1723.9193309997063,113,1725.1031300002069,1,43,0.001183799000500585,14.550307812498886,g0000-s001,94.22359500058519,1,,,16,112,0,0,0,8,0,
+01-verify-kv,192,496,1725.5190720006794,4.7198911830000725,,format,length,77506748c0c8c01f6b7de8c49aa36962574669a85e6d2036fb27a3e3d57e5d9f,"Let's break down the problem step by step:
+
+1. **Initial Investment**: Josh bought a house for $80,000. This is the cost of the house minus the repair costs, which are $50,000.
+   \[
+   \text{Initial Investment} = 80,000 - 50,000 = 30,000
+   \]
+
+2. **Value After 150% Increase**: The value of the house increased by 150% after repairs. This means the value of the house is 150% of its initial cost.
+   \[
+   \text{New Value} = 30,000 \times 1.50 = 45,000
+   \]
+
+3. **Profit Calculation**: The profit is the difference between the new value of the house and the initial",g0001,0,0,512,2994.372110999393,192,4719.8911830000725,1,45,1.7255190720006794,15.530359518322413,g0001-s001,27.11479900062841,1,,,16,191,0,0,0,43,0,
+01-verify-kv,192,16,2852.946513000461,5.8781367490000775,,format,length,df8d492b98fa7c023440ca06f378057d281657a55aef6bc684e299e8fd2885ef,"Let's break down the costs step by step:
+
+1. The regular cost of one glass is $5.
+2. Every second glass costs 60% of the price of one regular glass. So, the cost of one second glass is:
+   $5 \times 0.60 = $3.
+
+3. Since Kylar wants to buy 16 glasses, we need to calculate the total cost for 16 glasses. This can be done as follows:
+   - Number of second glasses = 16 / 2 = 8 (since there are two glasses every second).
+   - Cost of 8 second glasses = 8 \times $3 = $24.
+
+4. The total cost for 16 glasses (regular and second glasses) is:
+   $5 + $24 = $29.
+
+Therefore, Kylar needs to pay a total of $29 for the 16",g0003,0,0,512,3025.1902359996166,192,5878.1367490000775,0,48,2.852946513000461,15.596627293191776,g0003-s000,46.155150000231515,1,,,496,191,0,0,0,13,0,
+01-verify-kv,192,496,2868.7240140006907,4.750710054000592,,format,stop,e98741cf9e814a7970486e80517db93c77810c9cc930cd229cc01fe97f153aac,"To calculate how many meters James runs in a week, let's break it down step by step:
+
+1. James runs 3 times a week.
+2. Each sprint is 60 meters long.
+3. He runs 3 sprints in one week.
+
+Now, let's calculate the total distance for one week:
+
+3 sprints/week × 60 meters/sprint = 180 meters/week
+
+So, in a week, James runs a total of 180 meters.
+
+Therefore, the answer is 180 meters.",g0002,0,0,512,1881.9860399999015,115,4750.710054000592,1,47,2.8687240140006907,16.108110166665586,g0002-s001,45.580773999972735,1,,,16,114,0,0,0,9,0,
+01-verify-kv,192,496,2869.3970610001998,5.893870526000683,,format,length,f30a2072aeb1074c91d6164fb383bf1e31eb4015f3b3b6316b447cfe71c94dcf,"First, let's determine how many glasses Kylar needs to buy. Since he wants to buy 16 glasses, and each glass costs $5, we calculate the total cost as follows:
+
+\[
+16 \text{ glasses} \times \$5 \text{ per glass} = \$80
+\]
+
+Now, let's consider the cost of the glasses. We know that every second glass costs only 60% of the price. The price of the first glass is $5, so the price of the second glass is:
+
+\[
+5 \text{ dollars} \times 0.60 = \$3 \text{ dollars}
+\]
+
+The price of the third glass is:
+
+\[
+5 \text{ dollars} \times 0.60 = \$3 \text{ dollars}
+\]
+
+We can see that the prices of the glasses form an arithmetic sequence where the first term \(a_1\)",g0003,0,0,512,3024.473465000483,192,5893.870526000683,1,49,2.8693970610001998,15.600430335078043,g0003-s001,44.70544800005882,1,,,16,191,0,0,0,43,0,
+01-verify-kv,192,560,1775.1906290004626,6.706195831000514,,,stop,,,g0002,144,704,740,1983.5396580001543,131,3758.730287000617,0,1000049,4.72265617300036,15.040324361535358,g0002-s000,28.20645100018737,2,0,0.0,180,130,0,0,0,23,0,
+01-verify-kv,192,624,2.04980099988461,6.91459726300036,,,stop,,,g0002,3,627,662,2081.8374079999558,138,2083.8872089998404,1,1000050,4.832759855000404,15.010569985403299,g0002-s001,25.013696999849344,2,0,0.0,38,137,0,0,0,49,0,
+01-verify-kv,192,16,4089.330857999812,7.517077817000427,,,stop,,,g0000,609,625,660,1622.6438290004808,107,5711.974687000293,1,1000046,5.894433987999946,14.740741518869742,g0000-s001,60.04222299998219,2,0,0.0,644,106,0,0,0,47,0,
+01-verify-kv,192,512,3774.675727000613,7.039276901000449,,,stop,,,g0000,192,704,740,332.15903699965565,19,4106.8347640002685,0,1000045,6.707117864000793,16.530969166675884,g0000-s000,34.32949299985921,2,0,0.0,228,18,0,0,0,16,0,
+01-verify-kv,192,16,3966.1009900000863,9.482779361000212,,,stop,,,g0001,688,704,740,2567.718581999543,179,6533.819571999629,0,1000047,6.915060779000669,14.08111824157152,g0001-s000,61.19123100052093,2,0,0.0,724,178,0,0,0,26,0,
+01-verify-kv,192,512,2240.1036110004497,9.74425197400069,,,length,,,g0001,192,704,740,2704.2571800002406,192,4944.36079100069,1,1000048,7.0399947940004495,13.971887518325241,g0001-s001,35.543232999771135,2,0,0.0,228,191,0,0,0,58,0,
+01-verify-kv,192,16,1559.1950620000716,7.68919145000018,,,stop,,,g0003,688,704,740,171.85963900010393,9,1731.0547010001756,0,1000051,7.517331811000076,14.49106325003413,g0003-s000,55.719236000186356,2,0,0.0,724,8,0,0,0,46,0,
+01-verify-kv,192,512,1715.9597449999637,10.127996991000145,,,stop,,,g0003,192,704,740,2438.166719999572,175,4154.1264649995355,1,1000052,7.689830271000574,13.813061833331432,g0003-s001,34.598565000123926,2,0,0.0,228,174,0,0,0,58,0,
+01-verify-span,192,0,0.1352419994873344,2.8260423669999,,format,length,7f65cc43c0170c2aaac609f2e6df279edd3abf1bde72e7b1f15e378ac26b70e8,"To find the total number of bolts, we can follow these steps:
+
+1. Determine how many bolts of white fiber are needed.
+2. Calculate the total number of bolts needed by adding the number of blue bolts and white bolts together.
+
+Step 1: Determine the number of bolts of white fiber needed.
+Since it takes half the amount of white fiber as blue fiber, the number of bolts of white fiber is:
+\[ \text{White bolts} = \frac{\text{Blue bolts}}{2} = \frac{2}{2} = 1 \]
+
+Step 2: Calculate the total number of bolts.
+The total number of bolts is the sum of the blue bolts and the white bolts:
+\[ \text{Total bolts} = \text{Blue bolts} + \text{White bolts} = 2 + 1 = 3 \]
+
+So, the total number of bolts needed is 3. 
+
+The final answer is",g0000,0,0,512,2825.9071250004126,192,2826.0423669999,0,42,0.0001352419994873344,14.329673225130845,g0000-s000,88.72673299993039,1,,,512,191,0,0,0,43,0,
+01-verify-span,192,16,0.43493999964994146,2.8272097359995314,,format,length,50a274ea34211edc03e52ab3b91ae4594238b13ebc43f6b0e5f2bc4f3d6e011a,"First, calculate the total cost of the house including the repairs:
+\[ \text{Total cost} = \text{Original cost} + \text{Repairs} = 80,000 + 50,000 = 130,000 \]
+
+Next, determine the increase in value of the house due to the repairs:
+\[ \text{Increase in value} = \text{Total cost} \times \frac{150}{100} = 130,000 \times 1.5 = 195,000 \]
+
+Now, subtract the original cost from the increase in value to find the profit:
+\[ \text{Profit} = \text{Increase in value} - \text{Original cost} = 195,000 - 80,000 = 115,00",g0001,0,0,512,2826.7747959998815,192,2827.2097359995314,0,44,0.00043493999964994146,14.335602277485137,g0001-s000,88.61997199983307,1,,,496,191,0,0,0,13,0,
+01-verify-span,192,16,0.8805809993646108,2.82768014299927,,format,length,ce223cde3ecf9aeef54c72a8ed1a64d4ec7eb1bc3c07275c1c9f63f3204b926f,"To determine how many total meters James runs a week, let's break down the problem step by step.
+
+1. **Number of sprints per week**: James runs 3 sprints 3 times a week.
+   \[
+   3 \text{ sprints/week} \times 3 \text{ times/week} = 9 \text{ sprints/week}
+   \]
+
+2. **Distance of each sprint**: Each sprint is 60 meters.
+   \[
+   60 \text{ meters/sprint}
+   \]
+
+3. **Total distance run per week**: Multiply the number of sprints by the distance of each sprint.
+   \[
+   9 \text{ sprints/week} \times 60 \text{ meters/sprint} = 540 \text{ meters/week}
+   \]
+
+Therefore, the total distance James runs in a week is \(\boxed",g0002,0,0,512,2826.7995619999056,192,2827.68014299927,0,46,0.0008805809993646108,14.333266643978334,g0002-s000,88.3766580000156,1,,,496,191,0,0,0,43,0,
+01-verify-span,192,496,1.2846419995184988,1.7109137039997222,,format,stop,d09f5c0d642ba8caced9a2249eebaf90d2031baeb2a555b3d4a021f44cf057a1,"Let's break it down step by step:
+
+1. Blue fiber required for the robe: 2 bolts
+2. White fiber required for the robe: half as much as blue fiber, which is \( 2 \div 2 = 1 \) bolt
+
+Now, to find the total number of bolts, we add the two amounts together:
+
+\( 2 \text{ bolts (blue)} + 1 \text{ bolt (white)} = 3 \text{ bolts} \)
+
+So, it takes a total of 3 bolts.",g0000,0,0,512,1709.6290620002037,113,1710.9137039997222,1,43,0.0012846419995184988,14.355523749998156,g0000-s001,101.62271700028214,1,,,16,112,0,0,0,8,0,
+01-verify-span,192,496,1711.3255929998559,4.639797901999373,,format,length,77506748c0c8c01f6b7de8c49aa36962574669a85e6d2036fb27a3e3d57e5d9f,"Let's break down the problem step by step:
+
+1. **Initial Investment**: Josh bought a house for $80,000. This is the cost of the house minus the repair costs, which are $50,000.
+   \[
+   \text{Initial Investment} = 80,000 - 50,000 = 30,000
+   \]
+
+2. **Value After 150% Increase**: The value of the house increased by 150% after repairs. This means the value of the house is 150% of its initial cost.
+   \[
+   \text{New Value} = 30,000 \times 1.50 = 45,000
+   \]
+
+3. **Profit Calculation**: The profit is the difference between the new value of the house and the initial",g0001,0,0,512,2928.472308999517,192,4639.797901999373,1,45,1.7113255929998559,15.199994952879228,g0001-s001,25.043523999556783,1,,,16,191,0,0,0,43,0,
+01-verify-span,192,16,2826.94208599969,4.920879229999628,,format,stop,d3d8ee7f911c08118523f6a675b87a09588132a49c44ce218830798f26393b32,"Let's break down the costs step by step:
+
+1. The regular cost of one glass is $5.
+2. Every second glass costs 60% of the price of one regular glass. So, the cost of one second glass is:
+   $5 \times 0.60 = $3
+3. Since Kylar wants to buy 16 glasses, we multiply the cost of one second glass by 16:
+   $3 \times 16 = $48
+4. Therefore, the total cost for 16 glasses is $48.
+
+The final answer is: $\boxed{48}$.",g0003,0,0,512,2093.9371439999377,134,4920.879229999628,0,48,2.82694208599969,15.353808263157555,g0003-s000,51.80713699974149,1,,,496,133,0,0,0,10,0,
+01-verify-span,192,496,2827.6934469995467,4.655330051999954,,format,stop,e98741cf9e814a7970486e80517db93c77810c9cc930cd229cc01fe97f153aac,"To calculate how many meters James runs in a week, let's break it down step by step:
+
+1. James runs 3 times a week.
+2. Each sprint is 60 meters long.
+3. He runs 3 sprints in one week.
+
+Now, let's calculate the total distance for one week:
+
+3 sprints/week × 60 meters/sprint = 180 meters/week
+
+So, in a week, James runs a total of 180 meters.
+
+Therefore, the answer is 180 meters.",g0002,0,0,512,1827.6366050004071,115,4655.330051999954,1,47,2.8276934469995467,15.582283298244237,g0002-s001,50.99689000053331,1,,,16,114,0,0,0,39,0,
+01-verify-span,192,496,2832.1935819994906,5.738735762999568,,format,length,f30a2072aeb1074c91d6164fb383bf1e31eb4015f3b3b6316b447cfe71c94dcf,"First, let's determine how many glasses Kylar needs to buy. Since he wants to buy 16 glasses, and each glass costs $5, we calculate the total cost as follows:
+
+\[
+16 \text{ glasses} \times \$5 \text{ per glass} = \$80
+\]
+
+Now, let's consider the cost of the glasses. We know that every second glass costs only 60% of the price. The price of the first glass is $5, so the price of the second glass is:
+
+\[
+5 \text{ dollars} \times 0.60 = \$3 \text{ dollars}
+\]
+
+The price of the third glass is:
+
+\[
+5 \text{ dollars} \times 0.60 = \$3 \text{ dollars}
+\]
+
+We can see that the prices of the glasses form an arithmetic sequence where the first term \(a_1\)",g0003,0,0,512,2906.542181000077,192,5738.735762999568,1,49,2.8321935819994906,14.972510162301683,g0003-s001,46.65911100073572,1,,,16,191,0,0,0,43,0,
+01-verify-span,192,688,1733.1828090000272,6.577649380999901,,,stop,,,g0002,16,704,740,1936.7864290006764,131,3669.9692380007036,0,1000049,4.640862951999225,14.69394985384637,g0002-s000,26.3860820004993,2,0,0.0,52,130,0,0,0,23,0,
+01-verify-span,192,624,0.43379699945944594,6.780960160999712,,,stop,,,g0002,3,627,662,2045.196312000371,138,2045.6301089998306,1,1000050,4.7357638489993406,14.806411102189532,g0002-s001,16.618873999505013,2,0,0.0,38,137,0,0,0,49,0,
+01-verify-span,192,640,3.4353720002400223,5.194255538000107,,,stop,,,g0003,6,646,681,189.94093600031192,13,193.37630800055194,0,1000051,5.004314601999795,13.404600916677131,g0003-s000,28.935839000041597,2,0,0.0,41,12,0,0,0,13,0,
+01-verify-span,192,16,3951.7406260001735,7.380337472999599,,,stop,,,g0000,609,625,660,1637.6831429997765,107,5589.42376899995,1,1000046,5.742654329999823,14.896379839623444,g0000-s001,58.57911299972329,2,0,0.0,644,106,0,0,0,47,0,
+01-verify-span,192,512,3671.886786999494,6.908571488999769,,,stop,,,g0000,192,704,740,330.64233500044793,19,4002.5291219999417,0,1000045,6.577929153999321,15.97314794445184,g0000-s000,43.05438200026401,2,0,0.0,228,18,0,0,0,16,0,
+01-verify-span,192,16,3874.9087910000526,9.405497908999678,,,stop,,,g0001,688,704,740,2623.3793820001665,179,6498.288173000219,0,1000047,6.782118526999511,14.40564526965931,g0001-s000,59.09754500044073,2,0,0.0,724,178,0,0,0,26,0,
+01-verify-span,192,512,2189.2003220000333,9.699544285999764,,,length,,,g0001,192,704,740,2790.5460620004305,192,4979.746384000464,1,1000048,6.908998223999333,14.44137594240525,g0001-s001,32.165229999918665,2,0,0.0,228,191,0,0,0,58,0,
+01-verify-span,192,16,1561.8088810006157,9.917027531999338,,,stop,,,g0003,688,704,740,2536.4828879992274,175,4098.291768999843,1,1000052,7.380544644000111,14.264896827589627,g0003-s001,54.2954060001648,2,0,0.0,724,174,0,0,0,58,0,
+01-verify-affinity,192,0,0.13353099984669825,2.9187683500003914,,format,length,7f65cc43c0170c2aaac609f2e6df279edd3abf1bde72e7b1f15e378ac26b70e8,"To find the total number of bolts, we can follow these steps:
+
+1. Determine how many bolts of white fiber are needed.
+2. Calculate the total number of bolts needed by adding the number of blue bolts and white bolts together.
+
+Step 1: Determine the number of bolts of white fiber needed.
+Since it takes half the amount of white fiber as blue fiber, the number of bolts of white fiber is:
+\[ \text{White bolts} = \frac{\text{Blue bolts}}{2} = \frac{2}{2} = 1 \]
+
+Step 2: Calculate the total number of bolts.
+The total number of bolts is the sum of the blue bolts and the white bolts:
+\[ \text{Total bolts} = \text{Blue bolts} + \text{White bolts} = 2 + 1 = 3 \]
+
+So, the total number of bolts needed is 3. 
+
+The final answer is",g0000,0,0,512,2918.6348190005447,192,2918.7683500003914,0,42,0.00013353099984669825,14.952787848167416,g0000-s000,62.57509500028391,1,,,512,191,0,0,0,43,0,
+01-verify-affinity,192,496,0.4432910000105039,1.7687255069995445,,format,stop,d09f5c0d642ba8caced9a2249eebaf90d2031baeb2a555b3d4a021f44cf057a1,"Let's break it down step by step:
+
+1. Blue fiber required for the robe: 2 bolts
+2. White fiber required for the robe: half as much as blue fiber, which is \( 2 \div 2 = 1 \) bolt
+
+Now, to find the total number of bolts, we add the two amounts together:
+
+\( 2 \text{ bolts (blue)} + 1 \text{ bolt (white)} = 3 \text{ bolts} \)
+
+So, it takes a total of 3 bolts.",g0000,0,0,512,1768.282215999534,113,1768.7255069995445,1,43,0.0004432910000105039,15.227354544638924,g0000-s001,62.58900500051823,1,,,16,112,0,0,0,8,0,
+01-verify-affinity,192,16,0.7685780001338571,2.9202932859998327,,format,length,50a274ea34211edc03e52ab3b91ae4594238b13ebc43f6b0e5f2bc4f3d6e011a,"First, calculate the total cost of the house including the repairs:
+\[ \text{Total cost} = \text{Original cost} + \text{Repairs} = 80,000 + 50,000 = 130,000 \]
+
+Next, determine the increase in value of the house due to the repairs:
+\[ \text{Increase in value} = \text{Total cost} \times \frac{150}{100} = 130,000 \times 1.5 = 195,000 \]
+
+Now, subtract the original cost from the increase in value to find the profit:
+\[ \text{Profit} = \text{Increase in value} - \text{Original cost} = 195,000 - 80,000 = 115,00",g0001,0,0,512,2919.524707999699,192,2920.2932859998327,0,44,0.0007685780001338571,14.958413057588848,g0001-s000,62.41513900022255,1,,,496,191,0,0,0,13,0,
+01-verify-affinity,192,496,1.1458339995442657,2.932527160999598,,format,length,77506748c0c8c01f6b7de8c49aa36962574669a85e6d2036fb27a3e3d57e5d9f,"Let's break down the problem step by step:
+
+1. **Initial Investment**: Josh bought a house for $80,000. This is the cost of the house minus the repair costs, which are $50,000.
+   \[
+   \text{Initial Investment} = 80,000 - 50,000 = 30,000
+   \]
+
+2. **Value After 150% Increase**: The value of the house increased by 150% after repairs. This means the value of the house is 150% of its initial cost.
+   \[
+   \text{New Value} = 30,000 \times 1.50 = 45,000
+   \]
+
+3. **Profit Calculation**: The profit is the difference between the new value of the house and the initial",g0001,0,0,512,2931.3813270000537,192,2932.527160999598,1,45,0.0011458339995442657,14.938356335076138,g0001-s001,77.93526600016776,1,,,16,191,0,0,0,43,0,
+01-verify-affinity,192,16,1769.6716430000379,4.55903653400037,,format,length,ce223cde3ecf9aeef54c72a8ed1a64d4ec7eb1bc3c07275c1c9f63f3204b926f,"To determine how many total meters James runs a week, let's break down the problem step by step.
+
+1. **Number of sprints per week**: James runs 3 sprints 3 times a week.
+   \[
+   3 \text{ sprints/week} \times 3 \text{ times/week} = 9 \text{ sprints/week}
+   \]
+
+2. **Distance of each sprint**: Each sprint is 60 meters.
+   \[
+   60 \text{ meters/sprint}
+   \]
+
+3. **Total distance run per week**: Multiply the number of sprints by the distance of each sprint.
+   \[
+   9 \text{ sprints/week} \times 60 \text{ meters/sprint} = 540 \text{ meters/week}
+   \]
+
+Therefore, the total distance James runs in a week is \(\boxed",g0002,0,0,512,2789.364891000332,192,4559.03653400037,0,46,1.7696716430000379,14.364169607326488,g0002-s000,45.74258000047848,1,,,496,191,0,0,0,13,0,
+01-verify-affinity,192,496,2920.01285599963,4.584386935999646,,format,stop,e98741cf9e814a7970486e80517db93c77810c9cc930cd229cc01fe97f153aac,"To calculate how many meters James runs in a week, let's break it down step by step:
+
+1. James runs 3 times a week.
+2. Each sprint is 60 meters long.
+3. He runs 3 sprints in one week.
+
+Now, let's calculate the total distance for one week:
+
+3 sprints/week × 60 meters/sprint = 180 meters/week
+
+So, in a week, James runs a total of 180 meters.
+
+Therefore, the answer is 180 meters.",g0002,0,0,512,1664.374080000016,115,4584.386935999646,1,47,2.92001285599963,14.212211956139965,g0002-s001,44.11537699979817,1,,,16,114,0,0,0,39,0,
+01-verify-affinity,192,16,2920.7067079996705,4.904114429999936,,format,stop,d3d8ee7f911c08118523f6a675b87a09588132a49c44ce218830798f26393b32,"Let's break down the costs step by step:
+
+1. The regular cost of one glass is $5.
+2. Every second glass costs 60% of the price of one regular glass. So, the cost of one second glass is:
+   $5 \times 0.60 = $3
+3. Since Kylar wants to buy 16 glasses, we multiply the cost of one second glass by 16:
+   $3 \times 16 = $48
+4. Therefore, the total cost for 16 glasses is $48.
+
+The final answer is: $\boxed{48}$.",g0003,0,0,512,1983.4077220002655,134,4904.114429999936,0,48,2.9207067079996705,14.586080428568692,g0003-s000,43.34598300010839,1,,,496,133,0,0,0,10,0,
+01-verify-affinity,192,496,2933.4853379996275,5.714408380999885,,format,length,f30a2072aeb1074c91d6164fb383bf1e31eb4015f3b3b6316b447cfe71c94dcf,"First, let's determine how many glasses Kylar needs to buy. Since he wants to buy 16 glasses, and each glass costs $5, we calculate the total cost as follows:
+
+\[
+16 \text{ glasses} \times \$5 \text{ per glass} = \$80
+\]
+
+Now, let's consider the cost of the glasses. We know that every second glass costs only 60% of the price. The price of the first glass is $5, so the price of the second glass is:
+
+\[
+5 \text{ dollars} \times 0.60 = \$3 \text{ dollars}
+\]
+
+The price of the third glass is:
+
+\[
+5 \text{ dollars} \times 0.60 = \$3 \text{ dollars}
+\]
+
+We can see that the prices of the glasses form an arithmetic sequence where the first term \(a_1\)",g0003,0,0,512,2780.923043000257,192,5714.408380999885,1,49,2.9334853379996275,14.328238329844156,g0003-s001,44.11543199967127,1,,,16,191,0,0,0,43,0,
+01-verify-affinity,192,16,2736.12849500023,6.182157190999533,,,stop,,,g0000,609,625,660,1597.303188999831,107,4333.431684000061,1,1000046,4.584854001999702,14.385164528302651,g0000-s001,72.39668400052324,2,0,0.0,644,106,0,0,0,47,0,
+01-verify-affinity,192,512,1586.345457999414,4.916960814000049,,,stop,,,g0000,192,704,740,331.84700600031647,19,1918.1924639997305,0,1000045,4.585113807999733,14.422825277809656,g0000-s000,72.06249199953163,2,0,0.0,228,18,0,0,0,16,0,
+01-verify-affinity,192,640,0.3543560005709878,5.172790671999792,,,stop,,,g0003,6,646,681,188.32188599935762,13,188.6762419999286,0,1000051,4.984468786000434,13.358579250052571,g0003-s000,27.861603999554063,2,0,0.0,41,12,0,0,0,13,0,
+01-verify-affinity,192,16,2714.7206870004084,8.224739686000248,,,stop,,,g0001,688,704,740,2509.72571300008,179,5224.446400000488,0,1000047,5.715013973000168,13.65276324718814,g0001-s000,79.46741800060408,2,0,0.0,724,178,0,0,0,26,0,
+01-verify-affinity,192,512,2702.7171070003533,8.400478313000349,,,length,,,g0001,192,704,740,2685.2340450004704,192,5387.951152000824,1,1000048,5.7152442679998785,13.640957240834899,g0001-s001,79.74129400008678,2,0,0.0,228,191,0,0,0,58,0,
+01-verify-affinity,192,16,1543.451634000121,7.9814529699997365,,,stop,,,g0002,688,704,740,1798.9648019993183,131,3342.4164359994393,0,1000049,6.182488168000418,13.418072915388061,g0002-s000,54.43320799986395,2,0,0.0,724,130,0,0,0,54,0,
+01-verify-affinity,192,512,3317.7198050007064,9.881731849999596,,,stop,,,g0002,115,627,662,1899.6251089993166,138,5217.344914000023,1,1000050,7.98210674100028,13.651514233578695,g0002-s001,29.17182400051388,2,0,0.0,150,137,0,0,0,49,0,
+01-verify-affinity,192,16,2606.2054610001724,10.73841252999955,,,stop,,,g0003,688,704,740,2337.798687999566,175,4944.004148999738,1,1000052,8.400613841999984,13.122658304596946,g0003-s001,54.36703600025794,2,0,0.0,724,174,0,0,0,58,0,
+01-verify-adaptive,192,0,0.37455899928318104,2.7143702789999224,,format,length,7f65cc43c0170c2aaac609f2e6df279edd3abf1bde72e7b1f15e378ac26b70e8,"To find the total number of bolts, we can follow these steps:
+
+1. Determine how many bolts of white fiber are needed.
+2. Calculate the total number of bolts needed by adding the number of blue bolts and white bolts together.
+
+Step 1: Determine the number of bolts of white fiber needed.
+Since it takes half the amount of white fiber as blue fiber, the number of bolts of white fiber is:
+\[ \text{White bolts} = \frac{\text{Blue bolts}}{2} = \frac{2}{2} = 1 \]
+
+Step 2: Calculate the total number of bolts.
+The total number of bolts is the sum of the blue bolts and the white bolts:
+\[ \text{Total bolts} = \text{Blue bolts} + \text{White bolts} = 2 + 1 = 3 \]
+
+So, the total number of bolts needed is 3. 
+
+The final answer is",g0000,0,0,512,2713.9957200006393,192,2714.3702789999224,0,42,0.00037455899928318104,14.05394833507776,g0000-s000,28.86195500013855,1,,,512,191,0,0,0,12,0,0
+01-verify-adaptive,192,496,0.705278999703296,1.5839230569999927,,format,stop,d09f5c0d642ba8caced9a2249eebaf90d2031baeb2a555b3d4a021f44cf057a1,"Let's break it down step by step:
+
+1. Blue fiber required for the robe: 2 bolts
+2. White fiber required for the robe: half as much as blue fiber, which is \( 2 \div 2 = 1 \) bolt
+
+Now, to find the total number of bolts, we add the two amounts together:
+
+\( 2 \text{ bolts (blue)} + 1 \text{ bolt (white)} = 3 \text{ bolts} \)
+
+So, it takes a total of 3 bolts.",g0000,0,0,512,1583.2177780002894,113,1583.9230569999927,1,43,0.000705278999703296,13.661435374997057,g0000-s001,53.06238800039864,1,,,16,112,0,0,0,8,0,0
+01-verify-adaptive,192,16,3.177162999236316,2.726407537999876,,format,length,50a274ea34211edc03e52ab3b91ae4594238b13ebc43f6b0e5f2bc4f3d6e011a,"First, calculate the total cost of the house including the repairs:
+\[ \text{Total cost} = \text{Original cost} + \text{Repairs} = 80,000 + 50,000 = 130,000 \]
+
+Next, determine the increase in value of the house due to the repairs:
+\[ \text{Increase in value} = \text{Total cost} \times \frac{150}{100} = 130,000 \times 1.5 = 195,000 \]
+
+Now, subtract the original cost from the increase in value to find the profit:
+\[ \text{Profit} = \text{Increase in value} - \text{Original cost} = 195,000 - 80,000 = 115,00",g0001,0,0,512,2723.2303750006395,192,2726.407537999876,0,44,0.003177162999236316,13.990631439791338,g0001-s000,50.83758399996441,1,,,496,191,0,0,0,13,0,1
+01-verify-adaptive,192,624,0.44783999965147814,3.2315067119998275,,,stop,,,g0000,1,625,660,1567.1358150002561,107,1567.5836549999076,1,1000046,1.6643708969995714,14.516876424526997,g0000-s001,28.254648999791243,2,0,0.0,36,106,0,0,0,47,0,0
+01-verify-adaptive,192,496,1664.6528369992666,4.454966196999521,,format,length,77506748c0c8c01f6b7de8c49aa36962574669a85e6d2036fb27a3e3d57e5d9f,"Let's break down the problem step by step:
+
+1. **Initial Investment**: Josh bought a house for $80,000. This is the cost of the house minus the repair costs, which are $50,000.
+   \[
+   \text{Initial Investment} = 80,000 - 50,000 = 30,000
+   \]
+
+2. **Value After 150% Increase**: The value of the house increased by 150% after repairs. This means the value of the house is 150% of its initial cost.
+   \[
+   \text{New Value} = 30,000 \times 1.50 = 45,000
+   \]
+
+3. **Profit Calculation**: The profit is the difference between the new value of the house and the initial",g0001,0,0,512,2790.3133600002548,192,4454.966196999521,1,45,1.6646528369992666,14.4619396282739,g0001-s001,27.90535700023611,1,,,16,191,0,0,0,13,0,0
+01-verify-adaptive,192,688,0.439379999988887,3.09143487899928,,,stop,,,g0000,16,704,740,296.62521999944147,19,297.06459999943036,0,1000045,2.7948096589998386,14.745244055575313,g0000-s000,31.13696299988078,2,0,0.0,52,18,0,0,0,16,0,0
+01-verify-adaptive,192,688,285.24281499994686,5.698190413999328,,,stop,,,g0001,16,704,740,2606.5400609995777,179,2891.7828759995245,0,1000047,3.09165035299975,14.483088455057278,g0001-s000,28.27619199979381,2,0,0.0,52,178,0,0,0,26,0,0
+01-verify-adaptive,192,496,3233.757580999736,6.058729134999339,,format,length,ce223cde3ecf9aeef54c72a8ed1a64d4ec7eb1bc3c07275c1c9f63f3204b926f,"To determine how many total meters James runs a week, let's break down the problem step by step.
+
+1. **Number of sprints per week**: James runs 3 sprints 3 times a week.
+   \[
+   3 \text{ sprints/week} \times 3 \text{ times/week} = 9 \text{ sprints/week}
+   \]
+
+2. **Distance of each sprint**: Each sprint is 60 meters.
+   \[
+   60 \text{ meters/sprint}
+   \]
+
+3. **Total distance run per week**: Multiply the number of sprints by the distance of each sprint.
+   \[
+   9 \text{ sprints/week} \times 60 \text{ meters/sprint} = 540 \text{ meters/week}
+   \]
+
+Therefore, the total distance James runs in a week is \(\boxed",g0002,0,0,512,2824.971553999603,192,6058.729134999339,0,46,3.233757580999736,14.554433895287225,g0002-s000,44.86929199993028,1,,,16,191,0,0,0,13,0,2
+01-verify-adaptive,192,16,3233.8752559999193,4.897655514999315,,format,stop,e98741cf9e814a7970486e80517db93c77810c9cc930cd229cc01fe97f153aac,"To calculate how many meters James runs in a week, let's break it down step by step:
+
+1. James runs 3 times a week.
+2. Each sprint is 60 meters long.
+3. He runs 3 sprints in one week.
+
+Now, let's calculate the total distance for one week:
+
+3 sprints/week × 60 meters/sprint = 180 meters/week
+
+So, in a week, James runs a total of 180 meters.
+
+Therefore, the answer is 180 meters.",g0002,0,0,512,1663.7802589993953,115,4897.655514999315,1,47,3.2338752559999193,14.199983087716342,g0002-s001,44.694690000142145,1,,,496,114,0,0,0,9,0,0
+01-verify-adaptive,192,688,0.36345199987408705,7.411726917999658,,,length,,,g0001,16,704,740,2876.3972690003357,192,2876.7607210002097,1,1000048,4.535329648999323,14.894874089004968,g0001-s001,31.057655999575218,2,0,0.0,52,191,0,0,0,58,0,0
+01-verify-adaptive,192,624,720.9632250005598,7.854807710999921,,,stop,,,g0002,3,627,662,2156.1889710001196,138,2877.1521960006794,1,1000050,5.698618739999802,15.535019715325623,g0002-s001,27.68168100010371,2,0,0.0,38,137,0,0,0,18,0,0
+01-verify-adaptive,192,688,0.3795770007855026,8.195131445999323,,,stop,,,g0002,16,704,740,2056.0227339992707,131,2056.402311000056,0,1000049,6.139108712000052,15.573814930772082,g0002-s000,31.30050699928688,2,0,0.0,52,130,0,0,0,54,0,0
+01-verify-adaptive,192,16,7412.317149999581,10.392400220999662,,format,length,6e3eade99ceffb87ba544d25dbe44689acfa4ee11694f962ea3ce8fcdc738473,"Let's break down the costs step by step:
+
+1. The regular cost of one glass is $5.
+2. Every second glass costs 60% of the price of one regular glass. So, the cost of one second glass is:
+   $5 \times 0.60 = $3.
+
+3. Since Kylar wants to buy 16 glasses, we need to calculate the total cost for 16 glasses. This can be done as follows:
+   - Number of seconds in 16 glasses: \(16 \div 2 = 8\).
+   - Total cost for seconds: \(8 \times $3 = $<<8*3=24>>24\).
+
+4. The regular cost for 16 glasses is:
+   - $5 \times 16 = $<<5*16=80>>80.
+
+5. The total cost for 16",g0003,0,0,512,2980.083071000081,192,10392.400220999662,0,48,7.412317149999581,15.336298685862705,g0003-s000,50.75580299944704,1,,,496,191,0,0,0,13,0,3
+01-verify-adaptive,192,496,7412.936461999379,10.392784850999305,,format,length,f30a2072aeb1074c91d6164fb383bf1e31eb4015f3b3b6316b447cfe71c94dcf,"First, let's determine how many glasses Kylar needs to buy. Since he wants to buy 16 glasses, and each glass costs $5, we calculate the total cost as follows:
+
+\[
+16 \text{ glasses} \times \$5 \text{ per glass} = \$80
+\]
+
+Now, let's consider the cost of the glasses. We know that every second glass costs only 60% of the price. The price of the first glass is $5, so the price of the second glass is:
+
+\[
+5 \text{ dollars} \times 0.60 = \$3 \text{ dollars}
+\]
+
+The price of the third glass is:
+
+\[
+5 \text{ dollars} \times 0.60 = \$3 \text{ dollars}
+\]
+
+We can see that the prices of the glasses form an arithmetic sequence where the first term \(a_1\)",g0003,0,0,512,2979.848388999926,192,10392.784850999305,1,49,7.412936461999379,15.339253460730506,g0003-s001,49.99311200026568,1,,,16,191,0,0,0,44,0,0
+01-verify-adaptive,192,688,0.3358109997861902,12.968140523999864,,,stop,,,g0003,16,704,740,2495.404492000489,173,2495.740303000275,0,1000051,10.472736031999375,14.414950284881977,g0003-s000,15.946024999720976,2,0,0.0,52,172,0,0,0,25,0,0
+01-verify-adaptive,192,688,0.2686650004761759,13.01797409199935,,,stop,,,g0003,16,704,740,2544.9205759996403,175,2545.1892410001165,1,1000052,10.473053515999709,14.464160247125514,g0003-s001,28.016296000714647,2,0,0.0,52,174,0,0,0,58,0,0
+01-verify_example-kv,192,16,0.13465199936035788,1.4632555339994724,,incorrect,stop,73a7a849739c9dd8370c0c0aee0accf08e86b39c1299d34d297c6f43379a8ce5,"To calculate the total number of bolts, we can use the following steps:
+
+1. The number of bolts of blue fiber is 2.
+2. The number of bolts of white fiber is half the number of bolts of blue fiber, which is \( 2 \times \frac{2}{2} = 2 \times 1 = 2 \).
+
+Therefore, it takes a total of \( 2 + 2 = 4 \) bolts.
+
+#### 4",g0000,0,0,512,1463.120882000112,97,1463.2555339994724,0,42,0.00013465199936035788,14.249102708333794,g0000-s000,94.9454550000155,1,,,496,96,0,0,0,7,0,
+01-verify_example-kv,192,0,0.43007699969166424,2.8095400239999435,,format,length,68f8f877995837de7429c37300c03ec12470de1b4fa9426835ac9b2a8988164e,"To calculate Josh's profit, we first need to determine the total initial cost of the house and its repair value. We know the house was bought for $80,000 and put in repairs for $50,000. This gives us a total initial cost of:
+
+$80,000 + $50,000 = $130,000
+
+Next, we need to find out how much the house's value increased due to the repairs. Since the increase was 150%, we calculate 150% of the initial cost:
+
+$130,000 * 150% = $130,000 * 1.5 = $195,000
+
+This means the total value of the house after repairs is the original cost plus the increase:
+
+$130,000 + $19",g0001,0,0,512,2809.109947000252,192,2809.5400239999435,0,44,0.00043007699969166424,14.547283780107445,g0001-s000,30.402247999518295,1,,,512,191,0,0,0,13,0,
+01-verify_example-kv,192,16,0.6989319999775034,1.5308706699997856,,format,stop,e6e4f3c3fe684a3a17733b0b7c09e04e4892fe84c47eaf981bc8bc3d8a5bf938,"To calculate the total distance James runs in a week, we can break down the problem into smaller steps:
+
+1. **Number of sprints per week**: 3 sprints x 3 times a week = 9 sprints
+2. **Distance per sprint**: 60 meters
+3. **Total distance per week**: 9 sprints x 60 meters/sprint = 540 meters
+
+Therefore, James runs a total of 540 meters in a week.",g0002,0,0,512,1530.171737999808,102,1530.8706699997856,0,46,0.0006989319999775034,14.214485712871843,g0002-s000,94.32463199937047,1,,,496,101,0,0,0,38,0,
+01-verify_example-kv,192,496,2.49613899995893,1.7071206859991435,,format,stop,c35855254231bb8f817e764f4e6b166731fd510cc8bd1e77f7353a540aba4e0b,"Let's break it down step by step:
+
+1. Blue fiber required for the robe: 2 bolts
+2. White fiber required for the robe: half as much as blue fiber, which is \( 2 \div 2 = 1 \) bolt
+
+Now, we add these two amounts together:
+
+\( 2 \text{ bolts of blue fiber} + 1 \text{ bolt of white fiber} = 3 \text{ bolts in total} \)
+
+So, it takes 3 bolts of blue and white fiber in total.",g0000,0,0,512,1704.6245469991845,113,1707.1206859991435,1,43,0.00249613899995893,14.393008723215774,g0000-s001,92.43279499969503,1,,,16,112,0,0,0,38,0,
+01-verify_example-kv,192,496,1466.18600399961,4.252637691999553,,format,length,a8edb5eda456ca76b75e853d79596f5fc608c3f79937bad30335883a32a66d45,"Let's break down the problem step by step:
+
+1. **Initial Investment**: Josh bought a house for $80,000.
+2. **Cost of Repairs**: He put in $50,000 in repairs.
+3. **Total Cost**: The total cost is the sum of the initial investment and the repairs: $80,000 + $50,000 = $130,000.
+4. **Increase in Value**: The value of the house increased by 150%. This means the house's value doubled.
+5. **Final Value**: To find the final value of the house, we need to calculate its increase by 150%. If the initial value is $130,000, the final value would be $130,000 * 2 = $260,000.
+6. **",g0001,0,0,512,2786.451687999943,192,4252.637691999553,1,45,1.46618600399961,14.457110869110245,g0001-s001,25.06675099994027,1,,,16,191,0,0,0,43,0,
+01-verify_example-kv,192,16,1531.582205999257,4.321580289999474,,format,stop,f4d905f6d1e73a556206d2d6cedc8186ffabb76024f77d5aca1a056754bda386,"To find out how much Kylar needs to pay for 16 glasses, we can follow these steps:
+
+1. **Determine the cost of every second glass:**
+   - The cost of one glass is $5.
+   - Every second glass costs 60% of $5.
+   - Calculate 60% of $5:
+     \[
+     0.60 \times 5 = 3
+     \]
+   - Therefore, one second glass costs $3.
+
+2. **Calculate the total cost for 16 glasses:**
+   - Each glass costs $3.
+   - Kylar wants to buy 16 glasses.
+   - The total cost for 16 glasses is:
+     \[
+     16 \times 3 = 48
+     \]
+
+So, Kylar needs to pay **$48** for 16 glasses.",g0003,0,0,512,2789.998084000217,189,4321.580289999474,0,48,1.531582205999257,14.60385323404343,g0003-s000,44.189627000378096,1,,,496,188,0,0,0,13,0,
+01-verify_example-kv,192,496,1708.1980189996102,3.6446508419994643,,format,stop,0513997897c0245fa5690fa29c636f6db79abe004217fd2831bef7de031dadaa,"To calculate how many meters James runs in a week, let's break it down step by step:
+
+1. James runs 3 times a week.
+2. Each sprint is 60 meters long.
+
+First, calculate the number of sprints he runs in a week:
+3 sprints/week × 3 times/week = 9 sprints/week
+
+Next, calculate the total distance he runs in a week:
+9 sprints/week × 60 meters/sprint = 540 meters/week
+
+So, James runs a total of 540 meters per week.
+
+Final answer: James runs 540 meters a week.",g0002,0,0,512,1936.452822999854,136,3644.6508419994643,1,47,1.7081980189996102,14.140865207405618,g0002-s001,27.372200999707275,1,,,16,135,0,0,0,40,0,
+01-verify_example-kv,192,496,2810.9971559997575,5.787820560999535,,format,length,ac5f73a6c4e373210132c9042ba9106f173f841bc84400f0dccba480e60b715c,"To determine how much Kylar needs to pay for 16 glasses, we need to calculate the cost of each glass and then multiply by the number of glasses. Here's the step-by-step process:
+
+1. **Determine the cost of the second glass:**
+   - The first glass costs $5.
+   - Every second glass costs 60% of $5.
+   - Calculate 60% of $5: 
+     \[
+     0.60 \times 5 = 3
+     \]
+   - Therefore, the second glass costs $3.
+
+2. **Calculate the cost of 16 glasses:**
+   - The cost of the first glass is $5.
+   - The cost of the second glass is $3.
+   - The total cost for one glass is:
+     \[
+     5 + 3 = 8
+     \]
+   - The cost for 16",g0003,0,0,512,2976.8234049997773,192,5787.820560999535,1,49,2.8109971559997575,15.439389115181733,g0003-s001,27.829535999444488,1,,,16,191,0,0,0,13,0,
+01-verify_example-kv,192,688,756.6878419993373,4.160717070999453,,,stop,,,g0001,16,704,746,514.4892050002454,33,1271.1770469995827,0,1000047,3.646227865999208,14.627462499987587,g0001-s000,46.263363000434765,2,0,0.0,58,32,0,0,0,18,0,
+01-verify_example-kv,192,16,2710.7537030005915,6.504603590999977,,,stop,,,g0000,593,609,649,2250.594353999986,144,4961.348057000578,0,1000045,4.254009236999991,15.262025300700287,g0000-s000,68.05535599960422,2,0,0.0,633,143,0,0,0,49,0,
+01-verify_example-kv,192,512,2467.371063000428,6.066385457999786,,,stop,,,g0000,113,625,666,1811.8937090002873,113,4279.264772000715,1,1000046,4.254491748999499,15.559878276787588,g0000-s001,68.92085099934775,2,0,0.0,154,112,0,0,0,17,0,
+01-verify_example-kv,192,688,2.354983000259381,7.322079948999999,,,length,,,g0003,13,701,742,2918.144676000338,192,2920.4996590005976,0,1000051,4.403935272999661,15.094679869111113,g0003-s000,34.82217300006596,2,0,0.0,54,191,0,0,0,27,0,
+01-verify_example-kv,192,688,199.06645700029912,8.780364613999154,,,length,,,g0003,16,704,746,2713.477595999393,192,2912.544052999692,1,1000052,6.066887017999761,14.057603963348564,g0003-s001,28.408196000782482,2,0,0.0,58,191,0,0,0,58,0,
+01-verify_example-kv,192,16,4893.995776999873,7.959488315999806,,,stop,,,g0002,598,614,655,1454.6218690002206,102,6348.617646000093,0,1000049,6.504866446999586,13.805300445539507,g0002-s000,59.95169400011946,2,0,0.0,639,101,0,0,0,16,0,
+01-verify_example-kv,192,512,3598.477563000415,9.968996043999141,,,stop,,,g0002,136,648,689,2645.8676389993343,187,6244.345201999749,1,1000050,7.323128404999807,14.072168537632512,g0002-s001,28.19401699980517,2,0,0.0,177,186,0,0,0,54,0,
+01-verify_example-kv,192,16,4447.912092000479,11.429468022000037,,,length,,,g0001,688,704,746,2648.9182380000784,192,7096.830330000557,1,1000048,8.780549783999959,13.537454293194426,g0001-s001,62.96524200024578,2,0,0.0,730,191,0,0,0,59,0,
+01-verify_example-span,192,0,1.1343870000928291,1.607235385000422,,incorrect,stop,73a7a849739c9dd8370c0c0aee0accf08e86b39c1299d34d297c6f43379a8ce5,"To calculate the total number of bolts, we can use the following steps:
+
+1. The number of bolts of blue fiber is 2.
+2. The number of bolts of white fiber is half the number of bolts of blue fiber, which is \( 2 \times \frac{2}{2} = 2 \times 1 = 2 \).
+
+Therefore, it takes a total of \( 2 + 2 = 4 \) bolts.
+
+#### 4",g0000,0,0,512,1606.1009980003291,97,1607.235385000422,0,42,0.0011343870000928291,16.261501281244744,g0000-s000,44.929317999958585,1,,,512,96,0,0,0,7,0,
+01-verify_example-span,192,16,3.502254000522953,3.0247820940003294,,format,length,68f8f877995837de7429c37300c03ec12470de1b4fa9426835ac9b2a8988164e,"To calculate Josh's profit, we first need to determine the total initial cost of the house and its repair value. We know the house was bought for $80,000 and put in repairs for $50,000. This gives us a total initial cost of:
+
+$80,000 + $50,000 = $130,000
+
+Next, we need to find out how much the house's value increased due to the repairs. Since the increase was 150%, we calculate 150% of the initial cost:
+
+$130,000 * 150% = $130,000 * 1.5 = $195,000
+
+This means the total value of the house after repairs is the original cost plus the increase:
+
+$130,000 + $19",g0001,0,0,512,3021.2798399998064,192,3024.7820940003294,0,44,0.003502254000522953,15.243698502620108,g0001-s000,106.95732699969085,1,,,496,191,0,0,0,13,0,
+01-verify_example-span,192,16,5.208493000282033,1.699355507999826,,format,stop,e6e4f3c3fe684a3a17733b0b7c09e04e4892fe84c47eaf981bc8bc3d8a5bf938,"To calculate the total distance James runs in a week, we can break down the problem into smaller steps:
+
+1. **Number of sprints per week**: 3 sprints x 3 times a week = 9 sprints
+2. **Distance per sprint**: 60 meters
+3. **Total distance per week**: 9 sprints x 60 meters/sprint = 540 meters
+
+Therefore, James runs a total of 540 meters in a week.",g0002,0,0,512,1694.147014999544,102,1699.355507999826,0,46,0.005208493000282033,15.718768178219149,g0002-s000,106.46234199975879,1,,,496,101,0,0,0,38,0,
+01-verify_example-span,192,496,12.843333000091661,1.8764995970004748,,format,stop,c35855254231bb8f817e764f4e6b166731fd510cc8bd1e77f7353a540aba4e0b,"Let's break it down step by step:
+
+1. Blue fiber required for the robe: 2 bolts
+2. White fiber required for the robe: half as much as blue fiber, which is \( 2 \div 2 = 1 \) bolt
+
+Now, we add these two amounts together:
+
+\( 2 \text{ bolts of blue fiber} + 1 \text{ bolt of white fiber} = 3 \text{ bolts in total} \)
+
+So, it takes 3 bolts of blue and white fiber in total.",g0000,0,0,512,1863.656264000383,113,1876.4995970004748,1,43,0.012843333000091661,15.756052410714412,g0000-s001,98.912878000192,1,,,16,112,0,0,0,8,0,
+01-verify_example-span,192,496,1608.0208230005155,4.682037171000047,,format,length,a8edb5eda456ca76b75e853d79596f5fc608c3f79937bad30335883a32a66d45,"Let's break down the problem step by step:
+
+1. **Initial Investment**: Josh bought a house for $80,000.
+2. **Cost of Repairs**: He put in $50,000 in repairs.
+3. **Total Cost**: The total cost is the sum of the initial investment and the repairs: $80,000 + $50,000 = $130,000.
+4. **Increase in Value**: The value of the house increased by 150%. This means the house's value doubled.
+5. **Final Value**: To find the final value of the house, we need to calculate its increase by 150%. If the initial value is $130,000, the final value would be $130,000 * 2 = $260,000.
+6. **",g0001,0,0,512,3074.0163479995317,192,4682.037171000047,1,45,1.6080208230005155,15.93262725131144,g0001-s001,30.78579900011391,1,,,16,191,0,0,0,43,0,
+01-verify_example-span,192,608,13.423499000055017,3.8721315709999544,,,stop,,,g0000,1,609,649,2171.47268699955,144,2184.896185999605,0,1000045,1.7006588840004042,14.971658447552567,g0000-s000,29.313574000298104,2,0,0.0,41,143,0,0,0,49,0,
+01-verify_example-span,192,624,0.5950549993940513,3.60656445099994,,,stop,,,g0000,1,625,666,1649.4697990001441,113,1650.0648539995382,1,1000046,1.957094651999796,14.450913848211908,g0000-s001,30.426799999986542,2,0,0.0,42,112,0,0,0,17,0,
+01-verify_example-span,192,688,0.38912699983484345,3.580226304000462,,,stop,,,g0001,16,704,746,475.05508300037036,33,475.4442100002052,0,1000047,3.1051712210000915,14.251233718738376,g0001-s000,18.87219499985804,2,0,0.0,58,32,0,0,0,18,0,
+01-verify_example-span,192,368,1827.9144170001018,5.394367504000002,,,stop,,,g0002,246,614,655,1787.0975790001467,102,3615.0119960002485,0,1000049,3.607269924999855,17.23268068316528,g0002-s000,46.534629999769095,2,0,0.0,287,101,0,0,0,17,0,
+01-verify_example-span,192,16,3877.0191339999656,6.794969827000386,,format,stop,f4d905f6d1e73a556206d2d6cedc8186ffabb76024f77d5aca1a056754bda386,"To find out how much Kylar needs to pay for 16 glasses, we can follow these steps:
+
+1. **Determine the cost of every second glass:**
+   - The cost of one glass is $5.
+   - Every second glass costs 60% of $5.
+   - Calculate 60% of $5:
+     \[
+     0.60 \times 5 = 3
+     \]
+   - Therefore, one second glass costs $3.
+
+2. **Calculate the total cost for 16 glasses:**
+   - Each glass costs $3.
+   - Kylar wants to buy 16 glasses.
+   - The total cost for 16 glasses is:
+     \[
+     16 \times 3 = 48
+     \]
+
+So, Kylar needs to pay **$48** for 16 glasses.",g0003,0,0,512,2917.950693000421,189,6794.969827000386,0,48,3.8770191339999656,15.325680563833846,g0003-s000,36.650740999903064,1,,,496,188,0,0,0,13,0,
+01-verify_example-span,192,496,4682.553673000257,6.642199525999786,,format,stop,5a29e82a9368ffe0df615fbea46890bc93da8127256f049e3de910fd25e4dd66,"To calculate how many meters James runs in a week, let's break it down step by step:
+
+1. James runs 3 times a week.
+2. Each sprint is 60 meters long.
+
+First, calculate the number of sprints he runs in a week:
+3 sprints/week × 3 times/week = 9 sprints/week
+
+Now, calculate the total distance he runs in a week:
+9 sprints/week × 60 meters/sprint = 540 meters/week
+
+So, James runs a total of 540 meters a week.
+
+Final answer: James runs 540 meters a week.",g0002,0,0,512,1959.6458529995289,136,6642.199525999786,1,47,4.682553673000257,14.265655837038206,g0002-s001,33.558121000169194,1,,,16,135,0,0,0,40,0,
+01-verify_example-span,192,496,4682.777607999924,7.515807681000297,,format,length,ac5f73a6c4e373210132c9042ba9106f173f841bc84400f0dccba480e60b715c,"To determine how much Kylar needs to pay for 16 glasses, we need to calculate the cost of each glass and then multiply by the number of glasses. Here's the step-by-step process:
+
+1. **Determine the cost of the second glass:**
+   - The first glass costs $5.
+   - Every second glass costs 60% of $5.
+   - Calculate 60% of $5: 
+     \[
+     0.60 \times 5 = 3
+     \]
+   - Therefore, the second glass costs $3.
+
+2. **Calculate the cost of 16 glasses:**
+   - The cost of the first glass is $5.
+   - The cost of the second glass is $3.
+   - The total cost for one glass is:
+     \[
+     5 + 3 = 8
+     \]
+   - The cost for 16",g0003,0,0,512,2833.030073000373,192,7515.807681000297,1,49,4.682777607999924,14.656989628271221,g0003-s001,33.39090999998007,1,,,16,191,0,0,0,13,0,
+01-verify_example-span,192,608,1880.5998429997999,9.696528500000568,,,length,,,g0001,96,704,746,3053.8914860007935,192,4934.491329000593,1,1000048,6.642637013999774,15.826660392669595,g0001-s001,30.760493999878236,2,0,0.0,138,191,0,0,0,58,0,
+01-verify_example-span,192,688,0.2881760001400835,9.954005819000486,,,length,,,g0003,13,701,742,3078.747816000032,192,3079.035992000172,0,1000051,6.875258003000454,15.963097465966559,g0003-s000,29.494355000679207,2,0,0.0,54,191,0,0,0,27,0,
+01-verify_example-span,192,688,0.7597539997732383,10.60536779100039,,,length,,,g0003,16,704,746,3008.8003560003926,192,3009.560110000166,1,1000052,7.596567434999997,15.612156020943647,g0003-s001,26.816411000254448,2,0,0.0,58,191,0,0,0,58,0,
+01-verify_example-span,192,112,2974.7821280006974,12.295153850999668,,,stop,,,g0002,536,648,689,2598.1721969992577,192,5572.954324999955,1,1000050,9.69698165400041,13.31182602094315,g0002-s001,55.50364299961075,2,0,0.0,577,191,0,0,0,55,0,
+01-verify_example-affinity,192,16,0.1332420006292523,1.4956238880004094,,incorrect,stop,73a7a849739c9dd8370c0c0aee0accf08e86b39c1299d34d297c6f43379a8ce5,"To calculate the total number of bolts, we can use the following steps:
+
+1. The number of bolts of blue fiber is 2.
+2. The number of bolts of white fiber is half the number of bolts of blue fiber, which is \( 2 \times \frac{2}{2} = 2 \times 1 = 2 \).
+
+Therefore, it takes a total of \( 2 + 2 = 4 \) bolts.
+
+#### 4",g0000,0,0,512,1495.49064599978,97,1495.6238880004094,0,42,0.0001332420006292523,14.83327911458332,g0000-s000,71.18150799942669,1,,,496,96,0,0,0,7,0,
+01-verify_example-affinity,192,496,0.44067199996788986,1.7414747100001478,,format,stop,c35855254231bb8f817e764f4e6b166731fd510cc8bd1e77f7353a540aba4e0b,"Let's break it down step by step:
+
+1. Blue fiber required for the robe: 2 bolts
+2. White fiber required for the robe: half as much as blue fiber, which is \( 2 \div 2 = 1 \) bolt
+
+Now, we add these two amounts together:
+
+\( 2 \text{ bolts of blue fiber} + 1 \text{ bolt of white fiber} = 3 \text{ bolts in total} \)
+
+So, it takes 3 bolts of blue and white fiber in total.",g0000,0,0,512,1741.0340380001799,113,1741.4747100001478,1,43,0.00044067199996788986,14.908411446429325,g0000-s001,71.14009199995053,1,,,16,112,0,0,0,38,0,
+01-verify_example-affinity,192,0,0.6811900002503535,2.863171665000664,,format,length,68f8f877995837de7429c37300c03ec12470de1b4fa9426835ac9b2a8988164e,"To calculate Josh's profit, we first need to determine the total initial cost of the house and its repair value. We know the house was bought for $80,000 and put in repairs for $50,000. This gives us a total initial cost of:
+
+$80,000 + $50,000 = $130,000
+
+Next, we need to find out how much the house's value increased due to the repairs. Since the increase was 150%, we calculate 150% of the initial cost:
+
+$130,000 * 150% = $130,000 * 1.5 = $195,000
+
+This means the total value of the house after repairs is the original cost plus the increase:
+
+$130,000 + $19",g0001,0,0,512,2862.4904750004134,192,2863.171665000664,0,44,0.0006811900002503535,14.825526083773399,g0001-s000,30.60827499939478,1,,,512,191,0,0,0,13,0,
+01-verify_example-affinity,192,496,0.9827610001593712,2.878601632000027,,format,length,a8edb5eda456ca76b75e853d79596f5fc608c3f79937bad30335883a32a66d45,"Let's break down the problem step by step:
+
+1. **Initial Investment**: Josh bought a house for $80,000.
+2. **Cost of Repairs**: He put in $50,000 in repairs.
+3. **Total Cost**: The total cost is the sum of the initial investment and the repairs: $80,000 + $50,000 = $130,000.
+4. **Increase in Value**: The value of the house increased by 150%. This means the house's value doubled.
+5. **Final Value**: To find the final value of the house, we need to calculate its increase by 150%. If the initial value is $130,000, the final value would be $130,000 * 2 = $260,000.
+6. **",g0001,0,0,512,2877.618870999868,192,2878.601632000027,1,45,0.0009827610001593712,14.696135743455365,g0001-s001,70.43977299963444,1,,,16,191,0,0,0,43,0,
+01-verify_example-affinity,192,16,1496.450200000254,3.009113857000557,,format,stop,e6e4f3c3fe684a3a17733b0b7c09e04e4892fe84c47eaf981bc8bc3d8a5bf938,"To calculate the total distance James runs in a week, we can break down the problem into smaller steps:
+
+1. **Number of sprints per week**: 3 sprints x 3 times a week = 9 sprints
+2. **Distance per sprint**: 60 meters
+3. **Total distance per week**: 9 sprints x 60 meters/sprint = 540 meters
+
+Therefore, James runs a total of 540 meters in a week.",g0002,0,0,512,1512.663657000303,102,3009.113857000557,0,46,1.496450200000254,14.551622871285963,g0002-s000,42.87577000013698,1,,,496,101,0,0,0,8,0,
+01-verify_example-affinity,192,496,1741.9288730006883,3.704132221000691,,format,stop,0513997897c0245fa5690fa29c636f6db79abe004217fd2831bef7de031dadaa,"To calculate how many meters James runs in a week, let's break it down step by step:
+
+1. James runs 3 times a week.
+2. Each sprint is 60 meters long.
+
+First, calculate the number of sprints he runs in a week:
+3 sprints/week × 3 times/week = 9 sprints/week
+
+Next, calculate the total distance he runs in a week:
+9 sprints/week × 60 meters/sprint = 540 meters/week
+
+So, James runs a total of 540 meters per week.
+
+Final answer: James runs 540 meters a week.",g0002,0,0,512,1962.2033480000027,136,3704.132221000691,1,47,1.7419288730006883,14.327281807406203,g0002-s001,27.656201000354486,1,,,16,135,0,0,0,10,0,
+01-verify_example-affinity,192,16,2863.604834000398,5.596578409000358,,format,stop,f4d905f6d1e73a556206d2d6cedc8186ffabb76024f77d5aca1a056754bda386,"To find out how much Kylar needs to pay for 16 glasses, we can follow these steps:
+
+1. **Determine the cost of every second glass:**
+   - The cost of one glass is $5.
+   - Every second glass costs 60% of $5.
+   - Calculate 60% of $5:
+     \[
+     0.60 \times 5 = 3
+     \]
+   - Therefore, one second glass costs $3.
+
+2. **Calculate the total cost for 16 glasses:**
+   - Each glass costs $3.
+   - Kylar wants to buy 16 glasses.
+   - The total cost for 16 glasses is:
+     \[
+     16 \times 3 = 48
+     \]
+
+So, Kylar needs to pay **$48** for 16 glasses.",g0003,0,0,512,2732.97357499996,189,5596.578409000358,0,48,2.863604834000398,14.282642526597284,g0003-s000,47.71379199974035,1,,,496,188,0,0,0,13,0,
+01-verify_example-affinity,192,496,2879.2645430003176,5.663443002999884,,format,length,ac5f73a6c4e373210132c9042ba9106f173f841bc84400f0dccba480e60b715c,"To determine how much Kylar needs to pay for 16 glasses, we need to calculate the cost of each glass and then multiply by the number of glasses. Here's the step-by-step process:
+
+1. **Determine the cost of the second glass:**
+   - The first glass costs $5.
+   - Every second glass costs 60% of $5.
+   - Calculate 60% of $5: 
+     \[
+     0.60 \times 5 = 3
+     \]
+   - Therefore, the second glass costs $3.
+
+2. **Calculate the cost of 16 glasses:**
+   - The cost of the first glass is $5.
+   - The cost of the second glass is $3.
+   - The total cost for one glass is:
+     \[
+     5 + 3 = 8
+     \]
+   - The cost for 16",g0003,0,0,512,2784.1784599995663,192,5663.443002999884,1,49,2.8792645430003176,14.333633115183009,g0003-s001,45.36075299984077,1,,,16,191,0,0,0,43,0,
+01-verify_example-affinity,192,608,0.7525780001742532,4.545854025000153,,,stop,,,g0002,6,614,655,1455.987589999495,102,1456.7401679996692,0,1000049,3.0898664350006584,14.128250425744794,g0002-s000,28.961531999811996,2,0,0.0,47,101,0,0,0,16,0,
+01-verify_example-affinity,192,640,0.3680989993881667,6.548915101000603,,,stop,,,g0002,8,648,689,2764.414781000596,187,2764.7828799999843,1,1000050,3.7845003200000065,14.714671408602308,g0002-s001,27.411942999606254,2,0,0.0,49,186,0,0,0,54,0,
+01-verify_example-affinity,192,16,4089.1769520003436,8.337645302000055,,,stop,,,g0000,593,609,649,2672.844461999375,144,6762.021413999719,0,1000045,5.66480084000068,18.27063144055437,g0000-s000,59.979029000714945,2,0,0.0,633,143,0,0,0,49,0,
+01-verify_example-affinity,192,512,3843.6589379998622,7.634647705000134,,,stop,,,g0000,113,625,666,1969.5140570001968,113,5813.172995000059,1,1000046,5.665133647999937,17.071511749999704,g0000-s001,57.18379999962053,2,0,0.0,154,112,0,0,0,17,0,
+01-verify_example-affinity,192,16,3606.0361179997926,7.120381742000063,,,stop,,,g0001,688,704,746,571.1739589996796,33,4177.210076999472,0,1000047,6.549207783000384,15.85750799998209,g0001-s000,63.587154000742885,2,0,0.0,730,32,0,0,0,48,0,
+01-verify_example-affinity,192,512,4162.412887000755,11.268279879000147,,,length,,,g0001,192,704,746,4147.265359999437,192,8309.678247000193,1,1000048,7.12101451900071,21.540562963347735,g0001-s001,32.758025000475754,2,0,0.0,234,191,0,0,0,58,0,
+01-verify_example-affinity,192,512,2661.5230639999936,12.180374030000166,,,length,,,g0003,189,701,742,3842.2725569998875,192,6503.795620999881,0,1000051,8.338101473000279,19.627982418845626,g0003-s000,93.2541250003851,2,0,0.0,230,191,0,0,0,59,0,
+01-verify_example-affinity,192,16,2594.9187080004776,12.179767551000623,,,length,,,g0003,688,704,746,3841.405840000334,192,6436.324548000812,1,1000052,8.338361711000289,19.63478231937188,g0003-s001,91.06529100063199,2,0,0.0,730,191,0,0,0,27,0,
+01-verify_example-adaptive,192,0,0.3938509998988593,1.952285015000598,,incorrect,stop,73a7a849739c9dd8370c0c0aee0accf08e86b39c1299d34d297c6f43379a8ce5,"To calculate the total number of bolts, we can use the following steps:
+
+1. The number of bolts of blue fiber is 2.
+2. The number of bolts of white fiber is half the number of bolts of blue fiber, which is \( 2 \times \frac{2}{2} = 2 \times 1 = 2 \).
+
+Therefore, it takes a total of \( 2 + 2 = 4 \) bolts.
+
+#### 4",g0000,0,0,512,1951.891164000699,97,1952.285015000598,0,42,0.0003938509998988593,20.0029766874934,g0000-s000,31.535494000308972,1,,,512,96,0,0,0,7,0,0
+01-verify_example-adaptive,192,496,0.8203870002034819,2.230849741000384,,format,stop,c35855254231bb8f817e764f4e6b166731fd510cc8bd1e77f7353a540aba4e0b,"Let's break it down step by step:
+
+1. Blue fiber required for the robe: 2 bolts
+2. White fiber required for the robe: half as much as blue fiber, which is \( 2 \div 2 = 1 \) bolt
+
+Now, we add these two amounts together:
+
+\( 2 \text{ bolts of blue fiber} + 1 \text{ bolt of white fiber} = 3 \text{ bolts in total} \)
+
+So, it takes 3 bolts of blue and white fiber in total.",g0000,0,0,512,2230.0293540001803,113,2230.849741000384,1,43,0.0008203870002034819,19.228997750003277,g0000-s001,76.18363700021291,1,,,16,112,0,0,0,8,0,0
+01-verify_example-adaptive,192,16,1.4925000004950562,3.4063750410005014,,format,length,68f8f877995837de7429c37300c03ec12470de1b4fa9426835ac9b2a8988164e,"To calculate Josh's profit, we first need to determine the total initial cost of the house and its repair value. We know the house was bought for $80,000 and put in repairs for $50,000. This gives us a total initial cost of:
+
+$80,000 + $50,000 = $130,000
+
+Next, we need to find out how much the house's value increased due to the repairs. Since the increase was 150%, we calculate 150% of the initial cost:
+
+$130,000 * 150% = $130,000 * 1.5 = $195,000
+
+This means the total value of the house after repairs is the original cost plus the increase:
+
+$130,000 + $19",g0001,0,0,512,3404.8825410000063,192,3406.3750410005014,0,44,0.0014925000004950562,17.430557403137293,g0001-s000,75.58958800018445,1,,,496,191,0,0,0,13,0,1
+01-verify_example-adaptive,192,608,0.537097999767866,4.206390858000304,,,stop,,,g0000,1,609,649,2173.5687450000114,144,2174.1058429997793,0,1000045,2.032822113000293,14.969337454541009,g0000-s000,32.880540000405745,2,0,0.0,41,143,0,0,0,49,0,0
+01-verify_example-adaptive,192,496,2033.1396250003309,4.886397764000321,,format,length,a8edb5eda456ca76b75e853d79596f5fc608c3f79937bad30335883a32a66d45,"Let's break down the problem step by step:
+
+1. **Initial Investment**: Josh bought a house for $80,000.
+2. **Cost of Repairs**: He put in $50,000 in repairs.
+3. **Total Cost**: The total cost is the sum of the initial investment and the repairs: $80,000 + $50,000 = $130,000.
+4. **Increase in Value**: The value of the house increased by 150%. This means the house's value doubled.
+5. **Final Value**: To find the final value of the house, we need to calculate its increase by 150%. If the initial value is $130,000, the final value would be $130,000 * 2 = $260,000.
+6. **",g0001,0,0,512,2853.2581389999905,192,4886.397764000321,1,45,2.033139625000331,14.766965183246073,g0001-s001,32.70191200044792,1,,,16,191,0,0,0,43,0,0
+01-verify_example-adaptive,192,624,0.39659899994148873,3.9896169359999476,,,stop,,,g0000,1,625,666,1678.370595999695,113,1678.7671949996366,1,1000046,2.3112463400002525,14.777378053573946,g0000-s001,23.209726999994018,2,0,0.0,42,112,0,0,0,17,0,0
+01-verify_example-adaptive,192,688,0.3353989995957818,3.971278032000555,,,stop,,,g0001,16,704,746,484.56759200053057,33,484.90299100012635,0,1000047,3.4867104400000244,14.461827187517429,g0001-s000,21.549795999817434,2,0,0.0,58,32,0,0,0,18,0,0
+01-verify_example-adaptive,192,16,3989.969459000349,5.486473193000165,,format,stop,e6e4f3c3fe684a3a17733b0b7c09e04e4892fe84c47eaf981bc8bc3d8a5bf938,"To calculate the total distance James runs in a week, we can break down the problem into smaller steps:
+
+1. **Number of sprints per week**: 3 sprints x 3 times a week = 9 sprints
+2. **Distance per sprint**: 60 meters
+3. **Total distance per week**: 9 sprints x 60 meters/sprint = 540 meters
+
+Therefore, James runs a total of 540 meters in a week.",g0002,0,0,512,1496.5037339998162,102,5486.473193000165,0,46,3.989969459000349,14.347117415847679,g0002-s000,47.35090299982403,1,,,496,101,0,0,0,8,0,2
+01-verify_example-adaptive,192,496,4206.719666000026,6.183457176000047,,format,stop,5a29e82a9368ffe0df615fbea46890bc93da8127256f049e3de910fd25e4dd66,"To calculate how many meters James runs in a week, let's break it down step by step:
+
+1. James runs 3 times a week.
+2. Each sprint is 60 meters long.
+
+First, calculate the number of sprints he runs in a week:
+3 sprints/week × 3 times/week = 9 sprints/week
+
+Now, calculate the total distance he runs in a week:
+9 sprints/week × 60 meters/sprint = 540 meters/week
+
+So, James runs a total of 540 meters a week.
+
+Final answer: James runs 540 meters a week.",g0002,0,0,512,1976.7375100000208,136,6183.457176000047,1,47,4.206719666000026,14.460054562961751,g0002-s001,24.55232500051352,1,,,16,135,0,0,0,10,0,0
+01-verify_example-adaptive,192,688,0.875976000315859,7.850655588999871,,,length,,,g0001,16,704,746,2883.3818489993064,192,2884.2578249996222,1,1000048,4.967273740000564,14.969097691101187,g0001-s001,24.18188600040594,2,0,0.0,58,191,0,0,0,58,0,0
+01-verify_example-adaptive,192,608,0.346857000295131,7.087818144000266,,,stop,,,g0002,6,614,655,1520.9980939998786,102,1521.3449510001738,0,1000049,5.566820050000388,14.76066648514335,g0002-s000,30.103105999842228,2,0,0.0,47,101,0,0,0,16,0,0
+01-verify_example-adaptive,192,640,0.5799600003228988,9.196118290999948,,,stop,,,g0002,8,648,689,2932.0811549996506,192,2932.6611149999735,1,1000050,6.264037136000297,15.207197136125938,g0002-s001,27.43744899999001,2,0,0.0,49,191,0,0,0,54,0,0
+01-verify_example-adaptive,192,496,7850.961230000394,10.58786443200006,,format,stop,f4d905f6d1e73a556206d2d6cedc8186ffabb76024f77d5aca1a056754bda386,"To find out how much Kylar needs to pay for 16 glasses, we can follow these steps:
+
+1. **Determine the cost of every second glass:**
+   - The cost of one glass is $5.
+   - Every second glass costs 60% of $5.
+   - Calculate 60% of $5:
+     \[
+     0.60 \times 5 = 3
+     \]
+   - Therefore, one second glass costs $3.
+
+2. **Calculate the total cost for 16 glasses:**
+   - Each glass costs $3.
+   - Kylar wants to buy 16 glasses.
+   - The total cost for 16 glasses is:
+     \[
+     16 \times 3 = 48
+     \]
+
+So, Kylar needs to pay **$48** for 16 glasses.",g0003,0,0,512,2736.9032019996666,189,10587.86443200006,0,48,7.850961230000394,14.262628473401724,g0003-s000,55.25152500013064,1,,,16,188,0,0,0,13,0,3
+01-verify_example-adaptive,192,16,7851.085776000218,10.624421115000587,,format,length,ac5f73a6c4e373210132c9042ba9106f173f841bc84400f0dccba480e60b715c,"To determine how much Kylar needs to pay for 16 glasses, we need to calculate the cost of each glass and then multiply by the number of glasses. Here's the step-by-step process:
+
+1. **Determine the cost of the second glass:**
+   - The first glass costs $5.
+   - Every second glass costs 60% of $5.
+   - Calculate 60% of $5: 
+     \[
+     0.60 \times 5 = 3
+     \]
+   - Therefore, the second glass costs $3.
+
+2. **Calculate the cost of 16 glasses:**
+   - The cost of the first glass is $5.
+   - The cost of the second glass is $3.
+   - The total cost for one glass is:
+     \[
+     5 + 3 = 8
+     \]
+   - The cost for 16",g0003,0,0,512,2773.3353390003685,192,10624.421115000587,1,49,7.851085776000218,14.23140087434587,g0003-s001,55.05901200012886,1,,,496,191,0,0,0,44,0,0
+01-verify_example-adaptive,192,688,0.3394570003365516,12.484961678000218,,,stop,,,g0003,13,701,742,1816.7577889998938,121,1817.0972460002304,0,1000051,10.668203889000324,14.968790708333776,g0003-s000,20.304529999521037,2,0,0.0,54,120,0,0,0,22,0,0
+01-verify_example-adaptive,192,688,0.3275660001236247,13.40031880100014,,,length,,,g0003,16,704,746,2695.570119999502,192,2695.8976859996255,1,1000052,10.704748681000638,13.999364680628082,g0003-s001,21.602266000627424,2,0,0.0,58,191,0,0,0,59,0,0
+01-verify_example-baseline,192,16,0.1121280001825653,1.6010407490002763,,incorrect,stop,73a7a849739c9dd8370c0c0aee0accf08e86b39c1299d34d297c6f43379a8ce5,"To calculate the total number of bolts, we can use the following steps:
+
+1. The number of bolts of blue fiber is 2.
+2. The number of bolts of white fiber is half the number of bolts of blue fiber, which is \( 2 \times \frac{2}{2} = 2 \times 1 = 2 \).
+
+Therefore, it takes a total of \( 2 + 2 = 4 \) bolts.
+
+#### 4",g0000,0,0,512,1600.9286210000937,97,1601.0407490002763,0,42,0.0001121280001825653,15.218405104159652,g0000-s000,138.88504800070223,1,,,496,96,0,0,0,37,0,
+01-verify_example-baseline,192,496,0.3676610003822134,3.7901282490001904,,format,length,68f8f877995837de7429c37300c03ec12470de1b4fa9426835ac9b2a8988164e,"To calculate Josh's profit, we first need to determine the total initial cost of the house and its repair value. We know the house was bought for $80,000 and put in repairs for $50,000. This gives us a total initial cost of:
+
+$80,000 + $50,000 = $130,000
+
+Next, we need to find out how much the house's value increased due to the repairs. Since the increase was 150%, we calculate 150% of the initial cost:
+
+$130,000 * 150% = $130,000 * 1.5 = $195,000
+
+This means the total value of the house after repairs is the original cost plus the increase:
+
+$130,000 + $19",g0001,0,0,512,3789.760587999808,192,3790.1282490001904,0,44,0.0003676610003822134,19.115995827228264,g0001-s000,138.52806099930604,1,,,16,239,48,0,1,43,512,
+01-verify_example-baseline,192,16,0.6083930002205307,1.6833295630003704,,format,stop,e6e4f3c3fe684a3a17733b0b7c09e04e4892fe84c47eaf981bc8bc3d8a5bf938,"To calculate the total distance James runs in a week, we can break down the problem into smaller steps:
+
+1. **Number of sprints per week**: 3 sprints x 3 times a week = 9 sprints
+2. **Distance per sprint**: 60 meters
+3. **Total distance per week**: 9 sprints x 60 meters/sprint = 540 meters
+
+Therefore, James runs a total of 540 meters in a week.",g0002,0,0,512,1682.7211700001499,102,1683.3295630003704,0,46,0.0006083930002205307,15.286570168319656,g0002-s000,138.15337399955752,1,,,496,101,0,0,0,8,0,
+01-verify_example-baseline,192,0,0.8209970001189504,3.0105421980006213,,format,stop,f4d905f6d1e73a556206d2d6cedc8186ffabb76024f77d5aca1a056754bda386,"To find out how much Kylar needs to pay for 16 glasses, we can follow these steps:
+
+1. **Determine the cost of every second glass:**
+   - The cost of one glass is $5.
+   - Every second glass costs 60% of $5.
+   - Calculate 60% of $5:
+     \[
+     0.60 \times 5 = 3
+     \]
+   - Therefore, one second glass costs $3.
+
+2. **Calculate the total cost for 16 glasses:**
+   - Each glass costs $3.
+   - Kylar wants to buy 16 glasses.
+   - The total cost for 16 glasses is:
+     \[
+     16 \times 3 = 48
+     \]
+
+So, Kylar needs to pay **$48** for 16 glasses.",g0003,0,0,512,3009.7212010005023,189,3010.5421980006213,0,48,0.0008209970001189504,15.846729723404117,g0003-s000,30.470017999505217,1,,,512,188,0,0,0,12,0,
+01-verify_example-baseline,192,496,1.110592000259203,3.2183391480002683,,format,stop,c35855254231bb8f817e764f4e6b166731fd510cc8bd1e77f7353a540aba4e0b,"Let's break it down step by step:
+
+1. Blue fiber required for the robe: 2 bolts
+2. White fiber required for the robe: half as much as blue fiber, which is \( 2 \div 2 = 1 \) bolt
+
+Now, we add these two amounts together:
+
+\( 2 \text{ bolts of blue fiber} + 1 \text{ bolt of white fiber} = 3 \text{ bolts in total} \)
+
+So, it takes 3 bolts of blue and white fiber in total.",g0000,0,0,512,3217.228556000009,113,3218.3391480002683,1,43,0.001110592000259203,27.49107620535694,g0000-s001,138.07380400066904,1,,,272,158,302,256,2,7,800,
+01-verify_example-baseline,192,16,2.84129700048652,3.5543404360005297,,format,length,a8edb5eda456ca76b75e853d79596f5fc608c3f79937bad30335883a32a66d45,"Let's break down the problem step by step:
+
+1. **Initial Investment**: Josh bought a house for $80,000.
+2. **Cost of Repairs**: He put in $50,000 in repairs.
+3. **Total Cost**: The total cost is the sum of the initial investment and the repairs: $80,000 + $50,000 = $130,000.
+4. **Increase in Value**: The value of the house increased by 150%. This means the house's value doubled.
+5. **Final Value**: To find the final value of the house, we need to calculate its increase by 150%. If the initial value is $130,000, the final value would be $130,000 * 2 = $260,000.
+6. **",g0001,0,0,512,3551.499139000043,192,3554.3404360005297,1,45,0.00284129700048652,17.881276952878373,g0001-s001,136.11000800028705,1,,,576,255,144,80,1,12,432,
+01-verify_example-baseline,192,496,9.149092999905406,2.206619026000226,,format,stop,0513997897c0245fa5690fa29c636f6db79abe004217fd2831bef7de031dadaa,"To calculate how many meters James runs in a week, let's break it down step by step:
+
+1. James runs 3 times a week.
+2. Each sprint is 60 meters long.
+
+First, calculate the number of sprints he runs in a week:
+3 sprints/week × 3 times/week = 9 sprints/week
+
+Next, calculate the total distance he runs in a week:
+9 sprints/week × 60 meters/sprint = 540 meters/week
+
+So, James runs a total of 540 meters per week.
+
+Final answer: James runs 540 meters a week.",g0002,0,0,512,2197.4699330003205,136,2206.619026000226,1,47,0.009149092999905406,15.316525162961625,g0002-s001,129.68565100072738,1,,,16,135,0,0,0,40,0,
+01-verify_example-baseline,192,496,13.255466000373417,4.65297376000035,,format,length,ac5f73a6c4e373210132c9042ba9106f173f841bc84400f0dccba480e60b715c,"To determine how much Kylar needs to pay for 16 glasses, we need to calculate the cost of each glass and then multiply by the number of glasses. Here's the step-by-step process:
+
+1. **Determine the cost of the second glass:**
+   - The first glass costs $5.
+   - Every second glass costs 60% of $5.
+   - Calculate 60% of $5: 
+     \[
+     0.60 \times 5 = 3
+     \]
+   - Therefore, the second glass costs $3.
+
+2. **Calculate the cost of 16 glasses:**
+   - The cost of the first glass is $5.
+   - The cost of the second glass is $3.
+   - The total cost for one glass is:
+     \[
+     5 + 3 = 8
+     \]
+   - The cost for 16",g0003,0,0,512,4639.718293999977,192,4652.97376000035,1,49,0.013255466000373417,23.631333403138427,g0003-s001,125.86479499987036,1,,,16,223,32,0,1,12,512,
+01-verify_example-baseline,192,512,0.287261999801558,4.481579346000217,,,stop,,,g0000,97,609,649,2800.251335000212,144,2800.5385970000134,0,1000045,1.681328011000005,15.70874201398682,g0000-s000,553.7368359991888,2,0,0.0,137,167,24,0,1,49,672,
+01-verify_example-baseline,192,16,0.24991999998746905,5.380975654000395,,,stop,,,g0002,598,614,655,3617.3961710001095,102,3617.646091000097,0,1000049,1.763579483000285,15.224540514849433,g0002-s000,2079.539996000676,2,0,0.0,639,101,0,0,0,16,0,
+01-verify_example-baseline,192,512,0.2355229999011499,6.7573177990007025,,,stop,,,g0002,136,648,689,4470.463250000648,192,4470.698773000549,1,1000050,2.2868545490000542,15.257740272251523,g0002-s001,1556.1396490002153,2,0,0.0,177,211,20,0,1,54,704,
+01-verify_example-baseline,192,512,0.23251599941431778,7.305965892000131,,,length,,,g0003,189,701,742,4215.191178000168,192,4215.423693999583,0,1000051,3.090774713999963,14.686388303663074,g0003-s000,1410.019717999603,2,0,0.0,230,191,0,0,0,58,0,
+01-verify_example-baseline,192,496,5.905138000343868,7.601134746000753,,,stop,,,g0000,129,625,666,4296.890460000213,113,4302.795598000557,1,1000046,3.3042442860005394,26.18413875892754,g0000-s001,1364.1977150000457,2,0,0.0,334,172,224,164,2,48,1168,
+01-verify_example-baseline,192,16,0.33961299959628377,9.92460316100005,,,length,,,g0001,688,704,746,6289.923111999997,192,6290.262724999593,1,1000048,3.6346800490000533,16.275903261780346,g0001-s001,3181.145382000068,2,0,0.0,788,197,64,58,1,58,688,
+01-verify_example-baseline,192,512,0.2402560003247345,7.7551435640007185,,,stop,,,g0001,192,704,746,3884.775059000276,33,3885.015315000601,0,1000047,3.8703685050004424,13.3483769999998,g0001-s000,3457.3165459996744,2,0,0.0,234,32,0,0,0,17,0,
+01-verify_example-baseline,192,512,0.21539400040637702,10.307922003000385,,,length,,,g0003,192,704,746,5574.732848999702,192,5574.948243000108,1,1000052,4.733189154000684,14.06044225654428,g0003-s001,2889.095061000262,2,0,0.0,234,191,0,0,0,59,0,
+02-verify-kv,192,0,0.12153099942224799,2.5426573380000264,,format,stop,f4672fe206aa603f4fa0c3c39b921d3023191091a1c0607bfc1b4d179e19eefe,"To solve this problem, let's break it down step by step:
+
+1. **Identify the quantities:**
+   - A robe takes 2 bolts of blue fiber.
+   - A robe takes half the amount of white fiber as blue fiber.
+
+2. **Calculate the amount of white fiber:**
+   - Since 2 bolts of blue fiber cost 2, half this amount is \( \frac{2}{2} = 1 \) bolt of white fiber.
+
+3. **Calculate the total number of bolts:**
+   - The total number of bolts is the sum of the blue fiber bolts and the white fiber bolts:
+     - Blue fiber bolts: 2
+     - White fiber bolts: 1
+     - Total bolts: 2 + 1 = 3
+
+Therefore, the total number of bolts needed for the robe is **3**.",g0000,0,0,512,2542.535807000604,177,2542.6573380000264,0,10049,0.00012153099942224799,14.124818102273325,g0000-s000,56.332715999815264,1,,,512,176,0,0,0,11,0,
+02-verify-kv,192,16,0.3892189997714013,2.7749543099998846,,format,length,99d2f1c0fb444d0fa2a9eed971ee033cd210c57db0aee7fd5f7e9f6eb7f8b4d1,"Let's break down the problem step by step to determine the profit Josh made from flipping the house:
+
+1. **Initial Purchase Cost:**
+   - The house was bought for $80,000.
+   - So, the initial cost is $80,000.
+
+2. **Total Cost of Repairs:**
+   - Josh spent $50,000 on repairs.
+   - Therefore, the total cost of the house including repairs is:
+     \[
+     80,000 + 50,000 = 130,000
+     \]
+
+3. **Increase in Value:**
+   - The value of the house increased by 150%.
+   - This means the new value is 150% of the initial cost.
+   - The increase in value is:
+     \[
+     150\% \text{ of",g0001,0,0,512,2774.565091000113,192,2774.9543099998846,0,10051,0.0003892189997714013,14.015173335078234,g0001-s000,97.47937799966166,1,,,496,191,0,0,0,13,0,
+02-verify-kv,192,16,0.6686579999950482,1.614815783999802,,format,stop,e4298ed282210451849cdb0e4f832bf1a559782a57131f443bc6e102219b10db,"Let's break it down step by step:
+
+1. James runs 3 sprints each time, and each sprint is 60 meters long.
+2. Therefore, in one session, he runs \( 3 \times 60 = 180 \) meters.
+3. He runs these 3 sessions every week, so he runs \( 3 \times 180 = 540 \) meters in total.
+
+So, the total distance James runs in a week is **540 meters**.",g0002,0,0,512,1614.147125999807,110,1614.815783999802,0,10053,0.0006686579999950482,14.292388229352932,g0002-s000,56.02030800037028,1,,,496,109,0,0,0,38,0,
+02-verify-kv,192,496,1.0062940000352683,1.314344866999818,,format,stop,87da99400c4bedaa82d5a570644232c4bf0dae82959d3bccd74e970e1677c749,"Let's break it down:
+
+1. A robe takes 2 bolts of blue fiber.
+2. A robe takes half as many white bolts as blue ones, so it takes \( 2 \div 2 = 1 \) bolt of white fiber.
+3. Therefore, the total number of bolts needed for a robe is \( 2 + 1 = 3 \).
+
+So, it takes 3 bolts in total.",g0000,0,0,512,1313.3385729997826,88,1314.344866999818,1,10050,0.0010062940000352683,13.98075560920351,g0000-s001,96.80722199937009,1,,,16,87,0,0,0,7,0,
+02-verify-kv,192,496,1315.9639260002223,4.369469524000124,,format,length,1998f54ebacab9b5c649849db0eec2d1fdbdd5ea27f6b81f0330a27f9cd59cbf,"To calculate the profit, we need to determine the final price of the house after the repairs and then subtract the initial purchase price to find the profit.
+
+1. The original purchase price of the house was $80,000.
+2. The repairs cost $50,000.
+3. The total cost for the house, including repairs, was $80,000 + $50,000 = $130,000.
+4. The house's value increased by 150% after repairs. 
+   To calculate the increase, we multiply the original price by the percentage increase:
+   $80,000 * 1.15 = $88,000
+5. The final price of the house, including the repairs, is:
+   $130,000 + $88,000 = $218",g0001,0,0,512,3053.5055979999015,192,4369.469524000124,1,10052,1.3159639260002223,15.83131407853635,g0001-s001,29.481448999831628,1,,,16,191,0,0,0,13,0,
+02-verify-kv,192,592,220.96249500009435,2.9923680829997465,,,stop,,,g0000,8,600,635,1377.060720999907,96,1598.0232160000014,1,1010053,1.6153073619998395,14.225006642108815,g0000-s001,25.60198599985597,2,0,-1.0,43,95,0,0,0,14,0,
+02-verify-kv,192,688,7.15453599968896,5.8695566589995,,,stop,,,g0000,1,689,724,3239.744784999857,177,3246.899320999546,0,1010052,2.6298118739996426,18.18794863067875,g0000-s000,38.432911000199965,2,1,1.0,36,176,0,0,0,56,0,
+02-verify-kv,192,688,137.77046999985032,6.465283614999862,,,length,,,g0001,16,704,740,3472.5588350002,192,3610.32930500005,0,1010054,2.992724779999662,17.98178679057317,g0001-s000,37.82742099974712,2,0,0.0,52,191,0,0,0,27,0,
+02-verify-kv,192,688,1.0492479996173643,7.554231252999671,,,length,,,g0001,16,704,740,3103.7124810000023,192,3104.7617289996197,1,1010055,4.450518771999668,16.093245670158254,g0001-s001,29.624750000039057,2,0,0.0,52,191,0,0,0,58,0,
+02-verify-kv,192,16,4174.999828000182,8.191370794999784,,,stop,,,g0002,606,622,657,2321.555182999873,158,6496.555011000055,0,1010056,5.869815611999911,14.398333968152643,g0002-s000,60.95339100011188,2,0,0.0,641,157,0,0,0,20,0,
+02-verify-kv,192,496,6465.529742999934,9.242004359999555,,format,length,ac958fb6dbfd350ec3a8b1002c5c7ffc7fb723676b62e4719aef8ecf6baf477b,"To determine the total number of meters James runs in a week, we'll follow these steps:
+
+1. Calculate the distance James runs in one sprint:
+   \[
+   \text{Distance per sprint} = 60 \, \text{meters}
+   \]
+
+2. Calculate the distance James runs in three sprints:
+   \[
+   \text{Distance in three sprints} = 60 \, \text{meters/sprint} \times 3 \, \text{sprints} = 180 \, \text{meters}
+   \]
+
+3. Calculate the total distance James runs in a week by multiplying the distance per sprint by the number of sprints per week:
+   \[
+   \text{Total distance per week} = 180 \, \text{meters/sprint} \times 3 \, \text{sprints/week} = 54",g0002,0,0,512,2776.4746169996215,192,9242.004359999555,1,10054,6.465529742999934,14.401630335078867,g0002-s001,25.500239000393776,1,,,16,191,0,0,0,43,0,
+02-verify-kv,192,16,7554.793152999991,9.517562797999744,,format,stop,e55a2c8cae0df2cb2fd0b649011832bb4992abeaf6116b0f2d9b0b69b073fd0b,"First, let's determine the price of each second glass. Since every second glass costs only 60% of the price of the first glass, we calculate 60% of $5:
+
+\[ \text{Price of the second glass} = \$5 \times 0.60 = \$3 \]
+
+Now, let's find out the total cost for 16 glasses:
+
+\[ \text{Total cost} = 16 \times \$5 = \$80 \]
+
+Kylar needs to pay a total of $80 for 16 glasses.
+
+Therefore, the answer is: <number>.",g0003,0,0,512,1962.769644999753,129,9517.562797999744,0,10055,7.554793152999991,14.928396046876458,g0003-s000,51.83404800027347,1,,,496,128,0,0,0,9,0,
+02-verify-kv,192,496,7555.004748999636,10.633344783999746,,format,length,ea31e2c24eedd1d931655678975abc96ff68d7d692d7a71866377f80f32d4cb8,"Let's break this problem down step by step:
+
+1. **Determine the cost of the glasses:**
+   - The first glass costs $5.
+   - The second glass costs 60% of $5, which is:
+     \[
+     0.60 \times 5 = $3
+     \]
+   - The third glass costs 60% of $5, which is:
+     \[
+     0.60 \times 5 = $3
+     \]
+
+2. **Calculate the total cost for 16 glasses:**
+   - The first 16 glasses cost:
+     \[
+     16 \times 5 = $80
+     \]
+   - The second and third glasses cost:
+     \[
+     16 \times 3 = $48
+     \]
+   - Therefore, the total cost for 16 glasses is:
+     \",g0003,0,0,512,3078.34003500011,192,10633.344783999746,1,10056,7.555004748999636,15.853725429319377,g0003-s001,50.19189999984519,1,,,16,191,0,0,0,13,0,
+02-verify-kv,192,688,0.3436760007389239,11.924418753999817,,,stop,,,g0002,16,704,740,2602.070717999595,158,2602.414394000334,1,1010057,9.322348036000221,16.4020328025498,g0002-s001,26.85576299973036,2,0,0.0,52,157,0,0,0,56,0,
+02-verify-kv,192,640,0.9368250002808054,11.30642312999953,,,stop,,,g0003,1,641,676,1707.9235069995775,101,1708.8603319998583,0,1010058,9.598499622999952,16.55862289999277,g0003-s000,51.6026180002882,2,0,0.0,36,100,0,0,0,17,0,
+02-verify-kv,192,688,0.4436270000951481,12.826824312999634,,,stop,,,g0003,16,704,740,2113.035901999865,143,2113.47952899996,1,1010059,10.713788410999769,14.697778661972645,g0003-s001,25.85082799942029,2,0,0.0,52,142,0,0,0,56,0,
+02-verify-span,192,16,0.16380599936383078,2.2805285079994064,,format,stop,ff31a7800d86e5e3c5c5547ec8b307680a32fa4c64eb473e7e0474acc01b064e,"To solve this problem, let's break it down step by step:
+
+1. **Identify the quantities:**
+   - A robe takes 2 bolts of blue fiber.
+   - A robe takes half the amount of white fiber as blue fiber.
+
+2. **Calculate the amount of white fiber:**
+   - Since 2 bolts of blue fiber cost 2, half this amount (half the blue fiber) will be 1 bolt.
+
+3. **Calculate the total quantity:**
+   - The robe takes 2 bolts of blue fiber and 1 bolt of white fiber.
+   - Therefore, the total quantity is 2 + 1 = 3 bolts.
+
+#### 3
+
+The answer is 3.",g0000,0,0,512,2280.3647020000426,146,2280.5285079994064,0,10049,0.00016380599936383078,15.06745345517441,g0000-s000,95.49134299959405,1,,,496,145,0,0,0,10,0,
+02-verify-span,192,0,0.4763179995279643,2.9536903190000885,,format,length,d1fc649455281151b5f8805840292d3d7643f430b38e57d26e9a795c74acbdb4,"Let's break down the problem step by step to determine the profit Josh made from flipping the house:
+
+1. **Initial Purchase Cost:**
+   - The house was bought for $80,000.
+   - So, the initial cost is $80,000.
+
+2. **Total Cost of Repairs:**
+   - Josh spent $50,000 on repairs.
+   - Therefore, the total cost of the house including repairs is:
+     \[
+     80,000 + 50,000 = 130,000
+     \]
+
+3. **Increase in Value:**
+   - The value of the house increased by 150%.
+   - This means the new value is 150% of the initial value.
+   - The increase in value is:
+     \[
+     150\% \text{ of",g0001,0,0,512,2953.2140010005605,192,2953.6903190000885,0,10051,0.0004763179995279643,15.292947685862524,g0001-s000,32.18716400078847,1,,,512,191,0,0,0,13,0,
+02-verify-span,192,16,2.4334699992323294,1.7011049729999286,,format,stop,e4298ed282210451849cdb0e4f832bf1a559782a57131f443bc6e102219b10db,"Let's break it down step by step:
+
+1. James runs 3 sprints each time, and each sprint is 60 meters long.
+2. Therefore, in one session, he runs \( 3 \times 60 = 180 \) meters.
+3. He runs these 3 sessions every week, so he runs \( 3 \times 180 = 540 \) meters in total.
+
+So, the total distance James runs in a week is **540 meters**.",g0002,0,0,512,1698.6715030006962,110,1701.1049729999286,0,10053,0.0024334699992323294,14.723930752293741,g0002-s000,93.29881200028467,1,,,496,109,0,0,0,38,0,
+02-verify-span,192,496,3.7062979999973322,1.356900795999536,,format,stop,87da99400c4bedaa82d5a570644232c4bf0dae82959d3bccd74e970e1677c749,"Let's break it down:
+
+1. A robe takes 2 bolts of blue fiber.
+2. A robe takes half as many white bolts as blue ones, so it takes \( 2 \div 2 = 1 \) bolt of white fiber.
+3. Therefore, the total number of bolts needed for a robe is \( 2 + 1 = 3 \).
+
+So, it takes 3 bolts in total.",g0000,0,0,512,1353.1944979995387,88,1356.900795999536,1,10050,0.0037062979999973322,14.492807218389892,g0000-s001,92.15856399987388,1,,,16,87,0,0,0,7,0,
+02-verify-span,192,496,1357.835234999584,4.238612413999363,,format,length,9afd5427986aefec70f2f2c0d830ce3e927a3a44e0621378b334892652b2a884,"To calculate the profit, we need to determine the final price of the house after the repairs and then subtract the initial purchase price to find the profit.
+
+1. The original purchase price of the house was $80,000.
+2. The repairs cost $50,000.
+3. The total cost for the house, including repairs, was $80,000 + $50,000 = $130,000.
+4. The house's value increased by 150% after repairs. 
+   To calculate the increase, we multiply the original price by the percentage increase:
+   $80,000 * 1.15 = $88,000
+5. The increase in value is $88,000 - $130,000 = -$42,000
+6. The negative value",g0001,0,0,512,2880.7771789997787,192,4238.612413999363,1,10052,1.357835234999584,14.904722701568819,g0001-s001,33.90975799993612,1,,,16,191,0,0,0,13,0,
+02-verify-span,192,592,264.68036500045855,3.1740599989998373,,,stop,,,g0000,8,600,635,1472.4788379999154,96,1737.159203000374,1,1010053,1.7015811609999218,15.180846199999857,g0000-s001,30.226359999687702,2,0,0.0,43,95,0,0,0,14,0,
+02-verify-span,192,656,0.3774430006160401,4.527119243000016,,,stop,,,g0000,2,658,693,2166.213292000066,148,2166.590735000682,0,1010052,2.3609059509999497,14.586926360545451,g0000-s000,21.829680000337248,2,0,0.0,37,147,0,0,0,52,0,
+02-verify-span,192,688,0.3882429991790559,5.914826175999224,,,length,,,g0001,16,704,740,2880.747614000029,192,2881.135856999208,0,1010054,3.034078561999195,14.920251628271464,g0001-s000,30.768437000006088,2,0,0.0,52,191,0,0,0,27,0,
+02-verify-span,192,688,0.4377880004540202,7.199253413999941,,,length,,,g0001,16,704,740,2880.203212000197,192,2880.641000000651,1,1010055,4.319050201999744,14.957326549737974,g0001-s001,23.28508999926271,2,0,0.0,52,191,0,0,0,58,0,
+02-verify-span,192,160,2747.111586999381,6.8736584389998825,,,stop,,,g0002,462,622,657,2345.4418790006457,158,5092.553466000027,0,1010056,4.528216559999237,14.619802949043802,g0002-s000,49.80511500070861,2,0,0.0,497,157,0,0,0,20,0,
+02-verify-span,192,496,5915.305802999683,8.940746524999668,,format,length,ac958fb6dbfd350ec3a8b1002c5c7ffc7fb723676b62e4719aef8ecf6baf477b,"To determine the total number of meters James runs in a week, we'll follow these steps:
+
+1. Calculate the distance James runs in one sprint:
+   \[
+   \text{Distance per sprint} = 60 \, \text{meters}
+   \]
+
+2. Calculate the distance James runs in three sprints:
+   \[
+   \text{Distance in three sprints} = 60 \, \text{meters/sprint} \times 3 \, \text{sprints} = 180 \, \text{meters}
+   \]
+
+3. Calculate the total distance James runs in a week by multiplying the distance per sprint by the number of sprints per week:
+   \[
+   \text{Total distance per week} = 180 \, \text{meters/sprint} \times 3 \, \text{sprints/week} = 54",g0002,0,0,512,3025.440721999985,192,8940.746524999668,1,10054,5.915305802999683,15.708034806285417,g0002-s001,25.135110999144672,1,,,16,191,0,0,0,43,0,
+02-verify-span,192,16,6874.565362999419,9.033574561999558,,format,stop,e55a2c8cae0df2cb2fd0b649011832bb4992abeaf6116b0f2d9b0b69b073fd0b,"First, let's determine the price of each second glass. Since every second glass costs only 60% of the price of the first glass, we calculate 60% of $5:
+
+\[ \text{Price of the second glass} = \$5 \times 0.60 = \$3 \]
+
+Now, let's find out the total cost for 16 glasses:
+
+\[ \text{Total cost} = 16 \times \$5 = \$80 \]
+
+Kylar needs to pay a total of $80 for 16 glasses.
+
+Therefore, the answer is: <number>.",g0003,0,0,512,2159.0091990001383,129,9033.574561999558,0,10055,6.8745653629994194,16.519087734380378,g0003-s000,44.13846799980092,1,,,496,128,0,0,0,9,0,
+02-verify-span,192,496,7199.442178999561,10.242747564999263,,format,length,ea31e2c24eedd1d931655678975abc96ff68d7d692d7a71866377f80f32d4cb8,"Let's break this problem down step by step:
+
+1. **Determine the cost of the glasses:**
+   - The first glass costs $5.
+   - The second glass costs 60% of $5, which is:
+     \[
+     0.60 \times 5 = $3
+     \]
+   - The third glass costs 60% of $5, which is:
+     \[
+     0.60 \times 5 = $3
+     \]
+
+2. **Calculate the total cost for 16 glasses:**
+   - The first 16 glasses cost:
+     \[
+     16 \times 5 = $80
+     \]
+   - The second and third glasses cost:
+     \[
+     16 \times 3 = $48
+     \]
+   - Therefore, the total cost for 16 glasses is:
+     \",g0003,0,0,512,3043.3053859997017,192,10242.747564999263,1,10056,7.199442178999561,15.768770790572113,g0003-s001,31.402481999975862,1,,,16,191,0,0,0,13,0,
+02-verify-span,192,688,0.2581230000942014,11.346496471999671,,,stop,,,g0002,16,704,740,2325.4918239999824,158,2325.7499470000766,1,1010057,9.021004647999689,14.62678218471248,g0002-s001,29.01791200019943,2,0,0.0,52,157,0,0,0,56,0,
+02-verify-span,192,640,0.35024200042244047,10.601804292999987,,,stop,,,g0003,1,641,676,1487.879489000079,100,1488.2297310005015,0,1010058,9.113924803999907,14.700576676769936,g0003-s000,32.307117000527796,2,0,0.0,36,99,0,0,0,17,0,
+02-verify-span,192,688,0.3254390003348817,12.311611553999683,,,stop,,,g0003,16,704,740,1988.5385500001576,143,1988.8639890004924,1,1010059,10.323073003999525,13.865301521126268,g0003-s001,19.568726000215975,2,0,0.0,52,142,0,0,0,56,0,
+02-verify-affinity,192,496,0.13788500018563354,2.3973106630000984,,format,stop,11bc313ec9b9a94daba0a1bb04005da7c011547b99a921164d69dcdbb258afba,"To solve this problem, let's break it down step by step:
+
+1. **Identify the quantities:**
+   - A robe takes 2 bolts of blue fiber.
+   - A robe takes half the amount of white fiber as blue fiber.
+
+2. **Calculate the amount of white fiber:**
+   - Since 2 bolts of blue fiber cost 2, half this amount (half the blue fiber) will be 1 bolt.
+
+3. **Calculate the total quantity:**
+   - The robe takes 2 bolts of blue fiber and 1 bolt of white fiber.
+   - Therefore, the total quantity is 2 + 1 = 3 bolts.
+
+#### 3
+The total number of bolts needed is 3.",g0000,0,0,512,2397.172777999913,150,2397.3106630000984,0,10049,0.00013788500018563354,15.693194771808564,g0000-s000,58.63685500025895,1,,,16,149,0,0,0,41,0,
+02-verify-affinity,192,0,0.5131950001668883,1.4349516980000772,,format,stop,87da99400c4bedaa82d5a570644232c4bf0dae82959d3bccd74e970e1677c749,"Let's break it down:
+
+1. A robe takes 2 bolts of blue fiber.
+2. A robe takes half as many white bolts as blue ones, so it takes \( 2 \div 2 = 1 \) bolt of white fiber.
+3. Therefore, the total number of bolts needed for a robe is \( 2 + 1 = 3 \).
+
+So, it takes 3 bolts in total.",g0000,0,0,512,1434.4385029999103,88,1434.9516980000772,1,10050,0.0005131950001668883,15.816089965524931,g0000-s001,57.94595699990168,1,,,512,87,0,0,0,7,0,
+02-verify-affinity,192,16,0.8020209997994243,3.086227685999802,,format,length,d1fc649455281151b5f8805840292d3d7643f430b38e57d26e9a795c74acbdb4,"Let's break down the problem step by step to determine the profit Josh made from flipping the house:
+
+1. **Initial Purchase Cost:**
+   - The house was bought for $80,000.
+   - So, the initial cost is $80,000.
+
+2. **Total Cost of Repairs:**
+   - Josh spent $50,000 on repairs.
+   - Therefore, the total cost of the house including repairs is:
+     \[
+     80,000 + 50,000 = 130,000
+     \]
+
+3. **Increase in Value:**
+   - The value of the house increased by 150%.
+   - This means the new value is 150% of the initial value.
+   - The increase in value is:
+     \[
+     150\% \text{ of",g0001,0,0,512,3085.4256650000025,192,3086.227685999802,0,10051,0.0008020209997994243,15.848498717277645,g0001-s000,58.28750599994237,1,,,496,191,0,0,0,13,0,
+02-verify-affinity,192,496,3.7384699999165605,3.102410831999805,,format,length,9afd5427986aefec70f2f2c0d830ce3e927a3a44e0621378b334892652b2a884,"To calculate the profit, we need to determine the final price of the house after the repairs and then subtract the initial purchase price to find the profit.
+
+1. The original purchase price of the house was $80,000.
+2. The repairs cost $50,000.
+3. The total cost for the house, including repairs, was $80,000 + $50,000 = $130,000.
+4. The house's value increased by 150% after repairs. 
+   To calculate the increase, we multiply the original price by the percentage increase:
+   $80,000 * 1.15 = $88,000
+5. The increase in value is $88,000 - $130,000 = -$42,000
+6. The negative value",g0001,0,0,512,3098.6723619998884,192,3102.410831999805,1,10052,0.0037384699999165605,15.872429356017859,g0001-s001,66.74921700050618,1,,,16,191,0,0,0,43,0,
+02-verify-affinity,192,16,1435.8093470000313,3.213059840999449,,format,stop,e4298ed282210451849cdb0e4f832bf1a559782a57131f443bc6e102219b10db,"Let's break it down step by step:
+
+1. James runs 3 sprints each time, and each sprint is 60 meters long.
+2. Therefore, in one session, he runs \( 3 \times 60 = 180 \) meters.
+3. He runs these 3 sessions every week, so he runs \( 3 \times 180 = 540 \) meters in total.
+
+So, the total distance James runs in a week is **540 meters**.",g0002,0,0,512,1777.2504939994178,110,3213.059840999449,0,10053,1.4358093470000313,15.885142018347207,g0002-s000,45.66965300000447,1,,,496,109,0,0,0,8,0,
+02-verify-affinity,192,496,2397.994443999778,5.421209059999455,,format,length,ac958fb6dbfd350ec3a8b1002c5c7ffc7fb723676b62e4719aef8ecf6baf477b,"To determine the total number of meters James runs in a week, we'll follow these steps:
+
+1. Calculate the distance James runs in one sprint:
+   \[
+   \text{Distance per sprint} = 60 \, \text{meters}
+   \]
+
+2. Calculate the distance James runs in three sprints:
+   \[
+   \text{Distance in three sprints} = 60 \, \text{meters/sprint} \times 3 \, \text{sprints} = 180 \, \text{meters}
+   \]
+
+3. Calculate the total distance James runs in a week by multiplying the distance per sprint by the number of sprints per week:
+   \[
+   \text{Total distance per week} = 180 \, \text{meters/sprint} \times 3 \, \text{sprints/week} = 54",g0002,0,0,512,3023.2146159996773,192,5421.209059999455,1,10054,2.397994443999778,15.670258732982598,g0002-s001,30.10385400011728,1,,,16,191,0,0,0,13,0,
+02-verify-affinity,192,16,3086.844593999558,5.106348020999576,,format,stop,e55a2c8cae0df2cb2fd0b649011832bb4992abeaf6116b0f2d9b0b69b073fd0b,"First, let's determine the price of each second glass. Since every second glass costs only 60% of the price of the first glass, we calculate 60% of $5:
+
+\[ \text{Price of the second glass} = \$5 \times 0.60 = \$3 \]
+
+Now, let's find out the total cost for 16 glasses:
+
+\[ \text{Total cost} = 16 \times \$5 = \$80 \]
+
+Kylar needs to pay a total of $80 for 16 glasses.
+
+Therefore, the answer is: <number>.",g0003,0,0,512,2019.5034270000178,129,5106.348020999576,0,10055,3.086844593999558,15.395770062504255,g0003-s000,48.7645289995271,1,,,496,128,0,0,0,9,0,
+02-verify-affinity,192,496,3103.1106290001844,6.021311270999831,,format,length,ea31e2c24eedd1d931655678975abc96ff68d7d692d7a71866377f80f32d4cb8,"Let's break this problem down step by step:
+
+1. **Determine the cost of the glasses:**
+   - The first glass costs $5.
+   - The second glass costs 60% of $5, which is:
+     \[
+     0.60 \times 5 = $3
+     \]
+   - The third glass costs 60% of $5, which is:
+     \[
+     0.60 \times 5 = $3
+     \]
+
+2. **Calculate the total cost for 16 glasses:**
+   - The first 16 glasses cost:
+     \[
+     16 \times 5 = $80
+     \]
+   - The second and third glasses cost:
+     \[
+     16 \times 3 = $48
+     \]
+   - Therefore, the total cost for 16 glasses is:
+     \",g0003,0,0,512,2918.200641999647,192,6021.311270999831,1,10056,3.1031106290001844,15.015327570679096,g0003-s001,50.209362000714464,1,,,16,191,0,0,0,13,0,
+02-verify-affinity,192,608,0.6401070004358189,5.701850370999637,,,stop,,,g0002,14,622,657,2408.1504229998245,158,2408.7905300002603,0,1010056,3.293699947999812,15.158118095540347,g0002-s000,28.23200500006351,2,0,0.0,49,157,0,0,0,19,0,
+02-verify-affinity,192,640,0.4250430001775385,6.620412844999919,,,stop,,,g0003,1,641,676,1433.6397810002381,101,1434.0648240004157,0,1010058,5.186773063999681,13.999769219999507,g0003-s000,33.583474000806746,2,0,0.0,36,100,0,0,0,17,0,
+02-verify-affinity,192,688,0.4323170005591237,7.676400571999693,,,stop,,,g0002,16,704,740,2174.7591949997513,158,2175.1915120003105,1,1010057,5.501641376999942,13.745433331208984,g0002-s001,16.656740999678732,2,0,0.0,52,157,0,0,0,56,0,
+02-verify-affinity,192,688,0.5767379998360411,8.113834656999643,,,stop,,,g0003,16,704,740,2011.9466480000483,143,2012.5233859998843,1,1010059,6.101888008999595,13.953003647887746,g0003-s001,30.526384000040707,2,0,0.0,52,142,0,0,0,55,0,
+02-verify-affinity,192,16,6161.7871349999405,9.090966805999415,,,stop,,,g0000,584,600,635,1414.2279729994698,96,7576.01510799941,1,1010053,7.676738832999945,14.229132231574974,g0000-s001,62.370182999984536,2,0,0.0,619,95,0,0,0,14,0,
+02-verify-affinity,192,512,5199.650776999988,9.857789314999536,,,stop,,,g0000,150,662,697,2180.8278749995225,153,7380.4786519995105,0,1010052,7.676961440000014,13.93594072368088,g0000-s000,62.49044300056994,2,0,0.0,185,152,0,0,0,53,0,
+02-verify-affinity,192,16,4948.0505040000935,10.78044848099944,,,length,,,g0001,688,704,740,2666.1702909996166,192,7614.22079499971,0,1010054,8.114278189999823,13.664692617800524,g0001-s000,56.12018300053023,2,0,0.0,724,191,0,0,0,27,0,
+02-verify-affinity,192,512,5908.823493999989,11.659318926999731,,,length,,,g0001,192,704,740,2568.0846010000096,192,8476.908094999999,1,1010055,9.091234325999721,13.284148193719593,g0001-s001,30.724053000085405,2,0,0.0,228,191,0,0,0,59,0,
+02-verify-adaptive,192,0,0.5011299999750918,2.7910837030003677,,format,stop,f4672fe206aa603f4fa0c3c39b921d3023191091a1c0607bfc1b4d179e19eefe,"To solve this problem, let's break it down step by step:
+
+1. **Identify the quantities:**
+   - A robe takes 2 bolts of blue fiber.
+   - A robe takes half the amount of white fiber as blue fiber.
+
+2. **Calculate the amount of white fiber:**
+   - Since 2 bolts of blue fiber cost 2, half this amount is \( \frac{2}{2} = 1 \) bolt of white fiber.
+
+3. **Calculate the total number of bolts:**
+   - The total number of bolts is the sum of the blue fiber bolts and the white fiber bolts:
+     - Blue fiber bolts: 2
+     - White fiber bolts: 1
+     - Total bolts: 2 + 1 = 3
+
+Therefore, the total number of bolts needed for the robe is **3**.",g0000,0,0,512,2790.5825730003926,177,2791.0837030003677,0,10049,0.0005011299999750918,15.672259806819966,g0000-s000,32.19953699954203,1,,,512,176,0,0,0,11,0,0
+02-verify-adaptive,192,496,0.9768899999471614,1.4270908520002195,,format,stop,87da99400c4bedaa82d5a570644232c4bf0dae82959d3bccd74e970e1677c749,"Let's break it down:
+
+1. A robe takes 2 bolts of blue fiber.
+2. A robe takes half as many white bolts as blue ones, so it takes \( 2 \div 2 = 1 \) bolt of white fiber.
+3. Therefore, the total number of bolts needed for a robe is \( 2 + 1 = 3 \).
+
+So, it takes 3 bolts in total.",g0000,0,0,512,1426.1139620002723,88,1427.0908520002195,1,10050,0.0009768899999471614,15.54113340230758,g0000-s001,73.87089199983166,1,,,16,87,0,0,0,7,0,0
+02-verify-adaptive,192,16,3.065529999730643,3.0078715899999224,,format,length,d1fc649455281151b5f8805840292d3d7643f430b38e57d26e9a795c74acbdb4,"Let's break down the problem step by step to determine the profit Josh made from flipping the house:
+
+1. **Initial Purchase Cost:**
+   - The house was bought for $80,000.
+   - So, the initial cost is $80,000.
+
+2. **Total Cost of Repairs:**
+   - Josh spent $50,000 on repairs.
+   - Therefore, the total cost of the house including repairs is:
+     \[
+     80,000 + 50,000 = 130,000
+     \]
+
+3. **Increase in Value:**
+   - The value of the house increased by 150%.
+   - This means the new value is 150% of the initial value.
+   - The increase in value is:
+     \[
+     150\% \text{ of",g0001,0,0,512,3004.806060000192,192,3007.8715899999224,0,10051,0.003065529999730643,15.355421984291866,g0001-s000,71.8551429999934,1,,,496,191,0,0,0,13,0,1
+02-verify-adaptive,192,592,1.0977250003634254,2.9948861299999407,,,stop,,,g0000,8,600,635,1486.6975529994306,96,1487.795277999794,1,1010053,1.5081885770005101,15.316528136836974,g0000-s001,31.475839000449923,2,0,-1.0,43,95,0,0,0,14,0,0
+02-verify-adaptive,192,496,1508.3889739998995,4.489516098000422,,format,length,1998f54ebacab9b5c649849db0eec2d1fdbdd5ea27f6b81f0330a27f9cd59cbf,"To calculate the profit, we need to determine the final price of the house after the repairs and then subtract the initial purchase price to find the profit.
+
+1. The original purchase price of the house was $80,000.
+2. The repairs cost $50,000.
+3. The total cost for the house, including repairs, was $80,000 + $50,000 = $130,000.
+4. The house's value increased by 150% after repairs. 
+   To calculate the increase, we multiply the original price by the percentage increase:
+   $80,000 * 1.15 = $88,000
+5. The final price of the house, including the repairs, is:
+   $130,000 + $88,000 = $218",g0001,0,0,512,2981.1271240005226,192,4489.516098000422,1,10052,1.5083889739998995,15.443735376963573,g0001-s001,31.10652399936953,1,,,16,191,0,0,0,13,0,0
+02-verify-adaptive,192,688,0.7533829993917607,5.503158487000292,,,stop,,,g0000,1,689,724,2631.321401000605,177,2632.0747839999967,0,1010052,2.8718370859996867,14.802629181820686,g0000-s000,25.964020999708737,2,1,1.0,36,176,0,0,0,56,0,0
+02-verify-adaptive,192,688,0.38475100063806167,5.988905176000117,,,length,,,g0001,16,704,740,2900.648834999629,192,2901.033586000267,0,1010054,3.0882563410004877,15.041367659688763,g0001-s000,27.491851999911887,2,0,0.0,52,191,0,0,0,27,0,0
+02-verify-adaptive,192,688,0.3187219999745139,7.367282226000498,,,length,,,g0001,16,704,740,2797.447406000174,192,2797.7661280001485,1,1010055,4.569834820000324,14.50115416230168,g0001-s001,27.647873000205436,2,0,0.0,52,191,0,0,0,58,0,0
+02-verify-adaptive,192,16,5503.9956059999895,7.159652983999877,,format,stop,e4298ed282210451849cdb0e4f832bf1a559782a57131f443bc6e102219b10db,"Let's break it down step by step:
+
+1. James runs 3 sprints each time, and each sprint is 60 meters long.
+2. Therefore, in one session, he runs \( 3 \times 60 = 180 \) meters.
+3. He runs these 3 sessions every week, so he runs \( 3 \times 180 = 540 \) meters in total.
+
+So, the total distance James runs in a week is **540 meters**.",g0002,0,0,512,1655.657377999887,110,7159.652983999877,0,10053,5.5039956059999895,14.643336981653777,g0002-s000,59.45315799999662,1,,,496,109,0,0,0,8,0,2
+02-verify-adaptive,192,496,5504.610271999809,8.431677237000258,,format,length,ac958fb6dbfd350ec3a8b1002c5c7ffc7fb723676b62e4719aef8ecf6baf477b,"To determine the total number of meters James runs in a week, we'll follow these steps:
+
+1. Calculate the distance James runs in one sprint:
+   \[
+   \text{Distance per sprint} = 60 \, \text{meters}
+   \]
+
+2. Calculate the distance James runs in three sprints:
+   \[
+   \text{Distance in three sprints} = 60 \, \text{meters/sprint} \times 3 \, \text{sprints} = 180 \, \text{meters}
+   \]
+
+3. Calculate the total distance James runs in a week by multiplying the distance per sprint by the number of sprints per week:
+   \[
+   \text{Total distance per week} = 180 \, \text{meters/sprint} \times 3 \, \text{sprints/week} = 54",g0002,0,0,512,2927.0669650004493,192,8431.677237000258,1,10054,5.504610271999809,15.0129153874365,g0002-s001,59.20465300005162,1,,,16,191,0,0,0,13,0,0
+02-verify-adaptive,192,608,4.270780000297236,9.834124898000482,,,stop,,,g0002,14,622,657,2590.201134000381,158,2594.471914000678,0,1010056,7.243923764000101,16.37598289172002,g0002-s000,19.06347500062111,2,0,0.0,49,157,0,0,0,19,0,0
+02-verify-adaptive,192,496,7367.537183000422,9.495301943999948,,format,stop,e55a2c8cae0df2cb2fd0b649011832bb4992abeaf6116b0f2d9b0b69b073fd0b,"First, let's determine the price of each second glass. Since every second glass costs only 60% of the price of the first glass, we calculate 60% of $5:
+
+\[ \text{Price of the second glass} = \$5 \times 0.60 = \$3 \]
+
+Now, let's find out the total cost for 16 glasses:
+
+\[ \text{Total cost} = 16 \times \$5 = \$80 \]
+
+Kylar needs to pay a total of $80 for 16 glasses.
+
+Therefore, the answer is: <number>.",g0003,0,0,512,2127.7647609995256,129,9495.301943999948,0,10055,7.367537183000422,16.201751734378433,g0003-s000,53.77560499982792,1,,,16,128,0,0,0,9,0,3
+02-verify-adaptive,192,16,7367.722789000254,10.497333700000127,,format,length,ea31e2c24eedd1d931655678975abc96ff68d7d692d7a71866377f80f32d4cb8,"Let's break this problem down step by step:
+
+1. **Determine the cost of the glasses:**
+   - The first glass costs $5.
+   - The second glass costs 60% of $5, which is:
+     \[
+     0.60 \times 5 = $3
+     \]
+   - The third glass costs 60% of $5, which is:
+     \[
+     0.60 \times 5 = $3
+     \]
+
+2. **Calculate the total cost for 16 glasses:**
+   - The first 16 glasses cost:
+     \[
+     16 \times 5 = $80
+     \]
+   - The second and third glasses cost:
+     \[
+     16 \times 3 = $48
+     \]
+   - Therefore, the total cost for 16 glasses is:
+     \",g0003,0,0,512,3129.6109109998724,192,10497.333700000127,1,10056,7.367722789000254,16.091929031415415,g0003-s001,55.95801599974948,1,,,496,191,0,0,0,12,0,0
+02-verify-adaptive,192,688,0.43502900007297285,11.04660096400039,,,stop,,,g0002,16,704,740,2534.488698000132,158,2534.923727000205,1,1010057,8.512112266000258,15.885839038216377,g0002-s001,39.034084000377334,2,0,0.0,52,157,0,0,0,56,0,0
+02-verify-adaptive,192,640,0.38394200055336114,11.116359344000557,,,stop,,,g0003,1,641,676,1540.6734580001284,100,1541.0574000006818,0,1010058,9.575685886000429,15.383432636361139,g0003-s000,17.474154999945313,2,0,0.0,36,99,0,0,0,17,0,0
+02-verify-adaptive,192,688,1.4060430003155489,12.571099005000178,,,stop,,,g0003,16,704,740,1992.359261999809,143,1993.7653050001245,1,1010059,10.57873974300037,13.881848007047306,g0003-s001,21.03779399931227,2,0,0.0,52,142,0,0,0,56,0,0
+02-verify-baseline,192,0,0.123597999845515,2.2148092540001016,,format,stop,ff31a7800d86e5e3c5c5547ec8b307680a32fa4c64eb473e7e0474acc01b064e,"To solve this problem, let's break it down step by step:
+
+1. **Identify the quantities:**
+   - A robe takes 2 bolts of blue fiber.
+   - A robe takes half the amount of white fiber as blue fiber.
+
+2. **Calculate the amount of white fiber:**
+   - Since 2 bolts of blue fiber cost 2, half this amount (half the blue fiber) will be 1 bolt.
+
+3. **Calculate the total quantity:**
+   - The robe takes 2 bolts of blue fiber and 1 bolt of white fiber.
+   - Therefore, the total quantity is 2 + 1 = 3 bolts.
+
+#### 3
+
+The answer is 3.",g0000,0,0,512,2214.685656000256,146,2214.8092540001016,0,10049,0.000123597999845515,15.035177579312435,g0000-s000,34.50832399994397,1,,,512,145,0,0,0,41,0,
+02-verify-baseline,192,16,0.4123210001125699,2.9552366409998285,,format,length,99d2f1c0fb444d0fa2a9eed971ee033cd210c57db0aee7fd5f7e9f6eb7f8b4d1,"Let's break down the problem step by step to determine the profit Josh made from flipping the house:
+
+1. **Initial Purchase Cost:**
+   - The house was bought for $80,000.
+   - So, the initial cost is $80,000.
+
+2. **Total Cost of Repairs:**
+   - Josh spent $50,000 on repairs.
+   - Therefore, the total cost of the house including repairs is:
+     \[
+     80,000 + 50,000 = 130,000
+     \]
+
+3. **Increase in Value:**
+   - The value of the house increased by 150%.
+   - This means the new value is 150% of the initial cost.
+   - The increase in value is:
+     \[
+     150\% \text{ of",g0001,0,0,512,2954.824319999716,192,2955.2366409998285,0,10051,0.0004123210001125699,14.79737167539297,g0001-s000,128.46515900037048,1,,,496,191,0,0,0,12,0,
+02-verify-baseline,192,16,0.6163889993331395,1.6817093390000082,,format,stop,e4298ed282210451849cdb0e4f832bf1a559782a57131f443bc6e102219b10db,"Let's break it down step by step:
+
+1. James runs 3 sprints each time, and each sprint is 60 meters long.
+2. Therefore, in one session, he runs \( 3 \times 60 = 180 \) meters.
+3. He runs these 3 sessions every week, so he runs \( 3 \times 180 = 540 \) meters in total.
+
+So, the total distance James runs in a week is **540 meters**.",g0002,0,0,512,1681.092950000675,110,1681.7093390000082,0,10053,0.0006163889993331395,14.246275440367286,g0002-s000,128.18084599985013,1,,,496,109,0,0,0,38,0,
+02-verify-baseline,192,16,0.9519979994365713,2.4258603979997133,,format,stop,e55a2c8cae0df2cb2fd0b649011832bb4992abeaf6116b0f2d9b0b69b073fd0b,"First, let's determine the price of each second glass. Since every second glass costs only 60% of the price of the first glass, we calculate 60% of $5:
+
+\[ \text{Price of the second glass} = \$5 \times 0.60 = \$3 \]
+
+Now, let's find out the total cost for 16 glasses:
+
+\[ \text{Total cost} = 16 \times \$5 = \$80 \]
+
+Kylar needs to pay a total of $80 for 16 glasses.
+
+Therefore, the answer is: <number>.",g0003,0,0,512,2424.9084000002767,129,2425.8603979997133,0,10055,0.0009519979994365713,17.94345503906669,g0003-s000,128.0874699996275,1,,,496,176,48,0,1,8,544,
+02-verify-baseline,192,496,2.6420309995955904,2.0513215880000644,,format,stop,87da99400c4bedaa82d5a570644232c4bf0dae82959d3bccd74e970e1677c749,"Let's break it down:
+
+1. A robe takes 2 bolts of blue fiber.
+2. A robe takes half as many white bolts as blue ones, so it takes \( 2 \div 2 = 1 \) bolt of white fiber.
+3. Therefore, the total number of bolts needed for a robe is \( 2 + 1 = 3 \).
+
+So, it takes 3 bolts in total.",g0000,0,0,512,2048.679557000469,88,2051.3215880000644,1,10050,0.0026420309995955904,22.09365262069173,g0000-s001,126.46872400000575,1,,,16,151,64,0,1,6,512,
+02-verify-baseline,192,496,5.569404999732797,3.7777478239995617,,format,length,9afd5427986aefec70f2f2c0d830ce3e927a3a44e0621378b334892652b2a884,"To calculate the profit, we need to determine the final price of the house after the repairs and then subtract the initial purchase price to find the profit.
+
+1. The original purchase price of the house was $80,000.
+2. The repairs cost $50,000.
+3. The total cost for the house, including repairs, was $80,000 + $50,000 = $130,000.
+4. The house's value increased by 150% after repairs. 
+   To calculate the increase, we multiply the original price by the percentage increase:
+   $80,000 * 1.15 = $88,000
+5. The increase in value is $88,000 - $130,000 = -$42,000
+6. The negative value",g0001,0,0,512,3772.178418999829,192,3777.7478239995617,1,10052,0.005569404999732797,19.101772743452067,g0001-s001,123.67617700056144,1,,,16,239,48,0,1,43,512,
+02-verify-baseline,192,496,5.957721999948262,4.299507446999996,,format,length,ac958fb6dbfd350ec3a8b1002c5c7ffc7fb723676b62e4719aef8ecf6baf477b,"To determine the total number of meters James runs in a week, we'll follow these steps:
+
+1. Calculate the distance James runs in one sprint:
+   \[
+   \text{Distance per sprint} = 60 \, \text{meters}
+   \]
+
+2. Calculate the distance James runs in three sprints:
+   \[
+   \text{Distance in three sprints} = 60 \, \text{meters/sprint} \times 3 \, \text{sprints} = 180 \, \text{meters}
+   \]
+
+3. Calculate the total distance James runs in a week by multiplying the distance per sprint by the number of sprints per week:
+   \[
+   \text{Total distance per week} = 180 \, \text{meters/sprint} \times 3 \, \text{sprints/week} = 54",g0002,0,0,512,4293.549725000048,192,4299.507446999996,1,10054,0.005957721999948262,21.832191664919822,g0002-s001,123.39367799995671,1,,,288,237,318,272,2,12,784,
+02-verify-baseline,192,496,9.276035999391752,4.492771600999731,,format,length,ea31e2c24eedd1d931655678975abc96ff68d7d692d7a71866377f80f32d4cb8,"Let's break this problem down step by step:
+
+1. **Determine the cost of the glasses:**
+   - The first glass costs $5.
+   - The second glass costs 60% of $5, which is:
+     \[
+     0.60 \times 5 = $3
+     \]
+   - The third glass costs 60% of $5, which is:
+     \[
+     0.60 \times 5 = $3
+     \]
+
+2. **Calculate the total cost for 16 glasses:**
+   - The first 16 glasses cost:
+     \[
+     16 \times 5 = $80
+     \]
+   - The second and third glasses cost:
+     \[
+     16 \times 3 = $48
+     \]
+   - Therefore, the total cost for 16 glasses is:
+     \",g0003,0,0,512,4483.495565000339,192,4492.771600999731,1,10056,0.009276035999391752,22.843717308900885,g0003-s001,120.13659199965332,1,,,16,223,32,0,1,12,512,
+02-verify-baseline,192,512,0.3524809999362333,4.476941494999664,,,stop,,,g0002,110,622,657,2714.8796749997928,158,2715.232155999729,0,1010056,1.7620618199998717,14.177118178345935,g0002-s000,488.818488999641,2,0,0.0,145,157,0,0,0,50,0,
+02-verify-baseline,192,16,0.23832599981687963,5.121641127999283,,,stop,,,g0000,584,600,635,2990.081213999474,96,2990.319539999291,1,1010053,2.1315599139998085,13.763795642109088,g0000-s001,1682.2879530000137,2,0,0.0,619,95,0,0,0,14,0,
+02-verify-baseline,192,512,0.24701199981791433,6.320190968999668,,,stop,,,g0000,146,658,693,4025.1347029998215,148,4025.3817149996394,0,1010052,2.295056265999847,13.634826625854416,g0000-s000,2020.6068709994724,2,0,0.0,181,147,0,0,1,52,704,
+02-verify-baseline,192,512,0.1964980001503136,5.837677199999234,,,stop,,,g0003,129,641,676,3331.6203039994434,101,3331.8168019995937,0,1010058,2.506056895999791,13.43981256999541,g0003-s000,1987.5580440002523,2,0,0.0,164,100,0,0,0,48,0,
+02-verify-baseline,192,16,0.2171910000470234,7.592292350999742,,,length,,,g0001,688,704,740,4556.838518999939,192,4557.055709999986,0,1010054,3.035453831999803,15.982766513086553,g0001-s000,1503.932063999855,2,0,0.0,776,217,78,52,2,27,1488,
+02-verify-baseline,192,512,0.23609300023963442,8.70064513699981,,,length,,,g0001,192,704,740,4842.661220000082,192,4842.897313000321,1,1010055,3.8579839169997285,14.890341638743868,g0001-s001,1998.3104700004333,2,0,0.0,228,191,0,0,0,58,0,
+02-verify-baseline,192,16,0.22955299937166274,8.743397852999806,,,stop,,,g0002,688,704,740,4363.6608530005105,158,4363.890405999882,1,1010057,4.379736999999295,15.17009206369491,g0002-s001,1981.8066279995037,2,0,0.0,724,157,0,0,0,56,0,
+02-verify-baseline,192,16,0.23398699977406068,10.672384308999426,,,stop,,,g0003,688,704,740,6099.378720999994,143,6099.612707999768,1,1010059,4.5730055879994325,13.581531302816716,g0003-s001,4170.709072000136,2,0,0.0,724,142,0,0,0,56,0,
+02-verify_example-span,192,0,0.14552999982697656,1.7857027869995363,,format,stop,168a97414eb59cfafc215aec33d2eb0d3b305f4f0ed4444980be2035dddb06ff,"To solve the problem, let's break it down step by step:
+
+1. We know that a robe takes 2 bolts of blue fiber.
+2. It also takes half as much white fiber as blue fiber, so it takes 2 / 2 = 1 bolt of white fiber.
+3. Therefore, the total number of bolts required for the robe is 2 (blue) + 1 (white) = 3 bolts.
+
+So, the answer is that it takes 3 bolts of blue and white fiber to make a robe.",g0000,0,0,512,1785.5572569997094,111,1785.7027869995363,0,10049,0.00014552999982697656,15.946902036359296,g0000-s000,31.330509000326856,1,,,512,110,0,0,0,8,0,
+02-verify_example-span,192,16,0.5709349998141988,3.0074775939992833,,format,length,9d88e65057816b8fc343c8f13db93c3e8dbea71883ee266fe6d0746198f0095e,"To calculate Josh's profit, we need to follow these steps:
+
+1. Calculate the total cost of the house.
+2. Calculate the total increase in value due to repairs.
+3. Calculate the final value of the house after repairs.
+4. Calculate the total profit by subtracting the initial cost from the final value.
+
+Let's go through each step:
+
+1. Initial cost of the house: $80,000
+2. Cost of repairs: $50,000
+   Total cost: $80,000 + $50,000 = $130,000
+3. Increase in value due to repairs: $130,000 * 150% = $130,000 * 1.5 = $195,000
+4. Final value of the house: $80,000",g0001,0,0,512,3006.906658999469,192,3007.4775939992833,0,10051,0.0005709349998141988,15.255095251308356,g0001-s000,92.90610100015328,1,,,496,191,0,0,0,13,0,
+02-verify_example-span,192,16,0.9392879992446979,1.9942501359992093,,format,stop,d18a998caa29c60c796cf65eaa33572862cd314e633f88bc117c526f607b6a48,"To calculate the total meters James runs in a week, let's break down the problem step by step.
+
+1. **Calculate the distance run in one sprint:**
+   - James runs 60 meters in each sprint.
+
+2. **Calculate the distance run in one week:**
+   - He runs 3 sprints per week.
+   - Each sprint is 60 meters.
+
+   So, the distance for one week = 3 sprints/week × 60 meters/sprint = 180 meters/week.
+
+Therefore, James runs a total of 180 meters in a week.",g0002,0,0,512,1993.3108479999646,126,1994.2501359992093,0,10053,0.0009392879992446979,15.205027664000227,g0002-s000,92.60952500062558,1,,,496,125,0,0,0,39,0,
+02-verify_example-span,192,496,2.772569999251573,2.175290410999878,,format,stop,8f02f1b4e213d8c0a299097ada7cdff50705c7d203089810c0b86c57d3c20892,"To determine the total number of bolts required, we need to calculate the amount of blue and white fiber and then add them together.
+
+1. Blue fiber: It takes 2 bolts of blue fiber.
+2. White fiber: It takes half as much as blue fiber, so \( \frac{1}{2} \times 2 = 1 \) bolt of white fiber.
+
+Now, we add the number of bolts of blue and white fiber together:
+
+\[
+2 \text{ bolts of blue fiber} + 1 \text{ bolt of white fiber} = 3 \text{ bolts}
+\]
+
+Therefore, it takes a total of 3 bolts of fiber.",g0000,0,0,512,2172.5178410006265,138,2175.290410999878,1,10050,0.002772569999251573,15.194313102189888,g0000-s001,90.8224020004127,1,,,16,137,0,0,0,10,0,
+02-verify_example-span,192,496,1786.5397159994245,4.518813517999661,,format,length,463a7c90ca40aec11839059209bde271960e1be1a64682b96e56ff52df253036,"To calculate the profit, we need to determine the final price of the house after the repairs and then subtract the initial purchase price to find the profit.
+
+1. The original purchase price of the house was $80,000.
+2. The repairs cost $50,000.
+3. The total cost for the house, including repairs, was $80,000 + $50,000 = $130,000.
+4. The house's value increased by 150% after repairs. 
+   To calculate the increase, we multiply the original price by the percentage increase:
+   $80,000 * 1.15 = $88,000
+5. The final price of the house, including repairs, is the original price plus the increase:
+   $80,000 + $88,000 =",g0001,0,0,512,2732.273802000236,192,4518.813517999661,1,10052,1.7865397159994245,14.170282848167112,g0001-s001,25.655207999989216,1,,,16,191,0,0,0,13,0,
+02-verify_example-span,192,608,129.09222100006446,3.6395475789995544,,,stop,,,g0000,15,623,664,1644.7525710000264,112,1773.8447920000908,0,1010052,1.994795007999528,14.536707342346277,g0000-s000,31.11846699994203,2,0,0.0,56,111,0,0,0,17,0,
+02-verify_example-span,192,640,4.34125599986146,4.2141222179998294,,,stop,,,g0000,10,650,691,1954.4905510001627,140,1958.8318070000241,1,1010053,2.2596316669996668,13.923923107913717,g0000-s001,18.985063999934937,2,0,0.0,51,139,0,0,0,51,0,
+02-verify_example-span,192,688,552.368082000612,6.3614858309993,,,length,,,g0001,16,704,746,2721.640154999477,192,3274.008237000089,0,1010054,3.6398456759998226,14.132569403140872,g0001-s000,22.231976000512077,2,0,0.0,58,191,0,0,0,27,0,
+02-verify_example-span,192,256,2140.5187860000296,5.526664114999221,,,stop,,,g0002,382,638,679,1311.8951930000549,87,3452.4139790000845,0,1010056,4.214768921999166,14.64938325581136,g0002-s000,51.976521000142384,2,0,0.0,423,86,0,0,0,17,0,
+02-verify_example-span,192,496,4215.505135999592,6.347150884999792,,format,stop,7abc5962650649d660793ab851de399d47e8584ef72ce4ae054f786076219425,"To determine the total number of meters James runs in a week, we need to follow these steps:
+
+1. Calculate the distance James runs in one sprint.
+2. Multiply the distance of one sprint by the number of sprints he runs in a week.
+
+First, we know that James runs 60 meters in each sprint. Since he runs 3 sprints each time, the total distance he runs in one week is:
+\[ 60 \text{ meters/sprint} \times 3 \text{ sprints/week} = 180 \text{ meters/week} \]
+
+Therefore, the total distance James runs in a week is:
+\[ \boxed{180} \]",g0002,0,0,512,2131.6457490001994,146,6347.150884999792,1,10054,4.215505135999592,14.345783303448616,g0002-s001,51.30233100044279,1,,,16,145,0,0,0,41,0,
+02-verify_example-span,192,688,928.4261789998709,8.29951962799987,,,length,,,g0001,16,704,746,2772.279931000412,192,3700.706110000283,1,1010055,5.527239696999459,14.368241685864326,g0001-s001,27.859505000378704,2,0,0.0,58,191,0,0,0,58,0,
+02-verify_example-span,192,16,6350.817576999361,9.149216515999797,,format,length,2369e4e15c9270155a7a27187a974b45ee0e2703897e3ec3ca059d642ac3cc73,"To determine the total amount Kylar needs to pay for 16 glasses, we need to calculate the cost of the glasses based on the given price structure. Here are the steps:
+
+1. **Identify the cost of the first glass:** Each glass costs $5.
+
+2. **Identify the cost of the second glass:** Every second glass costs only 60% of the price of the first glass. Therefore, the cost of the second glass is:
+   \[
+   0.6 \times 5 = 3 \text{ dollars}
+   \]
+
+3. **Calculate the cost for the first 15 glasses:** Since there are 15 glasses, each costing $5, the total cost for the first 15 glasses is:
+   \[
+   15 \times 5 = 75 \text{ dollars}
+   \]
+
+4. **Calculate the cost for the 16th",g0003,0,0,512,2798.3989390004353,192,9149.216515999797,0,10055,6.350817576999361,14.42273517800911,g0003-s000,43.61425699971733,1,,,496,191,0,0,0,13,0,
+02-verify_example-span,192,496,6351.05781799939,9.149076634999801,,format,length,ea31e2c24eedd1d931655678975abc96ff68d7d692d7a71866377f80f32d4cb8,"Let's break this problem down step by step:
+
+1. **Determine the cost of the glasses:**
+   - The first glass costs $5.
+   - The second glass costs 60% of $5, which is:
+     \[
+     0.60 \times 5 = $3
+     \]
+   - The third glass costs 60% of $5, which is:
+     \[
+     0.60 \times 5 = $3
+     \]
+
+2. **Calculate the total cost for 16 glasses:**
+   - The first 16 glasses cost:
+     \[
+     16 \times 5 = $80
+     \]
+   - The second and third glasses cost:
+     \[
+     16 \times 3 = $48
+     \]
+   - Therefore, the total cost for 16 glasses is:
+     \",g0003,0,0,512,2798.018817000411,192,9149.076634999801,1,10056,6.35105781799939,14.422684089006083,g0003-s001,43.21152800002892,1,,,16,191,0,0,0,43,0,
+02-verify_example-span,192,208,1875.3501430001052,10.366390777999186,,,stop,,,g0002,450,658,699,2063.889749999362,146,3939.239892999467,1,1010057,8.302501027999824,13.908178062072317,g0002-s001,43.93214199990325,2,0,0.0,491,145,0,0,0,52,0,
+02-verify_example-span,192,688,0.3423850002945983,11.802787024999816,,,length,,,g0003,16,704,746,2573.368004999793,192,2573.7103900000875,1,1010059,9.229419020000023,13.37790985863739,g0003-s001,18.043955000393908,2,0,0.0,58,191,0,0,0,27,0,
+02-verify_example-span,192,688,0.4762959997606231,11.815284370999507,,,length,,,g0003,16,704,746,2585.5915590000222,192,2586.067854999783,0,1010058,9.229692811999485,13.37852375392819,g0003-s000,30.220722999729333,2,0,0.0,58,191,0,0,0,59,0,
+02-verify_example-affinity,192,496,0.15581699972244678,2.6633380550001675,,format,stop,46034d7ad7f761215d389be832cb409af6f529c2565a01124634db851f0a15ba,"To solve the problem, let's break it down step by step:
+
+1. **Identify the quantities of blue and white fibers:**
+   - A robe requires 2 bolts of blue fiber.
+   - It also requires half as much white fiber as the blue fiber.
+
+2. **Determine the amount of white fiber needed:**
+   - Since the robe requires half as much white fiber as blue fiber, and the robe uses 2 blue fibers:
+     - White fiber needed = \(\frac{2}{2} = 1\) pound.
+
+3. **Calculate the total number of bolts used:**
+   - The robe requires 2 bolts of blue fiber.
+   - It also requires 1 pound of white fiber.
+   - Therefore, the total number of bolts used = 2 (blue) + 1 (white) = 3 bolts.
+
+Thus, the total number of bolts needed for the robe is **3**.",g0000,0,0,512,2663.182238000445,192,2663.3380550001675,0,10049,0.00015581699972244678,13.609053303665078,g0000-s000,63.67021099958947,1,,,16,191,0,0,0,43,0,
+02-verify_example-affinity,192,0,0.5028220002714079,2.6419125350003014,,format,length,b5033d733155953508de4a92fd14ad44907e83f34b5dcbeb4a665bfcda7f611a,"To determine the total number of bolts required, we first need to calculate the amount of each type of fiber needed. We are given that:
+
+- A robe takes 2 bolts of blue fiber.
+- A robe takes half the amount of white fiber that a bolt of blue fiber costs.
+
+So, the amount of white fiber needed is:
+
+\[ \frac{2 \text{ bolts}}{2} = 1 \text{ bolt} \]
+
+Next, we need to determine the total number of bolts for each type of fiber. Since a robe takes 2 bolts of blue fiber, the total number of bolts for blue fiber is:
+
+\[ 2 \text{ bolts} \]
+
+And since a robe takes half as much white fiber as blue fiber, the total number of bolts for white fiber is:
+
+\[ \frac{2 \text{ bolts}}{2} = 1 \text{ bolt} \]
+
+To find the total number of bolts",g0000,0,0,512,2641.40971300003,192,2641.9125350003014,1,10050,0.0005028220002714079,13.683191130887414,g0000-s001,27.746075999857567,1,,,512,191,0,0,0,13,0,
+02-verify_example-affinity,192,496,0.793483999586897,2.6655610879997766,,format,length,c911a3dfaffbffe6c79b1272b9c782e3065ce64d78ca7b0edc49b30f6d5ed770,"To calculate Josh's profit, we need to follow these steps:
+
+1. Calculate the total cost of the house.
+2. Calculate the total increase in value due to repairs.
+3. Determine the final value of the house after repairs.
+4. Calculate the profit by subtracting the total cost from the final value.
+
+Step 1: Calculate the total cost of the house.
+The house costs $80,000.
+
+Step 2: Calculate the total increase in value due to repairs.
+The repairs cost $50,000, and the value increased by 150%.
+To find 150% of $50,000, we multiply $50,000 by 1.5 (which is the same as multiplying by 1.5).
+$50,000 * 1.5 = $75,000
+
+Step 3: Determine the",g0001,0,0,512,2664.7676040001897,192,2665.5610879997766,0,10051,0.000793483999586897,13.620564492143142,g0001-s000,63.126318999820796,1,,,16,191,0,0,0,44,0,
+02-verify_example-affinity,192,16,1.2667109995163628,2.6647631280002315,,format,length,463a7c90ca40aec11839059209bde271960e1be1a64682b96e56ff52df253036,"To calculate the profit, we need to determine the final price of the house after the repairs and then subtract the initial purchase price to find the profit.
+
+1. The original purchase price of the house was $80,000.
+2. The repairs cost $50,000.
+3. The total cost for the house, including repairs, was $80,000 + $50,000 = $130,000.
+4. The house's value increased by 150% after repairs. 
+   To calculate the increase, we multiply the original price by the percentage increase:
+   $80,000 * 1.15 = $88,000
+5. The final price of the house, including repairs, is the original price plus the increase:
+   $80,000 + $88,000 =",g0001,0,0,512,2663.496417000715,192,2664.7631280002315,1,10052,0.0012667109995163628,13.60852124083624,g0001-s001,64.02785499994934,1,,,496,191,0,0,0,13,0,
+02-verify_example-affinity,192,16,2642.527230000269,4.3581069189995105,,format,stop,d18a998caa29c60c796cf65eaa33572862cd314e633f88bc117c526f607b6a48,"To calculate the total meters James runs in a week, let's break down the problem step by step.
+
+1. **Calculate the distance run in one sprint:**
+   - James runs 60 meters in each sprint.
+
+2. **Calculate the distance run in one week:**
+   - He runs 3 sprints per week.
+   - Each sprint is 60 meters.
+
+   So, the distance for one week = 3 sprints/week × 60 meters/sprint = 180 meters/week.
+
+Therefore, James runs a total of 180 meters in a week.",g0002,0,0,512,1715.5796889992416,126,4358.1069189995105,0,10053,2.642527230000269,13.359795896001742,g0002-s000,45.528286999797274,1,,,496,125,0,0,0,9,0,
+02-verify_example-affinity,192,496,2664.227281999956,4.629059328000039,,format,stop,7abc5962650649d660793ab851de399d47e8584ef72ce4ae054f786076219425,"To determine the total number of meters James runs in a week, we need to follow these steps:
+
+1. Calculate the distance James runs in one sprint.
+2. Multiply the distance of one sprint by the number of sprints he runs in a week.
+
+First, we know that James runs 60 meters in each sprint. Since he runs 3 sprints each time, the total distance he runs in one week is:
+\[ 60 \text{ meters/sprint} \times 3 \text{ sprints/week} = 180 \text{ meters/week} \]
+
+Therefore, the total distance James runs in a week is:
+\[ \boxed{180} \]",g0002,0,0,512,1964.8320460000832,146,4629.059328000039,1,10054,2.664227281999956,13.09345868965089,g0002-s001,66.18872600029135,1,,,16,145,0,0,0,11,0,
+02-verify_example-affinity,192,16,2665.1292609994925,5.234233506999772,,format,length,2369e4e15c9270155a7a27187a974b45ee0e2703897e3ec3ca059d642ac3cc73,"To determine the total amount Kylar needs to pay for 16 glasses, we need to calculate the cost of the glasses based on the given price structure. Here are the steps:
+
+1. **Identify the cost of the first glass:** Each glass costs $5.
+
+2. **Identify the cost of the second glass:** Every second glass costs only 60% of the price of the first glass. Therefore, the cost of the second glass is:
+   \[
+   0.6 \times 5 = 3 \text{ dollars}
+   \]
+
+3. **Calculate the cost for the first 15 glasses:** Since there are 15 glasses, each costing $5, the total cost for the first 15 glasses is:
+   \[
+   15 \times 5 = 75 \text{ dollars}
+   \]
+
+4. **Calculate the cost for the 16th",g0003,0,0,512,2569.104246000279,192,5234.233506999772,0,10055,2.6651292609994925,13.106913136124465,g0003-s000,65.34405000002153,1,,,496,191,0,0,0,13,0,
+02-verify_example-affinity,192,496,2665.8622320001086,5.235026573000141,,format,length,ea31e2c24eedd1d931655678975abc96ff68d7d692d7a71866377f80f32d4cb8,"Let's break this problem down step by step:
+
+1. **Determine the cost of the glasses:**
+   - The first glass costs $5.
+   - The second glass costs 60% of $5, which is:
+     \[
+     0.60 \times 5 = $3
+     \]
+   - The third glass costs 60% of $5, which is:
+     \[
+     0.60 \times 5 = $3
+     \]
+
+2. **Calculate the total cost for 16 glasses:**
+   - The first 16 glasses cost:
+     \[
+     16 \times 5 = $80
+     \]
+   - The second and third glasses cost:
+     \[
+     16 \times 3 = $48
+     \]
+   - Therefore, the total cost for 16 glasses is:
+     \",g0003,0,0,512,2569.1643410000324,192,5235.026573000141,1,10056,2.6658622320001086,13.111172753926907,g0003-s001,64.3896780002251,1,,,16,191,0,0,0,43,0,
+02-verify_example-affinity,192,624,0.3629570001066895,5.606206141000257,,,stop,,,g0002,14,638,679,1167.7362650007126,87,1168.0992220008193,0,1010056,4.4384698759995445,13.35964574419386,g0002-s000,18.74859999952605,2,0,0.0,55,86,0,0,0,16,0,
+02-verify_example-affinity,192,656,0.5224799997449736,6.713089296000362,,,stop,,,g0002,2,658,699,2003.5074880006505,146,2004.0299680003955,1,1010057,4.709581807999712,13.63460073792747,g0002-s001,26.41104299982544,2,0,0.0,43,145,0,0,0,52,0,
+02-verify_example-affinity,192,16,2514.5290419995945,7.988559653000266,,,length,,,g0000,688,704,746,2752.1180760004427,192,5266.647118000037,1,1010053,5.236441576999823,14.103857109948496,g0000-s001,58.204277999720944,2,0,0.0,730,191,0,0,0,27,0,
+02-verify_example-affinity,192,512,2863.336913999774,8.352589385000101,,,stop,,,g0000,192,704,745,2745.9144160002324,191,5609.251330000006,0,1010052,5.606674968999869,14.31447505789325,g0000-s000,26.0967990006975,2,0,0.0,233,190,0,0,0,58,0,
+02-verify_example-affinity,192,16,3968.711260999953,9.399440588000289,,,length,,,g0001,688,704,746,2685.966199000177,192,6654.67746000013,1,1010055,6.713474389000112,13.69504814136435,g0001-s001,70.03999799962912,2,0,0.0,730,191,0,0,0,27,0,
+02-verify_example-affinity,192,512,5243.354330999864,10.516213414000049,,,length,,,g0001,192,704,746,2527.297995000481,192,7770.652326000345,0,1010054,7.988915418999568,13.044326979056034,g0001-s000,35.76267900007224,2,0,0.0,234,191,0,0,0,58,0,
+02-verify_example-affinity,192,16,3038.6702690002494,10.87295640299999,,,length,,,g0003,688,704,746,2520.052627000041,192,5558.72289600029,0,1010058,8.352903775999948,12.915447989529715,g0003-s000,52.98035299983894,2,0,0.0,730,191,0,0,0,27,0,
+02-verify_example-affinity,192,512,4084.606125999926,11.922738520999701,,,length,,,g0003,192,704,746,2523.1058219997067,192,6607.711947999633,1,1010059,9.399632698999994,13.044670005234861,g0003-s001,31.481168000027537,2,0,0.0,234,191,0,0,0,59,0,
+02-verify_example-adaptive,192,496,0.3454730003795703,3.488294845999917,,format,stop,46034d7ad7f761215d389be832cb409af6f529c2565a01124634db851f0a15ba,"To solve the problem, let's break it down step by step:
+
+1. **Identify the quantities of blue and white fibers:**
+   - A robe requires 2 bolts of blue fiber.
+   - It also requires half as much white fiber as the blue fiber.
+
+2. **Determine the amount of white fiber needed:**
+   - Since the robe requires half as much white fiber as blue fiber, and the robe uses 2 blue fibers:
+     - White fiber needed = \(\frac{2}{2} = 1\) pound.
+
+3. **Calculate the total number of bolts used:**
+   - The robe requires 2 bolts of blue fiber.
+   - It also requires 1 pound of white fiber.
+   - Therefore, the total number of bolts used = 2 (blue) + 1 (white) = 3 bolts.
+
+Thus, the total number of bolts needed for the robe is **3**.",g0000,0,0,512,3487.9493729995374,192,3488.294845999917,0,10049,0.0003454730003795703,17.985926926704302,g0000-s000,52.54888299987215,1,,,16,191,0,0,0,13,0,0
+02-verify_example-adaptive,192,16,0.6706499998472282,2.618569616000059,,format,stop,8f02f1b4e213d8c0a299097ada7cdff50705c7d203089810c0b86c57d3c20892,"To determine the total number of bolts required, we need to calculate the amount of blue and white fiber and then add them together.
+
+1. Blue fiber: It takes 2 bolts of blue fiber.
+2. White fiber: It takes half as much as blue fiber, so \( \frac{1}{2} \times 2 = 1 \) bolt of white fiber.
+
+Now, we add the number of bolts of blue and white fiber together:
+
+\[
+2 \text{ bolts of blue fiber} + 1 \text{ bolt of white fiber} = 3 \text{ bolts}
+\]
+
+Therefore, it takes a total of 3 bolts of fiber.",g0000,0,0,512,2617.8989660002117,138,2618.569616000059,1,10050,0.0006706499998472282,18.727309569342246,g0000-s001,52.17791900031443,1,,,496,137,0,0,0,10,0,0
+02-verify_example-adaptive,192,0,0.9255310005755746,3.4888719130003665,,format,length,144ee1d8d9c0867a7f0eeeb525f05d0ed03257b59fbbfaaa361f61a3b4832017,"To calculate Josh's profit, we need to follow these steps:
+
+1. Calculate the total cost of the house.
+2. Calculate the total increase in value due to repairs.
+3. Calculate the final value of the house after repairs.
+4. Calculate the total profit by subtracting the initial cost from the final value.
+
+Let's go through each step:
+
+1. Initial cost of the house: $80,000
+2. Cost of repairs: $50,000
+   Total cost: $80,000 + $50,000 = $130,000
+3. Increase in value due to repairs: 150% of $80,000
+   150% of $80,000 = 1.5 * $80,000 = $120,000
+4.",g0001,0,0,512,3487.946381999791,192,3488.8719130003665,0,10051,0.0009255310005755746,17.989095167540274,g0001-s000,51.84640199968271,1,,,512,191,0,0,0,13,0,1
+02-verify_example-adaptive,192,640,3.610769000260916,4.90988692800056,,,stop,,,g0000,10,650,691,2207.706543000313,140,2211.317312000574,1,1010053,2.702180385000247,15.54022194244903,g0000-s001,47.53977600012149,2,0,0.0,51,139,0,0,0,20,0,0
+02-verify_example-adaptive,192,496,2702.5038570000106,5.679966018000414,,format,length,463a7c90ca40aec11839059209bde271960e1be1a64682b96e56ff52df253036,"To calculate the profit, we need to determine the final price of the house after the repairs and then subtract the initial purchase price to find the profit.
+
+1. The original purchase price of the house was $80,000.
+2. The repairs cost $50,000.
+3. The total cost for the house, including repairs, was $80,000 + $50,000 = $130,000.
+4. The house's value increased by 150% after repairs. 
+   To calculate the increase, we multiply the original price by the percentage increase:
+   $80,000 * 1.15 = $88,000
+5. The final price of the house, including repairs, is the original price plus the increase:
+   $80,000 + $88,000 =",g0001,0,0,512,2977.4621610004033,192,5679.966018000414,1,10052,2.7025038570000106,15.337670821991292,g0001-s001,47.69992599995021,1,,,16,191,0,0,0,13,0,0
+02-verify_example-adaptive,192,688,0.34879900067608105,6.451386086000639,,,stop,,,g0000,16,704,745,2882.7424410001186,191,2883.0912400007946,0,1010052,3.5686436450005203,15.044666884214644,g0000-s000,24.168708999241062,2,0,0.0,57,190,0,0,0,58,0,0
+02-verify_example-adaptive,192,688,1346.0388319999765,7.808172591000584,,,length,,,g0001,16,704,746,2893.261846000314,192,4239.300678000291,0,1010054,4.91491074500027,14.997051450260397,g0001-s000,28.751231000569533,2,0,0.0,58,191,0,0,0,58,0,0
+02-verify_example-adaptive,192,688,0.3336869995109737,6.133289031000459,,,stop,,,g0001,16,704,746,372.9893260006065,25,373.3230130001175,1,1010055,5.760299704999852,14.219910083321944,g0001-s001,31.438603000424337,2,0,0.0,58,24,0,0,0,17,0,0
+02-verify_example-adaptive,192,16,6451.68381700023,8.491234355000415,,format,stop,d18a998caa29c60c796cf65eaa33572862cd314e633f88bc117c526f607b6a48,"To calculate the total meters James runs in a week, let's break down the problem step by step.
+
+1. **Calculate the distance run in one sprint:**
+   - James runs 60 meters in each sprint.
+
+2. **Calculate the distance run in one week:**
+   - He runs 3 sprints per week.
+   - Each sprint is 60 meters.
+
+   So, the distance for one week = 3 sprints/week × 60 meters/sprint = 180 meters/week.
+
+Therefore, James runs a total of 180 meters in a week.",g0002,0,0,512,2039.550538000185,126,8491.234355000415,0,10053,6.45168381700023,15.957595863997994,g0002-s000,44.57231000014872,1,,,496,125,0,0,0,9,0,2
+02-verify_example-adaptive,192,496,6451.913144000173,8.764257970000472,,format,stop,7abc5962650649d660793ab851de399d47e8584ef72ce4ae054f786076219425,"To determine the total number of meters James runs in a week, we need to follow these steps:
+
+1. Calculate the distance James runs in one sprint.
+2. Multiply the distance of one sprint by the number of sprints he runs in a week.
+
+First, we know that James runs 60 meters in each sprint. Since he runs 3 sprints each time, the total distance he runs in one week is:
+\[ 60 \text{ meters/sprint} \times 3 \text{ sprints/week} = 180 \text{ meters/week} \]
+
+Therefore, the total distance James runs in a week is:
+\[ \boxed{180} \]",g0002,0,0,512,2312.344826000299,146,8764.257970000472,1,10054,6.451913144000173,15.640168013795057,g0002-s001,44.43023499970877,1,,,16,145,0,0,0,11,0,0
+02-verify_example-adaptive,192,16,7808.671755999967,10.613342869000007,,format,length,2369e4e15c9270155a7a27187a974b45ee0e2703897e3ec3ca059d642ac3cc73,"To determine the total amount Kylar needs to pay for 16 glasses, we need to calculate the cost of the glasses based on the given price structure. Here are the steps:
+
+1. **Identify the cost of the first glass:** Each glass costs $5.
+
+2. **Identify the cost of the second glass:** Every second glass costs only 60% of the price of the first glass. Therefore, the cost of the second glass is:
+   \[
+   0.6 \times 5 = 3 \text{ dollars}
+   \]
+
+3. **Calculate the cost for the first 15 glasses:** Since there are 15 glasses, each costing $5, the total cost for the first 15 glasses is:
+   \[
+   15 \times 5 = 75 \text{ dollars}
+   \]
+
+4. **Calculate the cost for the 16th",g0003,0,0,512,2804.6711130000404,192,10613.342869000007,0,10055,7.808671755999967,14.474090486908333,g0003-s000,39.85077400011505,1,,,496,191,0,0,0,13,0,3
+02-verify_example-adaptive,192,624,0.34717800008365884,9.800366053999824,,,stop,,,g0002,14,638,679,1228.7845209993975,87,1229.1316989994812,0,1010056,8.571581533000426,13.890315023260438,g0002-s000,33.707615999446716,2,0,0.0,55,86,0,0,0,16,0,0
+02-verify_example-adaptive,192,496,8572.378073000436,11.32115247999991,,format,length,ea31e2c24eedd1d931655678975abc96ff68d7d692d7a71866377f80f32d4cb8,"Let's break this problem down step by step:
+
+1. **Determine the cost of the glasses:**
+   - The first glass costs $5.
+   - The second glass costs 60% of $5, which is:
+     \[
+     0.60 \times 5 = $3
+     \]
+   - The third glass costs 60% of $5, which is:
+     \[
+     0.60 \times 5 = $3
+     \]
+
+2. **Calculate the total cost for 16 glasses:**
+   - The first 16 glasses cost:
+     \[
+     16 \times 5 = $80
+     \]
+   - The second and third glasses cost:
+     \[
+     16 \times 3 = $48
+     \]
+   - Therefore, the total cost for 16 glasses is:
+     \",g0003,0,0,512,2748.7744069994733,192,11321.15247999991,1,10056,8.572378073000436,14.216593895285406,g0003-s001,33.20457700010593,1,,,16,191,0,0,0,13,0,0
+02-verify_example-adaptive,192,656,0.3721409993886482,10.91754051800035,,,stop,,,g0002,2,658,699,2072.9104070005633,146,2073.282547999952,1,1010057,8.844630110999788,14.118216855177739,g0002-s001,25.601284000003943,2,0,0.0,43,145,0,0,0,52,0,0
+02-verify_example-adaptive,192,688,1.1536689999047667,13.487433072000385,,,length,,,g0003,16,704,746,2792.936534000546,192,2794.090203000451,0,1010058,10.69449653799984,14.489280680628083,g0003-s000,25.38831499987282,2,0,0.0,58,191,0,0,0,27,0,0
+02-verify_example-adaptive,192,688,0.41879200034600217,14.11643161000029,,,length,,,g0003,16,704,746,2714.8603380001077,192,2715.2791300004537,1,1010059,11.401571272000183,14.043982403140063,g0003-s001,32.367387000704184,2,0,0.0,58,191,0,0,0,59,0,0
+02-verify_example-baseline,192,16,0.09208800020132912,2.9236147829997208,,format,stop,46034d7ad7f761215d389be832cb409af6f529c2565a01124634db851f0a15ba,"To solve the problem, let's break it down step by step:
+
+1. **Identify the quantities of blue and white fibers:**
+   - A robe requires 2 bolts of blue fiber.
+   - It also requires half as much white fiber as the blue fiber.
+
+2. **Determine the amount of white fiber needed:**
+   - Since the robe requires half as much white fiber as blue fiber, and the robe uses 2 blue fibers:
+     - White fiber needed = \(\frac{2}{2} = 1\) pound.
+
+3. **Calculate the total number of bolts used:**
+   - The robe requires 2 bolts of blue fiber.
+   - It also requires 1 pound of white fiber.
+   - Therefore, the total number of bolts used = 2 (blue) + 1 (white) = 3 bolts.
+
+Thus, the total number of bolts needed for the robe is **3**.",g0000,0,0,512,2923.5226949995194,192,2923.614782999721,0,10049,9.208800020132912e-05,14.591535879582844,g0000-s000,136.34108000042033,1,,,496,191,0,0,0,12,0,
+02-verify_example-baseline,192,16,0.4042310001750593,2.924236480000218,,format,length,c911a3dfaffbffe6c79b1272b9c782e3065ce64d78ca7b0edc49b30f6d5ed770,"To calculate Josh's profit, we need to follow these steps:
+
+1. Calculate the total cost of the house.
+2. Calculate the total increase in value due to repairs.
+3. Determine the final value of the house after repairs.
+4. Calculate the profit by subtracting the total cost from the final value.
+
+Step 1: Calculate the total cost of the house.
+The house costs $80,000.
+
+Step 2: Calculate the total increase in value due to repairs.
+The repairs cost $50,000, and the value increased by 150%.
+To find 150% of $50,000, we multiply $50,000 by 1.5 (which is the same as multiplying by 1.5).
+$50,000 * 1.5 = $75,000
+
+Step 3: Determine the",g0001,0,0,512,2923.832249000043,192,2924.236480000218,0,10051,0.0004042310001750593,14.594657643982451,g0001-s000,135.86659300017345,1,,,496,191,0,0,0,12,0,
+02-verify_example-baseline,192,0,0.6176690003485419,1.9634877449998385,,format,stop,d18a998caa29c60c796cf65eaa33572862cd314e633f88bc117c526f607b6a48,"To calculate the total meters James runs in a week, let's break down the problem step by step.
+
+1. **Calculate the distance run in one sprint:**
+   - James runs 60 meters in each sprint.
+
+2. **Calculate the distance run in one week:**
+   - He runs 3 sprints per week.
+   - Each sprint is 60 meters.
+
+   So, the distance for one week = 3 sprints/week × 60 meters/sprint = 180 meters/week.
+
+Therefore, James runs a total of 180 meters in a week.",g0002,0,0,512,1962.87007599949,126,1963.4877449998385,0,10053,0.0006176690003485419,15.424022248000256,g0002-s000,34.68118399996456,1,,,512,125,0,0,0,39,0,
+02-verify_example-baseline,192,16,2.3974249997991137,3.5477759650002554,,format,length,2369e4e15c9270155a7a27187a974b45ee0e2703897e3ec3ca059d642ac3cc73,"To determine the total amount Kylar needs to pay for 16 glasses, we need to calculate the cost of the glasses based on the given price structure. Here are the steps:
+
+1. **Identify the cost of the first glass:** Each glass costs $5.
+
+2. **Identify the cost of the second glass:** Every second glass costs only 60% of the price of the first glass. Therefore, the cost of the second glass is:
+   \[
+   0.6 \times 5 = 3 \text{ dollars}
+   \]
+
+3. **Calculate the cost for the first 15 glasses:** Since there are 15 glasses, each costing $5, the total cost for the first 15 glasses is:
+   \[
+   15 \times 5 = 75 \text{ dollars}
+   \]
+
+4. **Calculate the cost for the 16th",g0003,0,0,512,3545.3785400004563,192,3547.7759650002554,0,10055,0.0023974249997991137,17.858800136128636,g0003-s000,134.08584599983442,1,,,512,271,96,16,1,12,496,
+02-verify_example-baseline,192,496,4.469186999813246,3.008693179000147,,format,stop,8f02f1b4e213d8c0a299097ada7cdff50705c7d203089810c0b86c57d3c20892,"To determine the total number of bolts required, we need to calculate the amount of blue and white fiber and then add them together.
+
+1. Blue fiber: It takes 2 bolts of blue fiber.
+2. White fiber: It takes half as much as blue fiber, so \( \frac{1}{2} \times 2 = 1 \) bolt of white fiber.
+
+Now, we add the number of bolts of blue and white fiber together:
+
+\[
+2 \text{ bolts of blue fiber} + 1 \text{ bolt of white fiber} = 3 \text{ bolts}
+\]
+
+Therefore, it takes a total of 3 bolts of fiber.",g0000,0,0,512,3004.223992000334,138,3008.693179000147,1,10050,0.004469186999813246,20.965404883206055,g0000-s001,131.90871900042112,1,,,16,201,64,0,1,40,512,
+02-verify_example-baseline,192,496,5.354148999686004,4.007722923000074,,format,length,463a7c90ca40aec11839059209bde271960e1be1a64682b96e56ff52df253036,"To calculate the profit, we need to determine the final price of the house after the repairs and then subtract the initial purchase price to find the profit.
+
+1. The original purchase price of the house was $80,000.
+2. The repairs cost $50,000.
+3. The total cost for the house, including repairs, was $80,000 + $50,000 = $130,000.
+4. The house's value increased by 150% after repairs. 
+   To calculate the increase, we multiply the original price by the percentage increase:
+   $80,000 * 1.15 = $88,000
+5. The final price of the house, including repairs, is the original price plus the increase:
+   $80,000 + $88,000 =",g0001,0,0,512,4002.368774000388,192,4007.722923000074,1,10052,0.005354148999686004,20.265623293193826,g0001-s001,131.28300399966975,1,,,16,239,48,0,1,43,512,
+02-verify_example-baseline,192,496,6.799873000090884,4.451527096999598,,format,stop,7abc5962650649d660793ab851de399d47e8584ef72ce4ae054f786076219425,"To determine the total number of meters James runs in a week, we need to follow these steps:
+
+1. Calculate the distance James runs in one sprint.
+2. Multiply the distance of one sprint by the number of sprints he runs in a week.
+
+First, we know that James runs 60 meters in each sprint. Since he runs 3 sprints each time, the total distance he runs in one week is:
+\[ 60 \text{ meters/sprint} \times 3 \text{ sprints/week} = 180 \text{ meters/week} \]
+
+Therefore, the total distance James runs in a week is:
+\[ \boxed{180} \]",g0002,0,0,512,4444.727223999507,146,4451.527096999598,1,10054,0.006799873000090884,29.755726186208605,g0002-s001,129.96320000002015,1,,,464,191,494,448,2,41,608,
+02-verify_example-baseline,192,496,7.093840999914391,5.345166312999936,,format,length,ea31e2c24eedd1d931655678975abc96ff68d7d692d7a71866377f80f32d4cb8,"Let's break this problem down step by step:
+
+1. **Determine the cost of the glasses:**
+   - The first glass costs $5.
+   - The second glass costs 60% of $5, which is:
+     \[
+     0.60 \times 5 = $3
+     \]
+   - The third glass costs 60% of $5, which is:
+     \[
+     0.60 \times 5 = $3
+     \]
+
+2. **Calculate the total cost for 16 glasses:**
+   - The first 16 glasses cost:
+     \[
+     16 \times 5 = $80
+     \]
+   - The second and third glasses cost:
+     \[
+     16 \times 3 = $48
+     \]
+   - Therefore, the total cost for 16 glasses is:
+     \",g0003,0,0,512,5338.072472000022,192,5345.166312999936,1,10056,0.007093840999914391,27.26637359685939,g0003-s001,129.77509099982854,1,,,16,223,32,0,1,43,512,
+02-verify_example-baseline,192,512,0.2585080001153983,4.2837827330004075,,,stop,,,g0002,126,638,679,2240.0364800005264,87,2240.2949880006418,0,1010056,2.043746252999881,14.379951616277584,g0002-s000,1003.206157999557,2,0,0.0,167,86,0,0,0,16,0,
+02-verify_example-baseline,192,16,0.17738900078256847,6.7709465629995975,,,stop,,,g0000,688,704,745,3767.154390999167,191,3767.3317799999495,0,1010052,3.0037921720004306,14.306834931583007,g0000-s000,1048.7738109995917,2,0,0.0,729,190,0,0,0,27,0,
+02-verify_example-baseline,192,48,0.3804769994530943,7.2356403800004045,,,length,,,g0001,656,704,746,4231.023423000806,192,4231.4039000002595,0,1010054,3.004616956999598,14.28636149214538,g0001-s000,1502.2382939996533,2,0,0.0,698,191,0,0,0,27,0,
+02-verify_example-baseline,192,512,0.20344699987617787,7.147951627999646,,,stop,,,g0000,138,650,691,4059.0550019996954,140,4059.2584489995716,1,1010053,3.0888966259999506,18.998413007198028,g0000-s001,1418.1116999998267,2,0,0.0,326,149,157,147,1,51,544,
+02-verify_example-baseline,192,192,0.37301900010788813,9.937677824000275,,,length,,,g0003,512,704,746,6309.5288399999845,192,6309.901859000092,0,1010058,3.6281489840002905,14.341883041887888,g0003-s000,3570.15306699941,2,0,0.0,554,191,0,0,0,27,0,
+02-verify_example-baseline,192,512,0.20108799981244374,7.59024368900009,,,stop,,,g0001,192,704,746,3502.3196780002763,25,3502.5207660000888,1,1010055,4.087924010999814,16.320976333342212,g0001-s001,3110.4562099999384,2,0,0.0,234,24,0,0,0,48,0,
+02-verify_example-baseline,192,16,0.23035800040815957,9.366273919999912,,,stop,,,g0002,642,658,699,4834.516464999979,146,4834.746823000387,1,1010057,4.5317574549999335,14.376994731035916,g0002-s001,2749.5950120001,2,0,0.0,683,145,0,0,0,52,0,
+02-verify_example-baseline,192,512,0.3522490005707368,10.238647623000361,,,length,,,g0003,192,704,746,4813.129060999927,192,4813.481310000498,1,1010059,5.425518562000434,13.776042486910447,g0003-s001,2181.77891599953,2,0,0.0,234,191,0,0,0,59,0,
+02-verify_example-kv,192,0,0.1259519995073788,1.7136158499997691,,format,stop,168a97414eb59cfafc215aec33d2eb0d3b305f4f0ed4444980be2035dddb06ff,"To solve the problem, let's break it down step by step:
+
+1. We know that a robe takes 2 bolts of blue fiber.
+2. It also takes half as much white fiber as blue fiber, so it takes 2 / 2 = 1 bolt of white fiber.
+3. Therefore, the total number of bolts required for the robe is 2 (blue) + 1 (white) = 3 bolts.
+
+So, the answer is that it takes 3 bolts of blue and white fiber to make a robe.",g0000,0,0,512,1713.4898980002617,111,1713.6158499997691,0,10049,0.0001259519995073788,15.28789687272365,g0000-s000,31.507880000390287,1,,,512,110,0,0,0,8,0,
+02-verify_example-kv,192,16,0.4151759994783788,2.941437573999792,,format,length,9d88e65057816b8fc343c8f13db93c3e8dbea71883ee266fe6d0746198f0095e,"To calculate Josh's profit, we need to follow these steps:
+
+1. Calculate the total cost of the house.
+2. Calculate the total increase in value due to repairs.
+3. Calculate the final value of the house after repairs.
+4. Calculate the total profit by subtracting the initial cost from the final value.
+
+Let's go through each step:
+
+1. Initial cost of the house: $80,000
+2. Cost of repairs: $50,000
+   Total cost: $80,000 + $50,000 = $130,000
+3. Increase in value due to repairs: $130,000 * 150% = $130,000 * 1.5 = $195,000
+4. Final value of the house: $80,000",g0001,0,0,512,2941.022398000314,192,2941.437573999792,0,10051,0.0004151759994783788,14.917321806286017,g0001-s000,91.5604429992527,1,,,496,191,0,0,0,13,0,
+02-verify_example-kv,192,16,1.045209000039904,1.9362008179996337,,format,stop,d18a998caa29c60c796cf65eaa33572862cd314e633f88bc117c526f607b6a48,"To calculate the total meters James runs in a week, let's break down the problem step by step.
+
+1. **Calculate the distance run in one sprint:**
+   - James runs 60 meters in each sprint.
+
+2. **Calculate the distance run in one week:**
+   - He runs 3 sprints per week.
+   - Each sprint is 60 meters.
+
+   So, the distance for one week = 3 sprints/week × 60 meters/sprint = 180 meters/week.
+
+Therefore, James runs a total of 180 meters in a week.",g0002,0,0,512,1935.1556089995938,126,1936.2008179996337,0,10053,0.001045209000039904,14.75166678399546,g0002-s000,91.04308600035438,1,,,496,125,0,0,0,39,0,
+02-verify_example-kv,192,496,2.5810919996729353,2.0956849240001247,,format,stop,8f02f1b4e213d8c0a299097ada7cdff50705c7d203089810c0b86c57d3c20892,"To determine the total number of bolts required, we need to calculate the amount of blue and white fiber and then add them together.
+
+1. Blue fiber: It takes 2 bolts of blue fiber.
+2. White fiber: It takes half as much as blue fiber, so \( \frac{1}{2} \times 2 = 1 \) bolt of white fiber.
+
+Now, we add the number of bolts of blue and white fiber together:
+
+\[
+2 \text{ bolts of blue fiber} + 1 \text{ bolt of white fiber} = 3 \text{ bolts}
+\]
+
+Therefore, it takes a total of 3 bolts of fiber.",g0000,0,0,512,2093.103832000452,138,2095.6849240001247,1,10050,0.0025810919996729353,14.623573291967919,g0000-s001,89.59233400037192,1,,,16,137,0,0,0,10,0,
+02-verify_example-kv,192,496,1715.3704029997243,4.483896112999901,,format,length,463a7c90ca40aec11839059209bde271960e1be1a64682b96e56ff52df253036,"To calculate the profit, we need to determine the final price of the house after the repairs and then subtract the initial purchase price to find the profit.
+
+1. The original purchase price of the house was $80,000.
+2. The repairs cost $50,000.
+3. The total cost for the house, including repairs, was $80,000 + $50,000 = $130,000.
+4. The house's value increased by 150% after repairs. 
+   To calculate the increase, we multiply the original price by the percentage increase:
+   $80,000 * 1.15 = $88,000
+5. The final price of the house, including repairs, is the original price plus the increase:
+   $80,000 + $88,000 =",g0001,0,0,512,2768.5257100001763,192,4483.896112999901,1,10052,1.7153704029997243,14.35758786911334,g0001-s001,26.138051999623713,1,,,16,191,0,0,0,13,0,
+02-verify_example-kv,192,608,143.31008899989683,3.613880965000135,,,stop,,,g0000,15,623,664,1676.9550260005417,112,1820.2651150004385,0,1010052,1.9369259389995932,14.855602180178467,g0000-s000,24.44216099956975,2,0,0.0,56,111,0,0,0,17,0,
+02-verify_example-kv,192,640,0.34375599989289185,4.229603339999812,,,stop,,,g0000,10,650,691,2053.5746599998674,140,2053.9184159997603,1,1010053,2.176028679999945,14.61129716546906,g0000-s001,22.53132199984975,2,0,0.0,51,139,0,0,0,51,0,
+02-verify_example-kv,192,688,594.3902019998859,6.150981723999394,,,length,,,g0001,16,704,746,2535.153947999788,192,3129.544149999674,0,1010054,3.6158277759996054,13.13819274868965,g0001-s000,25.605126999835193,2,0,0.0,58,191,0,0,0,27,0,
+02-verify_example-kv,192,512,2214.0682179997384,5.380903337999371,,,stop,,,g0002,126,638,679,1150.6343020000713,87,3364.7025199998097,0,1010056,4.230269035999299,12.92046423256135,g0002-s000,39.114067999435065,2,0,0.0,167,86,0,0,0,16,0,
+02-verify_example-kv,192,256,4230.741847999525,6.151098947999344,,format,stop,7abc5962650649d660793ab851de399d47e8584ef72ce4ae054f786076219425,"To determine the total number of meters James runs in a week, we need to follow these steps:
+
+1. Calculate the distance James runs in one sprint.
+2. Multiply the distance of one sprint by the number of sprints he runs in a week.
+
+First, we know that James runs 60 meters in each sprint. Since he runs 3 sprints each time, the total distance he runs in one week is:
+\[ 60 \text{ meters/sprint} \times 3 \text{ sprints/week} = 180 \text{ meters/week} \]
+
+Therefore, the total distance James runs in a week is:
+\[ \boxed{180} \]",g0002,0,0,512,1920.3570999998192,146,6151.098947999344,1,10054,4.230741847999525,12.978028551722296,g0002-s001,38.444818000243686,1,,,256,145,0,0,0,41,0,
+02-verify_example-kv,192,688,817.2774499998923,7.941861304999293,,,length,,,g0001,16,704,746,2560.6877419995726,192,3377.965191999465,1,1010055,5.38117356299972,13.26813182198872,g0001-s001,26.199242000075174,2,0,0.0,58,191,0,0,0,58,0,
+02-verify_example-kv,192,16,6151.466261999303,8.705551234999803,,format,length,2369e4e15c9270155a7a27187a974b45ee0e2703897e3ec3ca059d642ac3cc73,"To determine the total amount Kylar needs to pay for 16 glasses, we need to calculate the cost of the glasses based on the given price structure. Here are the steps:
+
+1. **Identify the cost of the first glass:** Each glass costs $5.
+
+2. **Identify the cost of the second glass:** Every second glass costs only 60% of the price of the first glass. Therefore, the cost of the second glass is:
+   \[
+   0.6 \times 5 = 3 \text{ dollars}
+   \]
+
+3. **Calculate the cost for the first 15 glasses:** Since there are 15 glasses, each costing $5, the total cost for the first 15 glasses is:
+   \[
+   15 \times 5 = 75 \text{ dollars}
+   \]
+
+4. **Calculate the cost for the 16th",g0003,0,0,512,2554.0849730004993,192,8705.551234999803,0,10055,6.151466261999303,13.126032172775735,g0003-s000,46.78655199950299,1,,,496,191,0,0,0,13,0,
+02-verify_example-kv,192,496,6151.672697999857,8.706195664999541,,format,length,ea31e2c24eedd1d931655678975abc96ff68d7d692d7a71866377f80f32d4cb8,"Let's break this problem down step by step:
+
+1. **Determine the cost of the glasses:**
+   - The first glass costs $5.
+   - The second glass costs 60% of $5, which is:
+     \[
+     0.60 \times 5 = $3
+     \]
+   - The third glass costs 60% of $5, which is:
+     \[
+     0.60 \times 5 = $3
+     \]
+
+2. **Calculate the total cost for 16 glasses:**
+   - The first 16 glasses cost:
+     \[
+     16 \times 5 = $80
+     \]
+   - The second and third glasses cost:
+     \[
+     16 \times 3 = $48
+     \]
+   - Therefore, the total cost for 16 glasses is:
+     \",g0003,0,0,512,2554.5229669996843,192,8706.19566499954,1,10056,6.151672697999857,13.1294784869074,g0003-s001,46.647176000078616,1,,,16,191,0,0,0,43,0,
+02-verify_example-kv,192,640,1711.1002550000194,9.859137919999739,,,stop,,,g0002,18,658,699,1916.9387170004484,146,3628.0389720004678,1,1010057,7.942199202999291,13.050044882759815,g0002-s001,24.60313000028691,2,0,0.0,59,145,0,0,0,52,0,
+02-verify_example-kv,192,688,0.26595100007398287,11.306346436999775,,,length,,,g0003,16,704,746,2520.529250999971,192,2520.795202000045,0,1010058,8.785817185999804,13.094240691102094,g0003-s000,19.434476000242284,2,0,0.0,58,191,0,0,0,27,0,
+02-verify_example-kv,192,688,0.6092760004321462,11.306497040000067,,,length,,,g0003,16,704,746,2519.692099000167,192,2520.3013750005994,1,1010059,8.7868049409999,13.08609448691098,g0003-s001,20.19474100052321,2,0,0.0,58,191,0,0,0,59,0,

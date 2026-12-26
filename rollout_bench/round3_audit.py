@@ -301,7 +301,23 @@ def analyze(meta, case, plan, raw, answers):
         host_pressure=raw["pressure"], audit_pass=True)
     require(not case["fixed"] or summary["output_tokens"] == summary["budget_tokens"],
             "shortened fixed generation")
-    if strategy != "baseline":
+    if summary.get("route") == "wave":
+        # Only this explicitly experimental arm models early release. Column
+        # one is simultaneous final demand. Column two is physical occupancy.
+        require(strategy=="wave" and meta.get("design")=="release" and
+                case["kind"]=="synthetic" and case["fixed"],"unexpected release route")
+        estimates = {(d["detail"]["estimate"],d["detail"]["full"])
+                     for d in raw["trace"]["decisions"]}
+        require(len(estimates)==1,"changed release plan")
+        estimate, full = estimates.pop()
+        measured = max(t[2] for t in series)
+        require(estimate <= meta["pool"] < full and
+                max(t[1] for t in series) <= summary["native_demand_peak"] <= full and
+                measured == summary["kv_active_blocks_peak"] <= meta["pool"],
+                "release demand or physical capacity")
+        summary.update(release_estimate=estimate, release_full_demand=full,
+                       release_excess=max(0,measured-estimate))
+    elif strategy != "baseline" and summary.get("route") not in ("clustered", "unique", "room"):
         require(summary["admission_reserved_peak"] <= meta["pool"] and
                 max(t[1] for t in series) <= meta["pool"], "overcommit")
     requests = []

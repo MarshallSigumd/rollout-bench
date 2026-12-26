@@ -4,6 +4,27 @@
 
 本地使用 **vLLM 0.12.0 V1、Qwen2.5-0.5B-Instruct 和 SmolLM2-135M-Instruct、FP16、单卡同步调度**。所有场景都可固定输入、输出预算和随机种子。服务只监听回环地址，测试结束后自动释放。
 
+## 第四轮 · 自适应共享前缀调度
+
+[分析报告](docs/round4.md) · [五策略离线看板](experiments/round4/index.html) · [全量结果表](experiments/round4/tables.md) · [消融与复现](docs/round4-methods.md) · [分档公平性](docs/round4-sensitivity.md) · [追加验证](docs/round4-followup.md) · [第五轮任务书](docs/round5-plan.md)
+
+新增 [Adaptive](rollout_bench/adaptive.py)，保留 Baseline、KV、Span 和 Affinity。主矩阵 690 个 GPU 窗口，包含五策略实测、六配置消融、开发与观测开销校准。Qwen 148 块下，四题交错相对原始基线 **+97.71%**、相对 Affinity **+0.23%**。已按题排列时比 Affinity 快 **9.74%**，代价是恢复了抢占。混排最短档对 Span 的 P95 降低 **32.22%**，但 128 档等待明显变长。自然两轮的历史未命中比例相对 Affinity 降低 **91.49%**，固定短工具任务却慢 **16.85%**。
+
+两次追加验证分别保留了 [Balanced 的 153 个窗口](experiments/round4-followup/tables.md)和 [Wave 的 108 个窗口](experiments/round4-wave/tables.md)。在独立 Qwen 对照中，Wave 相对同批 Adaptive 把 128 档耗时降低 **48.13%**，固定短工具吞吐提高 **23.50%**。短工具补算量回升，已按题排列时也未解决抢占代价。追加数据与原来的 11 项验收分开。三批合计 951 个窗口、13,736 次调用、1,472,297 个生成 token。所有速度比较都要求相同工作量，自然结束组只用于诊断。
+
+在项目根目录运行以下命令。看板下载后可离线打开。主矩阵重测和两批追加验证的入口分别见[复现说明](docs/round4-methods.md)。
+
+```powershell
+# Windows 离线核验，覆盖三份归档、逐请求预算及原始调度事件
+python -B -m rollout_bench.round4_check --all
+python -B -m rollout_bench.round4_sensitivity --check
+python -B -m rollout_bench.round4_figures --check
+
+# 已配置 WSL、GPU 和模型时，重测主矩阵或指定批次，各自写入新目录
+.\Round4.cmd
+.\Round4.cmd --jobs independent-test components
+```
+
 ## 第三轮 · 真实采样与前缀亲和调度
 
 [分析报告](docs/round3.md) · [实验方法与复现](docs/round3-methods.md) · [四策略交互看板](experiments/round3/index.html) · [全量附表](experiments/round3/tables.md) · [诊断 CSV](experiments/round3/diagnostics.csv) · [第四轮任务书](docs/round4-plan.md)
@@ -43,6 +64,7 @@ python -m rollout_bench.campaign3 --check experiments/round3
 | ④ 优化前后对照实验 | [实验方案](configs/comparison.json) · [分析报告](docs/results.md) · [成对指标复算](rollout_bench/compare.py) | `Experiment.cmd` |
 | ④ 混合负载三策略实验 | [三种排列](configs/mixed.json) · [三组复核与统计](rollout_bench/triple.py) | `Triple.cmd` |
 | ②③④ 真实负载与四策略实验 | [真实题库](data/round3/README.md) · [逐步探针](rollout_bench/round3_probe.py) · [前缀亲和](rollout_bench/affinity.py) · [逐组复核](rollout_bench/campaign3.py) | `Round3.cmd` |
+| ②③④ 自适应调度与五策略实验 | [独立题组](data/round4/README.md) · [块追踪](docs/round4-blocks.md) · [调度实现](rollout_bench/adaptive.py) · [全量复核](rollout_bench/round4_check.py) | `Round4.cmd` |
 
 ## 在已经配置好的 Windows 电脑上运行
 

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="590" viewBox="0 0 1100 590" role="img" aria-labelledby="caption">
+<title id="caption">把中等预算请求重新放回第一批</title>
+<style>text{font-family:"Segoe UI","Microsoft YaHei","Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect width="100%" height="100%" rx="14" fill="#f7fafb"/>
+<text x="36" y="48" font-size="26" fill="#11323b" text-anchor="start" font-weight="700">把中等预算请求重新放回第一批</text>
+<text x="36" y="81" font-size="16" fill="#506571" text-anchor="start" font-weight="400">独立追加验证  ·  Qwen  ·  每个策略 6 个完整窗口  ·  分档就绪至完成 P95 的中位数，单位为秒</text>
+<circle cx="45.00" cy="117" r="6" fill="#506571" stroke="#fff" stroke-width="1.5"/>
+<text x="60" y="123" font-size="16" fill="#506571" text-anchor="start" font-weight="700">Span</text>
+<circle cx="212.00" cy="117" r="6" fill="#365eb0" stroke="#fff" stroke-width="1.5"/>
+<text x="227" y="123" font-size="16" fill="#365eb0" text-anchor="start" font-weight="700">Adaptive</text>
+<circle cx="379.00" cy="117" r="6" fill="#027467" stroke="#fff" stroke-width="1.5"/>
+<text x="394" y="123" font-size="16" fill="#027467" text-anchor="start" font-weight="700">Wave</text>
+<line x1="195.00" y1="161" x2="195.00" y2="528" stroke="#dbe6eb" stroke-width="1" stroke-linecap="round"/>
+<text x="195" y="150" font-size="14" fill="#506571" text-anchor="middle" font-weight="400">0</text>
+<line x1="352.00" y1="161" x2="352.00" y2="528" stroke="#dbe6eb" stroke-width="1" stroke-linecap="round"/>
+<text x="352" y="150" font-size="14" fill="#506571" text-anchor="middle" font-weight="400">1</text>
+<line x1="509.00" y1="161" x2="509.00" y2="528" stroke="#dbe6eb" stroke-width="1" stroke-linecap="round"/>
+<text x="509" y="150" font-size="14" fill="#506571" text-anchor="middle" font-weight="400">2</text>
+<line x1="666.00" y1="161" x2="666.00" y2="528" stroke="#dbe6eb" stroke-width="1" stroke-linecap="round"/>
+<text x="666" y="150" font-size="14" fill="#506571" text-anchor="middle" font-weight="400">3</text>
+<line x1="823.00" y1="161" x2="823.00" y2="528" stroke="#dbe6eb" stroke-width="1" stroke-linecap="round"/>
+<text x="823" y="150" font-size="14" fill="#506571" text-anchor="middle" font-weight="400">4</text>
+<line x1="980.00" y1="161" x2="980.00" y2="528" stroke="#dbe6eb" stroke-width="1" stroke-linecap="round"/>
+<text x="980" y="150" font-size="14" fill="#506571" text-anchor="middle" font-weight="400">5</text>
+<text x="36" y="198" font-size="17" fill="#11323b" text-anchor="start" font-weight="700">64 token</text>
+<line x1="195.00" y1="175" x2="712.84" y2="175" stroke="#506571" stroke-width="8" stroke-linecap="round"/>
+<text x="725" y="180" font-size="14" fill="#506571" text-anchor="start" font-weight="700">3.30</text>
+<line x1="195.00" y1="194" x2="537.88" y2="194" stroke="#365eb0" stroke-width="8" stroke-linecap="round"/>
+<text x="550" y="199" font-size="14" fill="#365eb0" text-anchor="start" font-weight="700">2.18</text>
+<line x1="195.00" y1="213" x2="561.70" y2="213" stroke="#027467" stroke-width="8" stroke-linecap="round"/>
+<text x="574" y="218" font-size="14" fill="#027467" text-anchor="start" font-weight="700">2.34</text>
+<text x="36" y="273" font-size="17" fill="#11323b" text-anchor="start" font-weight="700">128 token</text>
+<line x1="195.00" y1="250" x2="528.99" y2="250" stroke="#506571" stroke-width="8" stroke-linecap="round"/>
+<text x="541" y="255" font-size="14" fill="#506571" text-anchor="start" font-weight="700">2.13</text>
+<line x1="195.00" y1="269" x2="867.48" y2="269" stroke="#365eb0" stroke-width="8" stroke-linecap="round"/>
+<text x="879" y="274" font-size="14" fill="#365eb0" text-anchor="start" font-weight="700">4.28</text>
+<line x1="195.00" y1="288" x2="557.57" y2="288" stroke="#027467" stroke-width="8" stroke-linecap="round"/>
+<text x="570" y="293" font-size="14" fill="#027467" text-anchor="start" font-weight="700">2.31</text>
+<text x="36" y="348" font-size="17" fill="#11323b" text-anchor="start" font-weight="700">192 token</text>
+<line x1="195.00" y1="325" x2="708.26" y2="325" stroke="#506571" stroke-width="8" stroke-linecap="round"/>
+<text x="720" y="330" font-size="14" fill="#506571" text-anchor="start" font-weight="700">3.27</text>
+<line x1="195.00" y1="344" x2="699.02" y2="344" stroke="#365eb0" stroke-width="8" stroke-linecap="round"/>
+<text x="711" y="349" font-size="14" fill="#365eb0" text-anchor="start" font-weight="700">3.21</text>
+<line x1="195.00" y1="363" x2="726.18" y2="363" stroke="#027467" stroke-width="8" stroke-linecap="round"/>
+<text x="738" y="368" font-size="14" fill="#027467" text-anchor="start" font-weight="700">3.38</text>
+<text x="36" y="423" font-size="17" fill="#11323b" text-anchor="start" font-weight="700">256 token</text>
+<line x1="195.00" y1="400" x2="855.06" y2="400" stroke="#506571" stroke-width="8" stroke-linecap="round"/>
+<text x="867" y="405" font-size="14" fill="#506571" text-anchor="start" font-weight="700">4.20</text>
+<line x1="195.00" y1="419" x2="861.03" y2="419" stroke="#365eb0" stroke-width="8" stroke-linecap="round"/>
+<text x="873" y="424" font-size="14" fill="#365eb0" text-anchor="start" font-weight="700">4.24</text>
+<line x1="195.00" y1="438" x2="870.75" y2="438" stroke="#027467" stroke-width="8" stroke-linecap="round"/>
+<text x="883" y="443" font-size="14" fill="#027467" text-anchor="start" font-weight="700">4.30</text>
+<text x="36" y="498" font-size="17" fill="#11323b" text-anchor="start" font-weight="700">全体</text>
+<line x1="195.00" y1="475" x2="805.72" y2="475" stroke="#506571" stroke-width="8" stroke-linecap="round"/>
+<text x="818" y="480" font-size="14" fill="#506571" text-anchor="start" font-weight="700">3.89</text>
+<line x1="195.00" y1="494" x2="865.22" y2="494" stroke="#365eb0" stroke-width="8" stroke-linecap="round"/>
+<text x="877" y="499" font-size="14" fill="#365eb0" text-anchor="start" font-weight="700">4.27</text>
+<line x1="195.00" y1="513" x2="820.18" y2="513" stroke="#027467" stroke-width="8" stroke-linecap="round"/>
+<text x="832" y="518" font-size="14" fill="#027467" text-anchor="start" font-weight="700">3.98</text>
+<text x="36" y="566" font-size="15" fill="#506571" text-anchor="start" font-weight="400">每窗共 8 条请求，四档分别为 4、1、2、1 条。128 和 256 档每窗仅有一条，读数为该条耗时。</text>
+</svg>

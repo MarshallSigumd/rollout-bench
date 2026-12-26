@@ -1,0 +1,120 @@
+{
+  "settings": {
+    "jobs": [
+      {
+        "job": "wave-qwen",
+        "design": "release",
+        "cases": [
+          "mixed_c8",
+          "mixed_reverse",
+          "tool_wait",
+          "multi_eos"
+        ],
+        "repeats": 6
+      },
+      {
+        "job": "wave-smol",
+        "design": "release",
+        "cases": [
+          "mixed_c8",
+          "mixed_reverse",
+          "tool_wait",
+          "multi_eos"
+        ],
+        "repeats": 3,
+        "model": "smol"
+      }
+    ],
+    "first_repeat": 17,
+    "reference": "span",
+    "criteria": {
+      "mixed_speed_min": 0.95,
+      "mixed_short_p95_max": 0.85,
+      "mixed_medium_p95_max": 1.15,
+      "mixed_all_p95_max": 1.05,
+      "mixed_preemptions_max": 0,
+      "tool_wait_speed_min": 0.95,
+      "multi_eos_history_miss_max": 0.85
+    }
+  },
+  "cases": {
+    "mixed_c8": {
+      "name": "mixed_c8",
+      "description": "第二轮长短混排对照",
+      "kind": "synthetic",
+      "groups": 8,
+      "samples_per_prompt": 1,
+      "concurrency": 8,
+      "prompt_tokens": 272,
+      "output_tokens": [
+        192,
+        64,
+        192,
+        64,
+        128,
+        256,
+        64,
+        64
+      ],
+      "ordering": "grouped",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    "mixed_reverse": {
+      "name": "mixed_reverse",
+      "description": "相同预算集合，反向分配长度档",
+      "kind": "synthetic",
+      "groups": 8,
+      "samples_per_prompt": 1,
+      "concurrency": 8,
+      "prompt_tokens": 272,
+      "output_tokens": [
+        64,
+        64,
+        256,
+        128,
+        64,
+        192,
+        64,
+        192
+      ],
+      "ordering": "grouped",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    "multi_eos": {
+      "name": "multi_eos",
+      "description": "两轮自然结束，工具等待 250 ms",
+      "kind": "tool",
+      "groups": 4,
+      "samples_per_prompt": 2,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        64,
+        192
+      ],
+      "ordering": "interleaved",
+      "fixed": false,
+      "tool_wait_ms": 250
+    },
+    "tool_wait": {
+      "name": "tool_wait",
+      "description": "两轮计算器，等待 250 ms",
+      "kind": "tool",
+      "groups": 4,
+      "samples_per_prompt": 2,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        32,
+        64
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 250
+    }
+  },
+  "adaptive": "3e0e62bc533243acf05c83d06142d0b8995bc730933f82344f5acce7e2b39680",
+  "wave": "10794807797b1a3e9baaafe862e792e1e861fcb7059b9ba169e8319275764215"
+}

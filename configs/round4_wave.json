@@ -1,0 +1,28 @@
+{
+  "jobs": [
+    {
+      "job": "wave-qwen",
+      "design": "release",
+      "cases": ["mixed_c8", "mixed_reverse", "tool_wait", "multi_eos"],
+      "repeats": 6
+    },
+    {
+      "job": "wave-smol",
+      "design": "release",
+      "cases": ["mixed_c8", "mixed_reverse", "tool_wait", "multi_eos"],
+      "repeats": 3,
+      "model": "smol"
+    }
+  ],
+  "first_repeat": 17,
+  "reference": "span",
+  "criteria": {
+    "mixed_speed_min": 0.95,
+    "mixed_short_p95_max": 0.85,
+    "mixed_medium_p95_max": 1.15,
+    "mixed_all_p95_max": 1.05,
+    "mixed_preemptions_max": 0,
+    "tool_wait_speed_min": 0.95,
+    "multi_eos_history_miss_max": 0.85
+  }
+}
