@@ -1,0 +1,167 @@
+{
+  "config": {
+    "jobs": [
+      {
+        "id": "a-live",
+        "model": "qwen",
+        "first": 1,
+        "repeats": 2,
+        "arms": [
+          "baseline"
+        ],
+        "cases": [
+          "four",
+          "grouped"
+        ]
+      },
+      {
+        "id": "b-live",
+        "model": "qwen",
+        "first": 1,
+        "repeats": 2,
+        "arms": [
+          "baseline"
+        ],
+        "cases": [
+          "four",
+          "grouped"
+        ]
+      }
+    ]
+  },
+  "cases": {
+    "four": {
+      "name": "four",
+      "description": "四题各四次，长前缀交错",
+      "kind": "math",
+      "groups": 4,
+      "samples_per_prompt": 4,
+      "concurrency": 8,
+      "prompt_tokens": 1024,
+      "output_tokens": [
+        128
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    "grouped": {
+      "name": "grouped",
+      "description": "同一批输入，按题排列",
+      "kind": "math",
+      "groups": 4,
+      "samples_per_prompt": 4,
+      "concurrency": 8,
+      "prompt_tokens": 1024,
+      "output_tokens": [
+        128
+      ],
+      "ordering": "grouped",
+      "fixed": true,
+      "tool_wait_ms": 0
+    }
+  },
+  "sources": {
+    "adaptive.py": "e3d0d009e644980305c50264cbb4aad33ebd4b04aeae0879c4f624a88840ac50",
+    "admission.py": "289f6d00c081cc47e1cc93c7358ddb469ad4c2486b531d669a0e53547ac747d1",
+    "affinity.py": "5ebfd1773a1b3ab413c7120569245908458275c7cf78eefe74e181fe35b4aff6",
+    "arrival5.py": "4fcf87e60a96d62d1e362a6cd710f74ecfc20bd1535ff1d9bebba97f03845967",
+    "balanced.py": "e6cfba59b541a07b5d0196206c341eb64f23e6594a09b91f9db3e924043ea498",
+    "client.py": "2c1d8e2531e0d9c4801a10c7bf6a10ac9033a25b7c4bff95b8c0450619b4f4e7",
+    "cohort.py": "1447a6e45ce17e737bd835fb503af4f9326c4b40337aa1ecd1f0fae36a899efe",
+    "dispatch5.py": "2a4048e88a1185f79145b7db3678a49e0ebeead6b75b1ed7042eb8a78ab9b3e7",
+    "local.py": "a2ae20817f8856aa6e3a7b316cd59e90c6073f3fb9aebfffb6af0351f2bb0ec1",
+    "plans5.py": "1ca65747c31e53106bdfdc5fcb60b3e716799cd1e456bdd934fcbe00a224f697",
+    "probe5.py": "edd283fb6a0f82c829f359f405b14bec89df6d26f960427093d18841a1f564f5",
+    "round3_probe.py": "91eb66081686ff73c50e289baf4d9e1e5eb73ab0256c4146f988275259b81fe5",
+    "round4_probe.py": "47c49a1c7282eacad5b49ed5fa749eaaed4af46f642197f32f50b174557a0a4a",
+    "runner.py": "7033746fb2a59b343c329116705cf1d17cf8e5bf42d06ce9714ba18dfc20e691",
+    "scheduler.py": "f86cd25257a707dd5abe7e5aa8a9e6b15ca6b944afb61209ad9e94c483b6f979",
+    "study4.py": "7d28a60cff34be9e8ea46867e90724a01b844be23bc9e077fb4332e287e10832",
+    "study5.py": "f15cb4d1ac026dbf358dce8e3747daa7f0358eb6e7874290fc480c7b1e6b2997",
+    "telemetry.py": "699511ac85837a5b3b307deccf75f7e717b721a0306f40574e418009667f4b48",
+    "wave.py": "ef51b98f1bafad7f888ac65c0915af329c6ad2302ee9428986b3fbf843f8ac2a"
+  },
+  "models": {
+    "qwen": {
+      "name": "Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "shape": [
+        2048,
+        16,
+        2048
+      ],
+      "pool": 148,
+      "files": {
+        "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+        "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+        "config.json": "18e18afcaccafade98daf13a54092927904649e1dd4eba8299ab717d5d94ff45",
+        "model.safetensors": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe"
+      }
+    }
+  },
+  "created_utc": "2026-12-27T15:46:04.286611+00:00",
+  "seed": 42,
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "plans": {
+    "qwen": {
+      "four": "6bc7e7db6143896cac822b705bf69214725a6a06d18eaeddd6aeda1c105e970e",
+      "grouped": "84b62771addb0c7e7ee41b3f821fab53e8a5c990deef1269e76b347f69b4dad8"
+    }
+  },
+  "schedule": {
+    "a-live": [
+      [
+        1,
+        "four",
+        "baseline",
+        "001-four-baseline"
+      ],
+      [
+        1,
+        "grouped",
+        "baseline",
+        "001-grouped-baseline"
+      ],
+      [
+        2,
+        "four",
+        "baseline",
+        "002-four-baseline"
+      ],
+      [
+        2,
+        "grouped",
+        "baseline",
+        "002-grouped-baseline"
+      ]
+    ],
+    "b-live": [
+      [
+        1,
+        "four",
+        "baseline",
+        "001-four-baseline"
+      ],
+      [
+        1,
+        "grouped",
+        "baseline",
+        "001-grouped-baseline"
+      ],
+      [
+        2,
+        "four",
+        "baseline",
+        "002-four-baseline"
+      ],
+      [
+        2,
+        "grouped",
+        "baseline",
+        "002-grouped-baseline"
+      ]
+    ]
+  }
+}

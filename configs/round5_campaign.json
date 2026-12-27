@@ -1,0 +1,288 @@
+{
+  "version": 1,
+  "order": "Cyclic per scenario then reversed after a complete cycle. Pilot and calibration are excluded.",
+  "failure": "Keep every failed attempt. Repeat the complete affected comparison group with a new salt, never select by throughput.",
+  "targets": {
+    "grouped_vs_adaptive": {
+      "throughput_min": 0.95,
+      "preemptions_max": 0.5,
+      "replay_max": 0.5,
+      "group_span_p95_max": 1
+    },
+    "mixed_vs_span": {
+      "throughput_min": 0.95,
+      "p95_64_max": 0.85,
+      "p95_128_max": 1.1,
+      "p95_192_max": 1.1,
+      "p95_256_max": 1.1,
+      "all_p95_max": 1.05,
+      "new_preemptions_max": 0,
+      "new_replay_max": 0
+    },
+    "tool_vs_affinity": {
+      "short_throughput_min": 0.95,
+      "natural_miss_ratio_max": 0.3,
+      "first_p95_max": 1.5,
+      "second_p95_max": 1
+    },
+    "sharing": {
+      "four_vs_baseline_min": 1.5,
+      "vs_affinity_min": 0.95
+    }
+  },
+  "jobs": [
+    {
+      "id": "qwen-main",
+      "model": "qwen",
+      "first": 40,
+      "repeats": 14,
+      "arms": [
+        "baseline",
+        "kv",
+        "span",
+        "affinity",
+        "adaptive",
+        "wave",
+        "cohort"
+      ],
+      "cases": [
+        "four",
+        "grouped",
+        "random",
+        "fanout",
+        "mixed_c8",
+        "tool_wait",
+        "long_tool",
+        "multi_eos"
+      ]
+    },
+    {
+      "id": "qwen-ablate",
+      "model": "qwen",
+      "first": 54,
+      "repeats": 3,
+      "arms": [
+        "cohort",
+        "no_group",
+        "no_release",
+        "no_fair",
+        "no_history",
+        "static",
+        "balanced"
+      ],
+      "cases": [
+        "four",
+        "grouped",
+        "mixed_c8",
+        "stream_tail",
+        "tool_wait",
+        "multi_eos"
+      ]
+    },
+    {
+      "id": "qwen-edge",
+      "model": "qwen",
+      "first": 57,
+      "repeats": 2,
+      "arms": [
+        "span",
+        "affinity",
+        "adaptive",
+        "wave",
+        "cohort"
+      ],
+      "cases": [
+        "stream_front",
+        "stream_tail",
+        "mixed_odd",
+        "tool_now",
+        "wait80",
+        "wait1000",
+        "jitter",
+        "independent"
+      ]
+    },
+    {
+      "id": "qwen-feedback",
+      "model": "qwen",
+      "first": 59,
+      "repeats": 2,
+      "arms": [
+        "affinity",
+        "cohort"
+      ],
+      "cases": [
+        "verify",
+        "verify_example",
+        "plain",
+        "arith_dev",
+        "arith_eval"
+      ]
+    },
+    {
+      "id": "holdout",
+      "model": "qwen",
+      "first": 61,
+      "repeats": 2,
+      "arms": [
+        "baseline",
+        "kv",
+        "span",
+        "affinity",
+        "adaptive",
+        "wave",
+        "cohort"
+      ],
+      "cases": [
+        "heldout"
+      ]
+    },
+    {
+      "id": "pool128",
+      "model": "qwen",
+      "first": 63,
+      "repeats": 1,
+      "arms": [
+        "baseline",
+        "kv",
+        "span",
+        "affinity",
+        "adaptive",
+        "wave",
+        "cohort"
+      ],
+      "cases": [
+        "four",
+        "grouped"
+      ],
+      "pool": 128
+    },
+    {
+      "id": "pool212",
+      "model": "qwen",
+      "first": 63,
+      "repeats": 1,
+      "arms": [
+        "baseline",
+        "kv",
+        "span",
+        "affinity",
+        "adaptive",
+        "wave",
+        "cohort"
+      ],
+      "cases": [
+        "four",
+        "grouped"
+      ],
+      "pool": 212
+    },
+    {
+      "id": "pool511",
+      "model": "qwen",
+      "first": 63,
+      "repeats": 1,
+      "arms": [
+        "baseline",
+        "kv",
+        "span",
+        "affinity",
+        "adaptive",
+        "wave",
+        "cohort"
+      ],
+      "cases": [
+        "four",
+        "grouped"
+      ],
+      "pool": 511
+    },
+    {
+      "id": "apc-off",
+      "model": "qwen",
+      "first": 63,
+      "repeats": 1,
+      "arms": [
+        "baseline",
+        "kv",
+        "span",
+        "affinity",
+        "adaptive",
+        "wave",
+        "cohort"
+      ],
+      "cases": [
+        "four",
+        "grouped"
+      ],
+      "apc": "off"
+    },
+    {
+      "id": "smol",
+      "model": "smol",
+      "first": 64,
+      "repeats": 2,
+      "arms": [
+        "baseline",
+        "kv",
+        "span",
+        "affinity",
+        "adaptive",
+        "wave",
+        "cohort"
+      ],
+      "cases": [
+        "four",
+        "grouped",
+        "mixed_c8",
+        "multi_eos"
+      ]
+    },
+    {
+      "id": "large-main",
+      "model": "qwen3b",
+      "first": 66,
+      "repeats": 1,
+      "arms": [
+        "baseline",
+        "kv",
+        "span",
+        "affinity",
+        "adaptive",
+        "wave",
+        "cohort"
+      ],
+      "cases": [
+        "shared_c32",
+        "gsm_c32",
+        "mixed_c32",
+        "tool_c32",
+        "fanout_c32",
+        "shared_c16",
+        "independent_c32",
+        "long_c32"
+      ]
+    },
+    {
+      "id": "large-ablate",
+      "model": "qwen3b",
+      "first": 67,
+      "repeats": 1,
+      "arms": [
+        "cohort",
+        "no_group",
+        "no_release",
+        "no_fair",
+        "no_history",
+        "static",
+        "balanced"
+      ],
+      "cases": [
+        "shared_c32",
+        "gsm_c32",
+        "mixed_c32",
+        "tool_c32"
+      ]
+    }
+  ]
+}

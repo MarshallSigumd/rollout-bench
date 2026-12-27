@@ -1,0 +1,6 @@
+{
+  "jobs":[
+    {"id":"pilot", "model":"qwen", "first":30, "repeats":2, "arms":["adaptive","wave","cohort"], "cases":["grouped","mixed_c8","multi_eos","four","tool_wait"]},
+    {"id":"pilot3b", "model":"qwen3b", "first":30, "repeats":1, "arms":["adaptive","cohort"], "cases":["shared_c32"]}
+  ]
+}

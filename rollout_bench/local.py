@@ -72,7 +72,13 @@ def server(args, out, apc):
         "--no-async-scheduling", "--enable-prompt-tokens-details", "--disable-uvicorn-access-log",
         "--generation-config", "vllm", "--seed", str(args.seed % 2**31),
     ]
-    if getattr(args, "round4_probe", None):
+    if getattr(args, "live5", False):
+        # Only the fifth-round caller opts into live observation and larger batches.
+        for field, n in zip(("--max-model-len", "--max-num-seqs", "--max-num-batched-tokens"),
+                            args.shape):
+            flags[flags.index(field) + 1] = str(n)
+        flags.extend(["--swap-space", "0", "--scheduler-cls", "rollout_bench.probe5.LiveScheduler"])
+    elif getattr(args, "round4_probe", None):
         flags.extend(["--swap-space", "0"])
         if args.round4_probe != "stock":
             cls = {"end": "rollout_bench.scheduler.MeasuredScheduler",
@@ -99,6 +105,8 @@ def server(args, out, apc):
         env.pop("VLLM_API_KEY", None)
         if getattr(args, "step_probe", False):
             env["ROLLOUT_STEP_LOG"] = str(probe.with_name("steps.jsonl"))
+        if getattr(args, "live5", False):
+            env["ROLLOUT_LIVE_FILE"] = str(probe.with_name("live.bin"))
         p = subprocess.Popen(cmd, stdout=stream, stderr=subprocess.STDOUT, env=env,
                              start_new_session=True)
         try:

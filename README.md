@@ -2,7 +2,24 @@
 
 在一张 GPU 上复现强化学习采样阶段的推理负载，观察同题多次采样、长短回答混排和工具等待怎样影响 KV Cache、吞吐与整批完成时间。第三轮加入可验证答案、组内相对奖励与真实首答反馈。测试覆盖推理及采样环节，不包含训练和参数更新。
 
-本地使用 **vLLM 0.12.0 V1、Qwen2.5-0.5B-Instruct 和 SmolLM2-135M-Instruct、FP16、单卡同步调度**。所有场景都可固定输入、输出预算和随机种子。服务只监听回环地址，测试结束后自动释放。
+本地使用 **vLLM 0.12.0 V1、Qwen2.5-0.5B-Instruct、SmolLM2-135M-Instruct 和 Qwen2.5-3B-Instruct-AWQ**。单卡同步调度，KV 使用 FP16。所有场景都可固定输入、输出预算和随机种子。服务只监听回环地址，测试结束后自动释放。
+
+## 第五轮 · 按实际 KV 占用和释放时机成组准入
+
+[分析报告](docs/round5.md) · [七策略离线看板](experiments/round5/index.html) · [全部对照与消融](experiments/round5/tables.md) · [开发回放](docs/round5-replay.md) · [复现与校准](docs/round5-methods.md) · [第六轮任务书](docs/round6-plan.md)
+
+新增 [Cohort](rollout_bench/cohort.py) 和[引擎实时观察器](rollout_bench/probe5.py)，保留前四轮策略与实验。原配置按题排列时，相对 Adaptive 保住 **96.93%** 吞吐，抢占减少 **68.03%**，重调位置减少 **60.27%**。四题交错对 Baseline 吞吐提高 **99.38%**，对 Affinity 提高 **1.96%**。混排 64 档对 Span 的 P95 缩短 **28.59%**。自然两轮对 Affinity 的历史未命中比例下降 **92.38%**，但首轮 P95 增加 **146.08%**。20 个点估计门槛中有 19 个达标，吞吐和等待的波动范围见[逐项统计](experiments/round5/effects.csv)。
+
+3B 使用 8,192 上下文、最多 32 条并发和 1,536 个可用物理块。64 条长短混排下，Cohort 相对 Adaptive 吞吐提高 **19.49%**，相对 Baseline 提高 **5.99%**，抢占从基线的 20 次降至 0。满上下文对基线慢 **9.29%**。大规模每条件各一组配对，存在跨启动波动。自然结束不作等量速度比较。
+
+1,220 个正式窗口包含 20,208 次调用与 4,258,851 个生成 token。固定组 17,760 次调用全部按原预算生成。[新题验证](experiments/round5/transfer/effects.csv)和[追加校准](experiments/round5/paired_calibration/windows.csv)分开报告。核查归档只需 Python 标准库，实际重测前请按[第五轮方法](docs/round5-methods.md)准备三个模型。看板下载后可离线打开。
+
+```powershell
+python -B -m rollout_bench.replay5 --check
+python -B -m rollout_bench.archive5 --check
+# 仅在准备好 WSL、模型和独占 GPU 后运行完整第五轮主矩阵
+.\Round5.cmd
+```
 
 ## 第四轮 · 自适应共享前缀调度
 

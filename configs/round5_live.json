@@ -1,0 +1,6 @@
+{
+  "jobs": [
+    {"id":"a-live","model":"qwen","first":1,"repeats":2,"arms":["baseline"],"cases":["four","grouped"]},
+    {"id":"b-live","model":"qwen","first":1,"repeats":2,"arms":["baseline"],"cases":["four","grouped"]}
+  ]
+}

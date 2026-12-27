@@ -1,0 +1,1322 @@
+{
+  "config": {
+    "version": 1,
+    "order": "Cyclic per scenario then reversed after a complete cycle. Pilot and calibration are excluded.",
+    "failure": "Keep every failed attempt. Repeat the complete affected comparison group with a new salt, never select by throughput.",
+    "targets": {
+      "grouped_vs_adaptive": {
+        "throughput_min": 0.95,
+        "preemptions_max": 0.5,
+        "replay_max": 0.5,
+        "group_span_p95_max": 1
+      },
+      "mixed_vs_span": {
+        "throughput_min": 0.95,
+        "p95_64_max": 0.85,
+        "p95_128_max": 1.1,
+        "p95_192_max": 1.1,
+        "p95_256_max": 1.1,
+        "all_p95_max": 1.05,
+        "new_preemptions_max": 0,
+        "new_replay_max": 0
+      },
+      "tool_vs_affinity": {
+        "short_throughput_min": 0.95,
+        "natural_miss_ratio_max": 0.3,
+        "first_p95_max": 1.5,
+        "second_p95_max": 1
+      },
+      "sharing": {
+        "four_vs_baseline_min": 1.5,
+        "vs_affinity_min": 0.95
+      }
+    },
+    "jobs": [
+      {
+        "id": "qwen-main",
+        "model": "qwen",
+        "first": 40,
+        "repeats": 14,
+        "arms": [
+          "baseline",
+          "kv",
+          "span",
+          "affinity",
+          "adaptive",
+          "wave",
+          "cohort"
+        ],
+        "cases": [
+          "four",
+          "grouped",
+          "random",
+          "fanout",
+          "mixed_c8",
+          "tool_wait",
+          "long_tool",
+          "multi_eos"
+        ]
+      },
+      {
+        "id": "qwen-ablate",
+        "model": "qwen",
+        "first": 54,
+        "repeats": 3,
+        "arms": [
+          "cohort",
+          "no_group",
+          "no_release",
+          "no_fair",
+          "no_history",
+          "static",
+          "balanced"
+        ],
+        "cases": [
+          "four",
+          "grouped",
+          "mixed_c8",
+          "stream_tail",
+          "tool_wait",
+          "multi_eos"
+        ]
+      },
+      {
+        "id": "qwen-edge",
+        "model": "qwen",
+        "first": 57,
+        "repeats": 2,
+        "arms": [
+          "span",
+          "affinity",
+          "adaptive",
+          "wave",
+          "cohort"
+        ],
+        "cases": [
+          "stream_front",
+          "stream_tail",
+          "mixed_odd",
+          "tool_now",
+          "wait80",
+          "wait1000",
+          "jitter",
+          "independent"
+        ]
+      },
+      {
+        "id": "qwen-feedback",
+        "model": "qwen",
+        "first": 59,
+        "repeats": 2,
+        "arms": [
+          "affinity",
+          "cohort"
+        ],
+        "cases": [
+          "verify",
+          "verify_example",
+          "plain",
+          "arith_dev",
+          "arith_eval"
+        ]
+      },
+      {
+        "id": "holdout",
+        "model": "qwen",
+        "first": 61,
+        "repeats": 2,
+        "arms": [
+          "baseline",
+          "kv",
+          "span",
+          "affinity",
+          "adaptive",
+          "wave",
+          "cohort"
+        ],
+        "cases": [
+          "heldout"
+        ]
+      },
+      {
+        "id": "pool128",
+        "model": "qwen",
+        "first": 63,
+        "repeats": 1,
+        "arms": [
+          "baseline",
+          "kv",
+          "span",
+          "affinity",
+          "adaptive",
+          "wave",
+          "cohort"
+        ],
+        "cases": [
+          "four",
+          "grouped"
+        ],
+        "pool": 128
+      },
+      {
+        "id": "pool212",
+        "model": "qwen",
+        "first": 63,
+        "repeats": 1,
+        "arms": [
+          "baseline",
+          "kv",
+          "span",
+          "affinity",
+          "adaptive",
+          "wave",
+          "cohort"
+        ],
+        "cases": [
+          "four",
+          "grouped"
+        ],
+        "pool": 212
+      },
+      {
+        "id": "pool511",
+        "model": "qwen",
+        "first": 63,
+        "repeats": 1,
+        "arms": [
+          "baseline",
+          "kv",
+          "span",
+          "affinity",
+          "adaptive",
+          "wave",
+          "cohort"
+        ],
+        "cases": [
+          "four",
+          "grouped"
+        ],
+        "pool": 511
+      },
+      {
+        "id": "apc-off",
+        "model": "qwen",
+        "first": 63,
+        "repeats": 1,
+        "arms": [
+          "baseline",
+          "kv",
+          "span",
+          "affinity",
+          "adaptive",
+          "wave",
+          "cohort"
+        ],
+        "cases": [
+          "four",
+          "grouped"
+        ],
+        "apc": "off"
+      },
+      {
+        "id": "smol",
+        "model": "smol",
+        "first": 64,
+        "repeats": 2,
+        "arms": [
+          "baseline",
+          "kv",
+          "span",
+          "affinity",
+          "adaptive",
+          "wave",
+          "cohort"
+        ],
+        "cases": [
+          "four",
+          "grouped",
+          "mixed_c8",
+          "multi_eos"
+        ]
+      },
+      {
+        "id": "large-main",
+        "model": "qwen3b",
+        "first": 66,
+        "repeats": 1,
+        "arms": [
+          "baseline",
+          "kv",
+          "span",
+          "affinity",
+          "adaptive",
+          "wave",
+          "cohort"
+        ],
+        "cases": [
+          "shared_c32",
+          "gsm_c32",
+          "mixed_c32",
+          "tool_c32",
+          "fanout_c32",
+          "shared_c16",
+          "independent_c32",
+          "long_c32"
+        ]
+      },
+      {
+        "id": "large-ablate",
+        "model": "qwen3b",
+        "first": 67,
+        "repeats": 1,
+        "arms": [
+          "cohort",
+          "no_group",
+          "no_release",
+          "no_fair",
+          "no_history",
+          "static",
+          "balanced"
+        ],
+        "cases": [
+          "shared_c32",
+          "gsm_c32",
+          "mixed_c32",
+          "tool_c32"
+        ]
+      }
+    ]
+  },
+  "cases": {
+    "four": {
+      "name": "four",
+      "description": "四题各四次，长前缀交错",
+      "kind": "math",
+      "groups": 4,
+      "samples_per_prompt": 4,
+      "concurrency": 8,
+      "prompt_tokens": 1024,
+      "output_tokens": [
+        128
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    "grouped": {
+      "name": "grouped",
+      "description": "同一批输入，按题排列",
+      "kind": "math",
+      "groups": 4,
+      "samples_per_prompt": 4,
+      "concurrency": 8,
+      "prompt_tokens": 1024,
+      "output_tokens": [
+        128
+      ],
+      "ordering": "grouped",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    "random": {
+      "name": "random",
+      "description": "同一批输入，随机打散",
+      "kind": "math",
+      "groups": 4,
+      "samples_per_prompt": 4,
+      "concurrency": 8,
+      "prompt_tokens": 1024,
+      "output_tokens": [
+        128
+      ],
+      "ordering": "random",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    "fanout": {
+      "name": "fanout",
+      "description": "同题八采样，长前缀交错",
+      "kind": "math",
+      "groups": 2,
+      "samples_per_prompt": 8,
+      "concurrency": 8,
+      "prompt_tokens": 1024,
+      "output_tokens": [
+        128
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    "mixed_c8": {
+      "name": "mixed_c8",
+      "description": "第二轮长短混排对照",
+      "kind": "synthetic",
+      "groups": 8,
+      "samples_per_prompt": 1,
+      "concurrency": 8,
+      "prompt_tokens": 272,
+      "output_tokens": [
+        192,
+        64,
+        192,
+        64,
+        128,
+        256,
+        64,
+        64
+      ],
+      "ordering": "grouped",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    "tool_wait": {
+      "name": "tool_wait",
+      "description": "两轮计算器，等待 250 ms",
+      "kind": "tool",
+      "groups": 4,
+      "samples_per_prompt": 2,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        32,
+        64
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 250
+    },
+    "long_tool": {
+      "name": "long_tool",
+      "description": "long_tool",
+      "kind": "tool",
+      "groups": 4,
+      "samples_per_prompt": 2,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        64,
+        192
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 250
+    },
+    "multi_eos": {
+      "name": "multi_eos",
+      "description": "两轮自然结束，工具等待 250 ms",
+      "kind": "tool",
+      "groups": 4,
+      "samples_per_prompt": 2,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        64,
+        192
+      ],
+      "ordering": "interleaved",
+      "fixed": false,
+      "tool_wait_ms": 250
+    },
+    "stream_tail": {
+      "name": "stream_tail",
+      "description": "stream_tail",
+      "kind": "synthetic",
+      "groups": 8,
+      "samples_per_prompt": 1,
+      "concurrency": 8,
+      "prompt_tokens": 272,
+      "output_tokens": [
+        64,
+        64,
+        128,
+        64,
+        192,
+        64,
+        192,
+        256
+      ],
+      "ordering": "grouped",
+      "fixed": true,
+      "tool_wait_ms": 0,
+      "arrivals": [
+        0,
+        0,
+        0,
+        0,
+        50,
+        100,
+        150,
+        250
+      ]
+    },
+    "stream_front": {
+      "name": "stream_front",
+      "description": "stream_front",
+      "kind": "synthetic",
+      "groups": 8,
+      "samples_per_prompt": 1,
+      "concurrency": 8,
+      "prompt_tokens": 272,
+      "output_tokens": [
+        256,
+        192,
+        64,
+        192,
+        64,
+        128,
+        64,
+        64
+      ],
+      "ordering": "grouped",
+      "fixed": true,
+      "tool_wait_ms": 0,
+      "arrivals": [
+        0,
+        0,
+        0,
+        0,
+        50,
+        100,
+        150,
+        250
+      ]
+    },
+    "mixed_odd": {
+      "name": "mixed_odd",
+      "description": "mixed_odd",
+      "kind": "synthetic",
+      "groups": 8,
+      "samples_per_prompt": 1,
+      "concurrency": 8,
+      "prompt_tokens": 272,
+      "output_tokens": [
+        256,
+        64,
+        192,
+        128,
+        256,
+        64,
+        128,
+        64
+      ],
+      "ordering": "grouped",
+      "fixed": true,
+      "tool_wait_ms": 0,
+      "lengths": [
+        256,
+        288,
+        240,
+        304,
+        240,
+        304,
+        272,
+        272
+      ]
+    },
+    "tool_now": {
+      "name": "tool_now",
+      "description": "两轮计算器，即时返回",
+      "kind": "tool",
+      "groups": 4,
+      "samples_per_prompt": 2,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        32,
+        64
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    "wait80": {
+      "name": "wait80",
+      "description": "wait80",
+      "kind": "tool",
+      "groups": 4,
+      "samples_per_prompt": 2,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        32,
+        64
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 80
+    },
+    "wait1000": {
+      "name": "wait1000",
+      "description": "wait1000",
+      "kind": "tool",
+      "groups": 4,
+      "samples_per_prompt": 2,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        32,
+        64
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 1000
+    },
+    "jitter": {
+      "name": "jitter",
+      "description": "jitter",
+      "kind": "tool",
+      "groups": 4,
+      "samples_per_prompt": 2,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        32,
+        64
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 250,
+      "waits": [
+        0,
+        80,
+        250,
+        1000,
+        250,
+        80,
+        1000,
+        0
+      ]
+    },
+    "independent": {
+      "name": "independent",
+      "description": "独立问题，无同题采样",
+      "kind": "math",
+      "groups": 8,
+      "samples_per_prompt": 1,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        64
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    "verify": {
+      "name": "verify",
+      "description": "读首答后反馈，二轮独立改答",
+      "kind": "feedback",
+      "groups": 4,
+      "samples_per_prompt": 2,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        192,
+        192
+      ],
+      "ordering": "interleaved",
+      "fixed": false,
+      "tool_wait_ms": 80
+    },
+    "verify_example": {
+      "name": "verify_example",
+      "description": "带格式示例的首答反馈",
+      "kind": "feedback",
+      "groups": 4,
+      "samples_per_prompt": 2,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        192,
+        192
+      ],
+      "ordering": "interleaved",
+      "fixed": false,
+      "tool_wait_ms": 80,
+      "variant": "example"
+    },
+    "plain": {
+      "name": "plain",
+      "description": "plain",
+      "kind": "feedback",
+      "groups": 4,
+      "samples_per_prompt": 2,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        192,
+        192
+      ],
+      "ordering": "interleaved",
+      "fixed": false,
+      "tool_wait_ms": 80,
+      "format5": "plain"
+    },
+    "arith_dev": {
+      "name": "arith_dev",
+      "description": "arith_dev",
+      "kind": "feedback",
+      "groups": 4,
+      "samples_per_prompt": 2,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        192,
+        192
+      ],
+      "ordering": "interleaved",
+      "fixed": false,
+      "tool_wait_ms": 80,
+      "format5": "arith_dev"
+    },
+    "arith_eval": {
+      "name": "arith_eval",
+      "description": "arith_eval",
+      "kind": "feedback",
+      "groups": 4,
+      "samples_per_prompt": 2,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        192,
+        192
+      ],
+      "ordering": "interleaved",
+      "fixed": false,
+      "tool_wait_ms": 80,
+      "format5": "arith_eval"
+    },
+    "heldout": {
+      "name": "heldout",
+      "description": "独立新题交错",
+      "kind": "math",
+      "groups": 4,
+      "samples_per_prompt": 4,
+      "concurrency": 8,
+      "prompt_tokens": 1024,
+      "output_tokens": [
+        128
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 0,
+      "variant": "heldout"
+    },
+    "shared_c32": {
+      "name": "shared_c32",
+      "groups": 4,
+      "samples_per_prompt": 8,
+      "concurrency": 32,
+      "prompt_tokens": 4608,
+      "output_tokens": [
+        512
+      ],
+      "kind": "scale",
+      "fixed": true,
+      "ordering": "grouped"
+    },
+    "gsm_c32": {
+      "name": "gsm_c32",
+      "groups": 4,
+      "samples_per_prompt": 8,
+      "concurrency": 32,
+      "prompt_tokens": 4608,
+      "output_tokens": [
+        512
+      ],
+      "kind": "gsm",
+      "fixed": true,
+      "ordering": "interleaved",
+      "description": "gsm_c32"
+    },
+    "mixed_c32": {
+      "name": "mixed_c32",
+      "groups": 8,
+      "samples_per_prompt": 8,
+      "concurrency": 32,
+      "prompt_tokens": 4608,
+      "shared_prefix_tokens": 2048,
+      "output_tokens": [
+        768,
+        256,
+        768,
+        256,
+        512,
+        1024,
+        256,
+        256
+      ],
+      "kind": "scale",
+      "fixed": true,
+      "ordering": "grouped"
+    },
+    "tool_c32": {
+      "name": "tool_c32",
+      "groups": 4,
+      "samples_per_prompt": 8,
+      "concurrency": 32,
+      "prompt_tokens": 5120,
+      "output_tokens": [
+        768,
+        1024
+      ],
+      "turns": 2,
+      "tool_wait_ms": 250,
+      "kind": "scale",
+      "fixed": true,
+      "ordering": "grouped"
+    },
+    "fanout_c32": {
+      "name": "fanout_c32",
+      "groups": 1,
+      "samples_per_prompt": 32,
+      "concurrency": 32,
+      "prompt_tokens": 4608,
+      "output_tokens": [
+        512
+      ],
+      "kind": "scale",
+      "fixed": true,
+      "ordering": "grouped"
+    },
+    "shared_c16": {
+      "name": "shared_c16",
+      "groups": 4,
+      "samples_per_prompt": 8,
+      "concurrency": 16,
+      "prompt_tokens": 4608,
+      "output_tokens": [
+        512
+      ],
+      "kind": "scale",
+      "fixed": true,
+      "ordering": "grouped"
+    },
+    "independent_c32": {
+      "name": "independent_c32",
+      "groups": 32,
+      "samples_per_prompt": 1,
+      "concurrency": 32,
+      "prompt_tokens": 4608,
+      "output_tokens": [
+        512
+      ],
+      "kind": "scale",
+      "fixed": true,
+      "ordering": "grouped"
+    },
+    "long_c32": {
+      "name": "long_c32",
+      "groups": 4,
+      "samples_per_prompt": 8,
+      "concurrency": 32,
+      "prompt_tokens": 6656,
+      "output_tokens": [
+        1536
+      ],
+      "kind": "scale",
+      "fixed": true,
+      "ordering": "grouped"
+    }
+  },
+  "sources": {
+    "adaptive.py": "e3d0d009e644980305c50264cbb4aad33ebd4b04aeae0879c4f624a88840ac50",
+    "admission.py": "289f6d00c081cc47e1cc93c7358ddb469ad4c2486b531d669a0e53547ac747d1",
+    "affinity.py": "5ebfd1773a1b3ab413c7120569245908458275c7cf78eefe74e181fe35b4aff6",
+    "arrival5.py": "4fcf87e60a96d62d1e362a6cd710f74ecfc20bd1535ff1d9bebba97f03845967",
+    "balanced.py": "e6cfba59b541a07b5d0196206c341eb64f23e6594a09b91f9db3e924043ea498",
+    "client.py": "2c1d8e2531e0d9c4801a10c7bf6a10ac9033a25b7c4bff95b8c0450619b4f4e7",
+    "cohort.py": "1447a6e45ce17e737bd835fb503af4f9326c4b40337aa1ecd1f0fae36a899efe",
+    "dispatch5.py": "2a4048e88a1185f79145b7db3678a49e0ebeead6b75b1ed7042eb8a78ab9b3e7",
+    "local.py": "a2ae20817f8856aa6e3a7b316cd59e90c6073f3fb9aebfffb6af0351f2bb0ec1",
+    "plans5.py": "1ca65747c31e53106bdfdc5fcb60b3e716799cd1e456bdd934fcbe00a224f697",
+    "probe5.py": "edd283fb6a0f82c829f359f405b14bec89df6d26f960427093d18841a1f564f5",
+    "round3_probe.py": "91eb66081686ff73c50e289baf4d9e1e5eb73ab0256c4146f988275259b81fe5",
+    "round4_probe.py": "47c49a1c7282eacad5b49ed5fa749eaaed4af46f642197f32f50b174557a0a4a",
+    "runner.py": "7033746fb2a59b343c329116705cf1d17cf8e5bf42d06ce9714ba18dfc20e691",
+    "scheduler.py": "f86cd25257a707dd5abe7e5aa8a9e6b15ca6b944afb61209ad9e94c483b6f979",
+    "study4.py": "7d28a60cff34be9e8ea46867e90724a01b844be23bc9e077fb4332e287e10832",
+    "study5.py": "f15cb4d1ac026dbf358dce8e3747daa7f0358eb6e7874290fc480c7b1e6b2997",
+    "telemetry.py": "699511ac85837a5b3b307deccf75f7e717b721a0306f40574e418009667f4b48",
+    "wave.py": "ef51b98f1bafad7f888ac65c0915af329c6ad2302ee9428986b3fbf843f8ac2a"
+  },
+  "models": {
+    "qwen": {
+      "name": "Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "shape": [
+        2048,
+        16,
+        2048
+      ],
+      "pool": 148,
+      "files": {
+        "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+        "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+        "config.json": "18e18afcaccafade98daf13a54092927904649e1dd4eba8299ab717d5d94ff45",
+        "model.safetensors": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe"
+      }
+    },
+    "qwen3b": {
+      "name": "Qwen2.5-3B-Instruct-AWQ",
+      "revision": "3559b226e8ce77211e2c1bd7ddfb7686fec4d6dd",
+      "shape": [
+        8192,
+        32,
+        4096
+      ],
+      "pool": 1536,
+      "weights_sha256": "ff45904d41a1fe1ee1d3678d8b04e65d6270d04c05ab38ed3f68d41f121ed6d2",
+      "files": {
+        "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+        "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+        "config.json": "9366ca39ab036f807f40ff93f03d77ce910d512174150821a87a87080c2b8c65",
+        "model.safetensors": "ff45904d41a1fe1ee1d3678d8b04e65d6270d04c05ab38ed3f68d41f121ed6d2"
+      }
+    },
+    "smol": {
+      "name": "SmolLM2-135M-Instruct",
+      "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+      "shape": [
+        2048,
+        16,
+        2048
+      ],
+      "pool": 148,
+      "files": {
+        "tokenizer.json": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+        "tokenizer_config.json": "4ec77d44f62efeb38d7e044a1db318f6a939438425312dfa333b8382dbad98df",
+        "config.json": "8eb740e8bbe4cff95ea7b4588d17a2432deb16e8075bc5828ff7ba9be94d982a",
+        "model.safetensors": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c"
+      }
+    }
+  },
+  "created_utc": "2026-12-27T01:32:03.921907+00:00",
+  "seed": 42,
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "plans": {
+    "qwen": {
+      "arith_dev": "89a6b87c861b33dd5e40bb61bd32e77d548afbbe63251bb423ce32e335274273",
+      "arith_eval": "3fca285c82d4a33de8215194135cbdd4f42e93ab7dedf69f32c484bfbd654d4b",
+      "fanout": "bbdd3216dd385414f7bf16fd183ebfdaa576d848a2fe30aa5cae8663fb8c97d7",
+      "four": "6bc7e7db6143896cac822b705bf69214725a6a06d18eaeddd6aeda1c105e970e",
+      "grouped": "84b62771addb0c7e7ee41b3f821fab53e8a5c990deef1269e76b347f69b4dad8",
+      "heldout": "10a7cfaf41614ff996125d4319dfb24796570fdf2ee1564c3011c2699933733c",
+      "independent": "430e5b7def91e449fdb745cdd80fd7bcfffd73a309eb2507f53d6d0244902409",
+      "jitter": "c0c7d97d2d5ee1ebb7c456b37f67e0c8410f3b93d0626099d7104bbf495ffcb4",
+      "long_tool": "d5b43b975b6ae02c22f27d49692d0c21104b55066273727f6fef54fdd59e6a40",
+      "mixed_c8": "6298a2e5c5f36b56cb2348d7689c39b06821a2f7056dfa656633fc58b3b2cc35",
+      "mixed_odd": "1b6652a26ac64213e19ee0ed7341b5f153ffd12674d43ca8ff7dbda7b9562ea1",
+      "multi_eos": "d5b43b975b6ae02c22f27d49692d0c21104b55066273727f6fef54fdd59e6a40",
+      "plain": "9908645d291e480e4e59f54bb0297a0446a67dfedccd82e3f52a67f1306ab5b4",
+      "random": "0233099c9bf4139d06f4b3fa656fe9fad14e36ab19e8b8bb9251cd19d281b89e",
+      "stream_front": "da4a7b9a95ab51cbe5c1b69e60e119bf6ccdc17427242d094cc166add2a8da0a",
+      "stream_tail": "f7ed716d89be066e9a58181d92e140f61601482936b1e7506bb0bb0e6e3c7750",
+      "tool_now": "b2780f5cd00f8ade47759c63d13507667f0dd864f9f04d9b9595ca0ebf59e116",
+      "tool_wait": "9f0f71015ed6d5ca7bc2d66539c158b5207b77afcb8ecb737d36ad361da57a8e",
+      "verify": "63d8f82a42040819f544bf2fe757d7678264b1913d8efcbf655dba40269c371c",
+      "verify_example": "e2485741a0fc29d30e40058c9fe5d11c25fb58cbef99d481f4f7100af2ccf285",
+      "wait1000": "cc84e7740b625325c320ad6a921f2bcbc3bbbb0290d483abb7c355b57e9bafd4",
+      "wait80": "1ce562954b0ca2d2f34decdc5bb93a1315afc3cef5335b2ed2a3cf1bd2364e3f"
+    },
+    "qwen3b": {
+      "fanout_c32": "46220f0c4e7251c9a916ec1a4fb311a5521ddffc3ea8e3baf9e80273d8dc0429",
+      "gsm_c32": "00d668a4d2ad73deee0f5de000a0ba92d83b4181d22c050deeac19408effc3c9",
+      "independent_c32": "c33e2edfb60f290cd18de3c64b50e99a535884d88d003565a45fa2d3aee9d6ac",
+      "long_c32": "cbcaf10571f85d1621e532921031334fa8ebcd5c66668ebe37d1f9550cf523c3",
+      "mixed_c32": "e1abb91d000187320029ecd0fbc36a260235614c6d43f268b62af878201e68ff",
+      "shared_c16": "28cf76296cb160cc9d8cd6e21882268524eae880cb2c9e1dcc00b0f31a6dff4d",
+      "shared_c32": "28cf76296cb160cc9d8cd6e21882268524eae880cb2c9e1dcc00b0f31a6dff4d",
+      "tool_c32": "187cca759eabf363480b8985ca3b726a484ef345048797491b2bc53230b60709"
+    },
+    "smol": {
+      "four": "d7c930f37fc1a08685b265a095945754f9d80baf8a8ba9e73758d1685d013a1d",
+      "grouped": "c66f74162baa84d56025fc8e59bacb6787421efd31127b8d1f9c71e9ec2816d2",
+      "mixed_c8": "2fb9c151ab666c2fcadc6a4ef186bbdda31589a8b1424eb8e1f80165c134d85b",
+      "multi_eos": "afee8b46ff7f4fbe6a92fe9d8787cd5d5df377656775bf08dafdba0707eb40b1"
+    }
+  },
+  "schedule": {
+    "qwen-ablate": [
+      [
+        55,
+        "multi_eos",
+        "balanced",
+        "055-multi_eos-balanced"
+      ],
+      [
+        55,
+        "multi_eos",
+        "cohort",
+        "055-multi_eos-cohort"
+      ],
+      [
+        55,
+        "multi_eos",
+        "no_group",
+        "055-multi_eos-no_group"
+      ],
+      [
+        55,
+        "multi_eos",
+        "no_release",
+        "055-multi_eos-no_release"
+      ],
+      [
+        55,
+        "multi_eos",
+        "no_fair",
+        "055-multi_eos-no_fair"
+      ],
+      [
+        55,
+        "multi_eos",
+        "no_history",
+        "055-multi_eos-no_history"
+      ],
+      [
+        55,
+        "multi_eos",
+        "static",
+        "055-multi_eos-static"
+      ],
+      [
+        56,
+        "four",
+        "no_release",
+        "056-four-no_release"
+      ],
+      [
+        56,
+        "four",
+        "no_fair",
+        "056-four-no_fair"
+      ],
+      [
+        56,
+        "four",
+        "no_history",
+        "056-four-no_history"
+      ],
+      [
+        56,
+        "four",
+        "static",
+        "056-four-static"
+      ],
+      [
+        56,
+        "four",
+        "balanced",
+        "056-four-balanced"
+      ],
+      [
+        56,
+        "four",
+        "cohort",
+        "056-four-cohort"
+      ],
+      [
+        56,
+        "four",
+        "no_group",
+        "056-four-no_group"
+      ],
+      [
+        56,
+        "grouped",
+        "no_fair",
+        "056-grouped-no_fair"
+      ],
+      [
+        56,
+        "grouped",
+        "no_history",
+        "056-grouped-no_history"
+      ],
+      [
+        56,
+        "grouped",
+        "static",
+        "056-grouped-static"
+      ],
+      [
+        56,
+        "grouped",
+        "balanced",
+        "056-grouped-balanced"
+      ],
+      [
+        56,
+        "grouped",
+        "cohort",
+        "056-grouped-cohort"
+      ],
+      [
+        56,
+        "grouped",
+        "no_group",
+        "056-grouped-no_group"
+      ],
+      [
+        56,
+        "grouped",
+        "no_release",
+        "056-grouped-no_release"
+      ],
+      [
+        56,
+        "mixed_c8",
+        "no_history",
+        "056-mixed_c8-no_history"
+      ],
+      [
+        56,
+        "mixed_c8",
+        "static",
+        "056-mixed_c8-static"
+      ],
+      [
+        56,
+        "mixed_c8",
+        "balanced",
+        "056-mixed_c8-balanced"
+      ],
+      [
+        56,
+        "mixed_c8",
+        "cohort",
+        "056-mixed_c8-cohort"
+      ],
+      [
+        56,
+        "mixed_c8",
+        "no_group",
+        "056-mixed_c8-no_group"
+      ],
+      [
+        56,
+        "mixed_c8",
+        "no_release",
+        "056-mixed_c8-no_release"
+      ],
+      [
+        56,
+        "mixed_c8",
+        "no_fair",
+        "056-mixed_c8-no_fair"
+      ],
+      [
+        56,
+        "stream_tail",
+        "static",
+        "056-stream_tail-static"
+      ],
+      [
+        56,
+        "stream_tail",
+        "balanced",
+        "056-stream_tail-balanced"
+      ],
+      [
+        56,
+        "stream_tail",
+        "cohort",
+        "056-stream_tail-cohort"
+      ],
+      [
+        56,
+        "stream_tail",
+        "no_group",
+        "056-stream_tail-no_group"
+      ],
+      [
+        56,
+        "stream_tail",
+        "no_release",
+        "056-stream_tail-no_release"
+      ],
+      [
+        56,
+        "stream_tail",
+        "no_fair",
+        "056-stream_tail-no_fair"
+      ],
+      [
+        56,
+        "stream_tail",
+        "no_history",
+        "056-stream_tail-no_history"
+      ],
+      [
+        56,
+        "tool_wait",
+        "balanced",
+        "056-tool_wait-balanced"
+      ],
+      [
+        56,
+        "tool_wait",
+        "cohort",
+        "056-tool_wait-cohort"
+      ],
+      [
+        56,
+        "tool_wait",
+        "no_group",
+        "056-tool_wait-no_group"
+      ],
+      [
+        56,
+        "tool_wait",
+        "no_release",
+        "056-tool_wait-no_release"
+      ],
+      [
+        56,
+        "tool_wait",
+        "no_fair",
+        "056-tool_wait-no_fair"
+      ],
+      [
+        56,
+        "tool_wait",
+        "no_history",
+        "056-tool_wait-no_history"
+      ],
+      [
+        56,
+        "tool_wait",
+        "static",
+        "056-tool_wait-static"
+      ],
+      [
+        56,
+        "multi_eos",
+        "cohort",
+        "056-multi_eos-cohort"
+      ],
+      [
+        56,
+        "multi_eos",
+        "no_group",
+        "056-multi_eos-no_group"
+      ],
+      [
+        56,
+        "multi_eos",
+        "no_release",
+        "056-multi_eos-no_release"
+      ],
+      [
+        56,
+        "multi_eos",
+        "no_fair",
+        "056-multi_eos-no_fair"
+      ],
+      [
+        56,
+        "multi_eos",
+        "no_history",
+        "056-multi_eos-no_history"
+      ],
+      [
+        56,
+        "multi_eos",
+        "static",
+        "056-multi_eos-static"
+      ],
+      [
+        56,
+        "multi_eos",
+        "balanced",
+        "056-multi_eos-balanced"
+      ]
+    ]
+  },
+  "arrival_checks": {
+    "qwen/jitter/span": {
+      "decisions": 17,
+      "calls": 16,
+      "trace": "91c2920a01f2c2e6b70ce713da7554e5d037c867b98223f4672dea0198522c24"
+    },
+    "qwen/jitter/affinity": {
+      "decisions": 17,
+      "calls": 16,
+      "trace": "689aa570d8a288315847b9d8379a738f2216e94babfac0874fd58d64fcfbfaff"
+    },
+    "qwen/jitter/adaptive": {
+      "decisions": 21,
+      "calls": 16,
+      "trace": "a483adddcfb99cd4b55da0962b6c44ab04ae70d6790bdeefa2d0e2e719aeffbb"
+    },
+    "qwen/jitter/wave": {
+      "decisions": 17,
+      "calls": 16,
+      "trace": "689aa570d8a288315847b9d8379a738f2216e94babfac0874fd58d64fcfbfaff"
+    },
+    "qwen/jitter/cohort": {
+      "decisions": 17,
+      "calls": 16,
+      "trace": "689aa570d8a288315847b9d8379a738f2216e94babfac0874fd58d64fcfbfaff"
+    },
+    "qwen/stream_front/span": {
+      "decisions": 13,
+      "calls": 8,
+      "trace": "b58beb87c2423f86163edaec198031134800737977c08bfa1662803dfda5b095"
+    },
+    "qwen/stream_front/affinity": {
+      "decisions": 13,
+      "calls": 8,
+      "trace": "b58beb87c2423f86163edaec198031134800737977c08bfa1662803dfda5b095"
+    },
+    "qwen/stream_front/adaptive": {
+      "decisions": 13,
+      "calls": 8,
+      "trace": "0ad070bcd32854208ab71d0a9286a3137547464f018ad59ef0d955d31e6c3482"
+    },
+    "qwen/stream_front/wave": {
+      "decisions": 13,
+      "calls": 8,
+      "trace": "0ad070bcd32854208ab71d0a9286a3137547464f018ad59ef0d955d31e6c3482"
+    },
+    "qwen/stream_front/cohort": {
+      "decisions": 13,
+      "calls": 8,
+      "trace": "b58beb87c2423f86163edaec198031134800737977c08bfa1662803dfda5b095"
+    },
+    "qwen/stream_tail/span": {
+      "decisions": 10,
+      "calls": 8,
+      "trace": "7b1c15fbdaac838a6b7fe89fb5f4f1903ff7105bce4506028164a92b89debd78"
+    },
+    "qwen/stream_tail/affinity": {
+      "decisions": 10,
+      "calls": 8,
+      "trace": "7b1c15fbdaac838a6b7fe89fb5f4f1903ff7105bce4506028164a92b89debd78"
+    },
+    "qwen/stream_tail/adaptive": {
+      "decisions": 10,
+      "calls": 8,
+      "trace": "7b1c15fbdaac838a6b7fe89fb5f4f1903ff7105bce4506028164a92b89debd78"
+    },
+    "qwen/stream_tail/wave": {
+      "decisions": 10,
+      "calls": 8,
+      "trace": "7b1c15fbdaac838a6b7fe89fb5f4f1903ff7105bce4506028164a92b89debd78"
+    },
+    "qwen/stream_tail/cohort": {
+      "decisions": 10,
+      "calls": 8,
+      "trace": "7b1c15fbdaac838a6b7fe89fb5f4f1903ff7105bce4506028164a92b89debd78"
+    }
+  },
+  "retry": {
+    "parent": "c3f8c2009cc8c0cda0314d382418d10a347e09932fcabec451fca636d779adff",
+    "job": "qwen-ablate",
+    "case": "multi_eos",
+    "repeat": 55
+  }
+}

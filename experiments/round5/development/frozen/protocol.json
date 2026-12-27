@@ -1,0 +1,405 @@
+{
+  "config": {
+    "jobs": [
+      {
+        "id": "pilot",
+        "model": "qwen",
+        "first": 30,
+        "repeats": 2,
+        "arms": [
+          "adaptive",
+          "wave",
+          "cohort"
+        ],
+        "cases": [
+          "grouped",
+          "mixed_c8",
+          "multi_eos",
+          "four",
+          "tool_wait"
+        ]
+      },
+      {
+        "id": "pilot3b",
+        "model": "qwen3b",
+        "first": 30,
+        "repeats": 1,
+        "arms": [
+          "adaptive",
+          "cohort"
+        ],
+        "cases": [
+          "shared_c32"
+        ]
+      }
+    ]
+  },
+  "cases": {
+    "grouped": {
+      "name": "grouped",
+      "description": "同一批输入，按题排列",
+      "kind": "math",
+      "groups": 4,
+      "samples_per_prompt": 4,
+      "concurrency": 8,
+      "prompt_tokens": 1024,
+      "output_tokens": [
+        128
+      ],
+      "ordering": "grouped",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    "mixed_c8": {
+      "name": "mixed_c8",
+      "description": "第二轮长短混排对照",
+      "kind": "synthetic",
+      "groups": 8,
+      "samples_per_prompt": 1,
+      "concurrency": 8,
+      "prompt_tokens": 272,
+      "output_tokens": [
+        192,
+        64,
+        192,
+        64,
+        128,
+        256,
+        64,
+        64
+      ],
+      "ordering": "grouped",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    "multi_eos": {
+      "name": "multi_eos",
+      "description": "两轮自然结束，工具等待 250 ms",
+      "kind": "tool",
+      "groups": 4,
+      "samples_per_prompt": 2,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        64,
+        192
+      ],
+      "ordering": "interleaved",
+      "fixed": false,
+      "tool_wait_ms": 250
+    },
+    "four": {
+      "name": "four",
+      "description": "四题各四次，长前缀交错",
+      "kind": "math",
+      "groups": 4,
+      "samples_per_prompt": 4,
+      "concurrency": 8,
+      "prompt_tokens": 1024,
+      "output_tokens": [
+        128
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    "tool_wait": {
+      "name": "tool_wait",
+      "description": "两轮计算器，等待 250 ms",
+      "kind": "tool",
+      "groups": 4,
+      "samples_per_prompt": 2,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        32,
+        64
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 250
+    },
+    "shared_c32": {
+      "name": "shared_c32",
+      "groups": 4,
+      "samples_per_prompt": 8,
+      "concurrency": 32,
+      "prompt_tokens": 4608,
+      "output_tokens": [
+        512
+      ],
+      "kind": "scale",
+      "fixed": true,
+      "ordering": "grouped"
+    }
+  },
+  "sources": {
+    "adaptive.py": "e3d0d009e644980305c50264cbb4aad33ebd4b04aeae0879c4f624a88840ac50",
+    "admission.py": "289f6d00c081cc47e1cc93c7358ddb469ad4c2486b531d669a0e53547ac747d1",
+    "affinity.py": "5ebfd1773a1b3ab413c7120569245908458275c7cf78eefe74e181fe35b4aff6",
+    "balanced.py": "e6cfba59b541a07b5d0196206c341eb64f23e6594a09b91f9db3e924043ea498",
+    "client.py": "2c1d8e2531e0d9c4801a10c7bf6a10ac9033a25b7c4bff95b8c0450619b4f4e7",
+    "cohort.py": "7929d66e598de62fac2e234ca199dbf8221ab971c4c2187f4854f949f47e86c1",
+    "dispatch5.py": "b9d61bccd185904a4cc57d6c41082b2f1a9bc107bf04c5b6930477dc0b3e61c1",
+    "local.py": "a2ae20817f8856aa6e3a7b316cd59e90c6073f3fb9aebfffb6af0351f2bb0ec1",
+    "plans5.py": "1ca65747c31e53106bdfdc5fcb60b3e716799cd1e456bdd934fcbe00a224f697",
+    "probe5.py": "edd283fb6a0f82c829f359f405b14bec89df6d26f960427093d18841a1f564f5",
+    "round3_probe.py": "91eb66081686ff73c50e289baf4d9e1e5eb73ab0256c4146f988275259b81fe5",
+    "round4_probe.py": "47c49a1c7282eacad5b49ed5fa749eaaed4af46f642197f32f50b174557a0a4a",
+    "runner.py": "7033746fb2a59b343c329116705cf1d17cf8e5bf42d06ce9714ba18dfc20e691",
+    "scheduler.py": "f86cd25257a707dd5abe7e5aa8a9e6b15ca6b944afb61209ad9e94c483b6f979",
+    "study4.py": "7d28a60cff34be9e8ea46867e90724a01b844be23bc9e077fb4332e287e10832",
+    "study5.py": "efd265437b77b5b5be5ef358731816ef00eea736b84755065a4e412313ab01b2",
+    "telemetry.py": "699511ac85837a5b3b307deccf75f7e717b721a0306f40574e418009667f4b48",
+    "wave.py": "ef51b98f1bafad7f888ac65c0915af329c6ad2302ee9428986b3fbf843f8ac2a"
+  },
+  "models": {
+    "qwen": {
+      "name": "Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "shape": [
+        2048,
+        16,
+        2048
+      ],
+      "pool": 148,
+      "files": {
+        "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+        "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+        "config.json": "18e18afcaccafade98daf13a54092927904649e1dd4eba8299ab717d5d94ff45",
+        "model.safetensors": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe"
+      }
+    },
+    "qwen3b": {
+      "name": "Qwen2.5-3B-Instruct-AWQ",
+      "revision": "3559b226e8ce77211e2c1bd7ddfb7686fec4d6dd",
+      "shape": [
+        8192,
+        32,
+        4096
+      ],
+      "pool": 1536,
+      "weights_sha256": "ff45904d41a1fe1ee1d3678d8b04e65d6270d04c05ab38ed3f68d41f121ed6d2",
+      "files": {
+        "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+        "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+        "config.json": "9366ca39ab036f807f40ff93f03d77ce910d512174150821a87a87080c2b8c65",
+        "model.safetensors": "ff45904d41a1fe1ee1d3678d8b04e65d6270d04c05ab38ed3f68d41f121ed6d2"
+      }
+    }
+  },
+  "created_utc": "2026-12-27T01:23:39.990823+00:00",
+  "seed": 42,
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "plans": {
+    "qwen": {
+      "four": "6bc7e7db6143896cac822b705bf69214725a6a06d18eaeddd6aeda1c105e970e",
+      "grouped": "84b62771addb0c7e7ee41b3f821fab53e8a5c990deef1269e76b347f69b4dad8",
+      "mixed_c8": "6298a2e5c5f36b56cb2348d7689c39b06821a2f7056dfa656633fc58b3b2cc35",
+      "multi_eos": "d5b43b975b6ae02c22f27d49692d0c21104b55066273727f6fef54fdd59e6a40",
+      "tool_wait": "9f0f71015ed6d5ca7bc2d66539c158b5207b77afcb8ecb737d36ad361da57a8e"
+    },
+    "qwen3b": {
+      "shared_c32": "28cf76296cb160cc9d8cd6e21882268524eae880cb2c9e1dcc00b0f31a6dff4d"
+    }
+  },
+  "schedule": {
+    "pilot": [
+      [
+        30,
+        "grouped",
+        "adaptive",
+        "030-grouped-adaptive"
+      ],
+      [
+        30,
+        "grouped",
+        "wave",
+        "030-grouped-wave"
+      ],
+      [
+        30,
+        "grouped",
+        "cohort",
+        "030-grouped-cohort"
+      ],
+      [
+        30,
+        "mixed_c8",
+        "wave",
+        "030-mixed_c8-wave"
+      ],
+      [
+        30,
+        "mixed_c8",
+        "cohort",
+        "030-mixed_c8-cohort"
+      ],
+      [
+        30,
+        "mixed_c8",
+        "adaptive",
+        "030-mixed_c8-adaptive"
+      ],
+      [
+        30,
+        "multi_eos",
+        "cohort",
+        "030-multi_eos-cohort"
+      ],
+      [
+        30,
+        "multi_eos",
+        "adaptive",
+        "030-multi_eos-adaptive"
+      ],
+      [
+        30,
+        "multi_eos",
+        "wave",
+        "030-multi_eos-wave"
+      ],
+      [
+        30,
+        "four",
+        "adaptive",
+        "030-four-adaptive"
+      ],
+      [
+        30,
+        "four",
+        "wave",
+        "030-four-wave"
+      ],
+      [
+        30,
+        "four",
+        "cohort",
+        "030-four-cohort"
+      ],
+      [
+        30,
+        "tool_wait",
+        "wave",
+        "030-tool_wait-wave"
+      ],
+      [
+        30,
+        "tool_wait",
+        "cohort",
+        "030-tool_wait-cohort"
+      ],
+      [
+        30,
+        "tool_wait",
+        "adaptive",
+        "030-tool_wait-adaptive"
+      ],
+      [
+        31,
+        "grouped",
+        "wave",
+        "031-grouped-wave"
+      ],
+      [
+        31,
+        "grouped",
+        "cohort",
+        "031-grouped-cohort"
+      ],
+      [
+        31,
+        "grouped",
+        "adaptive",
+        "031-grouped-adaptive"
+      ],
+      [
+        31,
+        "mixed_c8",
+        "cohort",
+        "031-mixed_c8-cohort"
+      ],
+      [
+        31,
+        "mixed_c8",
+        "adaptive",
+        "031-mixed_c8-adaptive"
+      ],
+      [
+        31,
+        "mixed_c8",
+        "wave",
+        "031-mixed_c8-wave"
+      ],
+      [
+        31,
+        "multi_eos",
+        "adaptive",
+        "031-multi_eos-adaptive"
+      ],
+      [
+        31,
+        "multi_eos",
+        "wave",
+        "031-multi_eos-wave"
+      ],
+      [
+        31,
+        "multi_eos",
+        "cohort",
+        "031-multi_eos-cohort"
+      ],
+      [
+        31,
+        "four",
+        "wave",
+        "031-four-wave"
+      ],
+      [
+        31,
+        "four",
+        "cohort",
+        "031-four-cohort"
+      ],
+      [
+        31,
+        "four",
+        "adaptive",
+        "031-four-adaptive"
+      ],
+      [
+        31,
+        "tool_wait",
+        "cohort",
+        "031-tool_wait-cohort"
+      ],
+      [
+        31,
+        "tool_wait",
+        "adaptive",
+        "031-tool_wait-adaptive"
+      ],
+      [
+        31,
+        "tool_wait",
+        "wave",
+        "031-tool_wait-wave"
+      ]
+    ],
+    "pilot3b": [
+      [
+        30,
+        "shared_c32",
+        "adaptive",
+        "030-shared_c32-adaptive"
+      ],
+      [
+        30,
+        "shared_c32",
+        "cohort",
+        "030-shared_c32-cohort"
+      ]
+    ]
+  }
+}

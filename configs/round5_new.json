@@ -1,0 +1,14 @@
+{
+  "purpose": "Additional unseen prompts after the main study. Same 4x4 interleaving and 1024+128 geometry. Never include in the primary gates.",
+  "jobs": [{
+    "id": "novel", "model": "qwen", "first": 68, "repeats": 2,
+    "arms": ["baseline","kv","span","affinity","adaptive","wave","cohort"],
+    "cases": ["unseen"]
+  }],
+  "questions": [
+    ["A bookshop received 18 cartons of 24 notebooks. It donated 57 notebooks and sold 89 that afternoon. How many notebooks are left from the delivery?", "286"],
+    ["A cyclist follows a 96 kilometer route. She rides one quarter of the route before breakfast and two thirds of the remaining distance before lunch. How many kilometers remain?", "24"],
+    ["Three garden beds each contain 27 red tulips and 15 white tulips. A gardener moves 16 tulips out of the beds and divides all the rest equally among five new beds. How many tulips go into each new bed?", "22"],
+    ["A science club pays 38 dollars to rent a hall. Each of the 19 visitors pays 8 dollars to attend. The club spends another 21 dollars on supplies. How many dollars does the club keep?", "93"]
+  ]
+}

@@ -1,0 +1,21 @@
+﻿scenario,reference,metric,n,estimand,ratio,cohort_sum,reference_sum,threshold,relation,passed,added_with_zero_control,allowed_with_zero_control
+grouped,adaptive,output_tokens_s,14,median of paired ratios,0.9693260781025979,3532.9144367605654,3678.95292962479,0.95,>=,True,,
+grouped,adaptive,scheduler_preemptions,14,totals,0.319672131147541,78,244,0.5,<=,True,,
+grouped,adaptive,rescheduled_tokens,14,totals,0.3972569584509883,4924,12395,0.5,<=,True,,
+grouped,adaptive,group_span_ms,14,median of paired ratios,0.6807197631231507,4520.142095960182,9969.271851911617,1,<=,True,,
+mixed_c8,span,output_tokens_s,14,median of paired ratios,0.9575312007504981,3461.5749117987934,3574.7401521997363,0.95,>=,True,,
+mixed_c8,span,p95_64,14,median of paired ratios,0.7141079947248187,31404.91733450326,44299.91441059392,0.85,<=,True,,
+mixed_c8,span,p95_128,14,median of paired ratios,1.0584971079470233,31167.88603500754,29546.823623983073,1.1,<=,True,,
+mixed_c8,span,p95_192,14,median of paired ratios,1.0498695949713737,45513.186090710224,43875.267313380755,1.1,<=,True,,
+mixed_c8,span,p95_256,14,median of paired ratios,1.0445283758192532,58594.88906200568,56508.01682297606,1.1,<=,True,,
+mixed_c8,span,ready_latency_ms_p95,14,median of paired ratios,1.0431271964801592,54018.30177750743,52246.890384183636,1.05,<=,True,,
+mixed_c8,span,scheduler_preemptions,14,totals,,0,0,1,<=,True,0,0
+mixed_c8,span,rescheduled_tokens,14,totals,,0,0,1,<=,True,0,0
+tool_wait,affinity,output_tokens_s,14,median of paired ratios,0.9946540233688513,3458.616682507256,3513.1401910608433,0.95,>=,True,,
+multi_eos,affinity,history_miss,14,median of paired ratios,0.07621812902640418,0.38888888888888906,4.815972222222222,0.3,<=,True,,
+multi_eos,affinity,first_p95,14,median of paired ratios,2.4607534812914276,75971.5618713999,31355.19313875193,1.5,<=,False,,
+multi_eos,affinity,second_p95,14,median of paired ratios,0.5755312773301126,43747.44443302334,72821.82083409352,1,<=,True,,
+four,baseline,output_tokens_s,14,median of paired ratios,1.9938137643804323,3314.7928456645946,1733.6363468402985,1.5,>=,True,,
+four,affinity,output_tokens_s,14,median of paired ratios,1.0196287879476298,3314.7928456645946,3369.7774482056125,0.95,>=,True,,
+random,affinity,output_tokens_s,14,median of paired ratios,0.981179393806006,3391.4858938932607,3416.119866068201,0.95,>=,True,,
+fanout,affinity,output_tokens_s,14,median of paired ratios,0.984449193620453,6135.670071200334,6285.348679588493,0.95,>=,True,,
