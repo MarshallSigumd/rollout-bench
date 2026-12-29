@@ -1,0 +1,6 @@
+﻿scenario,strategy,windows,states,active_ids,missing_ids,incomplete_states,waiting,reasons,feasible_wait,partial_credit,partial_chosen,exact_drain,flat_price_diff,flat_fit_diff,flat_action_diff,flat_wait_diff,strict_price_diff,strict_fit_diff,strict_action_diff,strict_wait_diff,zero_price_diff,zero_fit_diff,zero_action_diff,zero_wait_diff
+all,all,24,513,1215,416,236,273,"{""complete"": 277, ""partial"": 236}",0,119,24,0,74,1,1,1,119,23,19,19,342,114,110,110
+long_tool,keep_root6,6,127,300,95,60,67,"{""complete"": 67, ""partial"": 60}",0,32,6,0,17,1,1,1,32,5,4,4,89,27,26,26
+long_tool,root6,6,127,304,117,66,67,"{""complete"": 61, ""partial"": 66}",0,35,6,0,20,0,0,0,35,6,3,3,85,27,24,24
+multi_eos,keep_root6,6,127,294,95,55,67,"{""complete"": 72, ""partial"": 55}",0,27,6,0,16,0,0,0,27,6,6,6,82,30,30,30
+multi_eos,root6,6,132,317,109,55,72,"{""complete"": 77, ""partial"": 55}",0,25,6,0,21,0,0,0,25,6,6,6,86,30,30,30

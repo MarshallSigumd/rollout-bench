@@ -1,0 +1,11 @@
+{
+  "phase": "pilot",
+  "jobs": [
+    {"name": "development", "model": "qwen", "first": 92, "repeats": 2, "starts": 1,
+     "blocks": [
+       {"cases":["multi_eos","long_tool"],"arms":["affinity","cohort","nearest6","queue6","tide"]},
+       {"cases":["grouped"],"arms":["adaptive","cohort","reserve6","pair6","after6","tide"]},
+       {"cases":["stream_front","stream_tail"],"arms":["span","cohort","tide"]}
+     ]}
+  ]
+}

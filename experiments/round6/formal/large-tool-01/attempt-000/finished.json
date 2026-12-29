@@ -1,0 +1,66 @@
+{
+  "end": "2026-12-28T11:26:37.988807+00:00",
+  "rows": [
+    {
+      "window": "before-fanout_c32-affinity",
+      "sha": "108da2d757f3f97f4669bbf738c0527fd71303b180f5a4488435e41d82d17705",
+      "tokens_s": 625.2328928367353,
+      "stall": 0.0006704157386081401
+    },
+    {
+      "window": "121-tool_c32-kv",
+      "sha": "a54a3afba0a24d4d6cda7981c6720c1e1f1cbf54dc496350d3a7e3c88e75bbd9",
+      "tokens_s": 252.80794762838428,
+      "stall": 0.0007246978942356492
+    },
+    {
+      "window": "121-tool_c32-span",
+      "sha": "05a99e4cb50f45f5ce35de5580f609049e4a70331ead1460c3d056f2366af113",
+      "tokens_s": 267.0067580081294,
+      "stall": 0.0001852154509634377
+    },
+    {
+      "window": "121-tool_c32-affinity",
+      "sha": "6ad336c65bdf749cda375d6c03e40926ecb6d2d3f55e61b919f86239454ba542",
+      "tokens_s": 274.6075573433725,
+      "stall": 0.0001765238521692138
+    },
+    {
+      "window": "121-tool_c32-adaptive",
+      "sha": "d78dbaa0541c708af00a9b51c5747f1c3c935ee9c9c1ca06609623207dac0c7c",
+      "tokens_s": 243.43812056955036,
+      "stall": 0.0002020259612127569
+    },
+    {
+      "window": "121-tool_c32-wave",
+      "sha": "a43a70da141abd66c2f89d09bac7a4c0cbde0c072456cad5243918fc7e4b2320",
+      "tokens_s": 242.34876826158026,
+      "stall": 4.048302963130715e-05
+    },
+    {
+      "window": "121-tool_c32-cohort",
+      "sha": "1ae680f069d2c53e23e1c7473e7808477a9dc8fd7c0b4080f09c0557d56737e3",
+      "tokens_s": 274.16963575257836,
+      "stall": 0.00011806066573030163
+    },
+    {
+      "window": "121-tool_c32-tide",
+      "sha": "24eef9d71254635f47909c33cc3c0fdd900d377e14b51fd21b02a9c54980a84e",
+      "tokens_s": 271.69844565452615,
+      "stall": 4.781634893878135e-05
+    },
+    {
+      "window": "121-tool_c32-baseline",
+      "sha": "93e1efd55282de6ce2a80502e0ed60d61567159a8e4e7d4dd4bd30020d6a8dd3",
+      "tokens_s": 238.19465647065712,
+      "stall": 0.00013903134323956063
+    },
+    {
+      "window": "after-fanout_c32-affinity",
+      "sha": "ceb5e73042c1191dd1979518b916818baaa90418ebfccb8540983e5c168926eb",
+      "tokens_s": 670.3287767218276,
+      "stall": 0.0
+    }
+  ],
+  "drift": 0.07212653780975642
+}

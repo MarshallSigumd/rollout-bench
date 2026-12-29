@@ -1,0 +1,301 @@
+{
+  "job": "ablate-3b-01",
+  "model": "qwen3b",
+  "pool": 1536,
+  "apc": "on",
+  "kv_budget_bytes": 906559488,
+  "revision5": 2,
+  "revision6": 1,
+  "protocol": "48e8b6f6ccb7ed0ed503afd46226f1d6615f985cdd58574b7384001027ae5f12",
+  "gpu": {
+    "gpu_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "driver": "621.47",
+    "memory_mib": "6144",
+    "initial_free_mib": "4408"
+  },
+  "packages": {
+    "vllm": "0.12.0",
+    "torch": "2.9.0",
+    "transformers": "4.57.3",
+    "nvidia-cuda-runtime-cu12": "12.8.90"
+  },
+  "created_utc": "2026-12-28T15:52:32.586612+00:00",
+  "order": [
+    [
+      91,
+      "fanout_c32",
+      "affinity",
+      "before-fanout_c32-affinity",
+      "before"
+    ],
+    [
+      131,
+      "shared_c32",
+      "static",
+      "131-shared_c32-static",
+      "test"
+    ],
+    [
+      131,
+      "shared_c32",
+      "balanced",
+      "131-shared_c32-balanced",
+      "test"
+    ],
+    [
+      131,
+      "shared_c32",
+      "no_width",
+      "131-shared_c32-no_width",
+      "test"
+    ],
+    [
+      131,
+      "shared_c32",
+      "no_handoff",
+      "131-shared_c32-no_handoff",
+      "test"
+    ],
+    [
+      131,
+      "shared_c32",
+      "no_arrival",
+      "131-shared_c32-no_arrival",
+      "test"
+    ],
+    [
+      131,
+      "shared_c32",
+      "no_route",
+      "131-shared_c32-no_route",
+      "test"
+    ],
+    [
+      131,
+      "shared_c32",
+      "tide",
+      "131-shared_c32-tide",
+      "test"
+    ],
+    [
+      131,
+      "shared_c32",
+      "cohort",
+      "131-shared_c32-cohort",
+      "test"
+    ],
+    [
+      131,
+      "gsm_c32",
+      "balanced",
+      "131-gsm_c32-balanced",
+      "test"
+    ],
+    [
+      131,
+      "gsm_c32",
+      "no_width",
+      "131-gsm_c32-no_width",
+      "test"
+    ],
+    [
+      131,
+      "gsm_c32",
+      "no_handoff",
+      "131-gsm_c32-no_handoff",
+      "test"
+    ],
+    [
+      131,
+      "gsm_c32",
+      "no_arrival",
+      "131-gsm_c32-no_arrival",
+      "test"
+    ],
+    [
+      131,
+      "gsm_c32",
+      "no_route",
+      "131-gsm_c32-no_route",
+      "test"
+    ],
+    [
+      131,
+      "gsm_c32",
+      "tide",
+      "131-gsm_c32-tide",
+      "test"
+    ],
+    [
+      131,
+      "gsm_c32",
+      "cohort",
+      "131-gsm_c32-cohort",
+      "test"
+    ],
+    [
+      131,
+      "gsm_c32",
+      "static",
+      "131-gsm_c32-static",
+      "test"
+    ],
+    [
+      131,
+      "mixed_c32",
+      "no_width",
+      "131-mixed_c32-no_width",
+      "test"
+    ],
+    [
+      131,
+      "mixed_c32",
+      "no_handoff",
+      "131-mixed_c32-no_handoff",
+      "test"
+    ],
+    [
+      131,
+      "mixed_c32",
+      "no_arrival",
+      "131-mixed_c32-no_arrival",
+      "test"
+    ],
+    [
+      131,
+      "mixed_c32",
+      "no_route",
+      "131-mixed_c32-no_route",
+      "test"
+    ],
+    [
+      131,
+      "mixed_c32",
+      "tide",
+      "131-mixed_c32-tide",
+      "test"
+    ],
+    [
+      131,
+      "mixed_c32",
+      "cohort",
+      "131-mixed_c32-cohort",
+      "test"
+    ],
+    [
+      131,
+      "mixed_c32",
+      "static",
+      "131-mixed_c32-static",
+      "test"
+    ],
+    [
+      131,
+      "mixed_c32",
+      "balanced",
+      "131-mixed_c32-balanced",
+      "test"
+    ],
+    [
+      131,
+      "tool_c32",
+      "no_handoff",
+      "131-tool_c32-no_handoff",
+      "test"
+    ],
+    [
+      131,
+      "tool_c32",
+      "no_arrival",
+      "131-tool_c32-no_arrival",
+      "test"
+    ],
+    [
+      131,
+      "tool_c32",
+      "no_route",
+      "131-tool_c32-no_route",
+      "test"
+    ],
+    [
+      131,
+      "tool_c32",
+      "tide",
+      "131-tool_c32-tide",
+      "test"
+    ],
+    [
+      131,
+      "tool_c32",
+      "cohort",
+      "131-tool_c32-cohort",
+      "test"
+    ],
+    [
+      131,
+      "tool_c32",
+      "static",
+      "131-tool_c32-static",
+      "test"
+    ],
+    [
+      131,
+      "tool_c32",
+      "balanced",
+      "131-tool_c32-balanced",
+      "test"
+    ],
+    [
+      131,
+      "tool_c32",
+      "no_width",
+      "131-tool_c32-no_width",
+      "test"
+    ],
+    [
+      91,
+      "fanout_c32",
+      "affinity",
+      "after-fanout_c32-affinity",
+      "after"
+    ]
+  ],
+  "warmups": 4,
+  "interval_s": 0.2,
+  "python": "3.12.3",
+  "host_kib": {
+    "MemTotal": 6071288,
+    "SwapTotal": 0
+  },
+  "flags": [
+    "--dtype",
+    "half",
+    "--enforce-eager",
+    "--gpu-memory-utilization",
+    "0.45",
+    "--max-model-len",
+    "8192",
+    "--max-num-seqs",
+    "32",
+    "--max-num-batched-tokens",
+    "4096",
+    "--block-size",
+    "16",
+    "--kv-cache-memory-bytes",
+    "906559488",
+    "--enable-prefix-caching",
+    "--no-async-scheduling",
+    "--enable-prompt-tokens-details",
+    "--disable-uvicorn-access-log",
+    "--generation-config",
+    "vllm",
+    "--seed",
+    "42",
+    "--swap-space",
+    "0",
+    "--scheduler-cls",
+    "rollout_bench.probe5.LiveScheduler"
+  ],
+  "service_model": "Qwen2.5-3B-Instruct-AWQ",
+  "max_context": 8192
+}

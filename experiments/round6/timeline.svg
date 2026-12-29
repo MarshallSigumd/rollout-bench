@@ -1,0 +1,245 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 942" width="1150" height="942" role="img">
+<title>自然两轮的发出时刻　·　第 100 批</title><desc>每行是一条轨迹。各策略的窗口从 0 秒分别开始，按相同题目和采样序号排列。右列为回访补算位置数。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Inter,Segoe UI,Microsoft YaHei,Noto Sans CJK SC,sans-serif">
+<text x="30.00" y="44.00" font-size="27" fill="#173c4c" font-weight="700" text-anchor="start">自然两轮的发出时刻　·　第 100 批</text>
+<text x="30.00" y="79.00" font-size="17" fill="#4c626d" font-weight="400" text-anchor="start">每行是一条轨迹。各策略的窗口从 0 秒分别开始，按相同题目和采样序号排列。右列为回访补算位置数。</text>
+<line x1="36.00" y1="116.00" x2="66.00" y2="116.00" stroke="#cddde1" stroke-width="12" stroke-dasharray="none"/>
+<text x="79.00" y="122.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="start">客户端排队</text>
+<line x1="224.00" y1="116.00" x2="254.00" y2="116.00" stroke="#3066a1" stroke-width="12" stroke-dasharray="none"/>
+<text x="267.00" y="122.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="start">首轮调用</text>
+<line x1="412.00" y1="116.00" x2="442.00" y2="116.00" stroke="#d9aa43" stroke-width="12" stroke-dasharray="none"/>
+<text x="455.00" y="122.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="start">工具等待</text>
+<line x1="600.00" y1="116.00" x2="630.00" y2="116.00" stroke="#168776" stroke-width="12" stroke-dasharray="none"/>
+<text x="643.00" y="122.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="start">二轮调用</text>
+<text x="1100.00" y="122.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="end">单位　秒</text>
+<text x="30.00" y="168.00" font-size="20" fill="#173c4c" font-weight="700" text-anchor="start">Affinity</text>
+<text x="1103.00" y="168.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="end">补算</text>
+<text x="155.00" y="168.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="middle">0</text>
+<line x1="155.00" y1="178.00" x2="155.00" y2="384.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="257.50" y="168.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="middle">1</text>
+<line x1="257.50" y1="178.00" x2="257.50" y2="384.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="360.00" y="168.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="middle">2</text>
+<line x1="360.00" y1="178.00" x2="360.00" y2="384.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="462.50" y="168.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="middle">3</text>
+<line x1="462.50" y1="178.00" x2="462.50" y2="384.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="565.00" y="168.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="middle">4</text>
+<line x1="565.00" y1="178.00" x2="565.00" y2="384.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="667.50" y="168.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="middle">5</text>
+<line x1="667.50" y1="178.00" x2="667.50" y2="384.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="770.00" y="168.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="middle">6</text>
+<line x1="770.00" y1="178.00" x2="770.00" y2="384.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="872.50" y="168.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="middle">7</text>
+<line x1="872.50" y1="178.00" x2="872.50" y2="384.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="975.00" y="168.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="middle">8</text>
+<line x1="975.00" y1="178.00" x2="975.00" y2="384.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="30.00" y="201.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="start">题 1  ·  A</text>
+<text x="1103.00" y="201.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="end">64</text>
+<line x1="155.00" y1="196.00" x2="155.01" y2="196.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="155.01" y1="196.00" x2="255.68" y2="196.00" stroke="#3066a1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="255.68" y1="196.00" x2="281.31" y2="196.00" stroke="#d9aa43" stroke-width="13" stroke-dasharray="none"/>
+<line x1="281.31" y1="196.00" x2="281.35" y2="196.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="281.35" y1="196.00" x2="381.85" y2="196.00" stroke="#168776" stroke-width="13" stroke-dasharray="none"/>
+<text x="30.00" y="226.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="start">题 1  ·  B</text>
+<text x="1103.00" y="226.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="end">64</text>
+<line x1="155.00" y1="221.00" x2="155.05" y2="221.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="155.05" y1="221.00" x2="257.03" y2="221.00" stroke="#3066a1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="257.03" y1="221.00" x2="282.65" y2="221.00" stroke="#d9aa43" stroke-width="13" stroke-dasharray="none"/>
+<line x1="282.65" y1="221.00" x2="282.76" y2="221.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="282.76" y1="221.00" x2="481.11" y2="221.00" stroke="#168776" stroke-width="13" stroke-dasharray="none"/>
+<text x="30.00" y="251.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="start">题 2  ·  A</text>
+<text x="1103.00" y="251.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="end">304</text>
+<line x1="155.00" y1="246.00" x2="155.22" y2="246.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="155.22" y1="246.00" x2="257.04" y2="246.00" stroke="#3066a1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="257.04" y1="246.00" x2="282.67" y2="246.00" stroke="#d9aa43" stroke-width="13" stroke-dasharray="none"/>
+<line x1="282.67" y1="246.00" x2="351.28" y2="246.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="351.28" y1="246.00" x2="633.43" y2="246.00" stroke="#168776" stroke-width="13" stroke-dasharray="none"/>
+<text x="30.00" y="276.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="start">题 2  ·  B</text>
+<text x="1103.00" y="276.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="end">64</text>
+<line x1="155.00" y1="271.00" x2="155.58" y2="271.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="155.58" y1="271.00" x2="257.09" y2="271.00" stroke="#3066a1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="257.09" y1="271.00" x2="282.71" y2="271.00" stroke="#d9aa43" stroke-width="13" stroke-dasharray="none"/>
+<line x1="282.71" y1="271.00" x2="351.31" y2="271.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="351.31" y1="271.00" x2="633.49" y2="271.00" stroke="#168776" stroke-width="13" stroke-dasharray="none"/>
+<text x="30.00" y="301.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="start">题 3  ·  A</text>
+<text x="1103.00" y="301.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="end">560</text>
+<line x1="155.00" y1="296.00" x2="155.66" y2="296.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="155.66" y1="296.00" x2="257.11" y2="296.00" stroke="#3066a1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="257.11" y1="296.00" x2="282.74" y2="296.00" stroke="#d9aa43" stroke-width="13" stroke-dasharray="none"/>
+<line x1="282.74" y1="296.00" x2="481.16" y2="296.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="481.16" y1="296.00" x2="609.66" y2="296.00" stroke="#168776" stroke-width="13" stroke-dasharray="none"/>
+<text x="30.00" y="326.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="start">题 3  ·  B</text>
+<text x="1103.00" y="326.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="end">64</text>
+<line x1="155.00" y1="321.00" x2="155.70" y2="321.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="155.70" y1="321.00" x2="257.14" y2="321.00" stroke="#3066a1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="257.14" y1="321.00" x2="282.76" y2="321.00" stroke="#d9aa43" stroke-width="13" stroke-dasharray="none"/>
+<line x1="282.76" y1="321.00" x2="481.18" y2="321.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="481.18" y1="321.00" x2="695.78" y2="321.00" stroke="#168776" stroke-width="13" stroke-dasharray="none"/>
+<text x="30.00" y="351.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="start">题 4  ·  A</text>
+<text x="1103.00" y="351.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="end">560</text>
+<line x1="155.00" y1="346.00" x2="257.09" y2="346.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="257.09" y1="346.00" x2="349.83" y2="346.00" stroke="#3066a1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="349.83" y1="346.00" x2="375.45" y2="346.00" stroke="#d9aa43" stroke-width="13" stroke-dasharray="none"/>
+<line x1="375.45" y1="346.00" x2="633.52" y2="346.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="633.52" y1="346.00" x2="839.17" y2="346.00" stroke="#168776" stroke-width="13" stroke-dasharray="none"/>
+<text x="30.00" y="376.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="start">题 4  ·  B</text>
+<text x="1103.00" y="376.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="end">64</text>
+<line x1="155.00" y1="371.00" x2="257.12" y2="371.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="257.12" y1="371.00" x2="351.22" y2="371.00" stroke="#3066a1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="351.22" y1="371.00" x2="376.84" y2="371.00" stroke="#d9aa43" stroke-width="13" stroke-dasharray="none"/>
+<line x1="376.84" y1="371.00" x2="633.54" y2="371.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="633.54" y1="371.00" x2="732.62" y2="371.00" stroke="#168776" stroke-width="13" stroke-dasharray="none"/>
+<text x="30.00" y="423.00" font-size="20" fill="#173c4c" font-weight="700" text-anchor="start">Cohort</text>
+<text x="1103.00" y="423.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="end">补算</text>
+<text x="155.00" y="423.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="middle">0</text>
+<line x1="155.00" y1="433.00" x2="155.00" y2="639.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="257.50" y="423.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="middle">1</text>
+<line x1="257.50" y1="433.00" x2="257.50" y2="639.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="360.00" y="423.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="middle">2</text>
+<line x1="360.00" y1="433.00" x2="360.00" y2="639.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="462.50" y="423.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="middle">3</text>
+<line x1="462.50" y1="433.00" x2="462.50" y2="639.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="565.00" y="423.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="middle">4</text>
+<line x1="565.00" y1="433.00" x2="565.00" y2="639.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="667.50" y="423.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="middle">5</text>
+<line x1="667.50" y1="433.00" x2="667.50" y2="639.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="770.00" y="423.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="middle">6</text>
+<line x1="770.00" y1="433.00" x2="770.00" y2="639.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="872.50" y="423.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="middle">7</text>
+<line x1="872.50" y1="433.00" x2="872.50" y2="639.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="975.00" y="423.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="middle">8</text>
+<line x1="975.00" y1="433.00" x2="975.00" y2="639.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="30.00" y="456.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="start">题 1  ·  A</text>
+<text x="1103.00" y="456.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="end">16</text>
+<line x1="155.00" y1="451.00" x2="155.04" y2="451.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="155.04" y1="451.00" x2="246.21" y2="451.00" stroke="#3066a1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="246.21" y1="451.00" x2="271.83" y2="451.00" stroke="#d9aa43" stroke-width="13" stroke-dasharray="none"/>
+<line x1="271.83" y1="451.00" x2="271.91" y2="451.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="271.91" y1="451.00" x2="365.96" y2="451.00" stroke="#168776" stroke-width="13" stroke-dasharray="none"/>
+<text x="30.00" y="481.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="start">题 1  ·  B</text>
+<text x="1103.00" y="481.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="end">16</text>
+<line x1="155.00" y1="476.00" x2="155.08" y2="476.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="155.08" y1="476.00" x2="247.99" y2="476.00" stroke="#3066a1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="247.99" y1="476.00" x2="273.61" y2="476.00" stroke="#d9aa43" stroke-width="13" stroke-dasharray="none"/>
+<line x1="273.61" y1="476.00" x2="273.93" y2="476.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="273.93" y1="476.00" x2="464.82" y2="476.00" stroke="#168776" stroke-width="13" stroke-dasharray="none"/>
+<text x="30.00" y="506.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="start">题 2  ·  A</text>
+<text x="1103.00" y="506.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="end">16</text>
+<line x1="155.00" y1="501.00" x2="155.12" y2="501.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="155.12" y1="501.00" x2="247.93" y2="501.00" stroke="#3066a1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="247.93" y1="501.00" x2="273.56" y2="501.00" stroke="#d9aa43" stroke-width="13" stroke-dasharray="none"/>
+<line x1="273.56" y1="501.00" x2="273.72" y2="501.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="273.72" y1="501.00" x2="539.01" y2="501.00" stroke="#168776" stroke-width="13" stroke-dasharray="none"/>
+<text x="30.00" y="531.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="start">题 2  ·  B</text>
+<text x="1103.00" y="531.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="end">16</text>
+<line x1="155.00" y1="526.00" x2="155.15" y2="526.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="155.15" y1="526.00" x2="247.95" y2="526.00" stroke="#3066a1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="247.95" y1="526.00" x2="273.57" y2="526.00" stroke="#d9aa43" stroke-width="13" stroke-dasharray="none"/>
+<line x1="273.57" y1="526.00" x2="273.75" y2="526.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="273.75" y1="526.00" x2="539.05" y2="526.00" stroke="#168776" stroke-width="13" stroke-dasharray="none"/>
+<text x="30.00" y="556.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="start">题 3  ·  A</text>
+<text x="1103.00" y="556.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="end">16</text>
+<line x1="155.00" y1="551.00" x2="465.19" y2="551.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="465.19" y1="551.00" x2="559.43" y2="551.00" stroke="#3066a1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="559.43" y1="551.00" x2="585.05" y2="551.00" stroke="#d9aa43" stroke-width="13" stroke-dasharray="none"/>
+<line x1="585.05" y1="551.00" x2="585.10" y2="551.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="585.10" y1="551.00" x2="709.62" y2="551.00" stroke="#168776" stroke-width="13" stroke-dasharray="none"/>
+<text x="30.00" y="581.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="start">题 3  ·  B</text>
+<text x="1103.00" y="581.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="end">16</text>
+<line x1="155.00" y1="576.00" x2="465.20" y2="576.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="465.20" y1="576.00" x2="559.40" y2="576.00" stroke="#3066a1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="559.40" y1="576.00" x2="585.02" y2="576.00" stroke="#d9aa43" stroke-width="13" stroke-dasharray="none"/>
+<line x1="585.02" y1="576.00" x2="585.08" y2="576.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="585.08" y1="576.00" x2="789.41" y2="576.00" stroke="#168776" stroke-width="13" stroke-dasharray="none"/>
+<text x="30.00" y="606.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="start">题 4  ·  A</text>
+<text x="1103.00" y="606.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="end">16</text>
+<line x1="155.00" y1="601.00" x2="539.15" y2="601.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="539.15" y1="601.00" x2="629.60" y2="601.00" stroke="#3066a1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="629.60" y1="601.00" x2="655.22" y2="601.00" stroke="#d9aa43" stroke-width="13" stroke-dasharray="none"/>
+<line x1="655.22" y1="601.00" x2="655.30" y2="601.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="655.30" y1="601.00" x2="859.70" y2="601.00" stroke="#168776" stroke-width="13" stroke-dasharray="none"/>
+<text x="30.00" y="631.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="start">题 4  ·  B</text>
+<text x="1103.00" y="631.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="end">16</text>
+<line x1="155.00" y1="626.00" x2="539.17" y2="626.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="539.17" y1="626.00" x2="629.83" y2="626.00" stroke="#3066a1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="629.83" y1="626.00" x2="655.45" y2="626.00" stroke="#d9aa43" stroke-width="13" stroke-dasharray="none"/>
+<line x1="655.45" y1="626.00" x2="655.61" y2="626.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="655.61" y1="626.00" x2="752.96" y2="626.00" stroke="#168776" stroke-width="13" stroke-dasharray="none"/>
+<text x="30.00" y="678.00" font-size="20" fill="#173c4c" font-weight="700" text-anchor="start">Tide</text>
+<text x="1103.00" y="678.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="end">补算</text>
+<text x="155.00" y="678.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="middle">0</text>
+<line x1="155.00" y1="688.00" x2="155.00" y2="894.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="257.50" y="678.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="middle">1</text>
+<line x1="257.50" y1="688.00" x2="257.50" y2="894.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="360.00" y="678.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="middle">2</text>
+<line x1="360.00" y1="688.00" x2="360.00" y2="894.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="462.50" y="678.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="middle">3</text>
+<line x1="462.50" y1="688.00" x2="462.50" y2="894.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="565.00" y="678.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="middle">4</text>
+<line x1="565.00" y1="688.00" x2="565.00" y2="894.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="667.50" y="678.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="middle">5</text>
+<line x1="667.50" y1="688.00" x2="667.50" y2="894.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="770.00" y="678.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="middle">6</text>
+<line x1="770.00" y1="688.00" x2="770.00" y2="894.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="872.50" y="678.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="middle">7</text>
+<line x1="872.50" y1="688.00" x2="872.50" y2="894.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="975.00" y="678.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="middle">8</text>
+<line x1="975.00" y1="688.00" x2="975.00" y2="894.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="30.00" y="711.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="start">题 1  ·  A</text>
+<text x="1103.00" y="711.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="end">16</text>
+<line x1="155.00" y1="706.00" x2="155.04" y2="706.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="155.04" y1="706.00" x2="258.15" y2="706.00" stroke="#3066a1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="258.15" y1="706.00" x2="283.78" y2="706.00" stroke="#d9aa43" stroke-width="13" stroke-dasharray="none"/>
+<line x1="283.78" y1="706.00" x2="283.83" y2="706.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="283.83" y1="706.00" x2="382.99" y2="706.00" stroke="#168776" stroke-width="13" stroke-dasharray="none"/>
+<text x="30.00" y="736.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="start">题 1  ·  B</text>
+<text x="1103.00" y="736.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="end">16</text>
+<line x1="155.00" y1="731.00" x2="155.25" y2="731.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="155.25" y1="731.00" x2="259.67" y2="731.00" stroke="#3066a1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="259.67" y1="731.00" x2="285.29" y2="731.00" stroke="#d9aa43" stroke-width="13" stroke-dasharray="none"/>
+<line x1="285.29" y1="731.00" x2="285.36" y2="731.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="285.36" y1="731.00" x2="487.35" y2="731.00" stroke="#168776" stroke-width="13" stroke-dasharray="none"/>
+<text x="30.00" y="761.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="start">题 2  ·  A</text>
+<text x="1103.00" y="761.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="end">16</text>
+<line x1="155.00" y1="756.00" x2="155.29" y2="756.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="155.29" y1="756.00" x2="259.85" y2="756.00" stroke="#3066a1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="259.85" y1="756.00" x2="285.48" y2="756.00" stroke="#d9aa43" stroke-width="13" stroke-dasharray="none"/>
+<line x1="285.48" y1="756.00" x2="285.61" y2="756.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="285.61" y1="756.00" x2="566.80" y2="756.00" stroke="#168776" stroke-width="13" stroke-dasharray="none"/>
+<text x="30.00" y="786.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="start">题 2  ·  B</text>
+<text x="1103.00" y="786.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="end">16</text>
+<line x1="155.00" y1="781.00" x2="155.84" y2="781.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="155.84" y1="781.00" x2="259.86" y2="781.00" stroke="#3066a1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="259.86" y1="781.00" x2="285.49" y2="781.00" stroke="#d9aa43" stroke-width="13" stroke-dasharray="none"/>
+<line x1="285.49" y1="781.00" x2="285.81" y2="781.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="285.81" y1="781.00" x2="497.26" y2="781.00" stroke="#168776" stroke-width="13" stroke-dasharray="none"/>
+<text x="30.00" y="811.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="start">题 3  ·  A</text>
+<text x="1103.00" y="811.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="end">64</text>
+<line x1="155.00" y1="806.00" x2="155.89" y2="806.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="155.89" y1="806.00" x2="259.89" y2="806.00" stroke="#3066a1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="259.89" y1="806.00" x2="285.52" y2="806.00" stroke="#d9aa43" stroke-width="13" stroke-dasharray="none"/>
+<line x1="285.52" y1="806.00" x2="487.70" y2="806.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="487.70" y1="806.00" x2="620.77" y2="806.00" stroke="#168776" stroke-width="13" stroke-dasharray="none"/>
+<text x="30.00" y="836.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="start">题 3  ·  B</text>
+<text x="1103.00" y="836.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="end">128</text>
+<line x1="155.00" y1="831.00" x2="156.45" y2="831.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="156.45" y1="831.00" x2="259.89" y2="831.00" stroke="#3066a1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="259.89" y1="831.00" x2="285.51" y2="831.00" stroke="#d9aa43" stroke-width="13" stroke-dasharray="none"/>
+<line x1="285.51" y1="831.00" x2="487.66" y2="831.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="487.66" y1="831.00" x2="706.04" y2="831.00" stroke="#168776" stroke-width="13" stroke-dasharray="none"/>
+<text x="30.00" y="861.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="start">题 4  ·  A</text>
+<text x="1103.00" y="861.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="end">16</text>
+<line x1="155.00" y1="856.00" x2="566.83" y2="856.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="566.83" y1="856.00" x2="672.90" y2="856.00" stroke="#3066a1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="672.90" y1="856.00" x2="698.52" y2="856.00" stroke="#d9aa43" stroke-width="13" stroke-dasharray="none"/>
+<line x1="698.52" y1="856.00" x2="698.59" y2="856.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="698.59" y1="856.00" x2="910.37" y2="856.00" stroke="#168776" stroke-width="13" stroke-dasharray="none"/>
+<text x="30.00" y="886.00" font-size="15" fill="#173c4c" font-weight="400" text-anchor="start">题 4  ·  B</text>
+<text x="1103.00" y="886.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="end">16</text>
+<line x1="155.00" y1="881.00" x2="566.87" y2="881.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="566.87" y1="881.00" x2="672.83" y2="881.00" stroke="#3066a1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="672.83" y1="881.00" x2="698.45" y2="881.00" stroke="#d9aa43" stroke-width="13" stroke-dasharray="none"/>
+<line x1="698.45" y1="881.00" x2="698.57" y2="881.00" stroke="#cddde1" stroke-width="13" stroke-dasharray="none"/>
+<line x1="698.57" y1="881.00" x2="796.11" y2="881.00" stroke="#168776" stroke-width="13" stroke-dasharray="none"/>
+<text x="30.00" y="922.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="start">图中为同一批的实际调用，工具等待为 250 毫秒。各自首答可能不同，整批统计见正文。</text>
+</g></svg>

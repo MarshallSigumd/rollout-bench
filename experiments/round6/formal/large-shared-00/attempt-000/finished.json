@@ -1,0 +1,66 @@
+{
+  "end": "2026-12-28T08:31:12.854788+00:00",
+  "rows": [
+    {
+      "window": "before-fanout_c32-affinity",
+      "sha": "01f19b67e765a197690f1c615929d39af7764c4416f7c743c9ec428d3c76343b",
+      "tokens_s": 657.7192447979481,
+      "stall": 0.0006188598558230693
+    },
+    {
+      "window": "120-shared_c32-baseline",
+      "sha": "e16c4e7ef8ddb60d3224fbbef6aad210f3d7c057ab34de333e2f0389856fc7c1",
+      "tokens_s": 298.67302198289235,
+      "stall": 9.134829792213583e-05
+    },
+    {
+      "window": "120-shared_c32-kv",
+      "sha": "07f66d8add7c127879c396e2e0865b6ba78d8c8764d34cf378cccfcaeaf151a5",
+      "tokens_s": 326.7757557554899,
+      "stall": 0.00036493017596790763
+    },
+    {
+      "window": "120-shared_c32-span",
+      "sha": "64475cfa031b801a10c3024d40ad2315183cba52d77609513a57e4c8a3846819",
+      "tokens_s": 326.8266011186741,
+      "stall": 0.005265231600260797
+    },
+    {
+      "window": "120-shared_c32-affinity",
+      "sha": "a14c3ffd066dabac38cc202922bbdadb2975207bc0c76984c509b7dafa7495e2",
+      "tokens_s": 338.524131262531,
+      "stall": 3.057957240408605e-05
+    },
+    {
+      "window": "120-shared_c32-adaptive",
+      "sha": "3eb81a84bca1632aff2bce6f9c072840108ffb9b0d764ace53467e2df8221b33",
+      "tokens_s": 325.6399799360516,
+      "stall": 5.763891246426694e-06
+    },
+    {
+      "window": "120-shared_c32-wave",
+      "sha": "8259fb0db07f651830f394b51234c9f2455550052b6248949b90ee0c5bd68d1e",
+      "tokens_s": 312.2039704173502,
+      "stall": 0.0051593497320770055
+    },
+    {
+      "window": "120-shared_c32-cohort",
+      "sha": "9e69bedd8f544144c947bde1ded965820fb0f277b6c9d380ddc069e7d7550249",
+      "tokens_s": 349.718986833277,
+      "stall": 0.00027253491356733886
+    },
+    {
+      "window": "120-shared_c32-tide",
+      "sha": "289357618f8854a3b24bab8118492bf4cab7d8a1b7eeae1a00fd334661abcf7d",
+      "tokens_s": 338.33656608881364,
+      "stall": 0.00029949311633215725
+    },
+    {
+      "window": "after-fanout_c32-affinity",
+      "sha": "fe6396eaba23ea6aaf03684027bc3b857b5124812eb112f81ffc5bab7cbddc67",
+      "tokens_s": 663.4241665832263,
+      "stall": 9.313205463509647e-07
+    }
+  ],
+  "drift": 0.008673794830240666
+}

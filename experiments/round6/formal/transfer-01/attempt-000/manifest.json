@@ -1,0 +1,301 @@
+{
+  "job": "transfer-01",
+  "model": "qwen",
+  "pool": 148,
+  "apc": "on",
+  "kv_budget_bytes": 29294592,
+  "revision5": 2,
+  "revision6": 1,
+  "protocol": "48e8b6f6ccb7ed0ed503afd46226f1d6615f985cdd58574b7384001027ae5f12",
+  "gpu": {
+    "gpu_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "driver": "621.47",
+    "memory_mib": "6144",
+    "initial_free_mib": "4395"
+  },
+  "packages": {
+    "vllm": "0.12.0",
+    "torch": "2.9.0",
+    "transformers": "4.57.3",
+    "nvidia-cuda-runtime-cu12": "12.8.90"
+  },
+  "created_utc": "2026-12-29T04:44:32.673025+00:00",
+  "order": [
+    [
+      91,
+      "four",
+      "affinity",
+      "before-four-affinity",
+      "before"
+    ],
+    [
+      147,
+      "independent",
+      "kv",
+      "147-independent-kv",
+      "test"
+    ],
+    [
+      147,
+      "independent",
+      "baseline",
+      "147-independent-baseline",
+      "test"
+    ],
+    [
+      147,
+      "independent",
+      "tide",
+      "147-independent-tide",
+      "test"
+    ],
+    [
+      147,
+      "independent",
+      "cohort",
+      "147-independent-cohort",
+      "test"
+    ],
+    [
+      147,
+      "independent",
+      "wave",
+      "147-independent-wave",
+      "test"
+    ],
+    [
+      147,
+      "independent",
+      "adaptive",
+      "147-independent-adaptive",
+      "test"
+    ],
+    [
+      147,
+      "independent",
+      "affinity",
+      "147-independent-affinity",
+      "test"
+    ],
+    [
+      147,
+      "independent",
+      "span",
+      "147-independent-span",
+      "test"
+    ],
+    [
+      147,
+      "unseen6",
+      "baseline",
+      "147-unseen6-baseline",
+      "test"
+    ],
+    [
+      147,
+      "unseen6",
+      "tide",
+      "147-unseen6-tide",
+      "test"
+    ],
+    [
+      147,
+      "unseen6",
+      "cohort",
+      "147-unseen6-cohort",
+      "test"
+    ],
+    [
+      147,
+      "unseen6",
+      "wave",
+      "147-unseen6-wave",
+      "test"
+    ],
+    [
+      147,
+      "unseen6",
+      "adaptive",
+      "147-unseen6-adaptive",
+      "test"
+    ],
+    [
+      147,
+      "unseen6",
+      "affinity",
+      "147-unseen6-affinity",
+      "test"
+    ],
+    [
+      147,
+      "unseen6",
+      "span",
+      "147-unseen6-span",
+      "test"
+    ],
+    [
+      147,
+      "unseen6",
+      "kv",
+      "147-unseen6-kv",
+      "test"
+    ],
+    [
+      148,
+      "independent",
+      "baseline",
+      "148-independent-baseline",
+      "test"
+    ],
+    [
+      148,
+      "independent",
+      "tide",
+      "148-independent-tide",
+      "test"
+    ],
+    [
+      148,
+      "independent",
+      "cohort",
+      "148-independent-cohort",
+      "test"
+    ],
+    [
+      148,
+      "independent",
+      "wave",
+      "148-independent-wave",
+      "test"
+    ],
+    [
+      148,
+      "independent",
+      "adaptive",
+      "148-independent-adaptive",
+      "test"
+    ],
+    [
+      148,
+      "independent",
+      "affinity",
+      "148-independent-affinity",
+      "test"
+    ],
+    [
+      148,
+      "independent",
+      "span",
+      "148-independent-span",
+      "test"
+    ],
+    [
+      148,
+      "independent",
+      "kv",
+      "148-independent-kv",
+      "test"
+    ],
+    [
+      148,
+      "unseen6",
+      "tide",
+      "148-unseen6-tide",
+      "test"
+    ],
+    [
+      148,
+      "unseen6",
+      "cohort",
+      "148-unseen6-cohort",
+      "test"
+    ],
+    [
+      148,
+      "unseen6",
+      "wave",
+      "148-unseen6-wave",
+      "test"
+    ],
+    [
+      148,
+      "unseen6",
+      "adaptive",
+      "148-unseen6-adaptive",
+      "test"
+    ],
+    [
+      148,
+      "unseen6",
+      "affinity",
+      "148-unseen6-affinity",
+      "test"
+    ],
+    [
+      148,
+      "unseen6",
+      "span",
+      "148-unseen6-span",
+      "test"
+    ],
+    [
+      148,
+      "unseen6",
+      "kv",
+      "148-unseen6-kv",
+      "test"
+    ],
+    [
+      148,
+      "unseen6",
+      "baseline",
+      "148-unseen6-baseline",
+      "test"
+    ],
+    [
+      91,
+      "four",
+      "affinity",
+      "after-four-affinity",
+      "after"
+    ]
+  ],
+  "warmups": 4,
+  "interval_s": 0.2,
+  "python": "3.12.3",
+  "host_kib": {
+    "MemTotal": 6071288,
+    "SwapTotal": 0
+  },
+  "flags": [
+    "--dtype",
+    "half",
+    "--enforce-eager",
+    "--gpu-memory-utilization",
+    "0.45",
+    "--max-model-len",
+    "2048",
+    "--max-num-seqs",
+    "16",
+    "--max-num-batched-tokens",
+    "2048",
+    "--block-size",
+    "16",
+    "--kv-cache-memory-bytes",
+    "29294592",
+    "--enable-prefix-caching",
+    "--no-async-scheduling",
+    "--enable-prompt-tokens-details",
+    "--disable-uvicorn-access-log",
+    "--generation-config",
+    "vllm",
+    "--seed",
+    "42",
+    "--swap-space",
+    "0",
+    "--scheduler-cls",
+    "rollout_bench.probe5.LiveScheduler"
+  ],
+  "service_model": "Qwen2.5-0.5B-Instruct",
+  "max_context": 2048
+}

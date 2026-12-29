@@ -1,0 +1,133 @@
+{
+  "job": "large-tool-01",
+  "model": "qwen3b",
+  "pool": 1536,
+  "apc": "on",
+  "kv_budget_bytes": 906559488,
+  "revision5": 2,
+  "revision6": 1,
+  "protocol": "48e8b6f6ccb7ed0ed503afd46226f1d6615f985cdd58574b7384001027ae5f12",
+  "gpu": {
+    "gpu_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "driver": "621.47",
+    "memory_mib": "6144",
+    "initial_free_mib": "4469"
+  },
+  "packages": {
+    "vllm": "0.12.0",
+    "torch": "2.9.0",
+    "transformers": "4.57.3",
+    "nvidia-cuda-runtime-cu12": "12.8.90"
+  },
+  "created_utc": "2026-12-28T10:55:01.335853+00:00",
+  "order": [
+    [
+      91,
+      "fanout_c32",
+      "affinity",
+      "before-fanout_c32-affinity",
+      "before"
+    ],
+    [
+      121,
+      "tool_c32",
+      "kv",
+      "121-tool_c32-kv",
+      "test"
+    ],
+    [
+      121,
+      "tool_c32",
+      "span",
+      "121-tool_c32-span",
+      "test"
+    ],
+    [
+      121,
+      "tool_c32",
+      "affinity",
+      "121-tool_c32-affinity",
+      "test"
+    ],
+    [
+      121,
+      "tool_c32",
+      "adaptive",
+      "121-tool_c32-adaptive",
+      "test"
+    ],
+    [
+      121,
+      "tool_c32",
+      "wave",
+      "121-tool_c32-wave",
+      "test"
+    ],
+    [
+      121,
+      "tool_c32",
+      "cohort",
+      "121-tool_c32-cohort",
+      "test"
+    ],
+    [
+      121,
+      "tool_c32",
+      "tide",
+      "121-tool_c32-tide",
+      "test"
+    ],
+    [
+      121,
+      "tool_c32",
+      "baseline",
+      "121-tool_c32-baseline",
+      "test"
+    ],
+    [
+      91,
+      "fanout_c32",
+      "affinity",
+      "after-fanout_c32-affinity",
+      "after"
+    ]
+  ],
+  "warmups": 4,
+  "interval_s": 0.2,
+  "python": "3.12.3",
+  "host_kib": {
+    "MemTotal": 6071292,
+    "SwapTotal": 0
+  },
+  "flags": [
+    "--dtype",
+    "half",
+    "--enforce-eager",
+    "--gpu-memory-utilization",
+    "0.45",
+    "--max-model-len",
+    "8192",
+    "--max-num-seqs",
+    "32",
+    "--max-num-batched-tokens",
+    "4096",
+    "--block-size",
+    "16",
+    "--kv-cache-memory-bytes",
+    "906559488",
+    "--enable-prefix-caching",
+    "--no-async-scheduling",
+    "--enable-prompt-tokens-details",
+    "--disable-uvicorn-access-log",
+    "--generation-config",
+    "vllm",
+    "--seed",
+    "42",
+    "--swap-space",
+    "0",
+    "--scheduler-cls",
+    "rollout_bench.probe5.LiveScheduler"
+  ],
+  "service_model": "Qwen2.5-3B-Instruct-AWQ",
+  "max_context": 8192
+}

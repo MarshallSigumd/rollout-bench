@@ -1,0 +1,31 @@
+{
+  "phase": "supplement",
+  "jobs": [
+    {
+      "name": "roots",
+      "model": "qwen",
+      "first": 166,
+      "repeats": 6,
+      "starts": 6,
+      "blocks": [
+        {
+          "cases": ["multi_eos", "long_tool"],
+          "arms": ["affinity", "tide", "queue6", "keep_queue6", "root6", "keep_root6"]
+        }
+      ]
+    }
+  ],
+  "controls": {
+    "arm_order": "Six-arm Williams design. Each arm in each position and each ordered adjacent pair once per case. Mirror cases and arms over launches.",
+    "ttl": 2048,
+    "root_displacement_blocks": 16,
+    "max_drift": 0.1,
+    "max_stall": 0.01,
+    "scope": "Exploratory crossed comparison motivated by formal core and ablation traces. Kept separate from 39 main gates and the original free-list trial.",
+    "comparison": "keep_root6 vs affinity. Six mirrored paired launches, medians of ratios, unflagged sensitivity, no natural throughput comparison.",
+    "natural_upper_ratios": {"history_miss": 0.30, "first_p95": 1.50, "second_p95": 1.0},
+    "fixed_min_speed": 0.95,
+    "ablation": "queue6 vs root6 with and without free-list protection. Also record unmodified Tide.",
+    "failure": "Retain all captures. Continue only from the first incomplete comparison group."
+  }
+}

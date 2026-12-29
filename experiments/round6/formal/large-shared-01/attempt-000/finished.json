@@ -1,0 +1,66 @@
+{
+  "end": "2026-12-28T11:52:34.815742+00:00",
+  "rows": [
+    {
+      "window": "before-fanout_c32-affinity",
+      "sha": "2c5ec5a28ae4f3d5b286fcd9cb347d5675982ad022d3e8c6785a6ff52886ee39",
+      "tokens_s": 688.3634372773927,
+      "stall": 0.0012415666464223774
+    },
+    {
+      "window": "121-shared_c32-kv",
+      "sha": "3401a26ddfe987e17ac4ad9113131c5cb63cfbf8f640d483e39a3e364ef1ebe3",
+      "tokens_s": 343.12704274504046,
+      "stall": 0.0025463947066213365
+    },
+    {
+      "window": "121-shared_c32-span",
+      "sha": "31583896b76776a5b811010639e66e1de13d0735ae05952c581dcac21a050fb1",
+      "tokens_s": 348.19962397990156,
+      "stall": 0.00011591069025795795
+    },
+    {
+      "window": "121-shared_c32-affinity",
+      "sha": "f6e5e53dca045d94f1550b053d265d16cbc6be6e4a5bfe306ab177433d460771",
+      "tokens_s": 347.08215430615644,
+      "stall": 8.558422261943798e-06
+    },
+    {
+      "window": "121-shared_c32-adaptive",
+      "sha": "741ce9b41484cf5d97deae08441c0c57ab71a7f64960cfd2885c442bce7d0ee9",
+      "tokens_s": 334.7626266618535,
+      "stall": 0.0007835578594882459
+    },
+    {
+      "window": "121-shared_c32-wave",
+      "sha": "3d44111cf372064a1ab68a71cb77f61d34b5fcdaa5ddc825645908e9f64bd1b1",
+      "tokens_s": 335.0969251205407,
+      "stall": 0.00044329167206192614
+    },
+    {
+      "window": "121-shared_c32-cohort",
+      "sha": "4ed1d3d587d92e0d8a4f15ace4c04e1724af144c48bb98b7a05415d81d8a0901",
+      "tokens_s": 347.3481416285356,
+      "stall": 5.1029478570549626e-05
+    },
+    {
+      "window": "121-shared_c32-tide",
+      "sha": "ab5296bb790122685e5168ac98ba5220e193c54550f01e32d9cd0cfa7105a2d9",
+      "tokens_s": 359.3180845741131,
+      "stall": 0.0
+    },
+    {
+      "window": "121-shared_c32-baseline",
+      "sha": "4ab33ca340a5adc241d17bc54042eb8327c233b264436c3e969bb467a263c434",
+      "tokens_s": 340.00162498446804,
+      "stall": 6.96853916441555e-05
+    },
+    {
+      "window": "after-fanout_c32-affinity",
+      "sha": "31a01563b02790b742b9f6f9d4d502c5e9cd70f8c2785defaa2b86cd4d00ed4e",
+      "tokens_s": 687.652655938573,
+      "stall": 1.4186193707717143e-05
+    }
+  ],
+  "drift": -0.0010325669556635608
+}

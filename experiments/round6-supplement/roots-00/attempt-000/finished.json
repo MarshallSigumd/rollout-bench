@@ -1,0 +1,90 @@
+{
+  "end": "2026-12-29T12:11:36.612212+00:00",
+  "rows": [
+    {
+      "window": "before-four-affinity",
+      "sha": "08c923926db1293ad22505fe4887fc262032df09a8563b2f8b75cde846eae3d1",
+      "tokens_s": 259.244139881909,
+      "stall": 0.003193589064980802
+    },
+    {
+      "window": "166-multi_eos-affinity",
+      "sha": "f7a49d67358f39e1b70994d25a826965b2cb57184f1ed88bc040f3c79567e34e",
+      "tokens_s": 244.9006058519001,
+      "stall": 0.009965558550683956
+    },
+    {
+      "window": "166-multi_eos-tide",
+      "sha": "c6a7d2b37b23d2e3d33ddb2a89d4149161e939c4f8553f92a1f5882db16819e6",
+      "tokens_s": 219.8353201951483,
+      "stall": 0.00017687430524049967
+    },
+    {
+      "window": "166-multi_eos-keep_root6",
+      "sha": "8256e37672f99ea94ebed13232d1419d8d3f25b004c888c9bd70cfe1afb7847f",
+      "tokens_s": 213.49490449728196,
+      "stall": 0.00018866380483575194
+    },
+    {
+      "window": "166-multi_eos-queue6",
+      "sha": "5adb77d3bef0a1f3d6310e90c79bdca3c80b953d71596bac05940e19c345ac9d",
+      "tokens_s": 234.13744672431164,
+      "stall": 0.0259532354407487
+    },
+    {
+      "window": "166-multi_eos-root6",
+      "sha": "5584e3b3690a7ee5b5bdcfd3ea5227c2d21297a9ea6f4a43557b0849f3c82201",
+      "tokens_s": 193.67425009228106,
+      "stall": 6.626638957003585e-05
+    },
+    {
+      "window": "166-multi_eos-keep_queue6",
+      "sha": "24dd659af82e66c7d55b468f8c92b618f0e99447df104c93c476e81e8f3a8665",
+      "tokens_s": 234.83285152197962,
+      "stall": 0.00011850026969109124
+    },
+    {
+      "window": "166-long_tool-tide",
+      "sha": "feab7fc02e3e2b10d6c2f0bf6591afbe2f983ce96c8387d52a38af4dd71ded40",
+      "tokens_s": 256.8971762664505,
+      "stall": 0.0027823419271319036
+    },
+    {
+      "window": "166-long_tool-queue6",
+      "sha": "a15cdddc0a73db9e3c654afa95a7e11577eb33596ad0906d4e52dabde27d2d2d",
+      "tokens_s": 264.96019573555367,
+      "stall": 0.014454303177909668
+    },
+    {
+      "window": "166-long_tool-affinity",
+      "sha": "1e889bf160f6df3c207d49bcc6b8c80840f8a26eeeaa0e5d2612e8ea68ed6bf8",
+      "tokens_s": 285.62319060476943,
+      "stall": 0.00035061362362323747
+    },
+    {
+      "window": "166-long_tool-keep_queue6",
+      "sha": "6078754400ba5803331bfb6bffb60577442034aea00cf16df6a6ad7c24cd6d3d",
+      "tokens_s": 289.7703770068788,
+      "stall": 0.0005208226356261332
+    },
+    {
+      "window": "166-long_tool-keep_root6",
+      "sha": "d9155ce5e2ee64eca296b379d585d44bd63dd4bb320f1891e1a08cb5c4e53363",
+      "tokens_s": 213.0225154651218,
+      "stall": 2.153108432679698e-05
+    },
+    {
+      "window": "166-long_tool-root6",
+      "sha": "17488eb2173ff403aa4d9697a6585c1568e9ade987ff618849e3b8cf64da8ff1",
+      "tokens_s": 215.90600266762064,
+      "stall": 0.00012271220073491721
+    },
+    {
+      "window": "after-four-affinity",
+      "sha": "34e5c74fb24733310cdce2d9c758e251360e0fd9684b0865f5e604082c80f6a9",
+      "tokens_s": 227.320458161454,
+      "stall": 0.0017339844713858568
+    }
+  ],
+  "drift": -0.12314138223142435
+}

@@ -1,0 +1,217 @@
+{
+  "job": "protect-03",
+  "model": "qwen",
+  "pool": 148,
+  "apc": "on",
+  "kv_budget_bytes": 29294592,
+  "revision5": 2,
+  "revision6": 1,
+  "protocol": "bc2e88ad17ae9ee00b2dc72dd4ad11dd98b4a5b00798a803eee45dc7f85bd99e",
+  "gpu": {
+    "gpu_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "driver": "621.47",
+    "memory_mib": "6144",
+    "initial_free_mib": "4555"
+  },
+  "packages": {
+    "vllm": "0.12.0",
+    "torch": "2.9.0",
+    "transformers": "4.57.3",
+    "nvidia-cuda-runtime-cu12": "12.8.90"
+  },
+  "created_utc": "2026-12-29T11:56:24.309068+00:00",
+  "order": [
+    [
+      91,
+      "four",
+      "affinity",
+      "before-four-affinity",
+      "before"
+    ],
+    [
+      165,
+      "long_tool",
+      "affinity",
+      "165-long_tool-affinity",
+      "test"
+    ],
+    [
+      165,
+      "long_tool",
+      "keep_tide",
+      "165-long_tool-keep_tide",
+      "test"
+    ],
+    [
+      165,
+      "long_tool",
+      "tide",
+      "165-long_tool-tide",
+      "test"
+    ],
+    [
+      165,
+      "long_tool",
+      "keep_nearest6",
+      "165-long_tool-keep_nearest6",
+      "test"
+    ],
+    [
+      165,
+      "long_tool",
+      "nearest6",
+      "165-long_tool-nearest6",
+      "test"
+    ],
+    [
+      165,
+      "long_tool",
+      "keep_queue6",
+      "165-long_tool-keep_queue6",
+      "test"
+    ],
+    [
+      165,
+      "long_tool",
+      "queue6",
+      "165-long_tool-queue6",
+      "test"
+    ],
+    [
+      165,
+      "long_tool",
+      "keep_cohort",
+      "165-long_tool-keep_cohort",
+      "test"
+    ],
+    [
+      165,
+      "long_tool",
+      "cohort",
+      "165-long_tool-cohort",
+      "test"
+    ],
+    [
+      165,
+      "long_tool",
+      "keep_affinity",
+      "165-long_tool-keep_affinity",
+      "test"
+    ],
+    [
+      165,
+      "multi_eos",
+      "keep_tide",
+      "165-multi_eos-keep_tide",
+      "test"
+    ],
+    [
+      165,
+      "multi_eos",
+      "tide",
+      "165-multi_eos-tide",
+      "test"
+    ],
+    [
+      165,
+      "multi_eos",
+      "keep_nearest6",
+      "165-multi_eos-keep_nearest6",
+      "test"
+    ],
+    [
+      165,
+      "multi_eos",
+      "nearest6",
+      "165-multi_eos-nearest6",
+      "test"
+    ],
+    [
+      165,
+      "multi_eos",
+      "keep_queue6",
+      "165-multi_eos-keep_queue6",
+      "test"
+    ],
+    [
+      165,
+      "multi_eos",
+      "queue6",
+      "165-multi_eos-queue6",
+      "test"
+    ],
+    [
+      165,
+      "multi_eos",
+      "keep_cohort",
+      "165-multi_eos-keep_cohort",
+      "test"
+    ],
+    [
+      165,
+      "multi_eos",
+      "cohort",
+      "165-multi_eos-cohort",
+      "test"
+    ],
+    [
+      165,
+      "multi_eos",
+      "keep_affinity",
+      "165-multi_eos-keep_affinity",
+      "test"
+    ],
+    [
+      165,
+      "multi_eos",
+      "affinity",
+      "165-multi_eos-affinity",
+      "test"
+    ],
+    [
+      91,
+      "four",
+      "affinity",
+      "after-four-affinity",
+      "after"
+    ]
+  ],
+  "warmups": 4,
+  "interval_s": 0.2,
+  "python": "3.12.3",
+  "host_kib": {
+    "MemTotal": 6071292,
+    "SwapTotal": 0
+  },
+  "flags": [
+    "--dtype",
+    "half",
+    "--enforce-eager",
+    "--gpu-memory-utilization",
+    "0.45",
+    "--max-model-len",
+    "2048",
+    "--max-num-seqs",
+    "16",
+    "--max-num-batched-tokens",
+    "2048",
+    "--block-size",
+    "16",
+    "--kv-cache-memory-bytes",
+    "29294592",
+    "--enable-prefix-caching",
+    "--no-async-scheduling",
+    "--enable-prompt-tokens-details",
+    "--disable-uvicorn-access-log",
+    "--generation-config",
+    "vllm",
+    "--seed",
+    "42",
+    "--swap-space",
+    "0",
+    "--scheduler-cls",
+    "rollout_bench.protect6.GuardedScheduler"
+  ],
+  "service_model": "Qwen2.5-0.5B-Instruct",
+  "max_context": 2048
+}

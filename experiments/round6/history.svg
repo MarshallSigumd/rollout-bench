@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 509" width="1150" height="509" role="img">
+<title>独立缓存保护实验　·　双轮等待与历史补算</title><desc>每点为四批自然结束任务相对同批普通 Affinity 的配对中位数。三项均越低越好，橙线为第六轮门槛。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Inter,Segoe UI,Microsoft YaHei,Noto Sans CJK SC,sans-serif">
+<text x="30.00" y="44.00" font-size="27" fill="#173c4c" font-weight="700" text-anchor="start">独立缓存保护实验　·　双轮等待与历史补算</text>
+<text x="30.00" y="79.00" font-size="17" fill="#4c626d" font-weight="400" text-anchor="start">每点为四批自然结束任务相对同批普通 Affinity 的配对中位数。三项均越低越好，橙线为第六轮门槛。</text>
+<circle cx="37.00" cy="112.00" r="6.5" fill="#607e92" stroke="white" stroke-width="1.5"/>
+<text x="53.00" y="118.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="start">原回收次序</text>
+<circle cx="214.00" cy="112.00" r="6.5" fill="#007e69" stroke="white" stroke-width="1.5"/>
+<text x="230.00" y="118.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="start">保护可复用前缀</text>
+<text x="30.00" y="202.00" font-size="18" fill="#173c4c" font-weight="600" text-anchor="start">Affinity</text>
+<text x="30.00" y="263.00" font-size="18" fill="#173c4c" font-weight="600" text-anchor="start">提前让位</text>
+<text x="30.00" y="324.00" font-size="18" fill="#173c4c" font-weight="600" text-anchor="start">保留休眠历史</text>
+<text x="30.00" y="385.00" font-size="18" fill="#173c4c" font-weight="600" text-anchor="start">Cohort</text>
+<text x="30.00" y="446.00" font-size="18" fill="#173c4c" font-weight="600" text-anchor="start">Tide</text>
+<text x="184.00" y="156.00" font-size="18" fill="#173c4c" font-weight="600" text-anchor="start">首轮 P95  ≤ 1.50</text>
+<line x1="298.78" y1="166.00" x2="298.78" y2="469.00" stroke="#e68b2d" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="184.00" y1="186.00" x2="260.52" y2="186.00" stroke="#607e92" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="260.52" cy="186.00" r="6.5" fill="#607e92" stroke="white" stroke-width="1.5"/>
+<text x="462.00" y="192.00" font-size="16" fill="#607e92" font-weight="600" text-anchor="end">1.00</text>
+<line x1="184.00" y1="208.00" x2="263.66" y2="208.00" stroke="#007e69" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="263.66" cy="208.00" r="6.5" fill="#007e69" stroke="white" stroke-width="1.5"/>
+<text x="462.00" y="214.00" font-size="16" fill="#007e69" font-weight="600" text-anchor="end">1.04</text>
+<line x1="184.00" y1="247.00" x2="262.58" y2="247.00" stroke="#607e92" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="262.58" cy="247.00" r="6.5" fill="#607e92" stroke="white" stroke-width="1.5"/>
+<text x="462.00" y="253.00" font-size="16" fill="#607e92" font-weight="600" text-anchor="end">1.03</text>
+<line x1="184.00" y1="269.00" x2="260.36" y2="269.00" stroke="#007e69" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="260.36" cy="269.00" r="6.5" fill="#007e69" stroke="white" stroke-width="1.5"/>
+<text x="462.00" y="275.00" font-size="16" fill="#007e69" font-weight="600" text-anchor="end">1.00</text>
+<line x1="184.00" y1="308.00" x2="377.87" y2="308.00" stroke="#607e92" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="377.87" cy="308.00" r="6.5" fill="#607e92" stroke="white" stroke-width="1.5"/>
+<text x="462.00" y="314.00" font-size="16" fill="#607e92" font-weight="600" text-anchor="end">2.53</text>
+<line x1="184.00" y1="330.00" x2="379.06" y2="330.00" stroke="#007e69" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="379.06" cy="330.00" r="6.5" fill="#007e69" stroke="white" stroke-width="1.5"/>
+<text x="462.00" y="336.00" font-size="16" fill="#007e69" font-weight="600" text-anchor="end">2.55</text>
+<line x1="184.00" y1="369.00" x2="376.57" y2="369.00" stroke="#607e92" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="376.57" cy="369.00" r="6.5" fill="#607e92" stroke="white" stroke-width="1.5"/>
+<text x="462.00" y="375.00" font-size="16" fill="#607e92" font-weight="600" text-anchor="end">2.52</text>
+<line x1="184.00" y1="391.00" x2="378.13" y2="391.00" stroke="#007e69" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="378.13" cy="391.00" r="6.5" fill="#007e69" stroke="white" stroke-width="1.5"/>
+<text x="462.00" y="397.00" font-size="16" fill="#007e69" font-weight="600" text-anchor="end">2.54</text>
+<line x1="184.00" y1="430.00" x2="379.35" y2="430.00" stroke="#607e92" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="379.35" cy="430.00" r="6.5" fill="#607e92" stroke="white" stroke-width="1.5"/>
+<text x="462.00" y="436.00" font-size="16" fill="#607e92" font-weight="600" text-anchor="end">2.55</text>
+<line x1="184.00" y1="452.00" x2="383.07" y2="452.00" stroke="#007e69" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="383.07" cy="452.00" r="6.5" fill="#007e69" stroke="white" stroke-width="1.5"/>
+<text x="462.00" y="458.00" font-size="16" fill="#007e69" font-weight="600" text-anchor="end">2.60</text>
+<text x="502.00" y="156.00" font-size="18" fill="#173c4c" font-weight="600" text-anchor="start">历史未命中率  ≤ 0.30</text>
+<line x1="561.72" y1="166.00" x2="561.72" y2="469.00" stroke="#e68b2d" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="502.00" y1="186.00" x2="701.07" y2="186.00" stroke="#607e92" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="701.07" cy="186.00" r="6.5" fill="#607e92" stroke="white" stroke-width="1.5"/>
+<text x="780.00" y="192.00" font-size="16" fill="#607e92" font-weight="600" text-anchor="end">1.00</text>
+<line x1="502.00" y1="208.00" x2="595.74" y2="208.00" stroke="#007e69" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="595.74" cy="208.00" r="6.5" fill="#007e69" stroke="white" stroke-width="1.5"/>
+<text x="780.00" y="214.00" font-size="16" fill="#007e69" font-weight="600" text-anchor="end">0.47</text>
+<line x1="502.00" y1="247.00" x2="684.08" y2="247.00" stroke="#607e92" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="684.08" cy="247.00" r="6.5" fill="#607e92" stroke="white" stroke-width="1.5"/>
+<text x="780.00" y="253.00" font-size="16" fill="#607e92" font-weight="600" text-anchor="end">0.91</text>
+<line x1="502.00" y1="269.00" x2="590.91" y2="269.00" stroke="#007e69" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="590.91" cy="269.00" r="6.5" fill="#007e69" stroke="white" stroke-width="1.5"/>
+<text x="780.00" y="275.00" font-size="16" fill="#007e69" font-weight="600" text-anchor="end">0.45</text>
+<line x1="502.00" y1="308.00" x2="531.96" y2="308.00" stroke="#607e92" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="531.96" cy="308.00" r="6.5" fill="#607e92" stroke="white" stroke-width="1.5"/>
+<text x="780.00" y="314.00" font-size="16" fill="#607e92" font-weight="600" text-anchor="end">0.15</text>
+<line x1="502.00" y1="330.00" x2="519.39" y2="330.00" stroke="#007e69" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="519.39" cy="330.00" r="6.5" fill="#007e69" stroke="white" stroke-width="1.5"/>
+<text x="780.00" y="336.00" font-size="16" fill="#007e69" font-weight="600" text-anchor="end">0.09</text>
+<line x1="502.00" y1="369.00" x2="518.48" y2="369.00" stroke="#607e92" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="518.48" cy="369.00" r="6.5" fill="#607e92" stroke="white" stroke-width="1.5"/>
+<text x="780.00" y="375.00" font-size="16" fill="#607e92" font-weight="600" text-anchor="end">0.08</text>
+<line x1="502.00" y1="391.00" x2="517.46" y2="391.00" stroke="#007e69" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="517.46" cy="391.00" r="6.5" fill="#007e69" stroke="white" stroke-width="1.5"/>
+<text x="780.00" y="397.00" font-size="16" fill="#007e69" font-weight="600" text-anchor="end">0.08</text>
+<line x1="502.00" y1="430.00" x2="528.09" y2="430.00" stroke="#607e92" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="528.09" cy="430.00" r="6.5" fill="#607e92" stroke="white" stroke-width="1.5"/>
+<text x="780.00" y="436.00" font-size="16" fill="#607e92" font-weight="600" text-anchor="end">0.13</text>
+<line x1="502.00" y1="452.00" x2="521.76" y2="452.00" stroke="#007e69" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="521.76" cy="452.00" r="6.5" fill="#007e69" stroke="white" stroke-width="1.5"/>
+<text x="780.00" y="458.00" font-size="16" fill="#007e69" font-weight="600" text-anchor="end">0.10</text>
+<text x="820.00" y="156.00" font-size="18" fill="#173c4c" font-weight="600" text-anchor="start">二轮 P95  ≤ 1.00</text>
+<line x1="999.17" y1="166.00" x2="999.17" y2="469.00" stroke="#e68b2d" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="820.00" y1="186.00" x2="999.17" y2="186.00" stroke="#607e92" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="999.17" cy="186.00" r="6.5" fill="#607e92" stroke="white" stroke-width="1.5"/>
+<text x="1098.00" y="192.00" font-size="16" fill="#607e92" font-weight="600" text-anchor="end">1.00</text>
+<line x1="820.00" y1="208.00" x2="1009.60" y2="208.00" stroke="#007e69" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="1009.60" cy="208.00" r="6.5" fill="#007e69" stroke="white" stroke-width="1.5"/>
+<text x="1098.00" y="214.00" font-size="16" fill="#007e69" font-weight="600" text-anchor="end">1.06</text>
+<line x1="820.00" y1="247.00" x2="1003.45" y2="247.00" stroke="#607e92" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="1003.45" cy="247.00" r="6.5" fill="#607e92" stroke="white" stroke-width="1.5"/>
+<text x="1098.00" y="253.00" font-size="16" fill="#607e92" font-weight="600" text-anchor="end">1.02</text>
+<line x1="820.00" y1="269.00" x2="988.40" y2="269.00" stroke="#007e69" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="988.40" cy="269.00" r="6.5" fill="#007e69" stroke="white" stroke-width="1.5"/>
+<text x="1098.00" y="275.00" font-size="16" fill="#007e69" font-weight="600" text-anchor="end">0.94</text>
+<line x1="820.00" y1="308.00" x2="986.19" y2="308.00" stroke="#607e92" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="986.19" cy="308.00" r="6.5" fill="#607e92" stroke="white" stroke-width="1.5"/>
+<text x="1098.00" y="314.00" font-size="16" fill="#607e92" font-weight="600" text-anchor="end">0.93</text>
+<line x1="820.00" y1="330.00" x2="979.62" y2="330.00" stroke="#007e69" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="979.62" cy="330.00" r="6.5" fill="#007e69" stroke="white" stroke-width="1.5"/>
+<text x="1098.00" y="336.00" font-size="16" fill="#007e69" font-weight="600" text-anchor="end">0.89</text>
+<line x1="820.00" y1="369.00" x2="922.60" y2="369.00" stroke="#607e92" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="922.60" cy="369.00" r="6.5" fill="#607e92" stroke="white" stroke-width="1.5"/>
+<text x="1098.00" y="375.00" font-size="16" fill="#607e92" font-weight="600" text-anchor="end">0.57</text>
+<line x1="820.00" y1="391.00" x2="920.16" y2="391.00" stroke="#007e69" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="920.16" cy="391.00" r="6.5" fill="#007e69" stroke="white" stroke-width="1.5"/>
+<text x="1098.00" y="397.00" font-size="16" fill="#007e69" font-weight="600" text-anchor="end">0.56</text>
+<line x1="820.00" y1="430.00" x2="979.62" y2="430.00" stroke="#607e92" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="979.62" cy="430.00" r="6.5" fill="#607e92" stroke="white" stroke-width="1.5"/>
+<text x="1098.00" y="436.00" font-size="16" fill="#607e92" font-weight="600" text-anchor="end">0.89</text>
+<line x1="820.00" y1="452.00" x2="970.97" y2="452.00" stroke="#007e69" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="970.97" cy="452.00" r="6.5" fill="#007e69" stroke="white" stroke-width="1.5"/>
+<text x="1098.00" y="458.00" font-size="16" fill="#007e69" font-weight="600" text-anchor="end">0.84</text>
+<text x="30.00" y="493.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="start">各列刻度独立。对照和保护组使用相同的准入策略、请求数、采样种子与逐轮上限。</text>
+</g></svg>

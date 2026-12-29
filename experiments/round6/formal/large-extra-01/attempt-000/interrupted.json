@@ -1,0 +1,41 @@
+{
+  "manifest_sha": "554100e9e79771c4630d913fc68ad6bf285aca43c3fbcfa01a37d5b1ebce688f",
+  "windows": {
+    "121-fanout_c32-adaptive.json.gz": "3ca2ea49b4b68503f38157fb2ad8c62f2ec9314eb63ecd954735f811f779475a",
+    "121-fanout_c32-affinity.json.gz": "9f2aa11278327a74f44ed43938ce402d866aa8258670bbf7d641adb693149a3f",
+    "121-fanout_c32-baseline.json.gz": "d12d2606f9f2acc067e7398b22327eef6e0746c0a88fe640aa68eff4c3679c68",
+    "121-fanout_c32-cohort.json.gz": "3c82d6c66020009029fcbad37f81cc36cf038d2fa5d2ebc3de70848a7ac5f5ce",
+    "121-fanout_c32-kv.json.gz": "8274c13ab3b5570dae25f3b5067639b3e843dccfb179e64ce558345d3020fbbd",
+    "121-fanout_c32-span.json.gz": "9a587c412092aecef366ffb79a47fa8b73fcd62efa2372c3272acceeef9b7acb",
+    "121-fanout_c32-tide.json.gz": "3fd832f3ff3d9be8ced5a42d67adc769b9f76f11aeb4aa6e12a068e910f4ceed",
+    "121-fanout_c32-wave.json.gz": "0d49be5c96b67cc1940483ffa2a8560506ef03fa316b7fc5ab96a3fd2b05d7dc",
+    "121-gsm_c32-adaptive.json.gz": "e3be06a616bfc8b379aac231eda8a04787e0377e5458128849ccb1944214143c",
+    "121-gsm_c32-affinity.json.gz": "3520ef9c4fe27717078b41cfce5d015f6ef27346c75d77d8827a3283065a44dc",
+    "121-gsm_c32-cohort.json.gz": "8c010b602b287e6a5cf1826e363beb7479e96f2b65065baf55865325365d3fa6",
+    "121-gsm_c32-span.json.gz": "020199db1a823449e74eddf2111d88fd5c1ca82926e2130f55bf71a1c9e3b00d",
+    "121-gsm_c32-tide.json.gz": "031fee3214c217902ebaf8ce59ed446b7103288ea71a7d6f5324aa9029412a48",
+    "121-gsm_c32-wave.json.gz": "726c805691d48d0032ce28bf2714ada90a4e579c74fcd00e8b6d2a07e69b98f0",
+    "121-independent_c32-adaptive.json.gz": "66983bbd60b67f2544eaa12712c9e7e565a964be8c4af9651526e0e09d0e986a",
+    "121-independent_c32-affinity.json.gz": "7e464a42da80a20c2a713225c423ba6af57d6616b12aee031c4fad2ced72dc89",
+    "121-independent_c32-baseline.json.gz": "47145769c1072ff070f82b9ea8226351d3a301a85964d1d00e28f3ca9483e5b2",
+    "121-independent_c32-cohort.json.gz": "3d5222ff2b05e529246cbd73a4462fb03e8a7847fe12144f3942a764f887348d",
+    "121-independent_c32-kv.json.gz": "a014753b05af1407e7c290336c5924b855b2081dde8756052f63ac8b5e3bce92",
+    "121-independent_c32-span.json.gz": "a485f0f6803de3f8f9718468543cb23eeb24a0484fff32f8f9894acc78c439ea",
+    "121-independent_c32-tide.json.gz": "37ba779b857ed7a59a517d9a8a1cb3e01f3c5d065ab30c8a51febabe65446c72",
+    "121-independent_c32-wave.json.gz": "8058e31094989406c9ff0560da29a01697655e2b44d86a0407e5911c0b0b106d",
+    "121-shared_c16-adaptive.json.gz": "6e963fda6e415e9ab37a327565372bcd684e6a5e62d56f58d8bb46ac734d5377",
+    "121-shared_c16-affinity.json.gz": "22271bb3cfdd1f79da8be93166701835a02b670e5774b0e553f12bf8d0701403",
+    "121-shared_c16-baseline.json.gz": "a6f49fc5174863d4e7cfb8c5945e23f65ee5c61d74804b3d9ed44ccf1192b4b9",
+    "121-shared_c16-cohort.json.gz": "bd832e4c3a0c360d8d47106875ea109be2760338759de29e74bcb3e4f53b03e6",
+    "121-shared_c16-kv.json.gz": "b9df8caf0eaeb1bb453c6c1fcdd0b690f73b44ace4c8baa8cef0f465ce5b0b13",
+    "121-shared_c16-span.json.gz": "ff042e29324cc8b3356eec1302275649b6f48324fdd435160276801e0e91e17c",
+    "121-shared_c16-tide.json.gz": "f83de96ac7bd0271157d9ac0d9757027b8d4e220b9ad73300ef4bf0419a1a5d9",
+    "121-shared_c16-wave.json.gz": "5c4acadcb2e181179ce5fa151fd1d4ff98e1b42e7fe6ff5d47fa4c914df83c2d",
+    "before-fanout_c32-affinity.json.gz": "cc265cd5b31216d21db6bed2d96660c976849ccd88efdc213bcd3e6c223e67c8"
+  },
+  "missing": [
+    "121-gsm_c32-kv",
+    "121-gsm_c32-baseline",
+    "after-fanout_c32-affinity"
+  ]
+}

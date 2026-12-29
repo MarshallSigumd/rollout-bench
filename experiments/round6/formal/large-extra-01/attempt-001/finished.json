@@ -1,0 +1,66 @@
+{
+  "end": "2026-12-29T11:09:05.365138+00:00",
+  "rows": [
+    {
+      "window": "before-fanout_c32-affinity",
+      "sha": "163a73341ce786d46f279f2bf4f46b92ad3ada00966ff31ef0df42f41e5885a7",
+      "tokens_s": 953.078932062696,
+      "stall": 0.0021196466141662914
+    },
+    {
+      "window": "121-gsm_c32-tide",
+      "sha": "01a91798602974ae3d2e5e4e07ca18e9d273e5ab5d04c48a8034dddd53badc65",
+      "tokens_s": 536.6814655719335,
+      "stall": 7.06883912783345e-05
+    },
+    {
+      "window": "121-gsm_c32-cohort",
+      "sha": "41fcce095de754439fdc693611b438c276a24dc340d36c46983227b15452e5e9",
+      "tokens_s": 500.57460423843463,
+      "stall": 0.00033876777415745626
+    },
+    {
+      "window": "121-gsm_c32-wave",
+      "sha": "84278c9247ba44d4fffb9d667fbfb116d8286e6b8453f3fcb108ab8bcce78f10",
+      "tokens_s": 511.443785272834,
+      "stall": 4.189194090796773e-05
+    },
+    {
+      "window": "121-gsm_c32-adaptive",
+      "sha": "ac0347ab7585069ab31f6ab03812d24f1b54969428e29bfefc5c2e10f4a4914c",
+      "tokens_s": 503.08569847011535,
+      "stall": 0.000289863830173211
+    },
+    {
+      "window": "121-gsm_c32-affinity",
+      "sha": "e0da68b6f7749ca287611ebeeb431711f6ba2c42fd8d9a6421ecf9984c7752a1",
+      "tokens_s": 496.0061186801416,
+      "stall": 0.0010421456683010982
+    },
+    {
+      "window": "121-gsm_c32-span",
+      "sha": "875ec31f877f365372391afe30010f46d3fa652d8dd32f92a71e01245fdfde12",
+      "tokens_s": 425.45528313986216,
+      "stall": 0.0004123415796495283
+    },
+    {
+      "window": "121-gsm_c32-kv",
+      "sha": "eacccfc71de12fbfd05bc664201fea668aae5299dab3040f12b2a91cd149ad35",
+      "tokens_s": 405.7887781000925,
+      "stall": 1.6148332722244892e-05
+    },
+    {
+      "window": "121-gsm_c32-baseline",
+      "sha": "0f9c2c8cd2492f412241396a70b6f9e5e0112302aa34c5e2267255acb9f018b2",
+      "tokens_s": 434.28576122347334,
+      "stall": 0.0006673591681105584
+    },
+    {
+      "window": "after-fanout_c32-affinity",
+      "sha": "7315bcfa2e5c02d0889bbe8f687f2dbb8b8bce97a0151dca6ff0b2a51d2e1ddf",
+      "tokens_s": 950.4767473135213,
+      "stall": 8.719278266676163e-05
+    }
+  ],
+  "drift": -0.0027302930131326564
+}

@@ -4,6 +4,26 @@
 
 本地使用 **vLLM 0.12.0 V1、Qwen2.5-0.5B-Instruct、SmolLM2-135M-Instruct 和 Qwen2.5-3B-Instruct-AWQ**。单卡同步调度，KV 使用 FP16。所有场景都可固定输入、输出预算和随机种子。服务只监听回环地址，测试结束后自动释放。
 
+## 第六轮 · 多轮历史复用与首轮等待
+
+[研究报告](docs/round6.md) · [八策略离线看板](experiments/round6/index.html) · [全表与消融](experiments/round6/tables.md) · [复现方法](docs/round6-methods.md) · [历史回放](docs/round6-replay.md) · [第七轮任务书](docs/round7-plan.md)
+
+保留前五轮策略和全部实验，加入 [Tide](rollout_bench/tide.py)。主实验 2,112 个测试窗口，39,200 次调用全部完成，输出 11,958,536 个 token。34,304 次定长调用逐条满足原预算。0.5B 核心场景各 16 批，3B 关键场景各 4 次独立启动。按整批配对，保留全部设备波动与三次中断记录。[39 项预定要求](experiments/round6/targets.csv)中 33 项点估计达标，35 项能计算区间，其中 22 项区间也达标。
+
+- 按题排列时对 Cohort，Tide 将 96 次抢占、6,060 个重调位置降至零，吞吐保留 94.36%。原混排对 Span 最短档 P95 降低 28.66%，128 档增加 7.35%。
+- 3B 混排对 Adaptive 吞吐提高 10.69%，95% 区间为 −1.32% 至 +12.87%。满上下文对 Baseline 吞吐提高 2.64%，仍有 145 次抢占。速度优势不能推广到全部设备状态。
+- 自然两轮对 Affinity，Tide 历史未命中率降至其 20.84%，首轮 P95 仍达 2.50 倍。[独立回收对照](experiments/round6/guard.csv)和[六臂补测](experiments/round6-supplement/targets.csv)分别另测 80、72 窗。开启重排的 [Roots](rollout_bench/roots6.py) 将首轮 P95 控制到 Affinity 的 94.67%，二轮升至 122.85%，定长吞吐只保留 74.55%。[四项对照图](experiments/round6-prices/observed/tradeoff.svg)和[513 个决策复核](experiments/round6-prices/observed/summary.csv)展示了这项取舍。当前保留多种策略，不统一切换默认实现。
+
+离线验证使用 Python 3.11 或更新版本。实测需要按[环境说明](docs/round5-methods.md)准备模型及 WSL，单卡完整复测耗时较长，入口为 [Round6.cmd](Round6.cmd)。
+
+```powershell
+python -B -m unittest discover -s tests -q
+python -B -m rollout_bench.replay6 --check
+python -B -m rollout_bench.archive6 --check
+python -B -m rollout_bench.supplement6 --check
+python -B -m rollout_bench.pricecheck6 --check
+```
+
 ## 第五轮 · 按实际 KV 占用和释放时机成组准入
 
 [分析报告](docs/round5.md) · [七策略离线看板](experiments/round5/index.html) · [全部对照与消融](experiments/round5/tables.md) · [开发回放](docs/round5-replay.md) · [复现与校准](docs/round5-methods.md) · [第六轮任务书](docs/round6-plan.md)

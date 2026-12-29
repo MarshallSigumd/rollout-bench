@@ -1,0 +1,577 @@
+{
+  "phase": "formal",
+  "sequence": [
+    "core-00",
+    "large-mixed-00",
+    "wait-00",
+    "ablate-00",
+    "core-01",
+    "large-tool-00",
+    "large-extra-00",
+    "core-02",
+    "large-shared-00",
+    "ablate-3b-00",
+    "core-03",
+    "large-long-00",
+    "transfer-00",
+    "core-04",
+    "large-mixed-01",
+    "wait-01",
+    "arrival-00",
+    "core-05",
+    "large-tool-01",
+    "smol-00",
+    "core-06",
+    "large-shared-01",
+    "ablate-01",
+    "pool128-00",
+    "core-07",
+    "large-long-01",
+    "ablate-3b-01",
+    "pool212-00",
+    "core-08",
+    "large-mixed-02",
+    "wait-02",
+    "pool511-00",
+    "core-09",
+    "large-tool-02",
+    "off-00",
+    "core-10",
+    "large-shared-02",
+    "arrival-01",
+    "feedback-00",
+    "core-11",
+    "large-long-02",
+    "core-12",
+    "large-mixed-03",
+    "wait-03",
+    "ablate-3b-02",
+    "transfer-01",
+    "core-13",
+    "large-tool-03",
+    "ablate-02",
+    "core-14",
+    "large-shared-03",
+    "large-extra-01",
+    "core-15",
+    "large-long-03",
+    "feedback-01"
+  ],
+  "jobs": [
+    {
+      "name": "core",
+      "model": "qwen",
+      "first": 100,
+      "repeats": 16,
+      "starts": 16,
+      "blocks": [
+        {
+          "cases": [
+            "four",
+            "grouped",
+            "random",
+            "fanout",
+            "mixed_c8",
+            "tool_wait",
+            "long_tool",
+            "multi_eos"
+          ],
+          "arms": [
+            "baseline",
+            "kv",
+            "span",
+            "affinity",
+            "adaptive",
+            "wave",
+            "cohort",
+            "tide"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "large-shared",
+      "model": "qwen3b",
+      "first": 120,
+      "repeats": 4,
+      "starts": 4,
+      "blocks": [
+        {
+          "cases": [
+            "shared_c32"
+          ],
+          "arms": [
+            "baseline",
+            "kv",
+            "span",
+            "affinity",
+            "adaptive",
+            "wave",
+            "cohort",
+            "tide"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "large-mixed",
+      "model": "qwen3b",
+      "first": 120,
+      "repeats": 4,
+      "starts": 4,
+      "blocks": [
+        {
+          "cases": [
+            "mixed_c32"
+          ],
+          "arms": [
+            "baseline",
+            "kv",
+            "span",
+            "affinity",
+            "adaptive",
+            "wave",
+            "cohort",
+            "tide"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "large-tool",
+      "model": "qwen3b",
+      "first": 120,
+      "repeats": 4,
+      "starts": 4,
+      "blocks": [
+        {
+          "cases": [
+            "tool_c32"
+          ],
+          "arms": [
+            "baseline",
+            "kv",
+            "span",
+            "affinity",
+            "adaptive",
+            "wave",
+            "cohort",
+            "tide"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "large-long",
+      "model": "qwen3b",
+      "first": 120,
+      "repeats": 4,
+      "starts": 4,
+      "blocks": [
+        {
+          "cases": [
+            "long_c32"
+          ],
+          "arms": [
+            "baseline",
+            "kv",
+            "span",
+            "affinity",
+            "adaptive",
+            "wave",
+            "cohort",
+            "tide"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "large-extra",
+      "model": "qwen3b",
+      "first": 120,
+      "repeats": 2,
+      "starts": 2,
+      "blocks": [
+        {
+          "cases": [
+            "gsm_c32",
+            "fanout_c32",
+            "shared_c16",
+            "independent_c32"
+          ],
+          "arms": [
+            "baseline",
+            "kv",
+            "span",
+            "affinity",
+            "adaptive",
+            "wave",
+            "cohort",
+            "tide"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ablate",
+      "model": "qwen",
+      "first": 130,
+      "repeats": 3,
+      "starts": 3,
+      "blocks": [
+        {
+          "cases": [
+            "four",
+            "grouped",
+            "mixed_c8",
+            "stream_front",
+            "stream_tail",
+            "tool_wait",
+            "long_tool",
+            "multi_eos"
+          ],
+          "arms": [
+            "cohort",
+            "static",
+            "balanced",
+            "no_width",
+            "no_handoff",
+            "no_arrival",
+            "no_route",
+            "tide"
+          ]
+        },
+        {
+          "cases": [
+            "grouped"
+          ],
+          "arms": [
+            "reserve6",
+            "pair6",
+            "after6",
+            "triple6"
+          ]
+        },
+        {
+          "cases": [
+            "multi_eos",
+            "long_tool"
+          ],
+          "arms": [
+            "nearest6",
+            "queue6"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ablate-3b",
+      "model": "qwen3b",
+      "first": 130,
+      "repeats": 3,
+      "starts": 3,
+      "blocks": [
+        {
+          "cases": [
+            "shared_c32",
+            "gsm_c32",
+            "mixed_c32",
+            "tool_c32"
+          ],
+          "arms": [
+            "cohort",
+            "static",
+            "balanced",
+            "no_width",
+            "no_handoff",
+            "no_arrival",
+            "no_route",
+            "tide"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "arrival",
+      "model": "qwen",
+      "first": 136,
+      "repeats": 4,
+      "starts": 2,
+      "blocks": [
+        {
+          "cases": [
+            "stream_front",
+            "stream_tail",
+            "dense6",
+            "sparse6",
+            "mixed_odd"
+          ],
+          "arms": [
+            "span",
+            "affinity",
+            "wave",
+            "cohort",
+            "tide"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "wait",
+      "model": "qwen",
+      "first": 140,
+      "repeats": 4,
+      "starts": 4,
+      "blocks": [
+        {
+          "cases": [
+            "tool_now",
+            "wait80",
+            "wait1000",
+            "jitter",
+            "long_now",
+            "long80",
+            "long1000",
+            "long_jitter",
+            "multi_now",
+            "multi80",
+            "multi1000",
+            "multi_jitter"
+          ],
+          "arms": [
+            "affinity",
+            "cohort",
+            "tide"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "transfer",
+      "model": "qwen",
+      "first": 145,
+      "repeats": 4,
+      "starts": 2,
+      "blocks": [
+        {
+          "cases": [
+            "unseen6",
+            "independent"
+          ],
+          "arms": [
+            "baseline",
+            "kv",
+            "span",
+            "affinity",
+            "adaptive",
+            "wave",
+            "cohort",
+            "tide"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "smol",
+      "model": "smol",
+      "first": 150,
+      "repeats": 2,
+      "starts": 1,
+      "blocks": [
+        {
+          "cases": [
+            "four",
+            "grouped",
+            "mixed_c8",
+            "multi_eos"
+          ],
+          "arms": [
+            "baseline",
+            "kv",
+            "span",
+            "affinity",
+            "adaptive",
+            "wave",
+            "cohort",
+            "tide"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "pool128",
+      "model": "qwen",
+      "first": 152,
+      "repeats": 2,
+      "starts": 1,
+      "blocks": [
+        {
+          "cases": [
+            "four",
+            "grouped"
+          ],
+          "arms": [
+            "baseline",
+            "kv",
+            "span",
+            "affinity",
+            "adaptive",
+            "wave",
+            "cohort",
+            "tide"
+          ]
+        }
+      ],
+      "pool": 128
+    },
+    {
+      "name": "pool212",
+      "model": "qwen",
+      "first": 152,
+      "repeats": 2,
+      "starts": 1,
+      "blocks": [
+        {
+          "cases": [
+            "four",
+            "grouped"
+          ],
+          "arms": [
+            "baseline",
+            "kv",
+            "span",
+            "affinity",
+            "adaptive",
+            "wave",
+            "cohort",
+            "tide"
+          ]
+        }
+      ],
+      "pool": 212
+    },
+    {
+      "name": "pool511",
+      "model": "qwen",
+      "first": 152,
+      "repeats": 2,
+      "starts": 1,
+      "blocks": [
+        {
+          "cases": [
+            "four",
+            "grouped"
+          ],
+          "arms": [
+            "baseline",
+            "kv",
+            "span",
+            "affinity",
+            "adaptive",
+            "wave",
+            "cohort",
+            "tide"
+          ]
+        }
+      ],
+      "pool": 511
+    },
+    {
+      "name": "off",
+      "model": "qwen",
+      "first": 152,
+      "repeats": 2,
+      "starts": 1,
+      "blocks": [
+        {
+          "cases": [
+            "four",
+            "grouped"
+          ],
+          "arms": [
+            "baseline",
+            "kv",
+            "span",
+            "affinity",
+            "adaptive",
+            "wave",
+            "cohort",
+            "tide"
+          ]
+        }
+      ],
+      "apc": "off"
+    },
+    {
+      "name": "feedback",
+      "model": "qwen",
+      "first": 155,
+      "repeats": 4,
+      "starts": 2,
+      "blocks": [
+        {
+          "cases": [
+            "verify",
+            "verify_example",
+            "plain",
+            "arith_dev",
+            "arith_eval",
+            "feedback_dev6",
+            "feedback_eval6"
+          ],
+          "arms": [
+            "affinity",
+            "cohort",
+            "tide"
+          ]
+        }
+      ]
+    }
+  ],
+  "controls": {
+    "prepost": "same plan and seed 91 Affinity in every instance",
+    "max_drift": 0.1,
+    "max_stall": 0.01,
+    "calibration": "At least two of three launches must meet drift bound for each principal model.",
+    "failure": "Keep interrupted data; restart at first incomplete whole comparison group.",
+    "estimator": "Median paired ratio; totals for preemption/replay; all pairs, flag sensitivity and reference interpolation. 5000 fixed-seed pair resamples for n>4, exact up to 4. Stable only if lower 95% bound passes."
+  },
+  "targets": {
+    "history": [
+      0.3,
+      1.5,
+      1
+    ],
+    "fixed_tools": 0.95,
+    "grouped": [
+      0.95,
+      0.5,
+      0.5,
+      1
+    ],
+    "grouped_cohort": [
+      0.98,
+      0.8,
+      1
+    ],
+    "mixed": [
+      0.95,
+      0.85,
+      1.1,
+      1.05
+    ],
+    "arrival": [
+      0.95,
+      1
+    ],
+    "share": [
+      1.5,
+      0.95
+    ],
+    "large": [
+      1.1,
+      0.95,
+      0.95
+    ]
+  }
+}

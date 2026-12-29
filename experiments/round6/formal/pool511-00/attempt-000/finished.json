@@ -1,0 +1,210 @@
+{
+  "end": "2026-12-29T01:08:36.170048+00:00",
+  "rows": [
+    {
+      "window": "before-four-affinity",
+      "sha": "b54fe686f74ff2bb80174e34b8138aad3e7cc0a2d7bea6758a4f7a6e08510f02",
+      "tokens_s": 493.4138124476897,
+      "stall": 0.002927958038416393
+    },
+    {
+      "window": "152-four-baseline",
+      "sha": "bd387255b85e2091d960e8ee53ec1b72e51728ef9a737efab8195deab3e929a3",
+      "tokens_s": 505.59410187350386,
+      "stall": 0.0010220505770294462
+    },
+    {
+      "window": "152-four-kv",
+      "sha": "4a3d32c46628e5af3e2a7270e7c71c31dcd51a9d88e961f99b415931e45b8174",
+      "tokens_s": 447.8391040193985,
+      "stall": 0.0032129394313266707
+    },
+    {
+      "window": "152-four-span",
+      "sha": "5e500a9b6d0b26a70658b80f9955da5b1fd03f603f98a85ae4d5629baaed389e",
+      "tokens_s": 464.4589786893126,
+      "stall": 0.0006812669785071753
+    },
+    {
+      "window": "152-four-affinity",
+      "sha": "2513d4fe65346cc316c8b4409304c6a78f4c9e0eec795b0c529416f1793e3133",
+      "tokens_s": 460.73317087241526,
+      "stall": 0.0
+    },
+    {
+      "window": "152-four-adaptive",
+      "sha": "2a694d024b81e61c9bae7d28a6321cb5e8159c5febae4485bf4ff44df7f5dbfc",
+      "tokens_s": 473.35103311029405,
+      "stall": 0.0
+    },
+    {
+      "window": "152-four-wave",
+      "sha": "dd6cd91b30b40c629592c3a725d3c74e51c03c6606e47d27b71de756ce7f0b21",
+      "tokens_s": 455.9615688054015,
+      "stall": 4.742178425563991e-05
+    },
+    {
+      "window": "152-four-cohort",
+      "sha": "3f0c509ff7abee04b0ca042d665a50ede3e1cfc353d0944498edef3db708d600",
+      "tokens_s": 480.69305216413017,
+      "stall": 0.0003180366629308576
+    },
+    {
+      "window": "152-four-tide",
+      "sha": "c574c6c2210993acdf014200688e2b4613d323e53d7518246c2c699839b362be",
+      "tokens_s": 476.04541848364147,
+      "stall": 4.11425972029319e-05
+    },
+    {
+      "window": "152-grouped-kv",
+      "sha": "d2c1723cf62fef917c6478af1f85d7f5f60b6193c0abfc0916a5d76933e44d31",
+      "tokens_s": 509.38888125430185,
+      "stall": 0.0
+    },
+    {
+      "window": "152-grouped-span",
+      "sha": "2f4c4f06350b244b8b944f4df79091db61bf71e905372f225d5f140a22d8c1e5",
+      "tokens_s": 519.1165004903073,
+      "stall": 0.0
+    },
+    {
+      "window": "152-grouped-affinity",
+      "sha": "7130329ac5faddf47edda5ee99ce792fc44a1d56a322fe29f63a3ccda903a52d",
+      "tokens_s": 513.6871019066849,
+      "stall": 8.578173283793274e-05
+    },
+    {
+      "window": "152-grouped-adaptive",
+      "sha": "042ea81ddaf906f9377ce9628adb781f7f03cd289fffc72b1dd4b8f66c53c979",
+      "tokens_s": 516.9530053208408,
+      "stall": 2.524184596293168e-07
+    },
+    {
+      "window": "152-grouped-wave",
+      "sha": "c5c8ca08c743db700c9e20da6693c30c9e3fc47e457bbae76e0f70bdeef04d31",
+      "tokens_s": 515.1245162137184,
+      "stall": 0.0
+    },
+    {
+      "window": "152-grouped-cohort",
+      "sha": "10691ae292abeda90c96533e7417a388e1e0bece26fd770d8bee9f9315ea60bd",
+      "tokens_s": 522.7832573421746,
+      "stall": 0.0
+    },
+    {
+      "window": "152-grouped-tide",
+      "sha": "d5020d43676cc9c88177760c989ebcfa9b4f67bf43de18246e12d7d7da4abc1e",
+      "tokens_s": 504.0199019090142,
+      "stall": 0.00022346194869794184
+    },
+    {
+      "window": "152-grouped-baseline",
+      "sha": "a6b542a3b09737f0fa9fa574d7f01230385d37142db48a4aa0dfaaaa96dfacc3",
+      "tokens_s": 491.2212824042174,
+      "stall": 4.533243279999858e-05
+    },
+    {
+      "window": "153-grouped-baseline",
+      "sha": "04efa2c94e8c320dbe42925b50d9305a57d594eed71871b60ee9d2399d84aa7d",
+      "tokens_s": 492.72531361005053,
+      "stall": 0.0005764501227586334
+    },
+    {
+      "window": "153-grouped-tide",
+      "sha": "2b464350b4ba64dec8f928c9b71583bcdc992f576b846fe29d347cf4ef9da54a",
+      "tokens_s": 496.2242055479916,
+      "stall": 3.828292210770638e-05
+    },
+    {
+      "window": "153-grouped-cohort",
+      "sha": "dea337214e3a44a8fbdcbe1d39ae007e8bdecca4f73fea529fcc9691d8e897d2",
+      "tokens_s": 521.3142449818905,
+      "stall": 0.0
+    },
+    {
+      "window": "153-grouped-wave",
+      "sha": "016efb503afe47491cf206f368e58f62bed32f17c1a03865458cf38331b37344",
+      "tokens_s": 509.69458880980915,
+      "stall": 0.0
+    },
+    {
+      "window": "153-grouped-adaptive",
+      "sha": "2e67cf4d55866329a42af700046ee8d6f3f6442b9c91b03b0be313ffe19b8230",
+      "tokens_s": 509.84732948837956,
+      "stall": 0.0
+    },
+    {
+      "window": "153-grouped-affinity",
+      "sha": "3a7c1d51215ff2a24b99248f70e49de956c885fc8d3c145f9162f634b70cc2c1",
+      "tokens_s": 518.2907444519886,
+      "stall": 0.00012223360818862817
+    },
+    {
+      "window": "153-grouped-span",
+      "sha": "d427e299d9459d82a2df4bde7af96a8d604a5f673ff995d8ffccfa3c4aad023d",
+      "tokens_s": 498.94545940331165,
+      "stall": 0.0
+    },
+    {
+      "window": "153-grouped-kv",
+      "sha": "e17b6a9f5ae9c53deaffb92d471b112da02ccd2425bd5af4392d56618c9089e1",
+      "tokens_s": 506.8916355631763,
+      "stall": 7.276667033963565e-05
+    },
+    {
+      "window": "153-four-tide",
+      "sha": "d7746376f76e658a6994ada99d4b23a15951f02fb7e868fab1345792dfe1686e",
+      "tokens_s": 507.5464213772063,
+      "stall": 0.0
+    },
+    {
+      "window": "153-four-cohort",
+      "sha": "c21e1eaccc0f52185f1a74e5f0b113fa218f6de498e0f00969d6fa06f51db6d4",
+      "tokens_s": 509.8653890220798,
+      "stall": 9.634663357009026e-05
+    },
+    {
+      "window": "153-four-wave",
+      "sha": "f7f2105f10ff2ff1af31011e2e0f4d5743c6fe8ded8c1c3d1a476f2e45cbe492",
+      "tokens_s": 507.3290245877586,
+      "stall": 0.0
+    },
+    {
+      "window": "153-four-adaptive",
+      "sha": "1829945b54ca7b592afaa7e29053480f405ec1967003a7d7da06d5035c5ee029",
+      "tokens_s": 492.8614505817283,
+      "stall": 0.00030539120155674473
+    },
+    {
+      "window": "153-four-affinity",
+      "sha": "99192465e0ee7814a288f17e89297531520ae035e5e981ce89b1367174c4dc08",
+      "tokens_s": 515.8231605634717,
+      "stall": 0.00040651297907687663
+    },
+    {
+      "window": "153-four-span",
+      "sha": "2e4096fa05f0089506831c82ecef37bdebfbbb604b28a6c40768d9bfb9f79eac",
+      "tokens_s": 517.6495686389096,
+      "stall": 0.0007754633186446166
+    },
+    {
+      "window": "153-four-kv",
+      "sha": "ec1daf8a4c54294be76a0e81ba142ce785d2ed99edddd229ff6b43a312def243",
+      "tokens_s": 520.2411157129758,
+      "stall": 0.0007801076495871819
+    },
+    {
+      "window": "153-four-baseline",
+      "sha": "8e365fb4b8870aeee347e95b19fca09712cd76f7a409c1a88235e6efc1dcc24c",
+      "tokens_s": 476.8287993694798,
+      "stall": 0.0012595917014594168
+    },
+    {
+      "window": "after-four-affinity",
+      "sha": "512889c7d8ea27f46cefe863591a6372d2ae27fb86de67382cd367800975a97f",
+      "tokens_s": 505.15482590525426,
+      "stall": 0.00026540360970412773
+    }
+  ],
+  "drift": 0.023795469768713273
+}

@@ -1,0 +1,4 @@
+﻿phase,launch,attempt,prior_groups,retained,excluded,restart,replayed_excluded,excluded_calls,excluded_tokens
+formal,large-long-01,0,0,0,"[""121-long_c32-adaptive.json.gz"", ""121-long_c32-affinity.json.gz"", ""121-long_c32-cohort.json.gz"", ""121-long_c32-kv.json.gz"", ""121-long_c32-span.json.gz"", ""121-long_c32-wave.json.gz"", ""before-fanout_c32-affinity.json.gz""]",0,7,224,311296
+formal,wait-02,0,0,2,"[""142-multi80-affinity.json.gz"", ""142-multi80-tide.json.gz""]",2,2,32,3193
+formal,large-extra-01,0,0,3,"[""121-gsm_c32-adaptive.json.gz"", ""121-gsm_c32-affinity.json.gz"", ""121-gsm_c32-cohort.json.gz"", ""121-gsm_c32-span.json.gz"", ""121-gsm_c32-tide.json.gz"", ""121-gsm_c32-wave.json.gz""]",3,6,192,98304

@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 695" width="1200" height="695" role="img">
+<title>独立补测　·　保护历史时，首轮和二轮各等多久</title><desc>六次启动分别与同批 Affinity 相除。圆点为中位数，横线为 95% 配对区间。前三图越低越好，定长吞吐越高越好。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Inter,Segoe UI,Microsoft YaHei,Noto Sans CJK SC,sans-serif">
+<text x="30.00" y="44.00" font-size="27" fill="#173c4c" font-weight="700" text-anchor="start">独立补测　·　保护历史时，首轮和二轮各等多久</text>
+<text x="30.00" y="79.00" font-size="17" fill="#4c626d" font-weight="400" text-anchor="start">六次启动分别与同批 Affinity 相除。圆点为中位数，横线为 95% 配对区间。前三图越低越好，定长吞吐越高越好。</text>
+<text x="30.00" y="125.00" font-size="21" fill="#173c4c" font-weight="700" text-anchor="start">首轮 P95</text>
+<text x="570.00" y="125.00" font-size="16" fill="#a74b19" font-weight="600" text-anchor="end">预设 ≤ 1.50</text>
+<text x="165.00" y="156.00" font-size="14" fill="#536c76" font-weight="400" text-anchor="middle">0</text>
+<text x="400.00" y="156.00" font-size="14" fill="#536c76" font-weight="400" text-anchor="middle">2.75</text>
+<line x1="250.45" y1="165.00" x2="250.45" y2="345.00" stroke="#7a919a" stroke-width="1.6" stroke-dasharray="none"/>
+<line x1="293.18" y1="165.00" x2="293.18" y2="345.00" stroke="#d97720" stroke-width="2.6" stroke-dasharray="6 4"/>
+<text x="433.00" y="156.00" font-size="15" fill="#536c76" font-weight="400" text-anchor="start">比值与区间</text>
+<line x1="165.00" y1="183.00" x2="400.00" y2="183.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<line x1="366.27" y1="183.00" x2="396.37" y2="183.00" stroke="#345e94" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="377.34" cy="183.00" r="6.5" fill="#345e94" stroke="white" stroke-width="1.5"/>
+<text x="30.00" y="188.00" font-size="16" fill="#345e94" font-weight="650" text-anchor="start">tide</text>
+<text x="415.00" y="188.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="start">2.48  [2.36, 2.71]</text>
+<line x1="165.00" y1="219.00" x2="400.00" y2="219.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<line x1="240.08" y1="219.00" x2="254.79" y2="219.00" stroke="#345e94" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="249.09" cy="219.00" r="6.5" fill="#345e94" stroke="white" stroke-width="1.5"/>
+<text x="30.00" y="224.00" font-size="16" fill="#345e94" font-weight="650" text-anchor="start">queue6</text>
+<text x="415.00" y="224.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="start">0.98  [0.88, 1.05]</text>
+<line x1="165.00" y1="255.00" x2="400.00" y2="255.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<line x1="240.79" y1="255.00" x2="263.82" y2="255.00" stroke="#087969" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="250.84" cy="255.00" r="6.5" fill="#087969" stroke="white" stroke-width="1.5"/>
+<text x="30.00" y="260.00" font-size="16" fill="#087969" font-weight="650" text-anchor="start">keep_queue6</text>
+<text x="415.00" y="260.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="start">1.00  [0.89, 1.16]</text>
+<line x1="165.00" y1="291.00" x2="400.00" y2="291.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<line x1="241.09" y1="291.00" x2="262.80" y2="291.00" stroke="#345e94" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="249.28" cy="291.00" r="6.5" fill="#345e94" stroke="white" stroke-width="1.5"/>
+<text x="30.00" y="296.00" font-size="16" fill="#345e94" font-weight="650" text-anchor="start">root6</text>
+<text x="415.00" y="296.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="start">0.99  [0.89, 1.14]</text>
+<line x1="165.00" y1="327.00" x2="400.00" y2="327.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<line x1="239.59" y1="327.00" x2="255.33" y2="327.00" stroke="#087969" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="245.90" cy="327.00" r="6.5" fill="#087969" stroke="white" stroke-width="1.5"/>
+<text x="30.00" y="332.00" font-size="16" fill="#087969" font-weight="650" text-anchor="start">keep_root6</text>
+<text x="415.00" y="332.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="start">0.95  [0.87, 1.06]</text>
+<text x="625.00" y="125.00" font-size="21" fill="#173c4c" font-weight="700" text-anchor="start">二轮 P95</text>
+<text x="1165.00" y="125.00" font-size="16" fill="#a74b19" font-weight="600" text-anchor="end">预设 ≤ 1.00</text>
+<text x="760.00" y="156.00" font-size="14" fill="#536c76" font-weight="400" text-anchor="middle">0</text>
+<text x="995.00" y="156.00" font-size="14" fill="#536c76" font-weight="400" text-anchor="middle">1.75</text>
+<line x1="894.29" y1="165.00" x2="894.29" y2="345.00" stroke="#7a919a" stroke-width="1.6" stroke-dasharray="none"/>
+<line x1="894.29" y1="165.00" x2="894.29" y2="345.00" stroke="#d97720" stroke-width="2.6" stroke-dasharray="6 4"/>
+<text x="1028.00" y="156.00" font-size="15" fill="#536c76" font-weight="400" text-anchor="start">比值与区间</text>
+<line x1="760.00" y1="183.00" x2="995.00" y2="183.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<line x1="851.74" y1="183.00" x2="893.40" y2="183.00" stroke="#345e94" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="872.41" cy="183.00" r="6.5" fill="#345e94" stroke="white" stroke-width="1.5"/>
+<text x="625.00" y="188.00" font-size="16" fill="#345e94" font-weight="650" text-anchor="start">tide</text>
+<text x="1010.00" y="188.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="start">0.84  [0.68, 0.99]</text>
+<line x1="760.00" y1="219.00" x2="995.00" y2="219.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<line x1="880.38" y1="219.00" x2="894.57" y2="219.00" stroke="#345e94" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="887.50" cy="219.00" r="6.5" fill="#345e94" stroke="white" stroke-width="1.5"/>
+<text x="625.00" y="224.00" font-size="16" fill="#345e94" font-weight="650" text-anchor="start">queue6</text>
+<text x="1010.00" y="224.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="start">0.95  [0.90, 1.00]</text>
+<line x1="760.00" y1="255.00" x2="995.00" y2="255.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<line x1="884.97" y1="255.00" x2="896.64" y2="255.00" stroke="#087969" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="888.01" cy="255.00" r="6.5" fill="#087969" stroke="white" stroke-width="1.5"/>
+<text x="625.00" y="260.00" font-size="16" fill="#087969" font-weight="650" text-anchor="start">keep_queue6</text>
+<text x="1010.00" y="260.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="start">0.95  [0.93, 1.02]</text>
+<line x1="760.00" y1="291.00" x2="995.00" y2="291.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<line x1="909.91" y1="291.00" x2="964.86" y2="291.00" stroke="#345e94" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="935.86" cy="291.00" r="6.5" fill="#345e94" stroke="white" stroke-width="1.5"/>
+<text x="625.00" y="296.00" font-size="16" fill="#345e94" font-weight="650" text-anchor="start">root6</text>
+<text x="1010.00" y="296.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="start">1.31  [1.12, 1.53]</text>
+<line x1="760.00" y1="327.00" x2="995.00" y2="327.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<line x1="912.64" y1="327.00" x2="944.34" y2="327.00" stroke="#087969" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="924.97" cy="327.00" r="6.5" fill="#087969" stroke="white" stroke-width="1.5"/>
+<text x="625.00" y="332.00" font-size="16" fill="#087969" font-weight="650" text-anchor="start">keep_root6</text>
+<text x="1010.00" y="332.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="start">1.23  [1.14, 1.37]</text>
+<text x="30.00" y="395.00" font-size="21" fill="#173c4c" font-weight="700" text-anchor="start">历史未命中率</text>
+<text x="570.00" y="395.00" font-size="16" fill="#a74b19" font-weight="600" text-anchor="end">预设 ≤ 0.30</text>
+<text x="165.00" y="426.00" font-size="14" fill="#536c76" font-weight="400" text-anchor="middle">0</text>
+<text x="400.00" y="426.00" font-size="14" fill="#536c76" font-weight="400" text-anchor="middle">1.5</text>
+<line x1="321.67" y1="435.00" x2="321.67" y2="615.00" stroke="#7a919a" stroke-width="1.6" stroke-dasharray="none"/>
+<line x1="212.00" y1="435.00" x2="212.00" y2="615.00" stroke="#d97720" stroke-width="2.6" stroke-dasharray="6 4"/>
+<text x="433.00" y="426.00" font-size="15" fill="#536c76" font-weight="400" text-anchor="start">比值与区间</text>
+<line x1="165.00" y1="453.00" x2="400.00" y2="453.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<line x1="184.16" y1="453.00" x2="232.60" y2="453.00" stroke="#345e94" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="201.67" cy="453.00" r="6.5" fill="#345e94" stroke="white" stroke-width="1.5"/>
+<text x="30.00" y="458.00" font-size="16" fill="#345e94" font-weight="650" text-anchor="start">tide</text>
+<text x="415.00" y="458.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="start">0.23  [0.12, 0.43]</text>
+<line x1="165.00" y1="489.00" x2="400.00" y2="489.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<line x1="327.01" y1="489.00" x2="349.93" y2="489.00" stroke="#345e94" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="341.67" cy="489.00" r="6.5" fill="#345e94" stroke="white" stroke-width="1.5"/>
+<text x="30.00" y="494.00" font-size="16" fill="#345e94" font-weight="650" text-anchor="start">queue6</text>
+<text x="415.00" y="494.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="start">1.13  [1.03, 1.18]</text>
+<line x1="165.00" y1="525.00" x2="400.00" y2="525.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<line x1="247.88" y1="525.00" x2="275.47" y2="525.00" stroke="#087969" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="261.57" cy="525.00" r="6.5" fill="#087969" stroke="white" stroke-width="1.5"/>
+<text x="30.00" y="530.00" font-size="16" fill="#087969" font-weight="650" text-anchor="start">keep_queue6</text>
+<text x="415.00" y="530.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="start">0.62  [0.53, 0.71]</text>
+<line x1="165.00" y1="561.00" x2="400.00" y2="561.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<line x1="319.29" y1="561.00" x2="363.30" y2="561.00" stroke="#345e94" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="342.52" cy="561.00" r="6.5" fill="#345e94" stroke="white" stroke-width="1.5"/>
+<text x="30.00" y="566.00" font-size="16" fill="#345e94" font-weight="650" text-anchor="start">root6</text>
+<text x="415.00" y="566.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="start">1.13  [0.98, 1.27]</text>
+<line x1="165.00" y1="597.00" x2="400.00" y2="597.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<line x1="218.04" y1="597.00" x2="235.72" y2="597.00" stroke="#087969" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="225.75" cy="597.00" r="6.5" fill="#087969" stroke="white" stroke-width="1.5"/>
+<text x="30.00" y="602.00" font-size="16" fill="#087969" font-weight="650" text-anchor="start">keep_root6</text>
+<text x="415.00" y="602.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="start">0.39  [0.34, 0.45]</text>
+<text x="625.00" y="395.00" font-size="21" fill="#173c4c" font-weight="700" text-anchor="start">定长吞吐</text>
+<text x="1165.00" y="395.00" font-size="16" fill="#a74b19" font-weight="600" text-anchor="end">预设 ≥ 0.95</text>
+<text x="760.00" y="426.00" font-size="14" fill="#536c76" font-weight="400" text-anchor="middle">0</text>
+<text x="995.00" y="426.00" font-size="14" fill="#536c76" font-weight="400" text-anchor="middle">1.25</text>
+<line x1="948.00" y1="435.00" x2="948.00" y2="615.00" stroke="#7a919a" stroke-width="1.6" stroke-dasharray="none"/>
+<line x1="938.60" y1="435.00" x2="938.60" y2="615.00" stroke="#d97720" stroke-width="2.6" stroke-dasharray="6 4"/>
+<text x="1028.00" y="426.00" font-size="15" fill="#536c76" font-weight="400" text-anchor="start">比值与区间</text>
+<line x1="760.00" y1="453.00" x2="995.00" y2="453.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<line x1="928.07" y1="453.00" x2="948.12" y2="453.00" stroke="#345e94" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="935.21" cy="453.00" r="6.5" fill="#345e94" stroke="white" stroke-width="1.5"/>
+<text x="625.00" y="458.00" font-size="16" fill="#345e94" font-weight="650" text-anchor="start">tide</text>
+<text x="1010.00" y="458.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="start">0.93  [0.89, 1.00]</text>
+<line x1="760.00" y1="489.00" x2="995.00" y2="489.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<line x1="931.04" y1="489.00" x2="956.88" y2="489.00" stroke="#345e94" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="944.91" cy="489.00" r="6.5" fill="#345e94" stroke="white" stroke-width="1.5"/>
+<text x="625.00" y="494.00" font-size="16" fill="#345e94" font-weight="650" text-anchor="start">queue6</text>
+<text x="1010.00" y="494.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="start">0.98  [0.91, 1.05]</text>
+<line x1="760.00" y1="525.00" x2="995.00" y2="525.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<line x1="938.27" y1="525.00" x2="960.96" y2="525.00" stroke="#087969" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="952.95" cy="525.00" r="6.5" fill="#087969" stroke="white" stroke-width="1.5"/>
+<text x="625.00" y="530.00" font-size="16" fill="#087969" font-weight="650" text-anchor="start">keep_queue6</text>
+<text x="1010.00" y="530.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="start">1.03  [0.95, 1.07]</text>
+<line x1="760.00" y1="561.00" x2="995.00" y2="561.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<line x1="894.89" y1="561.00" x2="912.08" y2="561.00" stroke="#345e94" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="903.75" cy="561.00" r="6.5" fill="#345e94" stroke="white" stroke-width="1.5"/>
+<text x="625.00" y="566.00" font-size="16" fill="#345e94" font-weight="650" text-anchor="start">root6</text>
+<text x="1010.00" y="566.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="start">0.76  [0.72, 0.81]</text>
+<line x1="760.00" y1="597.00" x2="995.00" y2="597.00" stroke="#dce6e7" stroke-width="1" stroke-dasharray="none"/>
+<line x1="887.33" y1="597.00" x2="905.78" y2="597.00" stroke="#087969" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="900.16" cy="597.00" r="6.5" fill="#087969" stroke="white" stroke-width="1.5"/>
+<text x="625.00" y="602.00" font-size="16" fill="#087969" font-weight="650" text-anchor="start">keep_root6</text>
+<text x="1010.00" y="602.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="start">0.75  [0.68, 0.78]</text>
+<text x="30.00" y="665.00" font-size="16" fill="#173c4c" font-weight="400" text-anchor="start">灰线为 Affinity 的 1 倍，橙色虚线为 keep_root6 的门槛。绿色表示打开回收重排。此图不计入主实验 39 项验收。</text>
+</g></svg>

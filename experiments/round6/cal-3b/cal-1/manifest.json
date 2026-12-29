@@ -1,0 +1,84 @@
+{
+  "job": "cal-1",
+  "model": "qwen3b",
+  "pool": 1536,
+  "apc": "on",
+  "kv_budget_bytes": 906559488,
+  "revision5": 2,
+  "revision6": 1,
+  "protocol": "f6186fb055b08d5e52f97d9574666c08208baf7bbffd3935f2787fa760802b00",
+  "gpu": {
+    "gpu_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "driver": "621.47",
+    "memory_mib": "6144",
+    "initial_free_mib": "4758"
+  },
+  "packages": {
+    "vllm": "0.12.0",
+    "torch": "2.9.0",
+    "transformers": "4.57.3",
+    "nvidia-cuda-runtime-cu12": "12.8.90"
+  },
+  "created_utc": "2026-12-28T00:54:38.560669+00:00",
+  "order": [
+    [
+      91,
+      "fanout_c32",
+      "affinity",
+      "before-fanout_c32-affinity",
+      "before"
+    ],
+    [
+      91,
+      "shared_c16",
+      "affinity",
+      "middle-shared_c16",
+      "cal"
+    ],
+    [
+      91,
+      "fanout_c32",
+      "affinity",
+      "after-fanout_c32-affinity",
+      "after"
+    ]
+  ],
+  "warmups": 4,
+  "interval_s": 0.2,
+  "python": "3.12.3",
+  "host_kib": {
+    "MemTotal": 6071288,
+    "SwapTotal": 0
+  },
+  "flags": [
+    "--dtype",
+    "half",
+    "--enforce-eager",
+    "--gpu-memory-utilization",
+    "0.45",
+    "--max-model-len",
+    "8192",
+    "--max-num-seqs",
+    "32",
+    "--max-num-batched-tokens",
+    "4096",
+    "--block-size",
+    "16",
+    "--kv-cache-memory-bytes",
+    "906559488",
+    "--enable-prefix-caching",
+    "--no-async-scheduling",
+    "--enable-prompt-tokens-details",
+    "--disable-uvicorn-access-log",
+    "--generation-config",
+    "vllm",
+    "--seed",
+    "42",
+    "--swap-space",
+    "0",
+    "--scheduler-cls",
+    "rollout_bench.probe5.LiveScheduler"
+  ],
+  "service_model": "Qwen2.5-3B-Instruct-AWQ",
+  "max_context": 8192
+}

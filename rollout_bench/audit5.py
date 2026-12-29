@@ -31,7 +31,7 @@ def index(records,expected):
     return data
 
 
-def replay5(plan, case, raw, meta, done):
+def replay5(plan, case, raw, meta, done, policy_factory=make_policy):
     states=states_for(plan,raw["repeat"])
     spec=spec5(case)
     n=spec.groups*spec.samples_per_prompt
@@ -40,7 +40,7 @@ def replay5(plan, case, raw, meta, done):
     require(len(tags)==n*spec.turns and len(done)==len(tags),"sample cardinality")
     completed={d["seed"]:d for d in done}
     tasks={p["id"]:p for p in plan}
-    policy=make_policy(raw["strategy"],meta["pool"],meta["apc"],spec,
+    policy=policy_factory(raw["strategy"],meta["pool"],meta["apc"],spec,
                        pilot=meta.get("revision5",1)==1)
     arrival={p["id"]:p["arrival_ms"]/1000 for p in plan}
     zero=raw["trace"]["zero"]
@@ -142,12 +142,12 @@ def replay5(plan, case, raw, meta, done):
     return prompts,max(skipped.values(),default=0)
 
 
-def analyze5(meta,case,plan,raw):
+def analyze5(meta,case,plan,raw,policy_factory=make_policy):
     require(raw["plan_hash"]==digest(plan) and raw["case"]==case["name"],"plan mismatch")
     steps,done=read_records(raw["steps"].encode())
     decisions=raw["trace"]["decisions"]
     live=audit_live([d[k] for d in decisions for k in ("sample","barrier") if k in d],steps,done)
-    prompts,skips=replay5(plan,case,raw,meta,done)
+    prompts,skips=replay5(plan,case,raw,meta,done,policy_factory)
     calls=raw["requests"]
     traces,row=summarize(spec5(case),calls,raw["duration"])
     row.update(validate_engine(raw,row,steps,done,meta))

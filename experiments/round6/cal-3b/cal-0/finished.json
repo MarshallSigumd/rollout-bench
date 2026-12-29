@@ -1,0 +1,24 @@
+{
+  "end": "2026-12-28T00:54:35.753418+00:00",
+  "rows": [
+    {
+      "window": "before-fanout_c32-affinity",
+      "sha": "dc6867eb76c319b7a1a4893a7a6c70b81e19e6ea346d8892c67e69bb3d6dad82",
+      "tokens_s": 678.0302585798099,
+      "stall": 0.001676784058663131
+    },
+    {
+      "window": "middle-shared_c16",
+      "sha": "563dd1b3c43a78cf9ca0bfe5d197d22454493a1bf6781b9e93e8ac454ea03db3",
+      "tokens_s": 349.0575282434677,
+      "stall": 0.0006797290306767478
+    },
+    {
+      "window": "after-fanout_c32-affinity",
+      "sha": "b6a4465bee019d2cc1ebd474c7f14594896021d9231858459ea92b2a6ec8a142",
+      "tokens_s": 678.7644926434749,
+      "stall": 0.0010700566455376169
+    }
+  ],
+  "drift": 0.0010828927682415834
+}

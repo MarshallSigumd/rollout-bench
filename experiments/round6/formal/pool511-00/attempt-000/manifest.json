@@ -1,0 +1,301 @@
+{
+  "job": "pool511-00",
+  "model": "qwen",
+  "pool": 511,
+  "apc": "on",
+  "kv_budget_bytes": 100663296,
+  "revision5": 2,
+  "revision6": 1,
+  "protocol": "48e8b6f6ccb7ed0ed503afd46226f1d6615f985cdd58574b7384001027ae5f12",
+  "gpu": {
+    "gpu_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "driver": "621.47",
+    "memory_mib": "6144",
+    "initial_free_mib": "4872"
+  },
+  "packages": {
+    "vllm": "0.12.0",
+    "torch": "2.9.0",
+    "transformers": "4.57.3",
+    "nvidia-cuda-runtime-cu12": "12.8.90"
+  },
+  "created_utc": "2026-12-29T01:05:29.452143+00:00",
+  "order": [
+    [
+      91,
+      "four",
+      "affinity",
+      "before-four-affinity",
+      "before"
+    ],
+    [
+      152,
+      "four",
+      "baseline",
+      "152-four-baseline",
+      "test"
+    ],
+    [
+      152,
+      "four",
+      "kv",
+      "152-four-kv",
+      "test"
+    ],
+    [
+      152,
+      "four",
+      "span",
+      "152-four-span",
+      "test"
+    ],
+    [
+      152,
+      "four",
+      "affinity",
+      "152-four-affinity",
+      "test"
+    ],
+    [
+      152,
+      "four",
+      "adaptive",
+      "152-four-adaptive",
+      "test"
+    ],
+    [
+      152,
+      "four",
+      "wave",
+      "152-four-wave",
+      "test"
+    ],
+    [
+      152,
+      "four",
+      "cohort",
+      "152-four-cohort",
+      "test"
+    ],
+    [
+      152,
+      "four",
+      "tide",
+      "152-four-tide",
+      "test"
+    ],
+    [
+      152,
+      "grouped",
+      "kv",
+      "152-grouped-kv",
+      "test"
+    ],
+    [
+      152,
+      "grouped",
+      "span",
+      "152-grouped-span",
+      "test"
+    ],
+    [
+      152,
+      "grouped",
+      "affinity",
+      "152-grouped-affinity",
+      "test"
+    ],
+    [
+      152,
+      "grouped",
+      "adaptive",
+      "152-grouped-adaptive",
+      "test"
+    ],
+    [
+      152,
+      "grouped",
+      "wave",
+      "152-grouped-wave",
+      "test"
+    ],
+    [
+      152,
+      "grouped",
+      "cohort",
+      "152-grouped-cohort",
+      "test"
+    ],
+    [
+      152,
+      "grouped",
+      "tide",
+      "152-grouped-tide",
+      "test"
+    ],
+    [
+      152,
+      "grouped",
+      "baseline",
+      "152-grouped-baseline",
+      "test"
+    ],
+    [
+      153,
+      "grouped",
+      "baseline",
+      "153-grouped-baseline",
+      "test"
+    ],
+    [
+      153,
+      "grouped",
+      "tide",
+      "153-grouped-tide",
+      "test"
+    ],
+    [
+      153,
+      "grouped",
+      "cohort",
+      "153-grouped-cohort",
+      "test"
+    ],
+    [
+      153,
+      "grouped",
+      "wave",
+      "153-grouped-wave",
+      "test"
+    ],
+    [
+      153,
+      "grouped",
+      "adaptive",
+      "153-grouped-adaptive",
+      "test"
+    ],
+    [
+      153,
+      "grouped",
+      "affinity",
+      "153-grouped-affinity",
+      "test"
+    ],
+    [
+      153,
+      "grouped",
+      "span",
+      "153-grouped-span",
+      "test"
+    ],
+    [
+      153,
+      "grouped",
+      "kv",
+      "153-grouped-kv",
+      "test"
+    ],
+    [
+      153,
+      "four",
+      "tide",
+      "153-four-tide",
+      "test"
+    ],
+    [
+      153,
+      "four",
+      "cohort",
+      "153-four-cohort",
+      "test"
+    ],
+    [
+      153,
+      "four",
+      "wave",
+      "153-four-wave",
+      "test"
+    ],
+    [
+      153,
+      "four",
+      "adaptive",
+      "153-four-adaptive",
+      "test"
+    ],
+    [
+      153,
+      "four",
+      "affinity",
+      "153-four-affinity",
+      "test"
+    ],
+    [
+      153,
+      "four",
+      "span",
+      "153-four-span",
+      "test"
+    ],
+    [
+      153,
+      "four",
+      "kv",
+      "153-four-kv",
+      "test"
+    ],
+    [
+      153,
+      "four",
+      "baseline",
+      "153-four-baseline",
+      "test"
+    ],
+    [
+      91,
+      "four",
+      "affinity",
+      "after-four-affinity",
+      "after"
+    ]
+  ],
+  "warmups": 4,
+  "interval_s": 0.2,
+  "python": "3.12.3",
+  "host_kib": {
+    "MemTotal": 6071288,
+    "SwapTotal": 0
+  },
+  "flags": [
+    "--dtype",
+    "half",
+    "--enforce-eager",
+    "--gpu-memory-utilization",
+    "0.45",
+    "--max-model-len",
+    "2048",
+    "--max-num-seqs",
+    "16",
+    "--max-num-batched-tokens",
+    "2048",
+    "--block-size",
+    "16",
+    "--kv-cache-memory-bytes",
+    "100663296",
+    "--enable-prefix-caching",
+    "--no-async-scheduling",
+    "--enable-prompt-tokens-details",
+    "--disable-uvicorn-access-log",
+    "--generation-config",
+    "vllm",
+    "--seed",
+    "42",
+    "--swap-space",
+    "0",
+    "--scheduler-cls",
+    "rollout_bench.probe5.LiveScheduler"
+  ],
+  "service_model": "Qwen2.5-0.5B-Instruct",
+  "max_context": 2048
+}

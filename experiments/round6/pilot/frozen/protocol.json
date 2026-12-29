@@ -1,0 +1,586 @@
+{
+  "design": {
+    "phase": "pilot",
+    "jobs": [
+      {
+        "name": "development",
+        "model": "qwen",
+        "first": 92,
+        "repeats": 2,
+        "starts": 1,
+        "blocks": [
+          {
+            "cases": [
+              "multi_eos",
+              "long_tool"
+            ],
+            "arms": [
+              "affinity",
+              "cohort",
+              "nearest6",
+              "queue6",
+              "tide"
+            ]
+          },
+          {
+            "cases": [
+              "grouped"
+            ],
+            "arms": [
+              "adaptive",
+              "cohort",
+              "reserve6",
+              "pair6",
+              "after6",
+              "tide"
+            ]
+          },
+          {
+            "cases": [
+              "stream_front",
+              "stream_tail"
+            ],
+            "arms": [
+              "span",
+              "cohort",
+              "tide"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "created_utc": "2026-12-28T06:06:10.133954+00:00",
+  "seed": 42,
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "parent": "c3f8c2009cc8c0cda0314d382418d10a347e09932fcabec451fca636d779adff",
+  "sources": {
+    "adaptive.py": "e3d0d009e644980305c50264cbb4aad33ebd4b04aeae0879c4f624a88840ac50",
+    "admission.py": "289f6d00c081cc47e1cc93c7358ddb469ad4c2486b531d669a0e53547ac747d1",
+    "affinity.py": "5ebfd1773a1b3ab413c7120569245908458275c7cf78eefe74e181fe35b4aff6",
+    "arrival5.py": "4fcf87e60a96d62d1e362a6cd710f74ecfc20bd1535ff1d9bebba97f03845967",
+    "balanced.py": "e6cfba59b541a07b5d0196206c341eb64f23e6594a09b91f9db3e924043ea498",
+    "client.py": "2c1d8e2531e0d9c4801a10c7bf6a10ac9033a25b7c4bff95b8c0450619b4f4e7",
+    "cohort.py": "1447a6e45ce17e737bd835fb503af4f9326c4b40337aa1ecd1f0fae36a899efe",
+    "dispatch5.py": "2a4048e88a1185f79145b7db3678a49e0ebeead6b75b1ed7042eb8a78ab9b3e7",
+    "local.py": "a2ae20817f8856aa6e3a7b316cd59e90c6073f3fb9aebfffb6af0351f2bb0ec1",
+    "plans5.py": "1ca65747c31e53106bdfdc5fcb60b3e716799cd1e456bdd934fcbe00a224f697",
+    "probe5.py": "edd283fb6a0f82c829f359f405b14bec89df6d26f960427093d18841a1f564f5",
+    "round3_probe.py": "91eb66081686ff73c50e289baf4d9e1e5eb73ab0256c4146f988275259b81fe5",
+    "round4_probe.py": "47c49a1c7282eacad5b49ed5fa749eaaed4af46f642197f32f50b174557a0a4a",
+    "runner.py": "7033746fb2a59b343c329116705cf1d17cf8e5bf42d06ce9714ba18dfc20e691",
+    "scheduler.py": "f86cd25257a707dd5abe7e5aa8a9e6b15ca6b944afb61209ad9e94c483b6f979",
+    "study4.py": "7d28a60cff34be9e8ea46867e90724a01b844be23bc9e077fb4332e287e10832",
+    "study5.py": "f15cb4d1ac026dbf358dce8e3747daa7f0358eb6e7874290fc480c7b1e6b2997",
+    "telemetry.py": "699511ac85837a5b3b307deccf75f7e717b721a0306f40574e418009667f4b48",
+    "wave.py": "ef51b98f1bafad7f888ac65c0915af329c6ad2302ee9428986b3fbf843f8ac2a",
+    "engine6.py": "b0ead56689a7a1e3ebf8c50d428af44fda350b6f78a0c5ffb4931fb41a8ee402",
+    "loads6.py": "3ab51b598e82979b932e5556bc5fc09bd748238337bf592a14fd8f854816ed3d",
+    "study6.py": "d32c00e76e731330707f00bf1f8717315fd7bff83aa241873bdf5586a3b4ba29",
+    "pilot6.py": "d3c24a31d947a4de168d5b64369edbb4aaaee7946ea38d3ac4d0654e22af45a3",
+    "study3.py": "a910ed80a060c9b3eea58fcf0104ca5d4bb88e4e341e3e60fc5093dce355a287",
+    "workloads.py": "d17088c51c250931101cc9bd963b6585ba1e29f7360599a38fc71aa139bdd6b7",
+    "feedback.py": "df6f0bc291a484100fbcab10e25becd9faca50e71529515349ffc9e1221e8af3",
+    "round3_data.py": "0d0a2d7f3e44807336f7078bf5c3ccd6a2b6f5a16c7a80633b15b0eefb403320",
+    "round4_data.py": "3ec28aa579ebc91fbb27d9b7e9b0b839c2651656ea671760d3df3172ddde11cc",
+    "guard.py": "2f35d86378b0fc8fdf403d8bfdca4c1d260ddb74250578add7544179d54d34b7",
+    "bench.py": "6e8ecc344e05784903bff920260d00a000f6469450ecf4f579c74d152073d770"
+  },
+  "jobs": {
+    "development-00": {
+      "id": "development-00",
+      "series": "development",
+      "model": "qwen",
+      "groups": [
+        [
+          [
+            92,
+            "multi_eos",
+            "affinity",
+            "092-multi_eos-affinity",
+            "test"
+          ],
+          [
+            92,
+            "multi_eos",
+            "cohort",
+            "092-multi_eos-cohort",
+            "test"
+          ],
+          [
+            92,
+            "multi_eos",
+            "nearest6",
+            "092-multi_eos-nearest6",
+            "test"
+          ],
+          [
+            92,
+            "multi_eos",
+            "queue6",
+            "092-multi_eos-queue6",
+            "test"
+          ],
+          [
+            92,
+            "multi_eos",
+            "tide",
+            "092-multi_eos-tide",
+            "test"
+          ]
+        ],
+        [
+          [
+            92,
+            "long_tool",
+            "cohort",
+            "092-long_tool-cohort",
+            "test"
+          ],
+          [
+            92,
+            "long_tool",
+            "nearest6",
+            "092-long_tool-nearest6",
+            "test"
+          ],
+          [
+            92,
+            "long_tool",
+            "queue6",
+            "092-long_tool-queue6",
+            "test"
+          ],
+          [
+            92,
+            "long_tool",
+            "tide",
+            "092-long_tool-tide",
+            "test"
+          ],
+          [
+            92,
+            "long_tool",
+            "affinity",
+            "092-long_tool-affinity",
+            "test"
+          ]
+        ],
+        [
+          [
+            92,
+            "grouped",
+            "reserve6",
+            "092-grouped-reserve6",
+            "test"
+          ],
+          [
+            92,
+            "grouped",
+            "pair6",
+            "092-grouped-pair6",
+            "test"
+          ],
+          [
+            92,
+            "grouped",
+            "after6",
+            "092-grouped-after6",
+            "test"
+          ],
+          [
+            92,
+            "grouped",
+            "tide",
+            "092-grouped-tide",
+            "test"
+          ],
+          [
+            92,
+            "grouped",
+            "adaptive",
+            "092-grouped-adaptive",
+            "test"
+          ],
+          [
+            92,
+            "grouped",
+            "cohort",
+            "092-grouped-cohort",
+            "test"
+          ]
+        ],
+        [
+          [
+            92,
+            "stream_front",
+            "span",
+            "092-stream_front-span",
+            "test"
+          ],
+          [
+            92,
+            "stream_front",
+            "cohort",
+            "092-stream_front-cohort",
+            "test"
+          ],
+          [
+            92,
+            "stream_front",
+            "tide",
+            "092-stream_front-tide",
+            "test"
+          ]
+        ],
+        [
+          [
+            92,
+            "stream_tail",
+            "cohort",
+            "092-stream_tail-cohort",
+            "test"
+          ],
+          [
+            92,
+            "stream_tail",
+            "tide",
+            "092-stream_tail-tide",
+            "test"
+          ],
+          [
+            92,
+            "stream_tail",
+            "span",
+            "092-stream_tail-span",
+            "test"
+          ]
+        ],
+        [
+          [
+            93,
+            "stream_tail",
+            "span",
+            "093-stream_tail-span",
+            "test"
+          ],
+          [
+            93,
+            "stream_tail",
+            "tide",
+            "093-stream_tail-tide",
+            "test"
+          ],
+          [
+            93,
+            "stream_tail",
+            "cohort",
+            "093-stream_tail-cohort",
+            "test"
+          ]
+        ],
+        [
+          [
+            93,
+            "stream_front",
+            "tide",
+            "093-stream_front-tide",
+            "test"
+          ],
+          [
+            93,
+            "stream_front",
+            "cohort",
+            "093-stream_front-cohort",
+            "test"
+          ],
+          [
+            93,
+            "stream_front",
+            "span",
+            "093-stream_front-span",
+            "test"
+          ]
+        ],
+        [
+          [
+            93,
+            "grouped",
+            "cohort",
+            "093-grouped-cohort",
+            "test"
+          ],
+          [
+            93,
+            "grouped",
+            "adaptive",
+            "093-grouped-adaptive",
+            "test"
+          ],
+          [
+            93,
+            "grouped",
+            "tide",
+            "093-grouped-tide",
+            "test"
+          ],
+          [
+            93,
+            "grouped",
+            "after6",
+            "093-grouped-after6",
+            "test"
+          ],
+          [
+            93,
+            "grouped",
+            "pair6",
+            "093-grouped-pair6",
+            "test"
+          ],
+          [
+            93,
+            "grouped",
+            "reserve6",
+            "093-grouped-reserve6",
+            "test"
+          ]
+        ],
+        [
+          [
+            93,
+            "long_tool",
+            "affinity",
+            "093-long_tool-affinity",
+            "test"
+          ],
+          [
+            93,
+            "long_tool",
+            "tide",
+            "093-long_tool-tide",
+            "test"
+          ],
+          [
+            93,
+            "long_tool",
+            "queue6",
+            "093-long_tool-queue6",
+            "test"
+          ],
+          [
+            93,
+            "long_tool",
+            "nearest6",
+            "093-long_tool-nearest6",
+            "test"
+          ],
+          [
+            93,
+            "long_tool",
+            "cohort",
+            "093-long_tool-cohort",
+            "test"
+          ]
+        ],
+        [
+          [
+            93,
+            "multi_eos",
+            "tide",
+            "093-multi_eos-tide",
+            "test"
+          ],
+          [
+            93,
+            "multi_eos",
+            "queue6",
+            "093-multi_eos-queue6",
+            "test"
+          ],
+          [
+            93,
+            "multi_eos",
+            "nearest6",
+            "093-multi_eos-nearest6",
+            "test"
+          ],
+          [
+            93,
+            "multi_eos",
+            "cohort",
+            "093-multi_eos-cohort",
+            "test"
+          ],
+          [
+            93,
+            "multi_eos",
+            "affinity",
+            "093-multi_eos-affinity",
+            "test"
+          ]
+        ]
+      ]
+    }
+  },
+  "models": {
+    "qwen": {
+      "name": "Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "shape": [
+        2048,
+        16,
+        2048
+      ],
+      "pool": 148,
+      "files": {
+        "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+        "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+        "config.json": "18e18afcaccafade98daf13a54092927904649e1dd4eba8299ab717d5d94ff45",
+        "model.safetensors": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe"
+      }
+    }
+  },
+  "cases": {
+    "four": {
+      "name": "four",
+      "description": "四题各四次，长前缀交错",
+      "kind": "math",
+      "groups": 4,
+      "samples_per_prompt": 4,
+      "concurrency": 8,
+      "prompt_tokens": 1024,
+      "output_tokens": [
+        128
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    "grouped": {
+      "name": "grouped",
+      "description": "同一批输入，按题排列",
+      "kind": "math",
+      "groups": 4,
+      "samples_per_prompt": 4,
+      "concurrency": 8,
+      "prompt_tokens": 1024,
+      "output_tokens": [
+        128
+      ],
+      "ordering": "grouped",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    "long_tool": {
+      "name": "long_tool",
+      "description": "long_tool",
+      "kind": "tool",
+      "groups": 4,
+      "samples_per_prompt": 2,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        64,
+        192
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 250
+    },
+    "multi_eos": {
+      "name": "multi_eos",
+      "description": "两轮自然结束，工具等待 250 ms",
+      "kind": "tool",
+      "groups": 4,
+      "samples_per_prompt": 2,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        64,
+        192
+      ],
+      "ordering": "interleaved",
+      "fixed": false,
+      "tool_wait_ms": 250
+    },
+    "stream_front": {
+      "name": "stream_front",
+      "description": "stream_front",
+      "kind": "synthetic",
+      "groups": 8,
+      "samples_per_prompt": 1,
+      "concurrency": 8,
+      "prompt_tokens": 272,
+      "output_tokens": [
+        256,
+        192,
+        64,
+        192,
+        64,
+        128,
+        64,
+        64
+      ],
+      "ordering": "grouped",
+      "fixed": true,
+      "tool_wait_ms": 0,
+      "arrivals": [
+        0,
+        0,
+        0,
+        0,
+        50,
+        100,
+        150,
+        250
+      ]
+    },
+    "stream_tail": {
+      "name": "stream_tail",
+      "description": "stream_tail",
+      "kind": "synthetic",
+      "groups": 8,
+      "samples_per_prompt": 1,
+      "concurrency": 8,
+      "prompt_tokens": 272,
+      "output_tokens": [
+        64,
+        64,
+        128,
+        64,
+        192,
+        64,
+        192,
+        256
+      ],
+      "ordering": "grouped",
+      "fixed": true,
+      "tool_wait_ms": 0,
+      "arrivals": [
+        0,
+        0,
+        0,
+        0,
+        50,
+        100,
+        150,
+        250
+      ]
+    }
+  },
+  "plans": {
+    "qwen": {
+      "four": "6bc7e7db6143896cac822b705bf69214725a6a06d18eaeddd6aeda1c105e970e",
+      "grouped": "84b62771addb0c7e7ee41b3f821fab53e8a5c990deef1269e76b347f69b4dad8",
+      "long_tool": "d5b43b975b6ae02c22f27d49692d0c21104b55066273727f6fef54fdd59e6a40",
+      "multi_eos": "d5b43b975b6ae02c22f27d49692d0c21104b55066273727f6fef54fdd59e6a40",
+      "stream_front": "da4a7b9a95ab51cbe5c1b69e60e119bf6ccdc17427242d094cc166add2a8da0a",
+      "stream_tail": "f7ed716d89be066e9a58181d92e140f61601482936b1e7506bb0bb0e6e3c7750"
+    }
+  },
+  "references": {
+    "qwen": "four"
+  }
+}

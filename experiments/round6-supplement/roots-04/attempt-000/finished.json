@@ -1,0 +1,90 @@
+{
+  "end": "2026-12-29T12:21:38.889863+00:00",
+  "rows": [
+    {
+      "window": "before-four-affinity",
+      "sha": "f9fd3d3fb53bccf24d1287c8b18b3243d941c1bb2231644e687a2adc8755fc58",
+      "tokens_s": 277.3725835648175,
+      "stall": 0.002249182859014123
+    },
+    {
+      "window": "170-long_tool-keep_root6",
+      "sha": "34e5a7a8795b9e059f2ab24c78a220b7e56662cf057c30508bfc69fa5df079c9",
+      "tokens_s": 187.52071547659975,
+      "stall": 0.002038555278013192
+    },
+    {
+      "window": "170-long_tool-affinity",
+      "sha": "700f64f1a24b2331e4f53362d9a8f8c69f631200bc9f23922efbb36babadc4d6",
+      "tokens_s": 273.0902705870225,
+      "stall": 0.00037016532770975304
+    },
+    {
+      "window": "170-long_tool-root6",
+      "sha": "afb6e4988e21945c3243477b283ad722c51842d6e266933eddfe27096d2fea94",
+      "tokens_s": 209.23669909565075,
+      "stall": 0.0001789954574294825
+    },
+    {
+      "window": "170-long_tool-tide",
+      "sha": "0c77003a03804fb2640c20e80d78aa27cec8d2e7fdc2a7b9e0ab6f0ecdeb6a0c",
+      "tokens_s": 265.03337749598,
+      "stall": 9.861105158785975e-05
+    },
+    {
+      "window": "170-long_tool-keep_queue6",
+      "sha": "dd0bb83482b4f4a1d1d50b29af310d51ac68cbf5b3f9427b42a593dfa03fcab9",
+      "tokens_s": 265.1720762230809,
+      "stall": 0.002100660041329719
+    },
+    {
+      "window": "170-long_tool-queue6",
+      "sha": "37cf8d1bc98ab81bcc0ab13d23f8598fa9bc4b7709bf473480fe1f6a11c13dbd",
+      "tokens_s": 259.7662873022929,
+      "stall": 0.0010112874065728423
+    },
+    {
+      "window": "170-multi_eos-root6",
+      "sha": "6df3f2b5a67c1186763ebc545ceb7c00f49a90ec3c72b28e863213e20bafcfb6",
+      "tokens_s": 171.812169246851,
+      "stall": 0.0008112501946138153
+    },
+    {
+      "window": "170-multi_eos-keep_root6",
+      "sha": "f268064205008fb8f292a25f199e1dbad3745470720f778df0008474131f14af",
+      "tokens_s": 179.36592594932614,
+      "stall": 0.0007631964827233836
+    },
+    {
+      "window": "170-multi_eos-keep_queue6",
+      "sha": "83ec28de2add567ada7c0ca78672141ec9f13caca92527de9ff60c1f2a16c784",
+      "tokens_s": 211.50552160809147,
+      "stall": 0.0007225109799141383
+    },
+    {
+      "window": "170-multi_eos-affinity",
+      "sha": "1c2298dac246e6ac47a423c658b69a7d39fe88b8f593122cf32267a393c8a7d9",
+      "tokens_s": 214.02657402898117,
+      "stall": 8.02958757598661e-05
+    },
+    {
+      "window": "170-multi_eos-queue6",
+      "sha": "fe930a1c7da89a4e25f08165863c13acc91fb68ae3778fce76377a36781fdbed",
+      "tokens_s": 229.3466484303016,
+      "stall": 0.000161910245293496
+    },
+    {
+      "window": "170-multi_eos-tide",
+      "sha": "8fd323ed840997997002aa3e02f119eeb42ba1cd7ea76bdc17079b218d9c7126",
+      "tokens_s": 187.70095951879486,
+      "stall": 0.00010858095259346324
+    },
+    {
+      "window": "after-four-affinity",
+      "sha": "ed6f1129c79dd3390ac03c27e4677e08ddb647babafeaadd6926a105ac045662",
+      "tokens_s": 242.8736457503717,
+      "stall": 6.961270998802158e-05
+    }
+  ],
+  "drift": -0.12437760564170519
+}

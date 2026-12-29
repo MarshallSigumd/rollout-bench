@@ -1,0 +1,641 @@
+{
+  "parent": "c3f8c2009cc8c0cda0314d382418d10a347e09932fcabec451fca636d779adff",
+  "engine6": "b0ead56689a7a1e3ebf8c50d428af44fda350b6f78a0c5ffb4931fb41a8ee402",
+  "models": {
+    "qwen3b": {
+      "name": "Qwen2.5-3B-Instruct-AWQ",
+      "revision": "3559b226e8ce77211e2c1bd7ddfb7686fec4d6dd",
+      "shape": [
+        8192,
+        32,
+        4096
+      ],
+      "pool": 1536,
+      "weights_sha256": "ff45904d41a1fe1ee1d3678d8b04e65d6270d04c05ab38ed3f68d41f121ed6d2",
+      "files": {
+        "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+        "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+        "config.json": "9366ca39ab036f807f40ff93f03d77ce910d512174150821a87a87080c2b8c65",
+        "model.safetensors": "ff45904d41a1fe1ee1d3678d8b04e65d6270d04c05ab38ed3f68d41f121ed6d2"
+      }
+    }
+  },
+  "cases": {
+    "four": {
+      "name": "four",
+      "description": "四题各四次，长前缀交错",
+      "kind": "math",
+      "groups": 4,
+      "samples_per_prompt": 4,
+      "concurrency": 8,
+      "prompt_tokens": 1024,
+      "output_tokens": [
+        128
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    "grouped": {
+      "name": "grouped",
+      "description": "同一批输入，按题排列",
+      "kind": "math",
+      "groups": 4,
+      "samples_per_prompt": 4,
+      "concurrency": 8,
+      "prompt_tokens": 1024,
+      "output_tokens": [
+        128
+      ],
+      "ordering": "grouped",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    "random": {
+      "name": "random",
+      "description": "同一批输入，随机打散",
+      "kind": "math",
+      "groups": 4,
+      "samples_per_prompt": 4,
+      "concurrency": 8,
+      "prompt_tokens": 1024,
+      "output_tokens": [
+        128
+      ],
+      "ordering": "random",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    "fanout": {
+      "name": "fanout",
+      "description": "同题八采样，长前缀交错",
+      "kind": "math",
+      "groups": 2,
+      "samples_per_prompt": 8,
+      "concurrency": 8,
+      "prompt_tokens": 1024,
+      "output_tokens": [
+        128
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    "mixed_c8": {
+      "name": "mixed_c8",
+      "description": "第二轮长短混排对照",
+      "kind": "synthetic",
+      "groups": 8,
+      "samples_per_prompt": 1,
+      "concurrency": 8,
+      "prompt_tokens": 272,
+      "output_tokens": [
+        192,
+        64,
+        192,
+        64,
+        128,
+        256,
+        64,
+        64
+      ],
+      "ordering": "grouped",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    "tool_wait": {
+      "name": "tool_wait",
+      "description": "两轮计算器，等待 250 ms",
+      "kind": "tool",
+      "groups": 4,
+      "samples_per_prompt": 2,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        32,
+        64
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 250
+    },
+    "long_tool": {
+      "name": "long_tool",
+      "description": "long_tool",
+      "kind": "tool",
+      "groups": 4,
+      "samples_per_prompt": 2,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        64,
+        192
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 250
+    },
+    "multi_eos": {
+      "name": "multi_eos",
+      "description": "两轮自然结束，工具等待 250 ms",
+      "kind": "tool",
+      "groups": 4,
+      "samples_per_prompt": 2,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        64,
+        192
+      ],
+      "ordering": "interleaved",
+      "fixed": false,
+      "tool_wait_ms": 250
+    },
+    "stream_tail": {
+      "name": "stream_tail",
+      "description": "stream_tail",
+      "kind": "synthetic",
+      "groups": 8,
+      "samples_per_prompt": 1,
+      "concurrency": 8,
+      "prompt_tokens": 272,
+      "output_tokens": [
+        64,
+        64,
+        128,
+        64,
+        192,
+        64,
+        192,
+        256
+      ],
+      "ordering": "grouped",
+      "fixed": true,
+      "tool_wait_ms": 0,
+      "arrivals": [
+        0,
+        0,
+        0,
+        0,
+        50,
+        100,
+        150,
+        250
+      ]
+    },
+    "stream_front": {
+      "name": "stream_front",
+      "description": "stream_front",
+      "kind": "synthetic",
+      "groups": 8,
+      "samples_per_prompt": 1,
+      "concurrency": 8,
+      "prompt_tokens": 272,
+      "output_tokens": [
+        256,
+        192,
+        64,
+        192,
+        64,
+        128,
+        64,
+        64
+      ],
+      "ordering": "grouped",
+      "fixed": true,
+      "tool_wait_ms": 0,
+      "arrivals": [
+        0,
+        0,
+        0,
+        0,
+        50,
+        100,
+        150,
+        250
+      ]
+    },
+    "mixed_odd": {
+      "name": "mixed_odd",
+      "description": "mixed_odd",
+      "kind": "synthetic",
+      "groups": 8,
+      "samples_per_prompt": 1,
+      "concurrency": 8,
+      "prompt_tokens": 272,
+      "output_tokens": [
+        256,
+        64,
+        192,
+        128,
+        256,
+        64,
+        128,
+        64
+      ],
+      "ordering": "grouped",
+      "fixed": true,
+      "tool_wait_ms": 0,
+      "lengths": [
+        256,
+        288,
+        240,
+        304,
+        240,
+        304,
+        272,
+        272
+      ]
+    },
+    "tool_now": {
+      "name": "tool_now",
+      "description": "两轮计算器，即时返回",
+      "kind": "tool",
+      "groups": 4,
+      "samples_per_prompt": 2,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        32,
+        64
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    "wait80": {
+      "name": "wait80",
+      "description": "wait80",
+      "kind": "tool",
+      "groups": 4,
+      "samples_per_prompt": 2,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        32,
+        64
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 80
+    },
+    "wait1000": {
+      "name": "wait1000",
+      "description": "wait1000",
+      "kind": "tool",
+      "groups": 4,
+      "samples_per_prompt": 2,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        32,
+        64
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 1000
+    },
+    "jitter": {
+      "name": "jitter",
+      "description": "jitter",
+      "kind": "tool",
+      "groups": 4,
+      "samples_per_prompt": 2,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        32,
+        64
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 250,
+      "waits": [
+        0,
+        80,
+        250,
+        1000,
+        250,
+        80,
+        1000,
+        0
+      ]
+    },
+    "independent": {
+      "name": "independent",
+      "description": "独立问题，无同题采样",
+      "kind": "math",
+      "groups": 8,
+      "samples_per_prompt": 1,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        64
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 0
+    },
+    "verify": {
+      "name": "verify",
+      "description": "读首答后反馈，二轮独立改答",
+      "kind": "feedback",
+      "groups": 4,
+      "samples_per_prompt": 2,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        192,
+        192
+      ],
+      "ordering": "interleaved",
+      "fixed": false,
+      "tool_wait_ms": 80
+    },
+    "verify_example": {
+      "name": "verify_example",
+      "description": "带格式示例的首答反馈",
+      "kind": "feedback",
+      "groups": 4,
+      "samples_per_prompt": 2,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        192,
+        192
+      ],
+      "ordering": "interleaved",
+      "fixed": false,
+      "tool_wait_ms": 80,
+      "variant": "example"
+    },
+    "plain": {
+      "name": "plain",
+      "description": "plain",
+      "kind": "feedback",
+      "groups": 4,
+      "samples_per_prompt": 2,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        192,
+        192
+      ],
+      "ordering": "interleaved",
+      "fixed": false,
+      "tool_wait_ms": 80,
+      "format5": "plain"
+    },
+    "arith_dev": {
+      "name": "arith_dev",
+      "description": "arith_dev",
+      "kind": "feedback",
+      "groups": 4,
+      "samples_per_prompt": 2,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        192,
+        192
+      ],
+      "ordering": "interleaved",
+      "fixed": false,
+      "tool_wait_ms": 80,
+      "format5": "arith_dev"
+    },
+    "arith_eval": {
+      "name": "arith_eval",
+      "description": "arith_eval",
+      "kind": "feedback",
+      "groups": 4,
+      "samples_per_prompt": 2,
+      "concurrency": 8,
+      "prompt_tokens": 512,
+      "output_tokens": [
+        192,
+        192
+      ],
+      "ordering": "interleaved",
+      "fixed": false,
+      "tool_wait_ms": 80,
+      "format5": "arith_eval"
+    },
+    "heldout": {
+      "name": "heldout",
+      "description": "独立新题交错",
+      "kind": "math",
+      "groups": 4,
+      "samples_per_prompt": 4,
+      "concurrency": 8,
+      "prompt_tokens": 1024,
+      "output_tokens": [
+        128
+      ],
+      "ordering": "interleaved",
+      "fixed": true,
+      "tool_wait_ms": 0,
+      "variant": "heldout"
+    },
+    "shared_c32": {
+      "name": "shared_c32",
+      "groups": 4,
+      "samples_per_prompt": 8,
+      "concurrency": 32,
+      "prompt_tokens": 4608,
+      "output_tokens": [
+        512
+      ],
+      "kind": "scale",
+      "fixed": true,
+      "ordering": "grouped"
+    },
+    "gsm_c32": {
+      "name": "gsm_c32",
+      "groups": 4,
+      "samples_per_prompt": 8,
+      "concurrency": 32,
+      "prompt_tokens": 4608,
+      "output_tokens": [
+        512
+      ],
+      "kind": "gsm",
+      "fixed": true,
+      "ordering": "interleaved",
+      "description": "gsm_c32"
+    },
+    "mixed_c32": {
+      "name": "mixed_c32",
+      "groups": 8,
+      "samples_per_prompt": 8,
+      "concurrency": 32,
+      "prompt_tokens": 4608,
+      "shared_prefix_tokens": 2048,
+      "output_tokens": [
+        768,
+        256,
+        768,
+        256,
+        512,
+        1024,
+        256,
+        256
+      ],
+      "kind": "scale",
+      "fixed": true,
+      "ordering": "grouped"
+    },
+    "tool_c32": {
+      "name": "tool_c32",
+      "groups": 4,
+      "samples_per_prompt": 8,
+      "concurrency": 32,
+      "prompt_tokens": 5120,
+      "output_tokens": [
+        768,
+        1024
+      ],
+      "turns": 2,
+      "tool_wait_ms": 250,
+      "kind": "scale",
+      "fixed": true,
+      "ordering": "grouped"
+    },
+    "fanout_c32": {
+      "name": "fanout_c32",
+      "groups": 1,
+      "samples_per_prompt": 32,
+      "concurrency": 32,
+      "prompt_tokens": 4608,
+      "output_tokens": [
+        512
+      ],
+      "kind": "scale",
+      "fixed": true,
+      "ordering": "grouped"
+    },
+    "shared_c16": {
+      "name": "shared_c16",
+      "groups": 4,
+      "samples_per_prompt": 8,
+      "concurrency": 16,
+      "prompt_tokens": 4608,
+      "output_tokens": [
+        512
+      ],
+      "kind": "scale",
+      "fixed": true,
+      "ordering": "grouped"
+    },
+    "independent_c32": {
+      "name": "independent_c32",
+      "groups": 32,
+      "samples_per_prompt": 1,
+      "concurrency": 32,
+      "prompt_tokens": 4608,
+      "output_tokens": [
+        512
+      ],
+      "kind": "scale",
+      "fixed": true,
+      "ordering": "grouped"
+    },
+    "long_c32": {
+      "name": "long_c32",
+      "groups": 4,
+      "samples_per_prompt": 8,
+      "concurrency": 32,
+      "prompt_tokens": 6656,
+      "output_tokens": [
+        1536
+      ],
+      "kind": "scale",
+      "fixed": true,
+      "ordering": "grouped"
+    }
+  },
+  "plans": {
+    "qwen3b": {
+      "fanout_c32": "46220f0c4e7251c9a916ec1a4fb311a5521ddffc3ea8e3baf9e80273d8dc0429",
+      "gsm_c32": "00d668a4d2ad73deee0f5de000a0ba92d83b4181d22c050deeac19408effc3c9",
+      "independent_c32": "c33e2edfb60f290cd18de3c64b50e99a535884d88d003565a45fa2d3aee9d6ac",
+      "long_c32": "cbcaf10571f85d1621e532921031334fa8ebcd5c66668ebe37d1f9550cf523c3",
+      "mixed_c32": "e1abb91d000187320029ecd0fbc36a260235614c6d43f268b62af878201e68ff",
+      "shared_c16": "28cf76296cb160cc9d8cd6e21882268524eae880cb2c9e1dcc00b0f31a6dff4d",
+      "shared_c32": "28cf76296cb160cc9d8cd6e21882268524eae880cb2c9e1dcc00b0f31a6dff4d",
+      "tool_c32": "187cca759eabf363480b8985ca3b726a484ef345048797491b2bc53230b60709"
+    }
+  },
+  "schedule": {
+    "cal-0": [
+      [
+        91,
+        "fanout_c32",
+        "affinity",
+        "before-fanout_c32-affinity",
+        "before"
+      ],
+      [
+        91,
+        "shared_c16",
+        "affinity",
+        "middle-shared_c16",
+        "cal"
+      ],
+      [
+        91,
+        "fanout_c32",
+        "affinity",
+        "after-fanout_c32-affinity",
+        "after"
+      ]
+    ],
+    "cal-1": [
+      [
+        91,
+        "fanout_c32",
+        "affinity",
+        "before-fanout_c32-affinity",
+        "before"
+      ],
+      [
+        91,
+        "shared_c16",
+        "affinity",
+        "middle-shared_c16",
+        "cal"
+      ],
+      [
+        91,
+        "fanout_c32",
+        "affinity",
+        "after-fanout_c32-affinity",
+        "after"
+      ]
+    ],
+    "cal-2": [
+      [
+        91,
+        "fanout_c32",
+        "affinity",
+        "before-fanout_c32-affinity",
+        "before"
+      ],
+      [
+        91,
+        "shared_c16",
+        "affinity",
+        "middle-shared_c16",
+        "cal"
+      ],
+      [
+        91,
+        "fanout_c32",
+        "affinity",
+        "after-fanout_c32-affinity",
+        "after"
+      ]
+    ]
+  },
+  "created_utc": "2026-12-28T00:52:17.000110+00:00",
+  "design": "Three cold starts, identical first/last Affinity, 10 percent limit"
+}

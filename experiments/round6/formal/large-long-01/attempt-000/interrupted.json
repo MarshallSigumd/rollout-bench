@@ -1,0 +1,17 @@
+{
+  "manifest_sha": "4d84e2bee72e0e6df7b6e0f992a2ed404a2e31f7012cfaa01c4bf4794061d9d2",
+  "windows": {
+    "121-long_c32-adaptive.json.gz": "93f2ff710577eebed74238dd1eeb860bb5726e405cc328e22b100dd800c52949",
+    "121-long_c32-affinity.json.gz": "5d7fa3a886aa61246fd32b2a404814f364e82d8ad7000fe329095b2da5cc9201",
+    "121-long_c32-cohort.json.gz": "33979ba6d0c08e1a09ee7135ca48b3c2712392b2c7f3d1560d8b6a621028252e",
+    "121-long_c32-kv.json.gz": "4a1049b17934c0489e038c0136af21b43f1fd9cf6b570186cef8963f409574f3",
+    "121-long_c32-span.json.gz": "ddf6af1db0f284563ca3a634cedf93373ba6a8f178d9fa095108df8332f947b9",
+    "121-long_c32-wave.json.gz": "8793ad9d659e7a3626027a27d6405811c3400be6e462cfaf59601c246e5f8a86",
+    "before-fanout_c32-affinity.json.gz": "32556f802a4a68a75daf86ed87bcd772efa57968dce4eca8ae2fb88220ea7de1"
+  },
+  "missing": [
+    "121-long_c32-tide",
+    "121-long_c32-baseline",
+    "after-fanout_c32-affinity"
+  ]
+}

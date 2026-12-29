@@ -1,0 +1,5 @@
+﻿phase,role,model,fixed,windows,requests,planned_requests,successful_requests,completed_trajectories,planned_trajectories,budget_tokens,input_tokens,output_tokens,length,stop_at_cap,scheduler_preemptions,rescheduled_tokens,steps,decisions,failed,flagged,missing_live
+supplement,before,qwen,True,6,96,96,96,96,96,12288,98304,12288,96,0,0,0,3095,149,0,4,0
+supplement,test,qwen,False,36,576,576,576,288,288,73728,324144,57943,382,6,0,0,19017,984,0,24,0
+supplement,test,qwen,True,36,576,576,576,288,288,73728,324144,73728,576,0,0,0,20992,979,0,24,0
+supplement,after,qwen,True,6,96,96,96,96,96,12288,98304,12288,96,0,0,0,3095,149,0,4,0

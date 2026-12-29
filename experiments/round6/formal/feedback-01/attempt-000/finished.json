@@ -1,0 +1,270 @@
+{
+  "end": "2026-12-29T11:45:47.508781+00:00",
+  "rows": [
+    {
+      "window": "before-four-affinity",
+      "sha": "c9a2493ecbc16b32c4127c46439562430fc28c80d8cafaa4671f7355a363ee89",
+      "tokens_s": 282.703679028909,
+      "stall": 0.002066304380558466
+    },
+    {
+      "window": "157-feedback_eval6-affinity",
+      "sha": "159e4fa331d9f24e07ee85d594f4ba808d35bd4844fac9248abdf0f45b48862f",
+      "tokens_s": 238.77155420931723,
+      "stall": 0.0006906511236086151
+    },
+    {
+      "window": "157-feedback_eval6-tide",
+      "sha": "77840d7a0a40b8f14f1bcf4827a78c9ebc85cdd44bc3a238813764347377bffe",
+      "tokens_s": 161.5597774293586,
+      "stall": 0.003322089631862377
+    },
+    {
+      "window": "157-feedback_eval6-cohort",
+      "sha": "26f4041a498a5c9cfd09e7df0d88a4bae717c0d0b4f5a34a3d68a958d9c062cd",
+      "tokens_s": 155.12848285370993,
+      "stall": 0.0008115230275313413
+    },
+    {
+      "window": "157-feedback_dev6-tide",
+      "sha": "fdde351140327b1736523592c473a15fb540e799c42a7914b53f0921a31d5c9f",
+      "tokens_s": 143.4494634588151,
+      "stall": 0.00029492651246398725
+    },
+    {
+      "window": "157-feedback_dev6-cohort",
+      "sha": "0ee2ee3b4b29fb5766a1a183d2dc41118ca9f0ca5c767aea8cf0fe13eb67abbf",
+      "tokens_s": 131.62707337302652,
+      "stall": 0.0005034579105955618
+    },
+    {
+      "window": "157-feedback_dev6-affinity",
+      "sha": "07dd09c4954a5ee73cb826becc1cd7c08f29567109634671424aa66541fca7f4",
+      "tokens_s": 140.82742988596226,
+      "stall": 0.00015957466302450558
+    },
+    {
+      "window": "157-arith_eval-cohort",
+      "sha": "8b6081ee7ebe84f48a646c5bb8bf0b89f850aa3c9e03641f62a416ddd318231d",
+      "tokens_s": 128.73657744753535,
+      "stall": 0.0011895512180813929
+    },
+    {
+      "window": "157-arith_eval-affinity",
+      "sha": "1f3e0d5a7cd0696773f73403776bd9b40a36448fa84f9782c5bf43b394d71a60",
+      "tokens_s": 176.70819587770268,
+      "stall": 6.542065721701834e-05
+    },
+    {
+      "window": "157-arith_eval-tide",
+      "sha": "e2cc437e85f65e5d745bd46c097865d2db9bb539b7629cd8ddbca4eef77433ee",
+      "tokens_s": 167.52417299229347,
+      "stall": 0.004875804861878036
+    },
+    {
+      "window": "157-arith_dev-affinity",
+      "sha": "20b483b07501b9cb0b489bbe9b2c6863033ff7ebd0704f212d94fb3a9913e7ae",
+      "tokens_s": 186.76438277379307,
+      "stall": 0.00031302762746593485
+    },
+    {
+      "window": "157-arith_dev-tide",
+      "sha": "b5b68703fd1e7cd14293517300482b4fe16873980f81de8f837f81d1507bd6e4",
+      "tokens_s": 169.90671459457562,
+      "stall": 0.0
+    },
+    {
+      "window": "157-arith_dev-cohort",
+      "sha": "b57530035a2b7c2974dd07dc4958b392a5ccfac6f696c74bd756b2a6f5efa1b5",
+      "tokens_s": 140.71195564734194,
+      "stall": 0.0
+    },
+    {
+      "window": "157-plain-tide",
+      "sha": "994b5512948481d9c2059e53f61557ffe363aed868175812d2b40ca9670c11ab",
+      "tokens_s": 174.48021010711417,
+      "stall": 0.0
+    },
+    {
+      "window": "157-plain-cohort",
+      "sha": "66fc7b3a560e94630a7135f0a826d567a9e9059540f36647300c42fc90d331da",
+      "tokens_s": 144.60117952928152,
+      "stall": 0.0
+    },
+    {
+      "window": "157-plain-affinity",
+      "sha": "10851249871c5ad59bb1aba16aa1eb1f69d69cad689e35fa60298ce8fa10769e",
+      "tokens_s": 196.4118478893834,
+      "stall": 0.0
+    },
+    {
+      "window": "157-verify_example-cohort",
+      "sha": "0fbe63f6a3caa0567a1c05a09bac1a2017e583c638f57e466119bc27ecfddedf",
+      "tokens_s": 153.30829996704992,
+      "stall": 0.0001756857739025279
+    },
+    {
+      "window": "157-verify_example-affinity",
+      "sha": "3ed1062891be640b11840f5dcdb638b114e4c6b348810e5e6a1a68bf7a868d3b",
+      "tokens_s": 224.54225104518179,
+      "stall": 0.00023091517892224737
+    },
+    {
+      "window": "157-verify_example-tide",
+      "sha": "13265833d94599b931a677fe8b8c6e14f69857f82c95a8c40ba62c5bd5970a1f",
+      "tokens_s": 205.83735839964208,
+      "stall": 0.0002011246862353962
+    },
+    {
+      "window": "157-verify-affinity",
+      "sha": "f439427c0dbc000c6c086c0067ed6da3429fd85eb28f2b0563c3bca9de64e8ad",
+      "tokens_s": 226.61420180825647,
+      "stall": 0.0
+    },
+    {
+      "window": "157-verify-tide",
+      "sha": "5ae2c20e5086354003029a2dcbdae98701f353f212fac74491af56cdd3ac8b96",
+      "tokens_s": 209.15821095399795,
+      "stall": 0.0
+    },
+    {
+      "window": "157-verify-cohort",
+      "sha": "198caa707cea63ad541e87730f1726455e6ce7f944e447d870efab1ffe26585a",
+      "tokens_s": 135.29436024262193,
+      "stall": 0.0002799378939094759
+    },
+    {
+      "window": "158-feedback_eval6-tide",
+      "sha": "c0913ff2175321ba9a9f0ac04c6779197c6f2ecbfe44f044f233889b0e2a5a84",
+      "tokens_s": 219.8826664477126,
+      "stall": 7.271107567763743e-05
+    },
+    {
+      "window": "158-feedback_eval6-cohort",
+      "sha": "d1c406fcd76c15251631050c078614da96e8b2de1224aa0f3daa49c89e1b29cf",
+      "tokens_s": 133.3118442860471,
+      "stall": 0.00017719669804903228
+    },
+    {
+      "window": "158-feedback_eval6-affinity",
+      "sha": "56acfabc526d273e77b32aa5fe3180a4f847c8a291ff359e528f185d79b14fb2",
+      "tokens_s": 213.9570509641979,
+      "stall": 0.0
+    },
+    {
+      "window": "158-feedback_dev6-cohort",
+      "sha": "a2f5249cc101b1aaf55e840165e17530d7bd621e75909d74b9354bd032c37b61",
+      "tokens_s": 146.60469851153888,
+      "stall": 7.117575653017281e-06
+    },
+    {
+      "window": "158-feedback_dev6-affinity",
+      "sha": "8e3d8184bc0ed3c914dd563e3f142817b402ab9fe8781c6b895c50af067175b5",
+      "tokens_s": 217.8995416502021,
+      "stall": 0.0
+    },
+    {
+      "window": "158-feedback_dev6-tide",
+      "sha": "3171f41419633afa42ba018bdff6376dd6919f0ecca9d4aef0c1b127e3f30006",
+      "tokens_s": 199.13591866855703,
+      "stall": 0.00014902923789573803
+    },
+    {
+      "window": "158-arith_eval-affinity",
+      "sha": "a6214a4fb979b08a5156196e632923d10654d4d23a8560b252790cff23c1da78",
+      "tokens_s": 154.15610075650196,
+      "stall": 0.0
+    },
+    {
+      "window": "158-arith_eval-tide",
+      "sha": "cc25c0c4e3c39499f1c879d80ac8b909c9485ba135f3dc99717f2ffbd92373e3",
+      "tokens_s": 151.59761399788627,
+      "stall": 0.0
+    },
+    {
+      "window": "158-arith_eval-cohort",
+      "sha": "b9dba044a6cc4650c63941a472e119b2869131af5878cd8653d9c2a6867d9ca4",
+      "tokens_s": 147.01266426504776,
+      "stall": 0.0
+    },
+    {
+      "window": "158-arith_dev-tide",
+      "sha": "6e7775337772f0fc58c30804e96ad016cd3e190d54f41c45ed9d763574d3e564",
+      "tokens_s": 212.5853717808836,
+      "stall": 0.0
+    },
+    {
+      "window": "158-arith_dev-cohort",
+      "sha": "4b83120a87b422b984a9869864fe434a873a5b711d95760f50c01512672c72c9",
+      "tokens_s": 147.59294792814336,
+      "stall": 0.0
+    },
+    {
+      "window": "158-arith_dev-affinity",
+      "sha": "a26ed94b511e47d27eb873d824d81163f1eb7277d21448310b0ff3fb236f14f0",
+      "tokens_s": 206.66343603214798,
+      "stall": 0.0
+    },
+    {
+      "window": "158-plain-cohort",
+      "sha": "fd78a9da65fd58df936faa5be0b9ab94588e8e8eece644084939bc57e9523316",
+      "tokens_s": 141.44905149466533,
+      "stall": 0.0
+    },
+    {
+      "window": "158-plain-affinity",
+      "sha": "4e5610ecac12a790856b8db1779e21f4b5779eb1fb0095ac66097850dd35b613",
+      "tokens_s": 204.31512566278164,
+      "stall": 0.0
+    },
+    {
+      "window": "158-plain-tide",
+      "sha": "adbd1727f869d115f2ae06eb2176ab713d5c0ea15853fed65a2ca368c9f95197",
+      "tokens_s": 196.0311558293017,
+      "stall": 0.0
+    },
+    {
+      "window": "158-verify_example-affinity",
+      "sha": "31816ba21d36ec61f7c77a1f5c4e9656d099d974fb77700daeeefc00e616039e",
+      "tokens_s": 219.35883338455017,
+      "stall": 0.0
+    },
+    {
+      "window": "158-verify_example-tide",
+      "sha": "f565a9fbb3f94038d8d9e2937fec13d54b757f0dc60f9a40ad2133403f823d62",
+      "tokens_s": 180.81406676736626,
+      "stall": 0.0
+    },
+    {
+      "window": "158-verify_example-cohort",
+      "sha": "b0f772d0b5660c0911766c638c86a542da21e578bfe460960bda5a3ae6a48fec",
+      "tokens_s": 135.9229428505545,
+      "stall": 0.0
+    },
+    {
+      "window": "158-verify-tide",
+      "sha": "493735ae8074d7105352eed32a31d76b765c2f625f62aa9f647b6f9b6919bb51",
+      "tokens_s": 223.48972132877395,
+      "stall": 0.0
+    },
+    {
+      "window": "158-verify-cohort",
+      "sha": "747f3f1066564d232e412cd209ca038606aa2053c9a7f69c6981f655086b4d5e",
+      "tokens_s": 131.86126032424426,
+      "stall": 9.39980149688245e-06
+    },
+    {
+      "window": "158-verify-affinity",
+      "sha": "6d97fa81cc3c945d345017afdf9f9f76e93c8ba7dc0ab47f60d190b1c2361e1c",
+      "tokens_s": 222.25828428255804,
+      "stall": 0.0
+    },
+    {
+      "window": "after-four-affinity",
+      "sha": "6c1cdaab6ba12d0d6cd6413e6ed56add98e0a75ecee4b64ff270e493b6914a4d",
+      "tokens_s": 268.9456453896041,
+      "stall": 0.0
+    }
+  ],
+  "drift": -0.048665916505097884
+}

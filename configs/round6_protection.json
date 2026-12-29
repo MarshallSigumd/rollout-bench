@@ -1,0 +1,24 @@
+{
+  "phase": "protection",
+  "jobs": [
+    {
+      "name": "protect",
+      "model": "qwen",
+      "first": 162,
+      "repeats": 4,
+      "starts": 4,
+      "blocks": [
+        {
+          "cases": ["multi_eos", "long_tool"],
+          "arms": ["affinity", "keep_affinity", "cohort", "keep_cohort", "queue6", "keep_queue6", "nearest6", "keep_nearest6", "tide", "keep_tide"]
+        }
+      ]
+    }
+  ],
+  "controls": {
+    "ttl": 2048,
+    "max_drift": 0.1,
+    "max_stall": 0.01,
+    "scope": "Separate mechanistic experiment. Both arms track the same free blocks. Only keep_ arms reorder them. Pair per scheduler per repeat; use primary estimator. Do not replace main results."
+  }
+}
