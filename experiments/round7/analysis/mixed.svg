@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 772" width="1120" height="772" role="img" aria-labelledby="title desc">
+<title id="title">最短档先完成时，谁留在最后</title><desc id="desc">同步原序的第一个预定启动。每行一条请求，按身份对齐。色条从引擎首次调度延伸至释放，横轴为窗口内步号。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="39.00" y="48.00" font-size="26" fill="#183044" font-weight="650" text-anchor="start">最短档先完成时，谁留在最后</text>
+<text x="40.00" y="80.00" font-size="16" fill="#476274" font-weight="400" text-anchor="start">同步原序的第一个预定启动。每行一条请求，按身份对齐。色条从引擎首次调度延伸至释放，横轴为窗口内步号。</text>
+<rect x="40.00" y="104.00" width="20.00" height="12" rx="3" fill="#007567"><title>64</title></rect>
+<text x="69.00" y="116.00" font-size="15" fill="#476274" font-weight="400" text-anchor="start">64 token</text>
+<rect x="180.00" y="104.00" width="20.00" height="12" rx="3" fill="#407aab"><title>128</title></rect>
+<text x="209.00" y="116.00" font-size="15" fill="#476274" font-weight="400" text-anchor="start">128 token</text>
+<rect x="320.00" y="104.00" width="20.00" height="12" rx="3" fill="#6053ad"><title>192</title></rect>
+<text x="349.00" y="116.00" font-size="15" fill="#476274" font-weight="400" text-anchor="start">192 token</text>
+<rect x="460.00" y="104.00" width="20.00" height="12" rx="3" fill="#b04426"><title>256</title></rect>
+<text x="489.00" y="116.00" font-size="15" fill="#476274" font-weight="400" text-anchor="start">256 token</text>
+<text x="1080.00" y="116.00" font-size="15" fill="#476274" font-weight="400" text-anchor="end">零抢占   /   零重调</text>
+<text x="40.00" y="175.00" font-size="19" fill="#183044" font-weight="650" text-anchor="start">Span</text>
+<path stroke="#dbe4e5" stroke-width="1" d="M210.00 188.00L210.00 407.00"/>
+<text x="210.00" y="174.00" font-size="14" fill="#476274" font-weight="400" text-anchor="middle">0</text>
+<path stroke="#dbe4e5" stroke-width="1" d="M373.20 188.00L373.20 407.00"/>
+<text x="373.20" y="174.00" font-size="14" fill="#476274" font-weight="400" text-anchor="middle">64</text>
+<path stroke="#dbe4e5" stroke-width="1" d="M536.40 188.00L536.40 407.00"/>
+<text x="536.40" y="174.00" font-size="14" fill="#476274" font-weight="400" text-anchor="middle">128</text>
+<path stroke="#dbe4e5" stroke-width="1" d="M699.60 188.00L699.60 407.00"/>
+<text x="699.60" y="174.00" font-size="14" fill="#476274" font-weight="400" text-anchor="middle">192</text>
+<path stroke="#dbe4e5" stroke-width="1" d="M862.80 188.00L862.80 407.00"/>
+<text x="862.80" y="174.00" font-size="14" fill="#476274" font-weight="400" text-anchor="middle">256</text>
+<path stroke="#dbe4e5" stroke-width="1" d="M1026.00 188.00L1026.00 407.00"/>
+<text x="1026.00" y="174.00" font-size="14" fill="#476274" font-weight="400" text-anchor="middle">320</text>
+<text x="40.00" y="208.00" font-size="14" fill="#476274" font-weight="400" text-anchor="start">g0000-s000</text>
+<text x="180.00" y="208.00" font-size="14" fill="#6053ad" font-weight="650" text-anchor="end">192</text>
+<rect x="212.55" y="195.00" width="489.60" height="16" rx="3" fill="#6053ad"><title>g0000-s000  第 1 至 192 步</title></rect>
+<text x="712.15" y="208.00" font-size="14" fill="#183044" font-weight="400" text-anchor="start">192</text>
+<text x="40.00" y="235.00" font-size="14" fill="#476274" font-weight="400" text-anchor="start">g0001-s000</text>
+<text x="180.00" y="235.00" font-size="14" fill="#007567" font-weight="650" text-anchor="end">64</text>
+<rect x="212.55" y="222.00" width="163.20" height="16" rx="3" fill="#007567"><title>g0001-s000  第 1 至 64 步</title></rect>
+<text x="385.75" y="235.00" font-size="14" fill="#183044" font-weight="400" text-anchor="start">64</text>
+<text x="40.00" y="262.00" font-size="14" fill="#476274" font-weight="400" text-anchor="start">g0002-s000</text>
+<text x="180.00" y="262.00" font-size="14" fill="#6053ad" font-weight="650" text-anchor="end">192</text>
+<rect x="212.55" y="249.00" width="489.60" height="16" rx="3" fill="#6053ad"><title>g0002-s000  第 1 至 192 步</title></rect>
+<text x="712.15" y="262.00" font-size="14" fill="#183044" font-weight="400" text-anchor="start">192</text>
+<text x="40.00" y="289.00" font-size="14" fill="#476274" font-weight="400" text-anchor="start">g0003-s000</text>
+<text x="180.00" y="289.00" font-size="14" fill="#007567" font-weight="650" text-anchor="end">64</text>
+<rect x="378.30" y="276.00" width="163.20" height="16" rx="3" fill="#007567"><title>g0003-s000  第 66 至 129 步</title></rect>
+<text x="551.50" y="289.00" font-size="14" fill="#183044" font-weight="400" text-anchor="start">129</text>
+<text x="40.00" y="316.00" font-size="14" fill="#476274" font-weight="400" text-anchor="start">g0004-s000</text>
+<text x="180.00" y="316.00" font-size="14" fill="#407aab" font-weight="650" text-anchor="end">128</text>
+<rect x="212.55" y="303.00" width="326.40" height="16" rx="3" fill="#407aab"><title>g0004-s000  第 1 至 128 步</title></rect>
+<text x="548.95" y="316.00" font-size="14" fill="#183044" font-weight="400" text-anchor="start">128</text>
+<text x="40.00" y="343.00" font-size="14" fill="#476274" font-weight="400" text-anchor="start">g0005-s000</text>
+<text x="180.00" y="343.00" font-size="14" fill="#b04426" font-weight="650" text-anchor="end">256</text>
+<rect x="210.00" y="330.00" width="652.80" height="16" rx="3" fill="#b04426"><title>g0005-s000  第 0 至 255 步</title></rect>
+<text x="872.80" y="343.00" font-size="14" fill="#183044" font-weight="400" text-anchor="start">255</text>
+<text x="40.00" y="370.00" font-size="14" fill="#476274" font-weight="400" text-anchor="start">g0006-s000</text>
+<text x="180.00" y="370.00" font-size="14" fill="#007567" font-weight="650" text-anchor="end">64</text>
+<rect x="541.50" y="357.00" width="163.20" height="16" rx="3" fill="#007567"><title>g0006-s000  第 130 至 193 步</title></rect>
+<text x="714.70" y="370.00" font-size="14" fill="#183044" font-weight="400" text-anchor="start">193</text>
+<text x="40.00" y="397.00" font-size="14" fill="#476274" font-weight="400" text-anchor="start">g0007-s000</text>
+<text x="180.00" y="397.00" font-size="14" fill="#007567" font-weight="650" text-anchor="end">64</text>
+<rect x="544.05" y="384.00" width="163.20" height="16" rx="3" fill="#007567"><title>g0007-s000  第 131 至 194 步</title></rect>
+<text x="717.25" y="397.00" font-size="14" fill="#183044" font-weight="400" text-anchor="start">194</text>
+<text x="40.00" y="449.00" font-size="19" fill="#183044" font-weight="650" text-anchor="start">固定短档优先</text>
+<path stroke="#dbe4e5" stroke-width="1" d="M210.00 462.00L210.00 681.00"/>
+<text x="210.00" y="448.00" font-size="14" fill="#476274" font-weight="400" text-anchor="middle">0</text>
+<path stroke="#dbe4e5" stroke-width="1" d="M373.20 462.00L373.20 681.00"/>
+<text x="373.20" y="448.00" font-size="14" fill="#476274" font-weight="400" text-anchor="middle">64</text>
+<path stroke="#dbe4e5" stroke-width="1" d="M536.40 462.00L536.40 681.00"/>
+<text x="536.40" y="448.00" font-size="14" fill="#476274" font-weight="400" text-anchor="middle">128</text>
+<path stroke="#dbe4e5" stroke-width="1" d="M699.60 462.00L699.60 681.00"/>
+<text x="699.60" y="448.00" font-size="14" fill="#476274" font-weight="400" text-anchor="middle">192</text>
+<path stroke="#dbe4e5" stroke-width="1" d="M862.80 462.00L862.80 681.00"/>
+<text x="862.80" y="448.00" font-size="14" fill="#476274" font-weight="400" text-anchor="middle">256</text>
+<path stroke="#dbe4e5" stroke-width="1" d="M1026.00 462.00L1026.00 681.00"/>
+<text x="1026.00" y="448.00" font-size="14" fill="#476274" font-weight="400" text-anchor="middle">320</text>
+<text x="40.00" y="482.00" font-size="14" fill="#476274" font-weight="400" text-anchor="start">g0000-s000</text>
+<text x="180.00" y="482.00" font-size="14" fill="#6053ad" font-weight="650" text-anchor="end">192</text>
+<rect x="212.55" y="469.00" width="489.60" height="16" rx="3" fill="#6053ad"><title>g0000-s000  第 1 至 192 步</title></rect>
+<text x="712.15" y="482.00" font-size="14" fill="#183044" font-weight="400" text-anchor="start">192</text>
+<text x="40.00" y="509.00" font-size="14" fill="#476274" font-weight="400" text-anchor="start">g0001-s000</text>
+<text x="180.00" y="509.00" font-size="14" fill="#007567" font-weight="650" text-anchor="end">64</text>
+<rect x="210.00" y="496.00" width="163.20" height="16" rx="3" fill="#007567"><title>g0001-s000  第 0 至 63 步</title></rect>
+<text x="383.20" y="509.00" font-size="14" fill="#183044" font-weight="400" text-anchor="start">63</text>
+<text x="40.00" y="536.00" font-size="14" fill="#476274" font-weight="400" text-anchor="start">g0002-s000</text>
+<text x="180.00" y="536.00" font-size="14" fill="#6053ad" font-weight="650" text-anchor="end">192</text>
+<rect x="375.75" y="523.00" width="489.60" height="16" rx="3" fill="#6053ad"><title>g0002-s000  第 65 至 256 步</title></rect>
+<text x="875.35" y="536.00" font-size="14" fill="#183044" font-weight="400" text-anchor="start">256</text>
+<text x="40.00" y="563.00" font-size="14" fill="#476274" font-weight="400" text-anchor="start">g0003-s000</text>
+<text x="180.00" y="563.00" font-size="14" fill="#007567" font-weight="650" text-anchor="end">64</text>
+<rect x="212.55" y="550.00" width="163.20" height="16" rx="3" fill="#007567"><title>g0003-s000  第 1 至 64 步</title></rect>
+<text x="385.75" y="563.00" font-size="14" fill="#183044" font-weight="400" text-anchor="start">64</text>
+<text x="40.00" y="590.00" font-size="14" fill="#476274" font-weight="400" text-anchor="start">g0004-s000</text>
+<text x="180.00" y="590.00" font-size="14" fill="#407aab" font-weight="650" text-anchor="end">128</text>
+<rect x="212.55" y="577.00" width="326.40" height="16" rx="3" fill="#407aab"><title>g0004-s000  第 1 至 128 步</title></rect>
+<text x="548.95" y="590.00" font-size="14" fill="#183044" font-weight="400" text-anchor="start">128</text>
+<text x="40.00" y="617.00" font-size="14" fill="#476274" font-weight="400" text-anchor="start">g0005-s000</text>
+<text x="180.00" y="617.00" font-size="14" fill="#b04426" font-weight="650" text-anchor="end">256</text>
+<rect x="378.30" y="604.00" width="652.80" height="16" rx="3" fill="#b04426"><title>g0005-s000  第 66 至 321 步</title></rect>
+<text x="1041.10" y="617.00" font-size="14" fill="#183044" font-weight="400" text-anchor="start">321</text>
+<text x="40.00" y="644.00" font-size="14" fill="#476274" font-weight="400" text-anchor="start">g0006-s000</text>
+<text x="180.00" y="644.00" font-size="14" fill="#007567" font-weight="650" text-anchor="end">64</text>
+<rect x="212.55" y="631.00" width="163.20" height="16" rx="3" fill="#007567"><title>g0006-s000  第 1 至 64 步</title></rect>
+<text x="385.75" y="644.00" font-size="14" fill="#183044" font-weight="400" text-anchor="start">64</text>
+<text x="40.00" y="671.00" font-size="14" fill="#476274" font-weight="400" text-anchor="start">g0007-s000</text>
+<text x="180.00" y="671.00" font-size="14" fill="#007567" font-weight="650" text-anchor="end">64</text>
+<rect x="212.55" y="658.00" width="163.20" height="16" rx="3" fill="#007567"><title>g0007-s000  第 1 至 64 步</title></rect>
+<text x="385.75" y="671.00" font-size="14" fill="#183044" font-weight="400" text-anchor="start">64</text>
+<path stroke="#dbe4e5" stroke-width="1" d="M40.00 708.00L1080.00 708.00"/>
+<text x="40.00" y="739.00" font-size="16" fill="#183044" font-weight="650" text-anchor="start">条末数字为从 0 开始的释放步号。256 档从第 0 步移到第 66 步，整批从 256 步延长到 322 步。</text>
+</g></svg>

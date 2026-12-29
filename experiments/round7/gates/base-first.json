@@ -1,0 +1,65 @@
+{
+  "altered": 1,
+  "calls": 128,
+  "decision": "finish frozen baseline; do not expand late-only route",
+  "justification": "full work, no unsafe releases; earlier legal third evaluated independently",
+  "passed": true,
+  "proofs": {
+    "base-00/attempt-000": "5be9401607eda5380d73d6d9d6e9e36475bcc9ed9c36b6ca8fb911b4aa77f51c"
+  },
+  "series": "base",
+  "starts": [
+    {
+      "attempt": "attempt-000",
+      "drift": -0.052346291648761145,
+      "elapsed": 155.172827,
+      "end": "2026-12-29T13:15:09.774444+00:00",
+      "id": "base-00",
+      "ref_s": 25.569849897001404,
+      "start": "2026-12-29T13:12:36.121437+00:00",
+      "test_s": 83.9311124110045,
+      "tests": 8
+    }
+  ],
+  "tests": 8,
+  "tokens": 16384,
+  "total_s": 155.172827,
+  "windows": [
+    {
+      "actual_change": true,
+      "affinity": 517,
+      "at_least_four": 142,
+      "chosen": [
+        "g0002-s001",
+        2
+      ],
+      "conditional_floor": 707,
+      "conditional_remaining": 384,
+      "decision": 23,
+      "hard": 137,
+      "live": [
+        [
+          "g0001-s000",
+          2
+        ],
+        [
+          "g0001-s001",
+          2
+        ],
+        [
+          "g0002-s000",
+          2
+        ]
+      ],
+      "original": 709,
+      "preempt": 0,
+      "prefix_steps": 323,
+      "quote": 148,
+      "remaining": 385,
+      "replay": 0,
+      "steps": 708,
+      "time": 11.960583996000423,
+      "window": "210-long_tool-L"
+    }
+  ]
+}

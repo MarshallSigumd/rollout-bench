@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 775" width="1120" height="775" role="img" aria-labelledby="title desc">
+<title id="title">第七轮  ·  换一个对照，结论如何变化</title><desc id="desc">各行在相同条件和启动内配对。圆点为四批比值的中位数，线段为双侧 95% 区间，竖线 1 表示与对照相同。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="39.00" y="48.00" font-size="26" fill="#183044" font-weight="650" text-anchor="start">第七轮  ·  换一个对照，结论如何变化</text>
+<text x="40.00" y="80.00" font-size="16" fill="#476274" font-weight="400" text-anchor="start">各行在相同条件和启动内配对。圆点为四批比值的中位数，线段为双侧 95% 区间，竖线 1 表示与对照相同。</text>
+<text x="239.00" y="119.00" font-size="15" fill="#183044" font-weight="650" text-anchor="start">对照</text>
+<text x="850.00" y="119.00" font-size="15" fill="#183044" font-weight="650" text-anchor="start">中位比      [下界， 上界]</text>
+<text x="427.25" y="119.00" font-size="14" fill="#183044" font-weight="400" text-anchor="middle">0.25</text>
+<path stroke="#dbe4e5" stroke-width="1" d="M427.25 161.00L427.25 438.00"/>
+<path stroke="#dbe4e5" stroke-width="1" d="M427.25 509.00L427.25 705.00"/>
+<text x="498.50" y="119.00" font-size="14" fill="#183044" font-weight="400" text-anchor="middle">0.50</text>
+<path stroke="#dbe4e5" stroke-width="1" d="M498.50 161.00L498.50 438.00"/>
+<path stroke="#dbe4e5" stroke-width="1" d="M498.50 509.00L498.50 705.00"/>
+<text x="569.75" y="119.00" font-size="14" fill="#183044" font-weight="400" text-anchor="middle">0.75</text>
+<path stroke="#dbe4e5" stroke-width="1" d="M569.75 161.00L569.75 438.00"/>
+<path stroke="#dbe4e5" stroke-width="1" d="M569.75 509.00L569.75 705.00"/>
+<text x="641.00" y="119.00" font-size="14" fill="#183044" font-weight="650" text-anchor="middle">1.00</text>
+<path stroke="#183044" stroke-width="1.6" d="M641.00 161.00L641.00 438.00"/>
+<path stroke="#183044" stroke-width="1.6" d="M641.00 509.00L641.00 705.00"/>
+<text x="712.25" y="119.00" font-size="14" fill="#183044" font-weight="400" text-anchor="middle">1.25</text>
+<path stroke="#dbe4e5" stroke-width="1" d="M712.25 161.00L712.25 438.00"/>
+<path stroke="#dbe4e5" stroke-width="1" d="M712.25 509.00L712.25 705.00"/>
+<text x="783.50" y="119.00" font-size="14" fill="#183044" font-weight="400" text-anchor="middle">1.50</text>
+<path stroke="#dbe4e5" stroke-width="1" d="M783.50 161.00L783.50 438.00"/>
+<path stroke="#dbe4e5" stroke-width="1" d="M783.50 509.00L783.50 705.00"/>
+<text x="40.00" y="149.00" font-size="17" fill="#007567" font-weight="650" text-anchor="start">输出吞吐   /   越大越好</text>
+<text x="40.00" y="495.00" font-size="17" fill="#007567" font-weight="650" text-anchor="start">等待与复用损失   /   越小越好</text>
+<path stroke="#dbe4e5" stroke-width="1" d="M40.00 458.00L1080.00 458.00"/>
+<text x="40.00" y="184.00" font-size="16" fill="#183044" font-weight="400" text-anchor="start">定长回访  ·  EH</text>
+<text x="239.00" y="184.00" font-size="15" fill="#476274" font-weight="400" text-anchor="start">keep_root6</text>
+<path stroke="#007567" stroke-width="3" d="M679.91 179.00L805.62 179.00"/>
+<path stroke="#007567" stroke-width="2" d="M679.91 173.00L679.91 185.00"/>
+<path stroke="#007567" stroke-width="2" d="M805.62 173.00L805.62 185.00"/>
+<circle cx="764.82" cy="179" r="6" fill="#007567" stroke="#fff" stroke-width="1.3"/>
+<text x="850.00" y="184.00" font-size="16" fill="#007567" font-weight="650" text-anchor="start">1.434</text>
+<text x="925.00" y="184.00" font-size="15" fill="#183044" font-weight="400" text-anchor="start">[1.137,  1.578]</text>
+<text x="40.00" y="224.00" font-size="16" fill="#183044" font-weight="400" text-anchor="start">定长回访  ·  EH</text>
+<text x="239.00" y="224.00" font-size="15" fill="#476274" font-weight="400" text-anchor="start">Affinity</text>
+<path stroke="#6053ad" stroke-width="3" d="M577.91 219.00L657.02 219.00"/>
+<path stroke="#6053ad" stroke-width="2" d="M577.91 213.00L577.91 225.00"/>
+<path stroke="#6053ad" stroke-width="2" d="M657.02 213.00L657.02 225.00"/>
+<circle cx="635.20" cy="219" r="6" fill="#6053ad" stroke="#fff" stroke-width="1.3"/>
+<text x="850.00" y="224.00" font-size="16" fill="#6053ad" font-weight="650" text-anchor="start">0.980</text>
+<text x="925.00" y="224.00" font-size="15" fill="#183044" font-weight="400" text-anchor="start">[0.779,  1.056]</text>
+<text x="40.00" y="264.00" font-size="16" fill="#183044" font-weight="400" text-anchor="start">定长回访  ·  EH</text>
+<text x="239.00" y="264.00" font-size="15" fill="#476274" font-weight="400" text-anchor="start">ER</text>
+<path stroke="#6053ad" stroke-width="3" d="M617.41 259.00L685.48 259.00"/>
+<path stroke="#6053ad" stroke-width="2" d="M617.41 253.00L617.41 265.00"/>
+<path stroke="#6053ad" stroke-width="2" d="M685.48 253.00L685.48 265.00"/>
+<circle cx="651.35" cy="259" r="6" fill="#6053ad" stroke="#fff" stroke-width="1.3"/>
+<text x="850.00" y="264.00" font-size="16" fill="#6053ad" font-weight="650" text-anchor="start">1.036</text>
+<text x="925.00" y="264.00" font-size="15" fill="#183044" font-weight="400" text-anchor="start">[0.917,  1.156]</text>
+<text x="40.00" y="304.00" font-size="16" fill="#183044" font-weight="400" text-anchor="start">按题排列  ·  width7</text>
+<text x="239.00" y="304.00" font-size="15" fill="#476274" font-weight="400" text-anchor="start">Adaptive</text>
+<path stroke="#b04426" stroke-width="3" d="M617.14 299.00L631.42 299.00"/>
+<path stroke="#b04426" stroke-width="2" d="M617.14 293.00L617.14 305.00"/>
+<path stroke="#b04426" stroke-width="2" d="M631.42 293.00L631.42 305.00"/>
+<circle cx="622.88" cy="299" r="6" fill="#b04426" stroke="#fff" stroke-width="1.3"/>
+<text x="850.00" y="304.00" font-size="16" fill="#b04426" font-weight="650" text-anchor="start">0.936</text>
+<text x="925.00" y="304.00" font-size="15" fill="#183044" font-weight="400" text-anchor="start">[0.916,  0.966]</text>
+<text x="40.00" y="344.00" font-size="16" fill="#183044" font-weight="400" text-anchor="start">按题排列  ·  width7</text>
+<text x="239.00" y="344.00" font-size="15" fill="#476274" font-weight="400" text-anchor="start">Cohort</text>
+<path stroke="#6053ad" stroke-width="3" d="M629.12 339.00L641.15 339.00"/>
+<path stroke="#6053ad" stroke-width="2" d="M629.12 333.00L629.12 345.00"/>
+<path stroke="#6053ad" stroke-width="2" d="M641.15 333.00L641.15 345.00"/>
+<circle cx="638.81" cy="339" r="6" fill="#6053ad" stroke="#fff" stroke-width="1.3"/>
+<text x="850.00" y="344.00" font-size="16" fill="#6053ad" font-weight="650" text-anchor="start">0.992</text>
+<text x="925.00" y="344.00" font-size="15" fill="#183044" font-weight="400" text-anchor="start">[0.958,  1.001]</text>
+<text x="40.00" y="384.00" font-size="16" fill="#183044" font-weight="400" text-anchor="start">按题排列  ·  width7</text>
+<text x="239.00" y="384.00" font-size="15" fill="#476274" font-weight="400" text-anchor="start">sorted7</text>
+<path stroke="#b04426" stroke-width="3" d="M609.15 379.00L635.06 379.00"/>
+<path stroke="#b04426" stroke-width="2" d="M609.15 373.00L609.15 385.00"/>
+<path stroke="#b04426" stroke-width="2" d="M635.06 373.00L635.06 385.00"/>
+<circle cx="630.26" cy="379" r="6" fill="#b04426" stroke="#fff" stroke-width="1.3"/>
+<text x="850.00" y="384.00" font-size="16" fill="#b04426" font-weight="650" text-anchor="start">0.962</text>
+<text x="925.00" y="384.00" font-size="15" fill="#183044" font-weight="400" text-anchor="start">[0.888,  0.979]</text>
+<text x="40.00" y="424.00" font-size="16" fill="#183044" font-weight="400" text-anchor="start">同步混排  ·  short7</text>
+<text x="239.00" y="424.00" font-size="15" fill="#476274" font-weight="400" text-anchor="start">Span</text>
+<path stroke="#b04426" stroke-width="3" d="M567.29 419.00L611.69 419.00"/>
+<path stroke="#b04426" stroke-width="2" d="M567.29 413.00L567.29 425.00"/>
+<path stroke="#b04426" stroke-width="2" d="M611.69 413.00L611.69 425.00"/>
+<circle cx="581.27" cy="419" r="6" fill="#b04426" stroke="#fff" stroke-width="1.3"/>
+<text x="850.00" y="424.00" font-size="16" fill="#b04426" font-weight="650" text-anchor="start">0.790</text>
+<text x="925.00" y="424.00" font-size="15" fill="#183044" font-weight="400" text-anchor="start">[0.741,  0.897]</text>
+<text x="40.00" y="531.00" font-size="16" fill="#183044" font-weight="400" text-anchor="start">自然首轮 P95  ·  EH</text>
+<text x="239.00" y="531.00" font-size="15" fill="#476274" font-weight="400" text-anchor="start">Affinity</text>
+<path stroke="#6053ad" stroke-width="3" d="M628.62 526.00L663.06 526.00"/>
+<path stroke="#6053ad" stroke-width="2" d="M628.62 520.00L628.62 532.00"/>
+<path stroke="#6053ad" stroke-width="2" d="M663.06 520.00L663.06 532.00"/>
+<circle cx="634.36" cy="526" r="6" fill="#6053ad" stroke="#fff" stroke-width="1.3"/>
+<text x="850.00" y="531.00" font-size="16" fill="#6053ad" font-weight="650" text-anchor="start">0.977</text>
+<text x="925.00" y="531.00" font-size="15" fill="#183044" font-weight="400" text-anchor="start">[0.957,  1.077]</text>
+<text x="40.00" y="571.00" font-size="16" fill="#183044" font-weight="400" text-anchor="start">自然回访 P95  ·  EH</text>
+<text x="239.00" y="571.00" font-size="15" fill="#476274" font-weight="400" text-anchor="start">Affinity</text>
+<path stroke="#6053ad" stroke-width="3" d="M571.20 566.00L698.96 566.00"/>
+<path stroke="#6053ad" stroke-width="2" d="M571.20 560.00L571.20 572.00"/>
+<path stroke="#6053ad" stroke-width="2" d="M698.96 560.00L698.96 572.00"/>
+<circle cx="670.63" cy="566" r="6" fill="#6053ad" stroke="#fff" stroke-width="1.3"/>
+<text x="850.00" y="571.00" font-size="16" fill="#6053ad" font-weight="650" text-anchor="start">1.104</text>
+<text x="925.00" y="571.00" font-size="15" fill="#183044" font-weight="400" text-anchor="start">[0.755,  1.203]</text>
+<text x="40.00" y="611.00" font-size="16" fill="#183044" font-weight="400" text-anchor="start">历史未命中率  ·  EH</text>
+<text x="239.00" y="611.00" font-size="15" fill="#476274" font-weight="400" text-anchor="start">Affinity</text>
+<path stroke="#007567" stroke-width="3" d="M452.84 606.00L559.14 606.00"/>
+<path stroke="#007567" stroke-width="2" d="M452.84 600.00L452.84 612.00"/>
+<path stroke="#007567" stroke-width="2" d="M559.14 600.00L559.14 612.00"/>
+<circle cx="508.82" cy="606" r="6" fill="#007567" stroke="#fff" stroke-width="1.3"/>
+<text x="850.00" y="611.00" font-size="16" fill="#007567" font-weight="650" text-anchor="start">0.536</text>
+<text x="925.00" y="611.00" font-size="15" fill="#183044" font-weight="400" text-anchor="start">[0.340,  0.713]</text>
+<text x="40.00" y="651.00" font-size="16" fill="#183044" font-weight="400" text-anchor="start">64 档 P95  ·  short7</text>
+<text x="239.00" y="651.00" font-size="15" fill="#476274" font-weight="400" text-anchor="start">Span</text>
+<path stroke="#007567" stroke-width="3" d="M445.49 646.00L476.80 646.00"/>
+<path stroke="#007567" stroke-width="2" d="M445.49 640.00L445.49 652.00"/>
+<path stroke="#007567" stroke-width="2" d="M476.80 640.00L476.80 652.00"/>
+<circle cx="454.77" cy="646" r="6" fill="#007567" stroke="#fff" stroke-width="1.3"/>
+<text x="850.00" y="651.00" font-size="16" fill="#007567" font-weight="650" text-anchor="start">0.347</text>
+<text x="925.00" y="651.00" font-size="15" fill="#183044" font-weight="400" text-anchor="start">[0.314,  0.424]</text>
+<text x="40.00" y="691.00" font-size="16" fill="#183044" font-weight="400" text-anchor="start">全体 P95  ·  short7</text>
+<text x="239.00" y="691.00" font-size="15" fill="#476274" font-weight="400" text-anchor="start">Span</text>
+<path stroke="#b04426" stroke-width="3" d="M678.43 686.00L744.31 686.00"/>
+<path stroke="#b04426" stroke-width="2" d="M678.43 680.00L678.43 692.00"/>
+<path stroke="#b04426" stroke-width="2" d="M744.31 680.00L744.31 692.00"/>
+<circle cx="727.89" cy="686" r="6" fill="#b04426" stroke="#fff" stroke-width="1.3"/>
+<text x="850.00" y="691.00" font-size="16" fill="#b04426" font-weight="650" text-anchor="start">1.305</text>
+<text x="925.00" y="691.00" font-size="15" fill="#183044" font-weight="400" text-anchor="start">[1.131,  1.362]</text>
+<path stroke="#dbe4e5" stroke-width="1" d="M40.00 720.00L1080.00 720.00"/>
+<text x="40.00" y="748.00" font-size="15" fill="#476274" font-weight="400" text-anchor="start">紫色区间包含 1。绿色仅表示区间落在有利一侧，达到预设幅度还需另查门槛。全部异常启动均保留。</text>
+</g></svg>

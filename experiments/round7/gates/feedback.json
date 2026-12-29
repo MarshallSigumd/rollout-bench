@@ -1,0 +1,62 @@
+{
+  "altered": 0,
+  "calls": 512,
+  "passed": true,
+  "proofs": {
+    "feedback-00/attempt-000": "52bf413da2e1696c20e59067400e498cf5f6316e34b9086eab22a73a74e9c6d0",
+    "feedback-01/attempt-000": "e6984457ae9ca74dd6047ffa0632e60474558ca183becaf5332792efb9257f2e",
+    "feedback-02/attempt-000": "16427b1d79e1cabc11243154ac14301812d0c008bb251bbfe1438033a077312b",
+    "feedback-03/attempt-000": "ca2e11d872a817aff8b02fb00696449a6e8e6f4aeb3829e0367026426cdafae6"
+  },
+  "scope": "acquisition and safety; no recommendation",
+  "series": "feedback",
+  "starts": [
+    {
+      "attempt": "attempt-000",
+      "drift": 0.03026693219364751,
+      "elapsed": 182.345801,
+      "end": "2026-12-29T16:25:12.170264+00:00",
+      "id": "feedback-00",
+      "ref_s": 22.66425649500161,
+      "start": "2026-12-29T16:22:11.055262+00:00",
+      "test_s": 122.55849808399944,
+      "tests": 8
+    },
+    {
+      "attempt": "attempt-000",
+      "drift": -0.0016820367925981516,
+      "elapsed": 183.141375,
+      "end": "2026-12-29T16:28:24.795959+00:00",
+      "id": "feedback-01",
+      "ref_s": 22.17097946300055,
+      "start": "2026-12-29T16:25:23.339513+00:00",
+      "test_s": 124.22641608399499,
+      "tests": 8
+    },
+    {
+      "attempt": "attempt-000",
+      "drift": -0.07800320370393987,
+      "elapsed": 188.381992,
+      "end": "2026-12-29T16:31:42.687003+00:00",
+      "id": "feedback-02",
+      "ref_s": 23.111075128002994,
+      "start": "2026-12-29T16:28:36.409378+00:00",
+      "test_s": 131.79804416400657,
+      "tests": 8
+    },
+    {
+      "attempt": "attempt-000",
+      "drift": 0.011075713377817875,
+      "elapsed": 188.597498,
+      "end": "2026-12-29T16:35:00.818433+00:00",
+      "id": "feedback-03",
+      "ref_s": 22.465259614000388,
+      "start": "2026-12-29T16:31:54.175926+00:00",
+      "test_s": 122.80779321400405,
+      "tests": 8
+    }
+  ],
+  "tests": 32,
+  "tokens": 84465,
+  "total_s": 742.466666
+}

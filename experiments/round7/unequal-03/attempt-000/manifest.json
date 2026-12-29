@@ -1,0 +1,259 @@
+{
+  "job": "unequal-03",
+  "model": "qwen",
+  "pool": 148,
+  "apc": "on",
+  "kv_budget_bytes": 29294592,
+  "revision5": 2,
+  "revision6": 1,
+  "protocol": "ce84f81a0e5cdd3daf14e50af8b63b766aa4c1688bbbf9e7e50401145bbcf0e5",
+  "gpu": {
+    "gpu_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "driver": "621.47",
+    "memory_mib": "6144",
+    "initial_free_mib": "4464"
+  },
+  "packages": {
+    "vllm": "0.12.0",
+    "torch": "2.9.0",
+    "transformers": "4.57.3",
+    "nvidia-cuda-runtime-cu12": "12.8.90"
+  },
+  "created_utc": "2026-12-29T15:08:08.921591+00:00",
+  "order": [
+    [
+      199,
+      "four",
+      "affinity",
+      "before-four-affinity",
+      "before"
+    ],
+    [
+      283,
+      "split7",
+      "EC",
+      "283-split7-EC",
+      "test"
+    ],
+    [
+      283,
+      "split7",
+      "EH",
+      "283-split7-EH",
+      "test"
+    ],
+    [
+      283,
+      "split7",
+      "E",
+      "283-split7-E",
+      "test"
+    ],
+    [
+      283,
+      "split7",
+      "V",
+      "283-split7-V",
+      "test"
+    ],
+    [
+      283,
+      "split7",
+      "ER",
+      "283-split7-ER",
+      "test"
+    ],
+    [
+      283,
+      "partial7",
+      "EH",
+      "283-partial7-EH",
+      "test"
+    ],
+    [
+      283,
+      "partial7",
+      "E",
+      "283-partial7-E",
+      "test"
+    ],
+    [
+      283,
+      "partial7",
+      "V",
+      "283-partial7-V",
+      "test"
+    ],
+    [
+      283,
+      "partial7",
+      "ER",
+      "283-partial7-ER",
+      "test"
+    ],
+    [
+      283,
+      "partial7",
+      "EC",
+      "283-partial7-EC",
+      "test"
+    ],
+    [
+      283,
+      "edge7",
+      "E",
+      "283-edge7-E",
+      "test"
+    ],
+    [
+      283,
+      "edge7",
+      "V",
+      "283-edge7-V",
+      "test"
+    ],
+    [
+      199,
+      "four",
+      "affinity",
+      "middle-four-affinity",
+      "middle"
+    ],
+    [
+      283,
+      "edge7",
+      "ER",
+      "283-edge7-ER",
+      "test"
+    ],
+    [
+      283,
+      "edge7",
+      "EC",
+      "283-edge7-EC",
+      "test"
+    ],
+    [
+      283,
+      "edge7",
+      "EH",
+      "283-edge7-EH",
+      "test"
+    ],
+    [
+      283,
+      "first80",
+      "V",
+      "283-first80-V",
+      "test"
+    ],
+    [
+      283,
+      "first80",
+      "ER",
+      "283-first80-ER",
+      "test"
+    ],
+    [
+      283,
+      "first80",
+      "EC",
+      "283-first80-EC",
+      "test"
+    ],
+    [
+      283,
+      "first80",
+      "EH",
+      "283-first80-EH",
+      "test"
+    ],
+    [
+      283,
+      "first80",
+      "E",
+      "283-first80-E",
+      "test"
+    ],
+    [
+      283,
+      "first48",
+      "ER",
+      "283-first48-ER",
+      "test"
+    ],
+    [
+      283,
+      "first48",
+      "EC",
+      "283-first48-EC",
+      "test"
+    ],
+    [
+      283,
+      "first48",
+      "EH",
+      "283-first48-EH",
+      "test"
+    ],
+    [
+      283,
+      "first48",
+      "E",
+      "283-first48-E",
+      "test"
+    ],
+    [
+      283,
+      "first48",
+      "V",
+      "283-first48-V",
+      "test"
+    ],
+    [
+      199,
+      "four",
+      "affinity",
+      "after-four-affinity",
+      "after"
+    ]
+  ],
+  "warmups": 4,
+  "interval_s": 0.2,
+  "python": "3.12.3",
+  "host_kib": {
+    "MemTotal": 6071292,
+    "SwapTotal": 0
+  },
+  "flags": [
+    "--dtype",
+    "half",
+    "--enforce-eager",
+    "--gpu-memory-utilization",
+    "0.45",
+    "--max-model-len",
+    "2048",
+    "--max-num-seqs",
+    "16",
+    "--max-num-batched-tokens",
+    "2048",
+    "--block-size",
+    "16",
+    "--kv-cache-memory-bytes",
+    "29294592",
+    "--enable-prefix-caching",
+    "--no-async-scheduling",
+    "--enable-prompt-tokens-details",
+    "--disable-uvicorn-access-log",
+    "--generation-config",
+    "vllm",
+    "--seed",
+    "42",
+    "--swap-space",
+    "0",
+    "--scheduler-cls",
+    "rollout_bench.protect6.GuardedScheduler"
+  ],
+  "service_model": "Qwen2.5-0.5B-Instruct",
+  "max_context": 2048
+}

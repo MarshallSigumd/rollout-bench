@@ -1,0 +1,592 @@
+{
+  "at": "2026-12-29T13:11:36.875135+00:00",
+  "config": "91c28a1137936880f2299978309322d0556141ae475601d87a20d8bfc2c723b3",
+  "jobs": {
+    "cross-00": {
+      "groups": [
+        [
+          [
+            500,
+            "long_tool",
+            "V",
+            "500-long_tool-V",
+            "test"
+          ],
+          [
+            500,
+            "long_tool",
+            "V_plain",
+            "500-long_tool-V_plain",
+            "test"
+          ],
+          [
+            500,
+            "long_tool",
+            "Z",
+            "500-long_tool-Z",
+            "test"
+          ],
+          [
+            500,
+            "long_tool",
+            "Z_plain",
+            "500-long_tool-Z_plain",
+            "test"
+          ],
+          [
+            500,
+            "long_tool",
+            "G",
+            "500-long_tool-G",
+            "test"
+          ],
+          [
+            500,
+            "long_tool",
+            "L",
+            "500-long_tool-L",
+            "test"
+          ],
+          [
+            500,
+            "long_tool",
+            "strict",
+            "500-long_tool-strict",
+            "test"
+          ],
+          [
+            500,
+            "long_tool",
+            "E",
+            "500-long_tool-E",
+            "test"
+          ]
+        ]
+      ],
+      "id": "cross-00",
+      "model": "qwen",
+      "rep": 500,
+      "reverse": false,
+      "series": "cross"
+    },
+    "cross-01": {
+      "groups": [
+        [
+          [
+            501,
+            "long_tool",
+            "V_plain",
+            "501-long_tool-V_plain",
+            "test"
+          ],
+          [
+            501,
+            "long_tool",
+            "Z",
+            "501-long_tool-Z",
+            "test"
+          ],
+          [
+            501,
+            "long_tool",
+            "Z_plain",
+            "501-long_tool-Z_plain",
+            "test"
+          ],
+          [
+            501,
+            "long_tool",
+            "G",
+            "501-long_tool-G",
+            "test"
+          ],
+          [
+            501,
+            "long_tool",
+            "L",
+            "501-long_tool-L",
+            "test"
+          ],
+          [
+            501,
+            "long_tool",
+            "strict",
+            "501-long_tool-strict",
+            "test"
+          ],
+          [
+            501,
+            "long_tool",
+            "E",
+            "501-long_tool-E",
+            "test"
+          ],
+          [
+            501,
+            "long_tool",
+            "V",
+            "501-long_tool-V",
+            "test"
+          ]
+        ]
+      ],
+      "id": "cross-01",
+      "model": "qwen",
+      "rep": 501,
+      "reverse": false,
+      "series": "cross"
+    },
+    "cross-02": {
+      "groups": [
+        [
+          [
+            502,
+            "long_tool",
+            "V",
+            "502-long_tool-V",
+            "test"
+          ],
+          [
+            502,
+            "long_tool",
+            "E",
+            "502-long_tool-E",
+            "test"
+          ],
+          [
+            502,
+            "long_tool",
+            "strict",
+            "502-long_tool-strict",
+            "test"
+          ],
+          [
+            502,
+            "long_tool",
+            "L",
+            "502-long_tool-L",
+            "test"
+          ],
+          [
+            502,
+            "long_tool",
+            "G",
+            "502-long_tool-G",
+            "test"
+          ],
+          [
+            502,
+            "long_tool",
+            "Z_plain",
+            "502-long_tool-Z_plain",
+            "test"
+          ],
+          [
+            502,
+            "long_tool",
+            "Z",
+            "502-long_tool-Z",
+            "test"
+          ],
+          [
+            502,
+            "long_tool",
+            "V_plain",
+            "502-long_tool-V_plain",
+            "test"
+          ]
+        ]
+      ],
+      "id": "cross-02",
+      "model": "qwen",
+      "rep": 502,
+      "reverse": true,
+      "series": "cross"
+    },
+    "cross-03": {
+      "groups": [
+        [
+          [
+            503,
+            "long_tool",
+            "E",
+            "503-long_tool-E",
+            "test"
+          ],
+          [
+            503,
+            "long_tool",
+            "strict",
+            "503-long_tool-strict",
+            "test"
+          ],
+          [
+            503,
+            "long_tool",
+            "L",
+            "503-long_tool-L",
+            "test"
+          ],
+          [
+            503,
+            "long_tool",
+            "G",
+            "503-long_tool-G",
+            "test"
+          ],
+          [
+            503,
+            "long_tool",
+            "Z_plain",
+            "503-long_tool-Z_plain",
+            "test"
+          ],
+          [
+            503,
+            "long_tool",
+            "Z",
+            "503-long_tool-Z",
+            "test"
+          ],
+          [
+            503,
+            "long_tool",
+            "V_plain",
+            "503-long_tool-V_plain",
+            "test"
+          ],
+          [
+            503,
+            "long_tool",
+            "V",
+            "503-long_tool-V",
+            "test"
+          ]
+        ]
+      ],
+      "id": "cross-03",
+      "model": "qwen",
+      "rep": 503,
+      "reverse": true,
+      "series": "cross"
+    },
+    "morder-00": {
+      "groups": [
+        [
+          [
+            510,
+            "long160",
+            "L",
+            "510-long160-L",
+            "test"
+          ],
+          [
+            510,
+            "long160",
+            "L_plain",
+            "510-long160-L_plain",
+            "test"
+          ],
+          [
+            510,
+            "long160",
+            "M",
+            "510-long160-M",
+            "test"
+          ],
+          [
+            510,
+            "long160",
+            "M_plain",
+            "510-long160-M_plain",
+            "test"
+          ]
+        ]
+      ],
+      "id": "morder-00",
+      "model": "qwen",
+      "rep": 510,
+      "reverse": false,
+      "series": "morder"
+    },
+    "morder-01": {
+      "groups": [
+        [
+          [
+            511,
+            "long160",
+            "L_plain",
+            "511-long160-L_plain",
+            "test"
+          ],
+          [
+            511,
+            "long160",
+            "M",
+            "511-long160-M",
+            "test"
+          ],
+          [
+            511,
+            "long160",
+            "M_plain",
+            "511-long160-M_plain",
+            "test"
+          ],
+          [
+            511,
+            "long160",
+            "L",
+            "511-long160-L",
+            "test"
+          ]
+        ]
+      ],
+      "id": "morder-01",
+      "model": "qwen",
+      "rep": 511,
+      "reverse": false,
+      "series": "morder"
+    },
+    "morder-02": {
+      "groups": [
+        [
+          [
+            512,
+            "long160",
+            "L",
+            "512-long160-L",
+            "test"
+          ],
+          [
+            512,
+            "long160",
+            "M_plain",
+            "512-long160-M_plain",
+            "test"
+          ],
+          [
+            512,
+            "long160",
+            "M",
+            "512-long160-M",
+            "test"
+          ],
+          [
+            512,
+            "long160",
+            "L_plain",
+            "512-long160-L_plain",
+            "test"
+          ]
+        ]
+      ],
+      "id": "morder-02",
+      "model": "qwen",
+      "rep": 512,
+      "reverse": true,
+      "series": "morder"
+    },
+    "morder-03": {
+      "groups": [
+        [
+          [
+            513,
+            "long160",
+            "M_plain",
+            "513-long160-M_plain",
+            "test"
+          ],
+          [
+            513,
+            "long160",
+            "M",
+            "513-long160-M",
+            "test"
+          ],
+          [
+            513,
+            "long160",
+            "L_plain",
+            "513-long160-L_plain",
+            "test"
+          ],
+          [
+            513,
+            "long160",
+            "L",
+            "513-long160-L",
+            "test"
+          ]
+        ]
+      ],
+      "id": "morder-03",
+      "model": "qwen",
+      "rep": 513,
+      "reverse": true,
+      "series": "morder"
+    },
+    "mreverse-00": {
+      "groups": [
+        [
+          [
+            520,
+            "long224",
+            "L",
+            "520-long224-L",
+            "test"
+          ],
+          [
+            520,
+            "long224",
+            "L_plain",
+            "520-long224-L_plain",
+            "test"
+          ],
+          [
+            520,
+            "long224",
+            "M",
+            "520-long224-M",
+            "test"
+          ],
+          [
+            520,
+            "long224",
+            "M_plain",
+            "520-long224-M_plain",
+            "test"
+          ]
+        ]
+      ],
+      "id": "mreverse-00",
+      "model": "qwen",
+      "rep": 520,
+      "reverse": false,
+      "series": "mreverse"
+    },
+    "mreverse-01": {
+      "groups": [
+        [
+          [
+            521,
+            "long224",
+            "L_plain",
+            "521-long224-L_plain",
+            "test"
+          ],
+          [
+            521,
+            "long224",
+            "M",
+            "521-long224-M",
+            "test"
+          ],
+          [
+            521,
+            "long224",
+            "M_plain",
+            "521-long224-M_plain",
+            "test"
+          ],
+          [
+            521,
+            "long224",
+            "L",
+            "521-long224-L",
+            "test"
+          ]
+        ]
+      ],
+      "id": "mreverse-01",
+      "model": "qwen",
+      "rep": 521,
+      "reverse": false,
+      "series": "mreverse"
+    },
+    "mreverse-02": {
+      "groups": [
+        [
+          [
+            522,
+            "long224",
+            "L",
+            "522-long224-L",
+            "test"
+          ],
+          [
+            522,
+            "long224",
+            "M_plain",
+            "522-long224-M_plain",
+            "test"
+          ],
+          [
+            522,
+            "long224",
+            "M",
+            "522-long224-M",
+            "test"
+          ],
+          [
+            522,
+            "long224",
+            "L_plain",
+            "522-long224-L_plain",
+            "test"
+          ]
+        ]
+      ],
+      "id": "mreverse-02",
+      "model": "qwen",
+      "rep": 522,
+      "reverse": true,
+      "series": "mreverse"
+    },
+    "mreverse-03": {
+      "groups": [
+        [
+          [
+            523,
+            "long224",
+            "M_plain",
+            "523-long224-M_plain",
+            "test"
+          ],
+          [
+            523,
+            "long224",
+            "M",
+            "523-long224-M",
+            "test"
+          ],
+          [
+            523,
+            "long224",
+            "L_plain",
+            "523-long224-L_plain",
+            "test"
+          ],
+          [
+            523,
+            "long224",
+            "L",
+            "523-long224-L",
+            "test"
+          ]
+        ]
+      ],
+      "id": "mreverse-03",
+      "model": "qwen",
+      "rep": 523,
+      "reverse": true,
+      "series": "mreverse"
+    }
+  },
+  "parent": "ce84f81a0e5cdd3daf14e50af8b63b766aa4c1688bbbf9e7e50401145bbcf0e5",
+  "sources": {
+    "campaign7": "36ec19e0b831c4b4a26b72d238f4f505146d64340592b9216e914fe08cdef2dc",
+    "feedback7": "e6927e4ebb994aa1b94f790d3a7dbb202973bf0e730e81a77c171856b48e5cb4",
+    "replay6": "02cf9deebe11256a5d3c295d968ff83723ec245bce166aff8af972bb7d4c99be"
+  }
+}

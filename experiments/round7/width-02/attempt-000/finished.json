@@ -1,0 +1,72 @@
+{
+  "end": "2026-12-29T14:19:37.010751+00:00",
+  "rows": [
+    {
+      "window": "before-four-affinity",
+      "sha": "f52c6c4bfccb536790a0cc5a71655b26a0789fa38ad254bccb38414e840f7055",
+      "tokens_s": 283.3813507211978,
+      "stall": 0.002188733498880814
+    },
+    {
+      "window": "262-multi_eos-V",
+      "sha": "0e4b126410d17fb4fd7ccb3a4a5a403407cfe738bfe2e2e41665014726861fb8",
+      "tokens_s": 192.70396444659804,
+      "stall": 0.0004937642121317907
+    },
+    {
+      "window": "262-multi_eos-patched",
+      "sha": "a92ec08c1b38070794a6486737e5b485c8c3666a19395b929e543c8acf266666",
+      "tokens_s": 191.72589896821742,
+      "stall": 0.000676316962099389
+    },
+    {
+      "window": "262-multi_eos-flat",
+      "sha": "2d784dc77718f4a9af8cfa4870a6ff26d75b6a51d73ef95d5f39eb9cdc51c458",
+      "tokens_s": 175.3613336458402,
+      "stall": 0.0009319667657475212
+    },
+    {
+      "window": "262-multi_eos-strict",
+      "sha": "e0348ed4d27f10e6c766ba86dc876d18ff4e525e27b1f8739d5ac9b7fcc7d5de",
+      "tokens_s": 163.06223539518717,
+      "stall": 0.0004992907603234307
+    },
+    {
+      "window": "middle-four-affinity",
+      "sha": "4f7c92a7e4e6686ec52a9981879851df81bbecd2704fe2f802195ecf9a788f3c",
+      "tokens_s": 268.11681338776435,
+      "stall": 0.002207250719588724
+    },
+    {
+      "window": "262-multi_eos-if_first",
+      "sha": "8317178ab2ca6448785f7aedf727268281ca30eb483d5300132453e7f3a691ad",
+      "tokens_s": 161.34247005573297,
+      "stall": 0.0018597787874884396
+    },
+    {
+      "window": "262-multi_eos-cap3",
+      "sha": "44a329c4db4de90beeaeeae2eb48cd86d48e360ff502fae02f49a69ecac4d0c1",
+      "tokens_s": 177.5921083185422,
+      "stall": 0.001370813140742382
+    },
+    {
+      "window": "262-multi_eos-cap2",
+      "sha": "20643a181243a3a189bd0222f045a24f2a6c93df8c7cd15c1b009013ffee6354",
+      "tokens_s": 176.64594470122643,
+      "stall": 0.00011208332669354256
+    },
+    {
+      "window": "262-multi_eos-cap1",
+      "sha": "76cdc520cb07e68dd945799b7142d5e9faf5a86779ab3fa1e7ef0d37645902d9",
+      "tokens_s": 96.90465112702022,
+      "stall": 0.00035179906349743314
+    },
+    {
+      "window": "after-four-affinity",
+      "sha": "a30577bb30def45517d51719c1ec1dd2c0bcec6a9be126b76e457ad3ff96360e",
+      "tokens_s": 282.5122362201842,
+      "stall": 0.00013035842931058306
+    }
+  ],
+  "drift": -0.0030669431802824443
+}

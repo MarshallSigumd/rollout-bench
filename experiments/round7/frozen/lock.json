@@ -1,0 +1,9 @@
+{
+  "files": {
+    "protocol.json": "2fd662ec57daabe4be9c29da1cf24c6bc97ceb591db4122b727fe28612674e9c",
+    "qwen.json.gz": "ae7fbdf61aa6a4f1e4499eadaf76d1459fd637e8e68a5f09ca180a79211a6fd9",
+    "qwen3b.json.gz": "85c41cf2247ffec0ae8ddb7a83687f193dd4838493fd6a40d86830504eff9104",
+    "smol.json.gz": "3531fa89573a7fded043e134c9b3780ffd17e681152a95f7a0d75c32d0e2f958"
+  },
+  "protocol": "ce84f81a0e5cdd3daf14e50af8b63b766aa4c1688bbbf9e7e50401145bbcf0e5"
+}

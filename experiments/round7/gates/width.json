@@ -1,0 +1,62 @@
+{
+  "altered": 57,
+  "calls": 512,
+  "passed": true,
+  "proofs": {
+    "width-00/attempt-000": "400aa132586e42ffcab4a4933e630af2dd4cccf66420075477164cd17f52755a",
+    "width-01/attempt-000": "7ba3cbdc2dc32e63155b3c5daa17c5007324f4bf3c76fb635d820aad9cb67af0",
+    "width-02/attempt-000": "f8db850e47c6bbd4f6a91e8d501ca9ffd1318a2d2aaab8ee4e05f94f2c72008f",
+    "width-03/attempt-000": "3576fb8131005be266fa719e540cf4ef188d4bb97403948922d3282aa98eb85b"
+  },
+  "scope": "acquisition and safety; no recommendation",
+  "series": "width",
+  "starts": [
+    {
+      "attempt": "attempt-000",
+      "drift": -0.035326293031404554,
+      "elapsed": 135.85311,
+      "end": "2026-12-29T14:14:59.780015+00:00",
+      "id": "width-00",
+      "ref_s": 21.81230491700262,
+      "start": "2026-12-29T14:12:45.426771+00:00",
+      "test_s": 76.69439254299868,
+      "tests": 8
+    },
+    {
+      "attempt": "attempt-000",
+      "drift": 0.061735255447444404,
+      "elapsed": 121.401429,
+      "end": "2026-12-29T14:17:10.393876+00:00",
+      "id": "width-01",
+      "ref_s": 22.340850646000035,
+      "start": "2026-12-29T14:15:10.298823+00:00",
+      "test_s": 62.09496891899835,
+      "tests": 8
+    },
+    {
+      "attempt": "attempt-000",
+      "drift": -0.0030669431802824443,
+      "elapsed": 137.159381,
+      "end": "2026-12-29T14:19:37.010751+00:00",
+      "id": "width-02",
+      "ref_s": 22.11471569999958,
+      "start": "2026-12-29T14:17:21.095918+00:00",
+      "test_s": 78.72270671399747,
+      "tests": 8
+    },
+    {
+      "attempt": "attempt-000",
+      "drift": -0.050370827525379025,
+      "elapsed": 122.614816,
+      "end": "2026-12-29T14:21:48.988318+00:00",
+      "id": "width-03",
+      "ref_s": 22.760656803999154,
+      "start": "2026-12-29T14:19:48.095587+00:00",
+      "test_s": 59.3808641989981,
+      "tests": 8
+    }
+  ],
+  "tests": 32,
+  "tokens": 47612,
+  "total_s": 517.028736
+}

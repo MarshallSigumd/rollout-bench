@@ -1,0 +1,9 @@
+﻿window,peak_charge,observations,interventions
+340-feedback7-EH,145,"{""old"": 4, ""decode"": 27, ""new"": 15, ""zero"": 1}",0
+340-plain7-EH,127,"{""decode"": 32, ""new"": 15}",0
+341-feedback7-EH,130,"{""decode"": 33, ""new"": 14, ""zero"": 5}",0
+341-plain7-EH,145,"{""decode"": 26, ""new"": 14, ""old"": 1}",0
+342-plain7-EH,145,"{""decode"": 29, ""new"": 14, ""old"": 1, ""zero"": 2}",0
+342-feedback7-EH,145,"{""decode"": 30, ""new"": 15, ""zero"": 3, ""old"": 2}",0
+343-plain7-EH,145,"{""decode"": 31, ""new"": 15, ""old"": 1, ""zero"": 2}",0
+343-feedback7-EH,130,"{""decode"": 30, ""new"": 14}",0

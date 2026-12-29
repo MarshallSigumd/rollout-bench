@@ -1,0 +1,8 @@
+{
+  "calls": 512,
+  "launches": 4,
+  "outputs": 65536,
+  "stage": "scope",
+  "tests": 32,
+  "windows": 44
+}

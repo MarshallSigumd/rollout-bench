@@ -1,0 +1,62 @@
+{
+  "altered": 30,
+  "calls": 512,
+  "passed": true,
+  "proofs": {
+    "observation-00/attempt-000": "0980dd223baec77cded7a4eada826a734b4438134d8b7544f61e6a4d0c9859b2",
+    "observation-01/attempt-000": "b0dc3970b941aba28b691ea62012e5d16189c529b216203c1a326de8dc8b286c",
+    "observation-02/attempt-000": "c1e39c1692a853a776fd18acb2bfb3d61d7ce4f74763cad2b2baae0bffc5f456",
+    "observation-03/attempt-000": "646144128f6cff047b57eb0012bcb619a6c1da9660118f0c4c6b23a69e174c52"
+  },
+  "scope": "acquisition and safety; no recommendation",
+  "series": "observation",
+  "starts": [
+    {
+      "attempt": "attempt-000",
+      "drift": 0.09387201121832156,
+      "elapsed": 159.704757,
+      "end": "2026-12-29T13:42:26.413326+00:00",
+      "id": "observation-00",
+      "ref_s": 26.831869504001588,
+      "start": "2026-12-29T13:39:49.151502+00:00",
+      "test_s": 87.43988005399842,
+      "tests": 8
+    },
+    {
+      "attempt": "attempt-000",
+      "drift": -0.01848263761304625,
+      "elapsed": 135.113877,
+      "end": "2026-12-29T13:44:50.798630+00:00",
+      "id": "observation-01",
+      "ref_s": 22.331795688000057,
+      "start": "2026-12-29T13:42:37.631206+00:00",
+      "test_s": 72.02631490299973,
+      "tests": 8
+    },
+    {
+      "attempt": "attempt-000",
+      "drift": 0.010655509017099218,
+      "elapsed": 136.432354,
+      "end": "2026-12-29T13:47:16.468804+00:00",
+      "id": "observation-02",
+      "ref_s": 23.687861631000487,
+      "start": "2026-12-29T13:45:01.536068+00:00",
+      "test_s": 74.61962312200376,
+      "tests": 8
+    },
+    {
+      "attempt": "attempt-000",
+      "drift": -0.3694782065143878,
+      "elapsed": 176.542416,
+      "end": "2026-12-29T13:50:22.225343+00:00",
+      "id": "observation-03",
+      "ref_s": 31.802043328001673,
+      "start": "2026-12-29T13:47:27.177896+00:00",
+      "test_s": 100.36709778000113,
+      "tests": 8
+    }
+  ],
+  "tests": 32,
+  "tokens": 65536,
+  "total_s": 607.793404
+}

@@ -1,0 +1,235 @@
+{
+  "aborted_attempts": 0,
+  "all": {
+    "budget": 1745920,
+    "calls": 13664,
+    "checks": 2565,
+    "external": 0,
+    "fixed": 864,
+    "fixed_calls": 12128,
+    "fixed_outputs": 1516544,
+    "launches": 86,
+    "length": 13083,
+    "missing_process_mib": 1218,
+    "outputs": 1696370,
+    "preempt": 490,
+    "reference_calls": 4128,
+    "reference_outputs": 528384,
+    "reference_s": 2071.795791863029,
+    "references": 258,
+    "replay": 22928,
+    "run_s": 13772.330745,
+    "span_s": 14626.521855,
+    "stop_at_cap": 0,
+    "test_s": 8190.295806210024,
+    "tests": 960,
+    "unknown": 2,
+    "unmarked": 48,
+    "warning_windows": 2,
+    "windows": 1218
+  },
+  "arrival": {
+    "age7": {
+      "interval": 5,
+      "missed": [
+        [
+          "mixed_c8",
+          "span",
+          "p95_64"
+        ],
+        [
+          "stream_tail",
+          "span",
+          "p95_64"
+        ]
+      ],
+      "passed": 7,
+      "total": 9
+    },
+    "fill7": {
+      "interval": 5,
+      "missed": [
+        [
+          "mixed_c8",
+          "span",
+          "p95_64"
+        ],
+        [
+          "stream_front",
+          "span",
+          "p95_64"
+        ]
+      ],
+      "passed": 7,
+      "total": 9
+    },
+    "neutral7": {
+      "interval": 1,
+      "missed": [
+        [
+          "mixed_c8",
+          "span",
+          "ready_latency_ms_p95"
+        ],
+        [
+          "mixed_c8",
+          "span",
+          "p95_256"
+        ],
+        [
+          "stream_front",
+          "span",
+          "p95_64"
+        ]
+      ],
+      "passed": 6,
+      "total": 9
+    },
+    "short7": {
+      "interval": 3,
+      "missed": [
+        [
+          "mixed_c8",
+          "span",
+          "ready_latency_ms_p95"
+        ],
+        [
+          "mixed_c8",
+          "span",
+          "p95_192"
+        ],
+        [
+          "mixed_c8",
+          "span",
+          "p95_256"
+        ]
+      ],
+      "passed": 6,
+      "total": 9
+    },
+    "tide": {
+      "interval": 6,
+      "missed": [
+        [
+          "stream_tail",
+          "span",
+          "p95_64"
+        ]
+      ],
+      "passed": 8,
+      "total": 9
+    }
+  },
+  "candidate": "EH",
+  "failed_development_checks": [
+    {
+      "control": "affinity",
+      "hi": 1.0562055252206473,
+      "items": [
+        0.7786412032263967,
+        1.056166545791312,
+        0.9031608443210128,
+        1.0562055252206473
+      ],
+      "lo": 0.7786412032263967,
+      "median": 0.9796636950561625,
+      "metric": "output_tokens_s",
+      "operator": ">",
+      "passed": false,
+      "threshold": 1
+    },
+    {
+      "control": "affinity",
+      "hi": 1.2033849180744898,
+      "items": [
+        1.176562409814031,
+        1.0313633006050191,
+        1.2033849180744898,
+        0.7551039191105373
+      ],
+      "lo": 0.7551039191105373,
+      "median": 1.103962855209525,
+      "metric": "second_p95",
+      "operator": "<=",
+      "passed": false,
+      "threshold": 1
+    },
+    {
+      "control": "affinity",
+      "hi": 0.7127659574468085,
+      "items": [
+        0.3398058252427185,
+        0.6513761467889909,
+        0.7127659574468085,
+        0.4210526315789472
+      ],
+      "lo": 0.3398058252427185,
+      "median": 0.536214389183969,
+      "metric": "history_miss",
+      "operator": "<=",
+      "passed": false,
+      "threshold": 0.3
+    }
+  ],
+  "grouped": {
+    "width7": {
+      "interval": 3,
+      "missed": [
+        [
+          "grouped",
+          "adaptive",
+          "output_tokens_s"
+        ],
+        [
+          "grouped",
+          "sorted7",
+          "output_tokens_s"
+        ]
+      ],
+      "passed": 4,
+      "total": 6
+    }
+  },
+  "limits": "Exploratory comparison within launches only. All attempts and flagged starts retained.",
+  "measurement": {
+    "budget": 1745920,
+    "calls": 13664,
+    "checks": 2565,
+    "external": 0,
+    "fixed": 864,
+    "fixed_calls": 12128,
+    "fixed_outputs": 1516544,
+    "launches": 80,
+    "length": 13083,
+    "missing_process_mib": 1200,
+    "outputs": 1696370,
+    "preempt": 490,
+    "reference_calls": 3840,
+    "reference_outputs": 491520,
+    "reference_s": 1918.7510861780265,
+    "references": 240,
+    "replay": 22928,
+    "run_s": 13419.549214,
+    "span_s": 14390.017923,
+    "stop_at_cap": 0,
+    "test_s": 8190.295806210024,
+    "tests": 960,
+    "unknown": 2,
+    "unmarked": 43,
+    "warning_windows": 2,
+    "windows": 1200
+  },
+  "promote": false,
+  "protocol": "ce84f81a0e5cdd3daf14e50af8b63b766aa4c1688bbbf9e7e50401145bbcf0e5",
+  "stopped": {
+    "cal_large": "no confirmed 0.5B winner or reachable new return route",
+    "confirm": "P1 development failed",
+    "extra": "no confirmed 0.5B winner or reachable new return route",
+    "heldout": "P1 development failed",
+    "large": "no confirmed 0.5B winner or reachable new return route",
+    "matched": "P1 development failed",
+    "morder": "M cannot be distinguished from every simple control",
+    "mreverse": "M cannot be distinguished from every simple control"
+  },
+  "strongest": "ER"
+}

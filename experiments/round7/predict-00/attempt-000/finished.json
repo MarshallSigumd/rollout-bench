@@ -1,0 +1,120 @@
+{
+  "end": "2026-12-29T14:37:02.824528+00:00",
+  "rows": [
+    {
+      "window": "before-four-affinity",
+      "sha": "cc1a006cea7dfc077ee0bcb603e3745bb37304d2c89b0361b08a470f528f9b84",
+      "tokens_s": 253.36460976926745,
+      "stall": 0.002876331629460678
+    },
+    {
+      "window": "270-long160-affinity",
+      "sha": "0e9549542b0acdde0e8f65190313a3b851a68918d021cf5477f96a08e6c9da0d",
+      "tokens_s": 241.8997159623689,
+      "stall": 0.001182332107804352
+    },
+    {
+      "window": "270-long160-keep_queue6",
+      "sha": "8444aefb5b82c744fa28871eaea945865fe941cb2c2c8edb8797d84e9b7427c8",
+      "tokens_s": 253.01405960421343,
+      "stall": 0.00031688528461172236
+    },
+    {
+      "window": "270-long160-L",
+      "sha": "052c4a3c79a6e7e6a9ab8520e08950d94904ee3821bb81506eeea2274c4b2161",
+      "tokens_s": 193.8325183047516,
+      "stall": 0.0016365976106082834
+    },
+    {
+      "window": "270-long160-G",
+      "sha": "cee36e6a4174dbe94b4c643dccb7781faeb0cd5d0511d4449a45b0d3cbc63870",
+      "tokens_s": 193.3246203651647,
+      "stall": 0.0021908550361597204
+    },
+    {
+      "window": "270-long160-H",
+      "sha": "cf7ad467ba9c9ea3c39363a16f3e59d804bd3d9b8910b665217e01a9db135874",
+      "tokens_s": 192.3061742778242,
+      "stall": 0.0006593622830951569
+    },
+    {
+      "window": "270-long160-S",
+      "sha": "d03ec0194b71ae8555dcfdf31c10db31a6baa1534418c762b34e6e030c1d615c",
+      "tokens_s": 189.6925630706246,
+      "stall": 0.00035020877977052324
+    },
+    {
+      "window": "270-long160-T",
+      "sha": "15f3adef97e35a5bec7667d060f94e090b19a563db6e79f4b3dcbf709f8c5649",
+      "tokens_s": 160.41438306091052,
+      "stall": 0.00013096330492082147
+    },
+    {
+      "window": "270-long160-M",
+      "sha": "47e67bfc98aa817666aa848c0dbfb3a13fc187e77441d6415a914b1af22ab299",
+      "tokens_s": 201.42506571846417,
+      "stall": 0.00023653675930317692
+    },
+    {
+      "window": "middle-four-affinity",
+      "sha": "c2180fd4e2170f7c63b563f553811ad4b0ccb6632cad30115c5e5d35c7570ae1",
+      "tokens_s": 273.42580405963133,
+      "stall": 9.759485486698754e-05
+    },
+    {
+      "window": "270-long224-keep_queue6",
+      "sha": "a7712230f8a2ae78665f2b16186d31d3993b5c8045f5e6b8de99d56299b3db26",
+      "tokens_s": 233.14929019025402,
+      "stall": 0.0008182993642029032
+    },
+    {
+      "window": "270-long224-L",
+      "sha": "9e9dbd10cf41be039fc7ec9a2df408f17655f870a6bf2ec5a2e84966adf3bf04",
+      "tokens_s": 187.9453676932573,
+      "stall": 0.0
+    },
+    {
+      "window": "270-long224-G",
+      "sha": "56c30c429450e553bd5fc243de1e6bc3b19d7c80bdd415bb0f64195df292a914",
+      "tokens_s": 195.69093637653032,
+      "stall": 6.182228312285894e-05
+    },
+    {
+      "window": "270-long224-H",
+      "sha": "1f55e317f82e2d2f425f65c170156e1a5f608efaf742839b4bb15221d61bff05",
+      "tokens_s": 186.86420929205474,
+      "stall": 0.0014175402126764465
+    },
+    {
+      "window": "270-long224-S",
+      "sha": "ae8d0be96d78130d01c45f4e5a5cc970173ad0a2b63dd9149e1cde2afc7fe276",
+      "tokens_s": 160.06634473625385,
+      "stall": 0.0007987685757834543
+    },
+    {
+      "window": "270-long224-T",
+      "sha": "116d9a90b873a90543270b1194ba408e43529a3c9c5a3e354032133560a327c0",
+      "tokens_s": 157.62027358976906,
+      "stall": 0.0001416889275775219
+    },
+    {
+      "window": "270-long224-M",
+      "sha": "4f69cab4b8a31ab74b13736ed4e34b834821e3b28a9f614e1cd95ee50321e9fb",
+      "tokens_s": 170.67062498780874,
+      "stall": 0.006425732363737777
+    },
+    {
+      "window": "270-long224-affinity",
+      "sha": "0427fc7eec915d7540cda7e617bf3143efc372029ff3686eb81890b532f0c965",
+      "tokens_s": 248.63859965265652,
+      "stall": 0.0003029068877604385
+    },
+    {
+      "window": "after-four-affinity",
+      "sha": "73391324cf6cc79766d1604f64a51bbc944c11a29211c9f7de4eb3dbb845a307",
+      "tokens_s": 268.8399939262832,
+      "stall": 3.373626876906972e-05
+    }
+  ],
+  "drift": 0.0610795018732444
+}

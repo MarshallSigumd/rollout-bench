@@ -1,0 +1,154 @@
+{
+  "job": "negative-03",
+  "model": "qwen",
+  "pool": 148,
+  "apc": "on",
+  "kv_budget_bytes": 29294592,
+  "revision5": 2,
+  "revision6": 1,
+  "protocol": "ce84f81a0e5cdd3daf14e50af8b63b766aa4c1688bbbf9e7e50401145bbcf0e5",
+  "gpu": {
+    "gpu_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "driver": "621.47",
+    "memory_mib": "6144",
+    "initial_free_mib": "4376"
+  },
+  "packages": {
+    "vllm": "0.12.0",
+    "torch": "2.9.0",
+    "transformers": "4.57.3",
+    "nvidia-cuda-runtime-cu12": "12.8.90"
+  },
+  "created_utc": "2026-12-29T16:20:44.231451+00:00",
+  "order": [
+    [
+      199,
+      "four",
+      "affinity",
+      "before-four-affinity",
+      "before"
+    ],
+    [
+      333,
+      "tool_now",
+      "baseline",
+      "333-tool_now-baseline",
+      "test"
+    ],
+    [
+      333,
+      "tool_now",
+      "tide",
+      "333-tool_now-tide",
+      "test"
+    ],
+    [
+      333,
+      "tool_now",
+      "full7",
+      "333-tool_now-full7",
+      "test"
+    ],
+    [
+      333,
+      "tool_now",
+      "affinity",
+      "333-tool_now-affinity",
+      "test"
+    ],
+    [
+      333,
+      "tool_now",
+      "sorted7",
+      "333-tool_now-sorted7",
+      "test"
+    ],
+    [
+      199,
+      "four",
+      "affinity",
+      "middle-four-affinity",
+      "middle"
+    ],
+    [
+      333,
+      "independent",
+      "tide",
+      "333-independent-tide",
+      "test"
+    ],
+    [
+      333,
+      "independent",
+      "full7",
+      "333-independent-full7",
+      "test"
+    ],
+    [
+      333,
+      "independent",
+      "affinity",
+      "333-independent-affinity",
+      "test"
+    ],
+    [
+      333,
+      "independent",
+      "sorted7",
+      "333-independent-sorted7",
+      "test"
+    ],
+    [
+      333,
+      "independent",
+      "baseline",
+      "333-independent-baseline",
+      "test"
+    ],
+    [
+      199,
+      "four",
+      "affinity",
+      "after-four-affinity",
+      "after"
+    ]
+  ],
+  "warmups": 4,
+  "interval_s": 0.2,
+  "python": "3.12.3",
+  "host_kib": {
+    "MemTotal": 6071292,
+    "SwapTotal": 0
+  },
+  "flags": [
+    "--dtype",
+    "half",
+    "--enforce-eager",
+    "--gpu-memory-utilization",
+    "0.45",
+    "--max-model-len",
+    "2048",
+    "--max-num-seqs",
+    "16",
+    "--max-num-batched-tokens",
+    "2048",
+    "--block-size",
+    "16",
+    "--kv-cache-memory-bytes",
+    "29294592",
+    "--enable-prefix-caching",
+    "--no-async-scheduling",
+    "--enable-prompt-tokens-details",
+    "--disable-uvicorn-access-log",
+    "--generation-config",
+    "vllm",
+    "--seed",
+    "42",
+    "--swap-space",
+    "0",
+    "--scheduler-cls",
+    "rollout_bench.protect6.GuardedScheduler"
+  ],
+  "service_model": "Qwen2.5-0.5B-Instruct",
+  "max_context": 2048
+}

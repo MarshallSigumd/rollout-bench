@@ -1,0 +1,5 @@
+﻿job,window,case,strategy,comparator,decision,at_s,actual,shadow,actual_tag,alternative
+negative-00,330-tool_now-sorted7,tool_now,sorted7,baseline,1,0.0004187909980828408,3,0,"[""g0000-s001"", 1]","[""g0001-s000"", 1]"
+negative-01,331-tool_now-sorted7,tool_now,sorted7,baseline,1,0.0003041790005227085,3,0,"[""g0000-s001"", 1]","[""g0001-s000"", 1]"
+negative-02,332-tool_now-sorted7,tool_now,sorted7,baseline,1,0.0003036519992747344,3,0,"[""g0000-s001"", 1]","[""g0001-s000"", 1]"
+negative-03,333-tool_now-sorted7,tool_now,sorted7,baseline,1,0.0003133209975203499,3,0,"[""g0000-s001"", 1]","[""g0001-s000"", 1]"

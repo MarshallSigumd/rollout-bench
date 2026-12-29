@@ -1,0 +1,210 @@
+{
+  "altered": 4,
+  "calls": 512,
+  "decision": "finish frozen baseline; do not expand late-only route",
+  "justification": "full work, no unsafe releases; earlier legal third evaluated independently",
+  "passed": true,
+  "proofs": {
+    "base-00/attempt-000": "5be9401607eda5380d73d6d9d6e9e36475bcc9ed9c36b6ca8fb911b4aa77f51c",
+    "base-01/attempt-000": "10e7a8768410ea6ed777ae1e303ab46117ae740140dd9dbce2c23656db8eca8b",
+    "base-02/attempt-000": "c3a479c03e59491591e32b39ceaa95d4524d096df1e235200e038561783e3173",
+    "base-03/attempt-000": "d156bbb090e655493cfe5fe2443144a93f62c20d9ec79bfd82543d94c4bef1f5"
+  },
+  "scope": "acquisition and safety; no recommendation",
+  "series": "base",
+  "starts": [
+    {
+      "attempt": "attempt-000",
+      "drift": -0.052346291648761145,
+      "elapsed": 155.172827,
+      "end": "2026-12-29T13:15:09.774444+00:00",
+      "id": "base-00",
+      "ref_s": 25.569849897001404,
+      "start": "2026-12-29T13:12:36.121437+00:00",
+      "test_s": 83.9311124110045,
+      "tests": 8
+    },
+    {
+      "attempt": "attempt-000",
+      "drift": -0.03522858933459683,
+      "elapsed": 163.803714,
+      "end": "2026-12-29T13:18:02.975999+00:00",
+      "id": "base-01",
+      "ref_s": 29.004537436001556,
+      "start": "2026-12-29T13:15:20.999200+00:00",
+      "test_s": 90.35338610699728,
+      "tests": 8
+    },
+    {
+      "attempt": "attempt-000",
+      "drift": 1.7674932717621412,
+      "elapsed": 211.785419,
+      "end": "2026-12-29T13:21:44.467881+00:00",
+      "id": "base-02",
+      "ref_s": 52.25168999400012,
+      "start": "2026-12-29T13:18:15.256755+00:00",
+      "test_s": 108.6031599259968,
+      "tests": 8
+    },
+    {
+      "attempt": "attempt-000",
+      "drift": 0.141988371337884,
+      "elapsed": 178.731198,
+      "end": "2026-12-29T13:24:52.978012+00:00",
+      "id": "base-03",
+      "ref_s": 29.298698414999308,
+      "start": "2026-12-29T13:21:57.817423+00:00",
+      "test_s": 89.4741889199995,
+      "tests": 8
+    }
+  ],
+  "tests": 32,
+  "tokens": 65536,
+  "total_s": 709.493158,
+  "windows": [
+    {
+      "actual_change": true,
+      "affinity": 517,
+      "at_least_four": 142,
+      "chosen": [
+        "g0002-s001",
+        2
+      ],
+      "conditional_floor": 707,
+      "conditional_remaining": 384,
+      "decision": 23,
+      "hard": 137,
+      "live": [
+        [
+          "g0001-s000",
+          2
+        ],
+        [
+          "g0001-s001",
+          2
+        ],
+        [
+          "g0002-s000",
+          2
+        ]
+      ],
+      "original": 709,
+      "preempt": 0,
+      "prefix_steps": 323,
+      "quote": 148,
+      "remaining": 385,
+      "replay": 0,
+      "steps": 708,
+      "time": 11.960583996000423,
+      "window": "210-long_tool-L"
+    },
+    {
+      "actual_change": true,
+      "affinity": 516,
+      "at_least_four": 139,
+      "chosen": [
+        "g0002-s001",
+        2
+      ],
+      "conditional_floor": 708,
+      "conditional_remaining": 384,
+      "decision": 23,
+      "hard": 137,
+      "live": [
+        [
+          "g0001-s000",
+          2
+        ],
+        [
+          "g0001-s001",
+          2
+        ],
+        [
+          "g0002-s000",
+          2
+        ]
+      ],
+      "original": 709,
+      "preempt": 0,
+      "prefix_steps": 324,
+      "quote": 148,
+      "remaining": 385,
+      "replay": 0,
+      "steps": 709,
+      "time": 13.398328373999902,
+      "window": "211-long_tool-L"
+    },
+    {
+      "actual_change": true,
+      "affinity": 515,
+      "at_least_four": 135,
+      "chosen": [
+        "g0002-s001",
+        2
+      ],
+      "conditional_floor": 708,
+      "conditional_remaining": 384,
+      "decision": 23,
+      "hard": 137,
+      "live": [
+        [
+          "g0001-s000",
+          2
+        ],
+        [
+          "g0001-s001",
+          2
+        ],
+        [
+          "g0002-s000",
+          2
+        ]
+      ],
+      "original": 709,
+      "preempt": 0,
+      "prefix_steps": 324,
+      "quote": 148,
+      "remaining": 384,
+      "replay": 0,
+      "steps": 708,
+      "time": 17.504498778000197,
+      "window": "212-long_tool-L"
+    },
+    {
+      "actual_change": true,
+      "affinity": 516,
+      "at_least_four": 138,
+      "chosen": [
+        "g0002-s001",
+        2
+      ],
+      "conditional_floor": 708,
+      "conditional_remaining": 384,
+      "decision": 25,
+      "hard": 137,
+      "live": [
+        [
+          "g0001-s000",
+          2
+        ],
+        [
+          "g0001-s001",
+          2
+        ],
+        [
+          "g0002-s000",
+          2
+        ]
+      ],
+      "original": 709,
+      "preempt": 0,
+      "prefix_steps": 324,
+      "quote": 148,
+      "remaining": 385,
+      "replay": 0,
+      "steps": 709,
+      "time": 13.823124366999764,
+      "window": "213-long_tool-L"
+    }
+  ]
+}

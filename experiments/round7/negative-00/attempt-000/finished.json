@@ -1,0 +1,84 @@
+{
+  "end": "2026-12-29T16:17:37.382234+00:00",
+  "rows": [
+    {
+      "window": "before-four-affinity",
+      "sha": "e38793eb7d0843c0e6fb975a8f68d28ac8bd342a7d4cd434f6406848431def10",
+      "tokens_s": 273.94237969638266,
+      "stall": 0.003821950983918331
+    },
+    {
+      "window": "330-independent-baseline",
+      "sha": "357cea6b4b5928b2a2b049555f459cad025ca52d63dd54f26355232b6e6efd80",
+      "tokens_s": 268.43516112877194,
+      "stall": 0.0
+    },
+    {
+      "window": "330-independent-sorted7",
+      "sha": "ac659f42da99e3eb387bbd810d870f01a35fa796fecf739b23872e0186b28777",
+      "tokens_s": 272.19428905138335,
+      "stall": 0.00062732277554811
+    },
+    {
+      "window": "330-independent-affinity",
+      "sha": "5ebaac2c77ca049762ced66ba186adad7334ccfa57be9c9c5b09e7f7915a34ed",
+      "tokens_s": 273.2119118017963,
+      "stall": 0.0
+    },
+    {
+      "window": "330-independent-full7",
+      "sha": "1a473c2b639a2848e8cab500aec254f0318907bf67a68b4dcd427577416d97a3",
+      "tokens_s": 260.3994798083262,
+      "stall": 3.0515564040038225e-05
+    },
+    {
+      "window": "330-independent-tide",
+      "sha": "c88093fa069ded66dc87c5160a8619c0428ef7bfaafdf9754cbdb9dd2f21ea52",
+      "tokens_s": 254.8754739888417,
+      "stall": 0.0018344064875954718
+    },
+    {
+      "window": "middle-four-affinity",
+      "sha": "24b990e0b59d3b353d3963681133e4c6e47067dee2dce3d81cf7ddff2b56179e",
+      "tokens_s": 272.67309642717873,
+      "stall": 0.0004480200046276643
+    },
+    {
+      "window": "330-tool_now-sorted7",
+      "sha": "c972114c5a55a9dd285ce0841016d2f7483aad326a761507205a317b738e7880",
+      "tokens_s": 326.9159243603962,
+      "stall": 0.0009922409110469839
+    },
+    {
+      "window": "330-tool_now-affinity",
+      "sha": "cc49a2f7fc749e4be006edd2124c3b3a903f225cf29de9cd56cb95dbba6d9ff8",
+      "tokens_s": 282.40029461841124,
+      "stall": 0.0037870320758789286
+    },
+    {
+      "window": "330-tool_now-full7",
+      "sha": "07a1efc57acea868a9bea482e3fc9d529548659f7dbd177c779dd37fbf49a8a0",
+      "tokens_s": 323.8164458518859,
+      "stall": 0.0009786171495081081
+    },
+    {
+      "window": "330-tool_now-tide",
+      "sha": "4ef1ccec85a1646a4a45e887a89545aee35b93f1db1eaa0b821e82b60340b6d1",
+      "tokens_s": 311.04863348282197,
+      "stall": 0.002848039050327089
+    },
+    {
+      "window": "330-tool_now-baseline",
+      "sha": "a4c9e5d2d73eeb9d853ce4a2f12430e368c7bf7f743209946bb33e7ccab593f1",
+      "tokens_s": 244.6111145092547,
+      "stall": 9.873625715868353e-05
+    },
+    {
+      "window": "after-four-affinity",
+      "sha": "eb839726e34be435af9cabc5dbdf9f2b2f99b58cb4e593a47b9cd65f608f1564",
+      "tokens_s": 268.09386789818166,
+      "stall": 0.0
+    }
+  ],
+  "drift": -0.021349423206015294
+}

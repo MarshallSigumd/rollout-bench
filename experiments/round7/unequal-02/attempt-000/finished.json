@@ -1,0 +1,174 @@
+{
+  "end": "2026-12-29T15:07:55.521472+00:00",
+  "rows": [
+    {
+      "window": "before-four-affinity",
+      "sha": "ee9f3b2fb5c82b17bbd46552f99df732fa47a71db0306d1300960f3490da3fec",
+      "tokens_s": 288.1125815487733,
+      "stall": 0.002203329712996527
+    },
+    {
+      "window": "282-split7-ER",
+      "sha": "fdc31ddb52a9b1f79b91e8ab9f2941550ce3fbf93fe8492d654f7394ff0cc813",
+      "tokens_s": 181.6728561619596,
+      "stall": 0.002263459276283477
+    },
+    {
+      "window": "282-split7-EC",
+      "sha": "3912bca3210daf4d5c1fe2798785cc1bb0e7e4aa395b18e13318d1055cdf79e0",
+      "tokens_s": 177.48971735896606,
+      "stall": 0.0005436489243128878
+    },
+    {
+      "window": "282-split7-EH",
+      "sha": "102b5764eb0e3b930afe9a7837bd94c6a48ae4f9d02a33ff33c9071f3b2bfed1",
+      "tokens_s": 184.09523105208063,
+      "stall": 0.0003137169708846491
+    },
+    {
+      "window": "282-split7-E",
+      "sha": "746ea929833bd6df7757a90bb77245faf3e28aae4241b4b462261d043439280f",
+      "tokens_s": 181.8647045501612,
+      "stall": 0.00024127265735487694
+    },
+    {
+      "window": "282-split7-V",
+      "sha": "94d860b230a33f1015c97d4dff4b82e9588a5bc504badc8ef17e2ecb0f9b39e1",
+      "tokens_s": 182.33439285523582,
+      "stall": 0.00014814669419487909
+    },
+    {
+      "window": "282-partial7-EC",
+      "sha": "09fcd14cd2e6c32e1d900fe8612c18dd241bb631b7bb446d96e4b386d2a6c22b",
+      "tokens_s": 146.08111590251733,
+      "stall": 0.0004578587319229779
+    },
+    {
+      "window": "282-partial7-EH",
+      "sha": "04177276707518efa481f7d105ccc9a90ce9313e0cdceffc40d8d60e3d5d8489",
+      "tokens_s": 180.5703699463498,
+      "stall": 0.0
+    },
+    {
+      "window": "282-partial7-E",
+      "sha": "7b506ec42f9c6e08e00addc78b9655a887f0e84ff193b6009fa60721c9e4121f",
+      "tokens_s": 149.13869623322861,
+      "stall": 6.903490431108434e-05
+    },
+    {
+      "window": "282-partial7-V",
+      "sha": "7d35140afbd2d5b7eaf55451495bb957b42c5542ff7715489ceac71b62b13168",
+      "tokens_s": 184.14833461694272,
+      "stall": 4.082194527152929e-05
+    },
+    {
+      "window": "282-partial7-ER",
+      "sha": "7937d3d176f295e438c20276a5dfcb67bfa70061ef9a56379377da592e9907d1",
+      "tokens_s": 152.33246492335462,
+      "stall": 0.0
+    },
+    {
+      "window": "282-edge7-EH",
+      "sha": "fe592408b3504215ff583f2cb42591558fcd232dcd98a71b529c653604b2b1ba",
+      "tokens_s": 291.57911619298477,
+      "stall": 0.0
+    },
+    {
+      "window": "282-edge7-E",
+      "sha": "566bfc097bca6161204188ad87358777f149880e7b16a01f39fb6947a31dced6",
+      "tokens_s": 272.6092219585473,
+      "stall": 0.004786767690845371
+    },
+    {
+      "window": "middle-four-affinity",
+      "sha": "2360364418955f38fb83458c86d29f2a795a77eca1d409026651466ee173c5bc",
+      "tokens_s": 264.2790174431945,
+      "stall": 0.0
+    },
+    {
+      "window": "282-edge7-V",
+      "sha": "ead8944ee21ac1c7415c09739e8f6c3758fd0bf6126032870f899df996e0b2fa",
+      "tokens_s": 203.60690825010374,
+      "stall": 0.0002028115687647518
+    },
+    {
+      "window": "282-edge7-ER",
+      "sha": "a33b9de8dcfecb4270fe27aba8227af5fe30ff4a7d5fd3013ffa4232b4d5284c",
+      "tokens_s": 266.76116833881224,
+      "stall": 6.955589057271764e-05
+    },
+    {
+      "window": "282-edge7-EC",
+      "sha": "6132bae455ef4000c1e48e30b26908ac0ad933aef0f453dee0c4d6ce602a5178",
+      "tokens_s": 250.6267855892863,
+      "stall": 0.0008499038212488249
+    },
+    {
+      "window": "282-first80-E",
+      "sha": "c0ada8b0447766c8c10ff56e23fb407fa2266bf812c990f2ee1be24c864b5cbb",
+      "tokens_s": 185.8556484967399,
+      "stall": 0.001109961150763489
+    },
+    {
+      "window": "282-first80-V",
+      "sha": "c15760faa30fd3fdda35fd2c82d8cfbd702b2bf678e6db6424bd52298c85b5a4",
+      "tokens_s": 202.51054313789842,
+      "stall": 0.00013576512486735087
+    },
+    {
+      "window": "282-first80-ER",
+      "sha": "228804f42f521e0d8e3c9aeac8666026910ac15fd33559d5b0477f4dbb1ffdea",
+      "tokens_s": 193.71165102180186,
+      "stall": 0.0009479385578811026
+    },
+    {
+      "window": "282-first80-EC",
+      "sha": "6f43b71e61bc213d89c28292fa35d74694c9b0efbdfe07de96b649499c8ab75e",
+      "tokens_s": 197.73846958408,
+      "stall": 0.0010577270186980451
+    },
+    {
+      "window": "282-first80-EH",
+      "sha": "93ca730c643623f124a162049ad5af2448801ffcac1847187ffc05105b504c88",
+      "tokens_s": 199.29286896454215,
+      "stall": 0.0
+    },
+    {
+      "window": "282-first48-V",
+      "sha": "c975afa258674a4c7aaa1e9f24ce9b9c94337085d1ca06e2eee02b8e80ac6f8b",
+      "tokens_s": 204.2842503354264,
+      "stall": 0.00011500963898278645
+    },
+    {
+      "window": "282-first48-ER",
+      "sha": "3dd506b533acc8de9aefe889c8bf72f325b7d0f42236250d76db28f2825aebe1",
+      "tokens_s": 190.42313227241888,
+      "stall": 0.0014462116207837907
+    },
+    {
+      "window": "282-first48-EC",
+      "sha": "420d00760b0b873aa3aab25f88fb5538d16ea023795fdecdd52b4b1742ed3c0b",
+      "tokens_s": 260.2748096937442,
+      "stall": 0.0
+    },
+    {
+      "window": "282-first48-EH",
+      "sha": "5c2385b21f1eef2462a59cc49c6032bfba6a48b06a65d9894acb50d6f9442b0b",
+      "tokens_s": 263.77348770542153,
+      "stall": 9.788469270318378e-05
+    },
+    {
+      "window": "282-first48-E",
+      "sha": "f3da2bd25e4e2ec3b4a4a82b9b0a0856107bdb3e81f37ebe1eda8ed33f3d409c",
+      "tokens_s": 263.92934899174406,
+      "stall": 0.0009067416501493706
+    },
+    {
+      "window": "after-four-affinity",
+      "sha": "3e62545192f337c96a529edcecea7470d5a6557d3907fe5f93d816cfd188ff1e",
+      "tokens_s": 278.6317755153585,
+      "stall": 3.578132664088832e-05
+    }
+  ],
+  "drift": -0.03290660193473638
+}

@@ -1,0 +1,120 @@
+{
+  "end": "2026-12-29T14:45:56.295335+00:00",
+  "rows": [
+    {
+      "window": "before-four-affinity",
+      "sha": "56f5138a6d616b7208ffc24fb20ebd6dda049368ead2aa9539d1e4199b623726",
+      "tokens_s": 218.51252619736434,
+      "stall": 0.0025032914500207823
+    },
+    {
+      "window": "272-long224-keep_queue6",
+      "sha": "f224de85a19a8b770de4f84c4fc91349f02695494e4c98c360ec0eb3ac09fe2e",
+      "tokens_s": 204.85547969847747,
+      "stall": 0.00044652092840527513
+    },
+    {
+      "window": "272-long224-affinity",
+      "sha": "12e938f4513edfc6d27897a394ab2ee314b8ecf02174186ccd910f67146b56b9",
+      "tokens_s": 214.4016207650218,
+      "stall": 0.0009630275924889822
+    },
+    {
+      "window": "272-long224-M",
+      "sha": "b79e0679497abdb4230c5ef3e5c186c18da87814f953992124db46c324f6f02d",
+      "tokens_s": 174.1507413460211,
+      "stall": 0.0003805295739860568
+    },
+    {
+      "window": "272-long224-T",
+      "sha": "4aed3df7779d3cd68b8f572ce609f59044ea735925f5978589831c311d5e4372",
+      "tokens_s": 163.63100336128295,
+      "stall": 0.0018157608312443928
+    },
+    {
+      "window": "272-long224-S",
+      "sha": "fae4742956034adbc05efc99d38718f23bc250beb4676147bd05f4a3661ba11c",
+      "tokens_s": 176.0109385710781,
+      "stall": 0.00011791357798804647
+    },
+    {
+      "window": "272-long224-H",
+      "sha": "c43b36dfe584e362edcdcffa2aaefdc44184cbb63ceca153dfdbc355401a8141",
+      "tokens_s": 154.230940903881,
+      "stall": 0.0002940027310980231
+    },
+    {
+      "window": "272-long224-G",
+      "sha": "a735b117c78fdf8b94ac3d14d5437e4f25d4c06a71551d540b723d8dd2230291",
+      "tokens_s": 174.12917516563655,
+      "stall": 3.307434040011358e-05
+    },
+    {
+      "window": "272-long224-L",
+      "sha": "68a39d49e845ec8a170b1aa3a8f62bb0240f496ee698d671b665d92ad1f11a28",
+      "tokens_s": 196.2355950831579,
+      "stall": 0.0
+    },
+    {
+      "window": "middle-four-affinity",
+      "sha": "a6d317764b3e3dcbec1e0f342a3918b31c0e13a4b768e9bbf5fb543782f9637d",
+      "tokens_s": 266.0291204667337,
+      "stall": 0.00011534856395237279
+    },
+    {
+      "window": "272-long160-affinity",
+      "sha": "abb177a1c1c0896eca13480d21214ac262452ed971fc3bd675ed668b94734cea",
+      "tokens_s": 206.0416455062116,
+      "stall": 0.00037697170200770254
+    },
+    {
+      "window": "272-long160-M",
+      "sha": "e2258265f3fff9f1fe40aaa181dc5b3678ec2ef42523e58893854e0219bb09ad",
+      "tokens_s": 148.7247250638323,
+      "stall": 0.0
+    },
+    {
+      "window": "272-long160-T",
+      "sha": "26c43be6e4461f44abbfb78f23c28b2bd21840be5e637f3c6d510c6da13050d4",
+      "tokens_s": 174.7719652734795,
+      "stall": 0.0
+    },
+    {
+      "window": "272-long160-S",
+      "sha": "695b0e48b7978a81675e8fc809349849d425ce2e5eb0e43cfc0eba319b5c935f",
+      "tokens_s": 162.83188953470471,
+      "stall": 9.445521717149864e-05
+    },
+    {
+      "window": "272-long160-H",
+      "sha": "3308a0ea413599c4c2b0275d99caebab1bb789114d5c05ef95fc77d64769fd7e",
+      "tokens_s": 196.99477267806552,
+      "stall": 3.145375520787472e-05
+    },
+    {
+      "window": "272-long160-G",
+      "sha": "c14027c46a9f5b53829abd45a6a56f2c2256695075170a0aa9d765f220a81e16",
+      "tokens_s": 168.40253819894883,
+      "stall": 0.0002913331019721073
+    },
+    {
+      "window": "272-long160-L",
+      "sha": "aace605f6893947ff24ecbdd99e8dd7086f25295c93e24f7ce0b6911a5bee269",
+      "tokens_s": 182.69690212846362,
+      "stall": 0.000492514451489867
+    },
+    {
+      "window": "272-long160-keep_queue6",
+      "sha": "3209ed67c8af11322b4f482fe1bcd60096bfb981fbdc4934c05f4a6f4ce8a052",
+      "tokens_s": 244.94578235808336,
+      "stall": 1.2199448144787355e-05
+    },
+    {
+      "window": "after-four-affinity",
+      "sha": "ab8360a7dbd99ca2e732ef6cf53cd645100cca7d5af97131cbd4dc4a63935725",
+      "tokens_s": 253.16486296554066,
+      "stall": 0.0
+    }
+  ],
+  "drift": 0.1585828390308286
+}

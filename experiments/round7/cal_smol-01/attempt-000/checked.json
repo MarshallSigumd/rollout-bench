@@ -1,0 +1,47 @@
+{
+  "drift": 0.0017881729183089057,
+  "rows": [
+    {
+      "calls": 16,
+      "changed": 0,
+      "duplicate": 0,
+      "duration": 8.022108072000265,
+      "four": 0,
+      "peak": 99,
+      "preemptions": 0,
+      "replay": 0,
+      "role": "before",
+      "steps": 516,
+      "tokens": 2048,
+      "window": "before-four-affinity"
+    },
+    {
+      "calls": 16,
+      "changed": 0,
+      "duplicate": 0,
+      "duration": 7.816387683000357,
+      "four": 0,
+      "peak": 99,
+      "preemptions": 0,
+      "replay": 0,
+      "role": "middle",
+      "steps": 516,
+      "tokens": 2048,
+      "window": "middle-four-affinity"
+    },
+    {
+      "calls": 16,
+      "changed": 0,
+      "duplicate": 0,
+      "duration": 8.007788761002303,
+      "four": 0,
+      "peak": 99,
+      "preemptions": 0,
+      "replay": 0,
+      "role": "after",
+      "steps": 516,
+      "tokens": 2048,
+      "window": "after-four-affinity"
+    }
+  ]
+}

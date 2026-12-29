@@ -1,0 +1,62 @@
+{
+  "altered": 40,
+  "calls": 1024,
+  "passed": true,
+  "proofs": {
+    "predict-00/attempt-000": "8e40b5abf69a3e2b8ce45ea2e4a335606efb22012a04a7b18ceb81748aceef64",
+    "predict-01/attempt-000": "532dee572b3d4145d04c77556efdf10f65c81e3d3c88f528b56a0aa81243e1f8",
+    "predict-02/attempt-000": "7d3f91660dddc0fbea4ea62511ff4874e7a346bf755fb9f448c00855d914fca9",
+    "predict-03/attempt-000": "52a9255daad9ea67da5311f373a284ad75ab1195e6368ba9e3949da5020fffe5"
+  },
+  "scope": "acquisition and safety; no recommendation",
+  "series": "predict",
+  "starts": [
+    {
+      "attempt": "attempt-000",
+      "drift": 0.0610795018732444,
+      "elapsed": 237.921665,
+      "end": "2026-12-29T14:37:02.824528+00:00",
+      "id": "predict-00",
+      "ref_s": 23.191275701996346,
+      "start": "2026-12-29T14:33:06.724661+00:00",
+      "test_s": 169.23141307800324,
+      "tests": 16
+    },
+    {
+      "attempt": "attempt-000",
+      "drift": 0.044387236428854004,
+      "elapsed": 259.318557,
+      "end": "2026-12-29T14:41:32.285943+00:00",
+      "id": "predict-01",
+      "ref_s": 23.348916503004148,
+      "start": "2026-12-29T14:37:16.017875+00:00",
+      "test_s": 186.17399810999996,
+      "tests": 16
+    },
+    {
+      "attempt": "attempt-000",
+      "drift": 0.1585828390308286,
+      "elapsed": 253.790752,
+      "end": "2026-12-29T14:45:56.295335+00:00",
+      "id": "predict-02",
+      "ref_s": 25.160455961999105,
+      "start": "2026-12-29T14:41:46.254670+00:00",
+      "test_s": 181.07166754898935,
+      "tests": 16
+    },
+    {
+      "attempt": "attempt-000",
+      "drift": 0.05077785698938109,
+      "elapsed": 250.770926,
+      "end": "2026-12-29T14:50:17.396008+00:00",
+      "id": "predict-03",
+      "ref_s": 23.513740532001975,
+      "start": "2026-12-29T14:46:09.613438+00:00",
+      "test_s": 178.52715188100046,
+      "tests": 16
+    }
+  ],
+  "tests": 64,
+  "tokens": 131072,
+  "total_s": 1001.8018999999999
+}

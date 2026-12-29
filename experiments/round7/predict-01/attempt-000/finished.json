@@ -1,0 +1,120 @@
+{
+  "end": "2026-12-29T14:41:32.285943+00:00",
+  "rows": [
+    {
+      "window": "before-four-affinity",
+      "sha": "0c0958433fb91d7e1e0594f561bcabb407da2ac9bd73b6b68e9fb384dd528c0d",
+      "tokens_s": 259.8140314974068,
+      "stall": 0.003071463631144393
+    },
+    {
+      "window": "271-long160-keep_queue6",
+      "sha": "f03d0cac637fe889c4a2860b9e2de6a87d1efaf587ae0224776b45606380f757",
+      "tokens_s": 248.54412514741279,
+      "stall": 0.0005246368422911452
+    },
+    {
+      "window": "271-long160-L",
+      "sha": "3b6b21f87442a3afc66b3af87bdea2a1a73966debb35d0174ea9a77879095bcd",
+      "tokens_s": 194.93097402366092,
+      "stall": 4.2831512846995804e-05
+    },
+    {
+      "window": "271-long160-G",
+      "sha": "61b727425e6e29a7e6f02b939f3f66fec93f2db0ebc4642f6af96394e9d38a83",
+      "tokens_s": 174.58207997615597,
+      "stall": 3.5547230151395036e-05
+    },
+    {
+      "window": "271-long160-H",
+      "sha": "ac27f8986bda5d80bb43ad639475cdf4af03bd6202c9a5cbc54bf0f9ba84a39f",
+      "tokens_s": 144.5930563483935,
+      "stall": 0.004724691079509029
+    },
+    {
+      "window": "271-long160-S",
+      "sha": "63249763e20f42a7f12ab94ec29007de3518121d661749405c0d8ccd267bf083",
+      "tokens_s": 175.8807121717819,
+      "stall": 0.0016070584799172632
+    },
+    {
+      "window": "271-long160-T",
+      "sha": "9a727abd92454a1a1b76113cb5029759ccc866e31f11328e1b486a6aaf3ed128",
+      "tokens_s": 152.23660905883875,
+      "stall": 0.0004124065952433776
+    },
+    {
+      "window": "271-long160-M",
+      "sha": "02bad13d841c44d7934cab9ae7d8ec3d7ea29677c8f6cc4ce2989317b0a9e0d0",
+      "tokens_s": 141.85949127607498,
+      "stall": 0.0005448568156140652
+    },
+    {
+      "window": "271-long160-affinity",
+      "sha": "c92c29b50b14b29eeddb4c0dc7941cddbf0467d774f173ed9f8866e7a86e6140",
+      "tokens_s": 212.33256410816077,
+      "stall": 0.0005743761743941459
+    },
+    {
+      "window": "middle-four-affinity",
+      "sha": "80624d8422257752eda009e24258c71be5874dd91d3f0bcf7d71aa2a0ca97567",
+      "tokens_s": 258.6247547692367,
+      "stall": 0.0007185424094907015
+    },
+    {
+      "window": "271-long224-L",
+      "sha": "d2bb14d78697ef0149654b2e1a3812ed983be50d299f77d802831c40b8418b81",
+      "tokens_s": 131.60543032321615,
+      "stall": 0.0028719286582056525
+    },
+    {
+      "window": "271-long224-G",
+      "sha": "b867ab19ddbe750c812ed5b8e24775c791d6c40eb4a36badaa04db6f037dbfd3",
+      "tokens_s": 163.04991750635375,
+      "stall": 0.0007088849929084833
+    },
+    {
+      "window": "271-long224-H",
+      "sha": "6602752b3c78eee3f300a2842ac5b95175545be81aed97d43ebf7f351e08a8c5",
+      "tokens_s": 158.08307337645206,
+      "stall": 5.61164034886136e-05
+    },
+    {
+      "window": "271-long224-S",
+      "sha": "76daf287fde0f7c7323c1e46bb673e1a15a3b77a3581277fb16bfa544a248033",
+      "tokens_s": 200.1976047525203,
+      "stall": 0.00011388193825033504
+    },
+    {
+      "window": "271-long224-T",
+      "sha": "30a20a34a95133a83e8fb44d163d7a092fce5d544c4c58d3d31dd9bb66da8fa8",
+      "tokens_s": 169.25974503816016,
+      "stall": 0.0006864606651791787
+    },
+    {
+      "window": "271-long224-M",
+      "sha": "735c3165e598b5a00df075f17f91ce835acd8dc179d4af46b5fefb3deb86aeff",
+      "tokens_s": 166.55579728478835,
+      "stall": 0.00030383420832811003
+    },
+    {
+      "window": "271-long224-affinity",
+      "sha": "a2327298872ec7666f313a23c880ea455b522711776e67b45d2960f6b074c8c2",
+      "tokens_s": 237.923032698008,
+      "stall": 0.0008814072505272395
+    },
+    {
+      "window": "271-long224-keep_queue6",
+      "sha": "be2a1899a3e835f4faf4d0de67baf34e42747c8b07fd5af31c874e743a5671b7",
+      "tokens_s": 254.63750492740184,
+      "stall": 0.00018115568587852757
+    },
+    {
+      "window": "after-four-affinity",
+      "sha": "ebabacd8b4b1b7a282f7aad1e69503ad0516df740ec70504567d7e62ab86dfa6",
+      "tokens_s": 271.34645834101593,
+      "stall": 9.711765330271714e-05
+    }
+  ],
+  "drift": 0.044387236428854004
+}

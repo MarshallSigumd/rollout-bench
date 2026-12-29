@@ -1,0 +1,17 @@
+﻿case,arm,turn,control,calls,length,stop,stop_at_cap,transitions,tokens,ref_tokens,reward,ref_reward,same_input,same_output
+multi_eos,E,1,affinity,32,32,0,0,"{""length->length"": 32}",2048,2048,0,0,32,31
+multi_eos,E,2,affinity,32,6,26,0,"{""length->length"": 6, ""length->stop"": 2, ""stop->stop"": 24}",3848,3913,0,0,31,27
+multi_eos,EC,1,affinity,32,32,0,0,"{""length->length"": 32}",2048,2048,0,0,32,30
+multi_eos,EC,2,affinity,32,7,25,0,"{""length->length"": 7, ""length->stop"": 1, ""stop->stop"": 24}",3876,3913,0,0,30,28
+multi_eos,EH,1,affinity,32,32,0,0,"{""length->length"": 32}",2048,2048,0,0,32,31
+multi_eos,EH,2,affinity,32,8,24,0,"{""length->length"": 8, ""stop->stop"": 24}",3912,3913,0,0,31,29
+multi_eos,ER,1,affinity,32,32,0,0,"{""length->length"": 32}",2048,2048,0,0,32,31
+multi_eos,ER,2,affinity,32,9,23,0,"{""length->length"": 8, ""stop->length"": 1, ""stop->stop"": 23}",4001,3913,0,0,31,30
+multi_eos,L,1,affinity,32,32,0,0,"{""length->length"": 32}",2048,2048,0,0,32,29
+multi_eos,L,2,affinity,32,7,25,0,"{""length->length"": 7, ""length->stop"": 1, ""stop->stop"": 24}",3915,3913,0,0,29,26
+multi_eos,affinity,1,affinity,32,32,0,0,"{""length->length"": 32}",2048,2048,0,0,32,32
+multi_eos,affinity,2,affinity,32,8,24,0,"{""length->length"": 8, ""stop->stop"": 24}",3913,3913,0,0,32,32
+multi_eos,keep_queue6,1,affinity,32,32,0,0,"{""length->length"": 32}",2048,2048,0,0,32,31
+multi_eos,keep_queue6,2,affinity,32,8,24,0,"{""length->length"": 8, ""stop->stop"": 24}",3909,3913,0,0,31,30
+multi_eos,keep_root6,1,affinity,32,32,0,0,"{""length->length"": 32}",2048,2048,0,0,32,31
+multi_eos,keep_root6,2,affinity,32,9,23,0,"{""length->length"": 8, ""stop->length"": 1, ""stop->stop"": 23}",3991,3913,0,0,31,26

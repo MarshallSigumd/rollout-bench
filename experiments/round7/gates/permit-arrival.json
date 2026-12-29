@@ -1,0 +1,59 @@
+{
+  "calibration": {
+    "at": "2026-12-29T13:12:17.124369+00:00",
+    "drift": [
+      -0.0216569646913356,
+      0.12131455926390244,
+      0.0015326232561645448
+    ],
+    "passed": true
+  },
+  "decision": "independent P2/P3/P4 route, not a substitute for P1",
+  "driver": "36ec19e0b831c4b4a26b72d238f4f505146d64340592b9216e914fe08cdef2dc",
+  "offline": {
+    "changed_windows": {
+      "E": 20,
+      "EC": 20,
+      "EH": 20,
+      "ER": 20,
+      "G": 24,
+      "H": 22,
+      "L": 22,
+      "M": 19,
+      "S": 19,
+      "T": 19,
+      "V": 0,
+      "Z": 24,
+      "all20": 0,
+      "cap1": 24,
+      "cap2": 24,
+      "cap3": 4,
+      "flat": 1,
+      "fourth": 0,
+      "growth": 24,
+      "hard": 24,
+      "history": 24,
+      "if_first": 0,
+      "marginal": 17,
+      "pair": 17,
+      "patched": 0,
+      "strict": 19,
+      "strictE": 24,
+      "third": 20,
+      "tool16": 20
+    },
+    "early": 12,
+    "late": 22,
+    "reachable": {
+      "E": 20,
+      "L": 22
+    },
+    "states": 513,
+    "unit": true,
+    "windows": 24
+  },
+  "passed": true,
+  "planned_windows": 192,
+  "protocol": "ce84f81a0e5cdd3daf14e50af8b63b766aa4c1688bbbf9e7e50401145bbcf0e5",
+  "series": "arrival"
+}

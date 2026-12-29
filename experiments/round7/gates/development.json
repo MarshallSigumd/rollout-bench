@@ -1,0 +1,201 @@
+{
+  "E_distinct": {
+    "EC": 0,
+    "EH": 0,
+    "ER": 0
+  },
+  "candidate": "EH",
+  "criteria": [
+    {
+      "control": "keep_root6",
+      "hi": 333.0,
+      "items": [
+        324,
+        333,
+        332,
+        330
+      ],
+      "lo": 324.0,
+      "median": 331.0,
+      "metric": "four_output_steps",
+      "operator": ">",
+      "passed": true,
+      "threshold": 0
+    },
+    {
+      "control": "keep_root6",
+      "hi": 331.0,
+      "items": [
+        322,
+        331,
+        330,
+        328
+      ],
+      "lo": 322.0,
+      "median": 329.0,
+      "metric": "four_decode_steps",
+      "operator": ">",
+      "passed": true,
+      "threshold": 0
+    },
+    {
+      "control": "keep_root6",
+      "hi": -192.0,
+      "items": [
+        -193,
+        -192,
+        -193,
+        -194
+      ],
+      "lo": -194.0,
+      "median": -193.0,
+      "metric": "steps",
+      "operator": "<",
+      "passed": true,
+      "threshold": 0
+    },
+    {
+      "control": "keep_root6",
+      "hi": -1273.8931899002637,
+      "items": [
+        -1273.8931899002637,
+        -2215.163615801248,
+        -2406.251101599173,
+        -3537.8047557495847
+      ],
+      "lo": -3537.8047557495847,
+      "median": -2310.7073587002105,
+      "metric": "return_queue_p95",
+      "operator": "<",
+      "passed": true,
+      "threshold": 0
+    },
+    {
+      "control": "affinity",
+      "hi": 1.0562055252206473,
+      "items": [
+        0.7786412032263967,
+        1.056166545791312,
+        0.9031608443210128,
+        1.0562055252206473
+      ],
+      "lo": 0.7786412032263967,
+      "median": 0.9796636950561625,
+      "metric": "output_tokens_s",
+      "operator": ">",
+      "passed": false,
+      "threshold": 1
+    },
+    {
+      "control": "ER",
+      "hi": 1.156067197717193,
+      "items": [
+        1.156067197717193,
+        1.0533312321325772,
+        0.9172237066608118,
+        1.0192942671913756
+      ],
+      "lo": 0.9172237066608118,
+      "median": 1.0363127496619764,
+      "metric": "output_tokens_s",
+      "operator": ">",
+      "passed": true,
+      "threshold": 1
+    },
+    {
+      "control": "affinity",
+      "hi": 1.0773986391352317,
+      "items": [
+        0.9565770145169593,
+        0.9767385902388348,
+        1.0773986391352317,
+        0.9766655021693942
+      ],
+      "lo": 0.9565770145169593,
+      "median": 0.9767020462041145,
+      "metric": "first_p95",
+      "operator": "<=",
+      "passed": true,
+      "threshold": 1.5
+    },
+    {
+      "control": "affinity",
+      "hi": 1.2033849180744898,
+      "items": [
+        1.176562409814031,
+        1.0313633006050191,
+        1.2033849180744898,
+        0.7551039191105373
+      ],
+      "lo": 0.7551039191105373,
+      "median": 1.103962855209525,
+      "metric": "second_p95",
+      "operator": "<=",
+      "passed": false,
+      "threshold": 1
+    },
+    {
+      "control": "affinity",
+      "hi": 0.7127659574468085,
+      "items": [
+        0.3398058252427185,
+        0.6513761467889909,
+        0.7127659574468085,
+        0.4210526315789472
+      ],
+      "lo": 0.3398058252427185,
+      "median": 0.536214389183969,
+      "metric": "history_miss",
+      "operator": "<=",
+      "passed": false,
+      "threshold": 0.3
+    }
+  ],
+  "launches": {
+    "EC": [],
+    "EH": [],
+    "ER": []
+  },
+  "natural_length_count_delta": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "passed": false,
+  "ranking": {
+    "E": 0.9734485712614727,
+    "EC": 0.8748277715326818,
+    "EH": 0.9796636950561625,
+    "ER": 0.9936798857071825,
+    "L": 0.6978148920677067,
+    "keep_queue6": 0.8930176175860308,
+    "keep_root6": 0.6773008003808596
+  },
+  "real_vs_V": {
+    "E": [
+      "early-00",
+      "early-01",
+      "early-02",
+      "early-03"
+    ],
+    "EH": [
+      "early-00",
+      "early-01",
+      "early-02",
+      "early-03"
+    ]
+  },
+  "safe": {
+    "E": true,
+    "EC": true,
+    "EH": true,
+    "ER": true,
+    "L": true,
+    "affinity": true,
+    "keep_queue6": true,
+    "keep_root6": true
+  },
+  "scope": "Development only. EOS differences reported; full plan and stop reasons audited.",
+  "strongest": "ER"
+}

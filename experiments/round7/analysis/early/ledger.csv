@@ -1,0 +1,41 @@
+﻿window,peak_charge,observations,interventions
+220-long_tool-L,146,"{""old"": 15, ""decode"": 26, ""new"": 13, ""zero"": 1}",1
+220-long_tool-EH,137,"{""decode"": 32, ""old"": 12, ""new"": 14, ""zero"": 4}",2
+220-long_tool-EC,137,"{""decode"": 27, ""new"": 13, ""old"": 2}",2
+220-long_tool-ER,139,"{""decode"": 28, ""old"": 15, ""new"": 15, ""zero"": 5}",2
+220-long_tool-E,137,"{""decode"": 32, ""old"": 12, ""new"": 15, ""zero"": 4}",2
+220-multi_eos-L,139,"{""decode"": 38, ""old"": 15, ""new"": 9}",0
+220-multi_eos-EH,121,"{""decode"": 27, ""new"": 8, ""zero"": 1, ""old"": 1}",0
+220-multi_eos-EC,146,"{""decode"": 46, ""old"": 9, ""new"": 11, ""zero"": 5}",2
+220-multi_eos-ER,137,"{""decode"": 38, ""old"": 8, ""new"": 11, ""zero"": 1}",2
+220-multi_eos-E,146,"{""decode"": 32, ""old"": 9, ""new"": 9, ""zero"": 2}",0
+221-long_tool-L,146,"{""decode"": 32, ""old"": 15, ""new"": 12, ""zero"": 4}",1
+221-long_tool-EH,137,"{""decode"": 32, ""old"": 15, ""new"": 15, ""zero"": 4}",2
+221-long_tool-EC,146,"{""decode"": 29, ""old"": 8, ""new"": 12, ""zero"": 5}",2
+221-long_tool-ER,137,"{""decode"": 26, ""old"": 8, ""new"": 14, ""zero"": 1}",2
+221-long_tool-E,139,"{""decode"": 33, ""old"": 14, ""new"": 15, ""zero"": 1}",2
+221-multi_eos-L,137,"{""old"": 4, ""decode"": 41, ""new"": 13, ""zero"": 3}",1
+221-multi_eos-EH,137,"{""decode"": 39, ""old"": 6, ""new"": 11, ""zero"": 4}",2
+221-multi_eos-EC,137,"{""decode"": 39, ""old"": 6, ""new"": 11, ""zero"": 3}",2
+221-multi_eos-ER,137,"{""decode"": 46, ""old"": 11, ""new"": 12}",2
+221-multi_eos-E,146,"{""decode"": 41, ""old"": 9, ""new"": 12, ""zero"": 4}",2
+222-multi_eos-E,146,"{""decode"": 50, ""old"": 8, ""new"": 12, ""zero"": 1}",2
+222-multi_eos-ER,139,"{""decode"": 43, ""old"": 11, ""new"": 11, ""zero"": 4}",2
+222-multi_eos-EC,139,"{""old"": 3, ""decode"": 41, ""new"": 11, ""zero"": 1}",2
+222-multi_eos-EH,139,"{""decode"": 38, ""old"": 6, ""new"": 11}",2
+222-multi_eos-L,139,"{""decode"": 32, ""old"": 6, ""new"": 10, ""zero"": 2}",1
+222-long_tool-E,137,"{""decode"": 32, ""new"": 15, ""zero"": 3, ""old"": 3}",2
+222-long_tool-ER,137,"{""decode"": 30, ""old"": 8, ""new"": 14, ""zero"": 3}",2
+222-long_tool-EC,137,"{""decode"": 32, ""old"": 6, ""new"": 13, ""zero"": 4}",2
+222-long_tool-EH,146,"{""old"": 7, ""decode"": 41, ""new"": 15, ""zero"": 5}",2
+222-long_tool-L,139,"{""decode"": 26, ""old"": 12, ""new"": 12}",1
+223-multi_eos-E,146,"{""decode"": 36, ""old"": 8, ""new"": 9, ""zero"": 4}",0
+223-multi_eos-ER,137,"{""old"": 9, ""decode"": 49, ""new"": 10, ""zero"": 1}",2
+223-multi_eos-EC,139,"{""decode"": 38, ""old"": 8, ""new"": 11, ""zero"": 1}",2
+223-multi_eos-EH,139,"{""decode"": 43, ""new"": 10, ""zero"": 1}",2
+223-multi_eos-L,139,"{""decode"": 36, ""new"": 10, ""zero"": 4}",1
+223-long_tool-E,137,"{""decode"": 29, ""old"": 14, ""new"": 15, ""zero"": 3}",2
+223-long_tool-ER,137,"{""decode"": 26, ""old"": 10, ""new"": 15, ""zero"": 1}",2
+223-long_tool-EC,146,"{""decode"": 41, ""old"": 8, ""new"": 15, ""zero"": 5}",2
+223-long_tool-EH,137,"{""decode"": 30, ""new"": 13, ""zero"": 3, ""old"": 2}",2
+223-long_tool-L,146,"{""decode"": 30, ""old"": 17, ""new"": 11}",1

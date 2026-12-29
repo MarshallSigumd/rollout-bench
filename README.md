@@ -4,6 +4,23 @@
 
 本地使用 **vLLM 0.12.0 V1、Qwen2.5-0.5B-Instruct、SmolLM2-135M-Instruct 和 Qwen2.5-3B-Instruct-AWQ**。单卡同步调度，KV 使用 FP16。所有场景都可固定输入、输出预算和随机种子。服务只监听回环地址，测试结束后自动释放。
 
+## 第七轮 · 让回访提早并行，追踪整批耗时
+
+[研究报告](docs/round7.md) · [离线时间线](experiments/round7/index.html) · [配对区间图](experiments/round7/analysis/effects.svg) · [阶段与成本](experiments/round7/analysis/overview.csv) · [复算指南](docs/round7-methods.md) · [第八轮任务书](docs/round8-plan.md)
+
+在 vLLM 0.12.0 上保留所有历史策略，独立实现[逐次回访准入](rollout_bench/branches7.py)、[成组限宽与混排](rollout_bench/secondary7.py)和[物理槽位复核](rollout_bench/metrics7.py)。每次只提交一条，硬容量按完整预算检查。结论按同次独立启动内配对，保留全部设备异常和反例。
+
+- [定长回访](docs/round7-return.md)中 EH 相比 keep_root6 少 193 步，吞吐提高 43.45%，但相对 Affinity 下降 2.03%。自然回访 P95 和历史未命中率均未过门槛。开发阶段停止升级，没有进入确认、未见题或 3B 实测。
+- [成组与混排](docs/round7-groups.md)中限宽将按题排列的抢占与重调降到零，对 Adaptive 吞吐保留 93.64%。固定短档优先把同步混排 64 档 P95 降低 65.34%，全体 P95 却增加 30.49%。
+- [闭环反馈](docs/round7-feedback.md)用四道独立题目检查真实反馈、回答重复和严格末行判分。64 个对齐采样身份中，严格得分上升和下降均为零。当前保留旧默认方案。
+
+双击 [Round7.cmd](Round7.cmd) 或在根目录运行以下命令。离线复算不启动推理服务。
+
+```powershell
+python -B -m rollout_bench.reproduce7 base early
+python -B -m rollout_bench.reproduce7
+```
+
 ## 第六轮 · 多轮历史复用与首轮等待
 
 [研究报告](docs/round6.md) · [八策略离线看板](experiments/round6/index.html) · [全表与消融](experiments/round6/tables.md) · [复现方法](docs/round6-methods.md) · [历史回放](docs/round6-replay.md) · [第七轮任务书](docs/round7-plan.md)

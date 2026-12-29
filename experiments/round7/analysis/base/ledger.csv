@@ -1,0 +1,5 @@
+﻿window,peak_charge,observations,interventions
+210-long_tool-L,137,"{""old"": 7, ""decode"": 33, ""new"": 11, ""zero"": 2}",1
+211-long_tool-L,137,"{""decode"": 30, ""old"": 6, ""new"": 12, ""zero"": 1}",1
+212-long_tool-L,137,"{""decode"": 30, ""old"": 11, ""new"": 10}",1
+213-long_tool-L,137,"{""decode"": 32, ""old"": 12, ""new"": 14, ""zero"": 1}",1

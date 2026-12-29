@@ -1,0 +1,23 @@
+﻿job,window,case,strategy,comparator,decision,at_s,actual,shadow,actual_tag,alternative
+group-00,300-grouped-width7,grouped,width7,full7,19,5.784522186997492,,0,,"[""g0003-s000"", 1]"
+group-00,300-grouped-width7,grouped,width7,longest,19,5.784522186997492,,0,,"[""g0003-s000"", 1]"
+group-00,300-four-sorted7,four,sorted7,baseline,1,0.000503772000229219,3,0,"[""g0000-s001"", 1]","[""g0001-s000"", 1]"
+group-00,300-four-width7,four,width7,full7,1,0.0011202220011909958,3,0,"[""g0000-s001"", 1]","[""g0001-s000"", 1]"
+group-00,300-four-width7,four,width7,longest,1,0.0011202220011909958,3,0,"[""g0000-s001"", 1]","[""g0001-s000"", 1]"
+group-01,301-grouped-width7,grouped,width7,full7,6,1.763463868999679,,0,,"[""g0001-s000"", 1]"
+group-01,301-grouped-width7,grouped,width7,longest,6,1.763463868999679,,0,,"[""g0001-s000"", 1]"
+group-01,301-grouped-width7,grouped,width7,whole7,14,3.5412758540005598,0,,"[""g0002-s000"", 1]",
+group-01,301-four-width7,four,width7,full7,1,0.0009722210015752353,3,0,"[""g0000-s001"", 1]","[""g0001-s000"", 1]"
+group-01,301-four-width7,four,width7,longest,1,0.0009722210015752353,3,0,"[""g0000-s001"", 1]","[""g0001-s000"", 1]"
+group-01,301-four-sorted7,four,sorted7,baseline,1,0.0004186490004940424,3,0,"[""g0000-s001"", 1]","[""g0001-s000"", 1]"
+group-02,302-four-sorted7,four,sorted7,baseline,1,0.0003022269993380178,3,0,"[""g0000-s001"", 1]","[""g0001-s000"", 1]"
+group-02,302-four-width7,four,width7,full7,1,0.0010031819983851165,3,0,"[""g0000-s001"", 1]","[""g0001-s000"", 1]"
+group-02,302-four-width7,four,width7,longest,1,0.0010031819983851165,3,0,"[""g0000-s001"", 1]","[""g0001-s000"", 1]"
+group-02,302-grouped-width7,grouped,width7,full7,7,1.8019405619997997,,0,,"[""g0001-s000"", 1]"
+group-02,302-grouped-width7,grouped,width7,longest,7,1.8019405619997997,,0,,"[""g0001-s000"", 1]"
+group-03,303-four-width7,four,width7,full7,1,0.0029211830005806405,3,0,"[""g0000-s001"", 1]","[""g0001-s000"", 1]"
+group-03,303-four-width7,four,width7,longest,1,0.0029211830005806405,3,0,"[""g0000-s001"", 1]","[""g0001-s000"", 1]"
+group-03,303-four-width7,four,width7,whole7,22,5.486382732000493,0,,"[""g0003-s000"", 1]",
+group-03,303-four-sorted7,four,sorted7,baseline,1,0.00035295500128995627,3,0,"[""g0000-s001"", 1]","[""g0001-s000"", 1]"
+group-03,303-grouped-width7,grouped,width7,full7,12,3.963626614000532,,0,,"[""g0002-s000"", 1]"
+group-03,303-grouped-width7,grouped,width7,longest,12,3.963626614000532,,0,,"[""g0002-s000"", 1]"

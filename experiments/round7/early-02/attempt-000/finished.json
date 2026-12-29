@@ -1,0 +1,120 @@
+{
+  "end": "2026-12-29T13:35:33.091489+00:00",
+  "rows": [
+    {
+      "window": "before-four-affinity",
+      "sha": "fe2ed2754ac9d11ec4e3dd53aa3caf884136e207ed21be6f74a1ea2f39a10bec",
+      "tokens_s": 278.6560894278109,
+      "stall": 0.015564738620119627
+    },
+    {
+      "window": "222-multi_eos-keep_queue6",
+      "sha": "384755fe6e1452284d3d9ded992a92b207b2caac3c8d20b160c722af8d6caaee",
+      "tokens_s": 227.31774322213042,
+      "stall": 0.002537130267481876
+    },
+    {
+      "window": "222-multi_eos-affinity",
+      "sha": "f47094b23fe526490100952ede4a80f7b605526e2982952b472356c8673a1088",
+      "tokens_s": 237.2510923062649,
+      "stall": 0.0007421540113358458
+    },
+    {
+      "window": "222-multi_eos-E",
+      "sha": "d3e5620cd4f18c6549b5531783b297edd76cd0dbc3bff1e39a6a69333b959421",
+      "tokens_s": 228.81323406818257,
+      "stall": 0.0005349240748000446
+    },
+    {
+      "window": "222-multi_eos-ER",
+      "sha": "d1396a8a316c27520dbde8d482cb5864c2b4cc65d67d450a0e887c01922cbf14",
+      "tokens_s": 222.66930256998685,
+      "stall": 0.00018545970313127704
+    },
+    {
+      "window": "222-multi_eos-EC",
+      "sha": "fea8d0b1149093cf0a2aa41265885707b9420c6cf8a3132e49ad3bd596d77025",
+      "tokens_s": 209.6451288480575,
+      "stall": 0.00011520789115031958
+    },
+    {
+      "window": "222-multi_eos-EH",
+      "sha": "866d19076e482f0a52d1b5f1b072d3fb1112ff88868208f399d14e7f9c2fafae",
+      "tokens_s": 204.66112891281355,
+      "stall": 0.009292805614792714
+    },
+    {
+      "window": "222-multi_eos-L",
+      "sha": "f336bf9817eddcf124ad33990e2b7d157519c9b02561a4277d89381e748590f6",
+      "tokens_s": 186.92285633861303,
+      "stall": 0.0002468419477624249
+    },
+    {
+      "window": "222-multi_eos-keep_root6",
+      "sha": "b0dccf1dbbda3fadf9d986fde7383128f9f11d437674860ad9521fd94caf9e95",
+      "tokens_s": 171.75803036190493,
+      "stall": 9.535806047851959e-05
+    },
+    {
+      "window": "middle-four-affinity",
+      "sha": "7cceb7f8007ab5db3f92e43e6403951ab31a31fa562d5e18f8ee52a15836d52c",
+      "tokens_s": 267.206059290449,
+      "stall": 0.00043251371413468675
+    },
+    {
+      "window": "222-long_tool-affinity",
+      "sha": "ca646495f2f80ccab2513c266fd3fd8b70376dae57c330351d2675871f91aa82",
+      "tokens_s": 278.8981799097754,
+      "stall": 0.00036741566865067097
+    },
+    {
+      "window": "222-long_tool-E",
+      "sha": "b3d8075c05fee5750040bf2ccbefa72fbb0b877847c0943274fe1d7c3ebb2e9d",
+      "tokens_s": 273.23239260489896,
+      "stall": 0.0006559978879093205
+    },
+    {
+      "window": "222-long_tool-ER",
+      "sha": "4f9d4a633be012022c50a8380661073ceee4cbcb405dffe3b9f67fc368d4f545",
+      "tokens_s": 274.62211652152064,
+      "stall": 2.2795781156571537e-05
+    },
+    {
+      "window": "222-long_tool-EC",
+      "sha": "b11fceffe85f4583040848dbf28f846ea57a08c570dffde954ec23134ae787e9",
+      "tokens_s": 266.51383146440645,
+      "stall": 8.10732993175416e-05
+    },
+    {
+      "window": "222-long_tool-EH",
+      "sha": "138940108742c726b66a9c69f6b5430ce65adb3139b75718bc96666c10e8c2c6",
+      "tokens_s": 251.8899156469065,
+      "stall": 0.0001536184104702081
+    },
+    {
+      "window": "222-long_tool-L",
+      "sha": "612aba8fb82ce55a1014bbb057c030671272c6ba614a13f9898e4c78efb07a19",
+      "tokens_s": 180.1975082258235,
+      "stall": 9.76656416653633e-06
+    },
+    {
+      "window": "222-long_tool-keep_root6",
+      "sha": "748b343877059a30385843453e9cb2a834b047de2a98ce777b91b8972810b098",
+      "tokens_s": 180.0994755586794,
+      "stall": 5.170824786548021e-05
+    },
+    {
+      "window": "222-long_tool-keep_queue6",
+      "sha": "3bde24a833fe0fa1eb1856df5d87a130c906f0a5772874befc77cc98e02fc008",
+      "tokens_s": 223.96580503036537,
+      "stall": 0.000769445021578931
+    },
+    {
+      "window": "after-four-affinity",
+      "sha": "217c4850a416a4282e41a81f6f13652e678c6f34a437ad00ab2b57b9bcdc44af",
+      "tokens_s": 272.55022193507824,
+      "stall": 1.863136282759324e-06
+    }
+  ],
+  "drift": -0.02191183944793884
+}

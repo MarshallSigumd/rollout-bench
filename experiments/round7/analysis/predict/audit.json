@@ -1,0 +1,8 @@
+{
+  "calls": 1024,
+  "launches": 4,
+  "outputs": 131072,
+  "stage": "predict",
+  "tests": 64,
+  "windows": 76
+}

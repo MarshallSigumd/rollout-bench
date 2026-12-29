@@ -1,0 +1,120 @@
+{
+  "end": "2026-12-29T13:28:44.239371+00:00",
+  "rows": [
+    {
+      "window": "before-four-affinity",
+      "sha": "6179a22ee8e8ee8addad8e31d79edc85f7bd8a763f066f30406a5122138a59b9",
+      "tokens_s": 259.7851683286747,
+      "stall": 0.008478916018844533
+    },
+    {
+      "window": "220-long_tool-affinity",
+      "sha": "ae627d828f3c91fc3344a9cfc3861d33ef8557a7f68a2b8d6a5d0e18cef4bf61",
+      "tokens_s": 270.4200727341536,
+      "stall": 0.00027636192003544115
+    },
+    {
+      "window": "220-long_tool-keep_queue6",
+      "sha": "e55566544452dbfcea7480f32c9fd72a415f364399b11669291b4a80b2b8f853",
+      "tokens_s": 268.6629112972098,
+      "stall": 0.0004706848270187445
+    },
+    {
+      "window": "220-long_tool-keep_root6",
+      "sha": "f8e367e82b2babfd4d210d08cf891075e61426de2c626164bf30a19a4fe4d9af",
+      "tokens_s": 185.2662230086008,
+      "stall": 0.0006092617245912727
+    },
+    {
+      "window": "220-long_tool-L",
+      "sha": "b354373a81676362196f8f117fddd990e6c80deb920263d1979006d555eb0139",
+      "tokens_s": 152.53626340837366,
+      "stall": 0.006928036205918019
+    },
+    {
+      "window": "220-long_tool-EH",
+      "sha": "bae4f301c4c40fcdeaba3e282bdd779a8685cbe1e0efa1b81709386388b9a219",
+      "tokens_s": 210.5602108102911,
+      "stall": 0.00016378047647499694
+    },
+    {
+      "window": "220-long_tool-EC",
+      "sha": "16c451836ccfa37d217168164d507740bc5b3f6aa428e455862f699f66aba3fc",
+      "tokens_s": 214.72978838445314,
+      "stall": 9.216185741696012e-05
+    },
+    {
+      "window": "220-long_tool-ER",
+      "sha": "3ab9535c1199db8a632d565fc610527af4bef7ccdac77b8e7459a172b4a266da",
+      "tokens_s": 182.13492366712762,
+      "stall": 0.0002465224650416396
+    },
+    {
+      "window": "220-long_tool-E",
+      "sha": "7acc87ba68a22fd495d5e0b0ee492cf3b07a917f2e71332b02963cb786706e9d",
+      "tokens_s": 186.92824523236445,
+      "stall": 0.0
+    },
+    {
+      "window": "middle-four-affinity",
+      "sha": "733844ab7aff1ee072458ca6faea5f6d2d0769fa6ebae706bde1f22a7d05ac44",
+      "tokens_s": 200.51333864323436,
+      "stall": 0.00021588472251383387
+    },
+    {
+      "window": "220-multi_eos-keep_queue6",
+      "sha": "a10426385c72e0f55936a9a69aa4220c065af719970e3360ed58cdeb4b8dc3b7",
+      "tokens_s": 151.66958065008203,
+      "stall": 0.005783756954968753
+    },
+    {
+      "window": "220-multi_eos-keep_root6",
+      "sha": "5c553e821b8b8b1de17bf3788d15ae4a8a0bf3ca6dab7948ef1ceab2ed4ca5cb",
+      "tokens_s": 145.51209182530857,
+      "stall": 0.0001191832464812265
+    },
+    {
+      "window": "220-multi_eos-L",
+      "sha": "bf0e11a1bdf01c67186141c5d341ac7d094ec8527c40469b0504111722a5aedc",
+      "tokens_s": 186.66282756273415,
+      "stall": 0.0
+    },
+    {
+      "window": "220-multi_eos-EH",
+      "sha": "d27fcd9643449ed88c9a031b4ac8c31af2a67935e92505274a7402e9bd976da7",
+      "tokens_s": 164.54843457420205,
+      "stall": 0.00011165786631820853
+    },
+    {
+      "window": "220-multi_eos-EC",
+      "sha": "e6ab7bf6aa7ab2362c6c7d44812bfe9b0183ca9ade3f469abdf9577bd47f78cf",
+      "tokens_s": 211.37999999043677,
+      "stall": 0.0007764149999648736
+    },
+    {
+      "window": "220-multi_eos-ER",
+      "sha": "78a72079ee7001ec34bceab1b41c48ca9051a5f5748b174bcc791c29ff14a9cc",
+      "tokens_s": 211.52228006723635,
+      "stall": 0.000121160426906645
+    },
+    {
+      "window": "220-multi_eos-E",
+      "sha": "a7bd26a40bf736bd244d28b23e66356cf1eef1653d8f380462ba3e998d2be5a9",
+      "tokens_s": 151.52537192482447,
+      "stall": 0.00010802426927058228
+    },
+    {
+      "window": "220-multi_eos-affinity",
+      "sha": "db698bccacecc0add6914d1333e81b09a9ffabc454705f678dbc9e64248dda5c",
+      "tokens_s": 191.73875324329674,
+      "stall": 0.0
+    },
+    {
+      "window": "after-four-affinity",
+      "sha": "2e7ff4529b73c82fcc7929a21c3ed7f792501ea65f04af281f49f46f161a7518",
+      "tokens_s": 226.16752137421213,
+      "stall": 0.0009841821047299698
+    }
+  ],
+  "drift": -0.12940556680252902
+}

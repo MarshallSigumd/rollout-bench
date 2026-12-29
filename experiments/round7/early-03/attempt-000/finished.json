@@ -1,0 +1,120 @@
+{
+  "end": "2026-12-29T13:39:14.496619+00:00",
+  "rows": [
+    {
+      "window": "before-four-affinity",
+      "sha": "4ef880963681b2de52e18deedd2fd4048cc319a776f892bf4c69e1333c2558f8",
+      "tokens_s": 220.35166362056165,
+      "stall": 0.005365369340706323
+    },
+    {
+      "window": "223-multi_eos-affinity",
+      "sha": "fa6767fa1963d0d81ab3e2d4825ece8df3790c5b61754f47afbb919e178ef2ed",
+      "tokens_s": 175.11895693135318,
+      "stall": 0.0011485706640643708
+    },
+    {
+      "window": "223-multi_eos-E",
+      "sha": "6d60bf32b96d959667dc7eaede3fd052d42d5a2aee74e049712584f752a88024",
+      "tokens_s": 180.04950555739583,
+      "stall": 0.0013338806562819474
+    },
+    {
+      "window": "223-multi_eos-ER",
+      "sha": "b4e8ee2786f48ba50032ebf05827404209cc42c55fa7a556686d3469a56027cf",
+      "tokens_s": 193.01821238319295,
+      "stall": 0.0011573325410501308
+    },
+    {
+      "window": "223-multi_eos-EC",
+      "sha": "9e8fbef5009921153c51ed969c07504cfe68d213bc47a94ee4e3160c3a0530f0",
+      "tokens_s": 203.87023600015613,
+      "stall": 0.004654431596094797
+    },
+    {
+      "window": "223-multi_eos-EH",
+      "sha": "7453a9a082c1a684b0f36333931337e9bbaa91ab1e729e562523df2f3334fbfc",
+      "tokens_s": 213.43136517774485,
+      "stall": 0.0002234716147156858
+    },
+    {
+      "window": "223-multi_eos-L",
+      "sha": "c9076449d84b53033ad4ee441ce61b0f6ffc6df21367b9810934df3b0df9bfd1",
+      "tokens_s": 246.34474566254906,
+      "stall": 0.0002458179928207902
+    },
+    {
+      "window": "223-multi_eos-keep_root6",
+      "sha": "957db85542f379b1b3f93df66a05b4d87e32593e9f59c40a276bb0ff37adbc95",
+      "tokens_s": 224.15746510891051,
+      "stall": 0.000940378902921687
+    },
+    {
+      "window": "223-multi_eos-keep_queue6",
+      "sha": "ee3a54db11b7a6fa24c1e16bf0090f0036147e4a5ff8169dba534493ffc52b23",
+      "tokens_s": 237.82045142794834,
+      "stall": 0.0
+    },
+    {
+      "window": "middle-four-affinity",
+      "sha": "b959e1b56e513dc1f642eafa6277c2034963126d8089bda24124361b259228d2",
+      "tokens_s": 230.64477247979016,
+      "stall": 0.0003179248987843983
+    },
+    {
+      "window": "223-long_tool-E",
+      "sha": "29d267e592d42622ea877a6affa27c9d7b4cbff9b2fde56d13beca86f6cb1b7a",
+      "tokens_s": 219.1848838899921,
+      "stall": 5.030121847084779e-06
+    },
+    {
+      "window": "223-long_tool-ER",
+      "sha": "e2738cd2665bdfb9dc3f5b7631c1f2529f40b53d7a4e887181299ff6e20a3496",
+      "tokens_s": 234.8214470831888,
+      "stall": 0.0009960419486385063
+    },
+    {
+      "window": "223-long_tool-EC",
+      "sha": "deda9566066d28b31d8d877d287679ba0fbef377e12903cb85b121966167d2f8",
+      "tokens_s": 170.68759524166956,
+      "stall": 0.08686223380135626
+    },
+    {
+      "window": "223-long_tool-EH",
+      "sha": "5e4e875e0d39dce469802d9509e4d71e3fce556a731a9254a7eb93de83b4129b",
+      "tokens_s": 239.3521548254773,
+      "stall": 0.00015625675341878083
+    },
+    {
+      "window": "223-long_tool-L",
+      "sha": "7c828a97e35cb638b93c848a2ef5603ee96eb32a6145d412cbe799dcb83bbe72",
+      "tokens_s": 180.48077390695175,
+      "stall": 0.008954948399086332
+    },
+    {
+      "window": "223-long_tool-keep_root6",
+      "sha": "a436dcf3ba1bb27f13786d9852dd238cc0eedefefa0b2a41c90a04d8f6256205",
+      "tokens_s": 151.71799448236746,
+      "stall": 0.00025409800833716816
+    },
+    {
+      "window": "223-long_tool-keep_queue6",
+      "sha": "6ed612ab18ea3b4ae0a67272ed78793795425b7adf31e8f8091e53cb2175e24b",
+      "tokens_s": 193.56045702176996,
+      "stall": 4.697243512686508e-05
+    },
+    {
+      "window": "223-long_tool-affinity",
+      "sha": "0d34aab218fca27f59562cef58cbe57bdd1b64a0ada4247c686fc9cea517a923",
+      "tokens_s": 226.61513229205585,
+      "stall": 1.9917345611606472e-06
+    },
+    {
+      "window": "after-four-affinity",
+      "sha": "dea84094dbedee8411b28604891a548083c1ca9f25a46a34ffb4ebca94db064b",
+      "tokens_s": 203.46140742066555,
+      "stall": 1.986927806842437e-06
+    }
+  ],
+  "drift": -0.07665136683052487
+}

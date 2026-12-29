@@ -1,0 +1,358 @@
+﻿job,case,window,decision,at_ms,active,hard_budgets,progress,states,until_release,selected,longest,outcome
+arrival-00,mixed_c8,320-mixed_c8-fill7,0,0.005868998414371163,0,"[64, 64, 64, 64, 128, 192, 192, 256]",[],[],,5,5,no reliable progress
+arrival-00,mixed_c8,320-mixed_c8-fill7,1,0.3719849992194213,1,"[64, 64, 64, 64, 128, 192, 192]",[null],"[""missing""]",,0,0,no reliable progress
+arrival-00,mixed_c8,320-mixed_c8-fill7,2,0.7533139978477266,2,"[64, 64, 64, 64, 128, 192]","[null, null]","[""missing"", ""missing""]",,1,1,no reliable progress
+arrival-00,mixed_c8,320-mixed_c8-fill7,3,1.2992509982723277,3,"[64, 64, 64, 64, 128]","[null, null, null]","[""missing"", ""missing"", ""missing""]",,2,2,no reliable progress
+arrival-00,mixed_c8,320-mixed_c8-fill7,4,3.4993740009667818,4,"[64, 64, 64, 64]","[null, null, null, null]","[""missing"", ""missing"", ""missing"", ""missing""]",,0,0,same length
+arrival-00,mixed_c8,320-mixed_c8-fill7,5,3.8802630006102845,5,[],"[null, null, null, null, null]","[""missing"", ""missing"", ""missing"", ""missing"", ""missing""]",,,,fewer than two admissible
+arrival-00,mixed_c8,320-mixed_c8-fill7,6,969.0741099984734,4,"[64, 64, 64]","[64, 64, 64, 64]","[""decode"", ""decode"", ""decode"", ""decode""]",64,0,0,same length
+arrival-00,mixed_c8,320-mixed_c8-fill7,7,969.2129690010916,5,[],"[64, 64, 64, 64, null]","[""decode"", ""decode"", ""decode"", ""decode"", ""missing""]",,,,fewer than two admissible
+arrival-00,mixed_c8,320-mixed_c8-fill7,8,1859.9352729979728,4,"[64, 64]","[128, 128, 128, 63]","[""decode"", ""decode"", ""decode"", ""decode""]",1,0,0,same length
+arrival-00,mixed_c8,320-mixed_c8-fill7,9,1860.072957999364,5,[],"[128, 128, 128, 63, null]","[""decode"", ""decode"", ""decode"", ""decode"", ""missing""]",,,,fewer than two admissible
+arrival-00,mixed_c8,320-mixed_c8-fill7,10,1872.634104998724,4,[64],"[129, 129, 129, 0]","[""decode"", ""decode"", ""decode"", ""reported_zero""]",,0,0,fewer than two admissible
+arrival-00,stream_front,320-stream_front-fill7,0,0.005288002284942195,0,"[64, 192, 192, 256]",[],[],,0,0,no reliable progress
+arrival-00,stream_front,320-stream_front-fill7,1,0.35429000126896426,1,"[64, 192, 192]",[null],"[""missing""]",,0,0,no reliable progress
+arrival-00,stream_front,320-stream_front-fill7,2,2.684835999389179,2,"[64, 192]","[null, null]","[""missing"", ""missing""]",,1,1,no reliable progress
+arrival-00,stream_front,320-stream_front-fill7,3,3.357823999976972,3,[64],"[null, null, null]","[""missing"", ""missing"", ""missing""]",,0,0,fewer than two admissible
+arrival-00,stream_front,320-stream_front-fill7,4,50.413715001923265,4,[64],"[1, 0, 0, 0]","[""decode"", ""reported_zero"", ""reported_zero"", ""reported_zero""]",,0,0,fewer than two admissible
+arrival-00,stream_front,320-stream_front-fill7,5,100.14250300082495,5,[],"[4, 3, 3, 3, 2]","[""decode"", ""decode"", ""decode"", ""decode"", ""decode""]",61,,,fewer than two admissible
+arrival-00,stream_front,320-stream_front-fill7,6,150.1564860009239,5,[],"[7, 6, 6, 6, 5]","[""decode"", ""decode"", ""decode"", ""decode"", ""decode""]",58,,,fewer than two admissible
+arrival-00,stream_front,320-stream_front-fill7,7,250.1492369992775,5,[],"[14, 13, 13, 13, 12]","[""decode"", ""decode"", ""decode"", ""decode"", ""decode""]",51,,,fewer than two admissible
+arrival-00,stream_front,320-stream_front-fill7,8,986.2855110004602,4,"[64, 64, 128]","[65, 64, 64, 63]","[""decode"", ""decode"", ""decode"", ""decode""]",1,0,0,release too soon
+arrival-00,stream_front,320-stream_front-fill7,9,986.4688220004609,5,[],"[65, 64, 64, 63, null]","[""decode"", ""decode"", ""decode"", ""decode"", ""missing""]",,,,fewer than two admissible
+arrival-00,stream_front,320-stream_front-fill7,10,1007.4216009998054,4,"[64, 64]","[66, 65, 65, 0]","[""decode"", ""decode"", ""decode"", ""reported_zero""]",,0,0,same length
+arrival-00,stream_front,320-stream_front-fill7,11,1007.5579459989967,5,[],"[66, 65, 65, 0, null]","[""decode"", ""decode"", ""decode"", ""reported_zero"", ""missing""]",,,,fewer than two admissible
+arrival-00,stream_front,320-stream_front-fill7,12,1922.3450749996118,4,[64],"[131, 130, 130, 65]","[""decode"", ""decode"", ""decode"", ""decode""]",62,0,0,fewer than two admissible
+arrival-00,stream_tail,320-stream_tail-fill7,0,0.006076003046473488,0,"[64, 64, 64, 128]",[],[],,2,2,no reliable progress
+arrival-00,stream_tail,320-stream_tail-fill7,1,0.3302570003143046,1,"[64, 64, 64]",[null],"[""missing""]",,0,0,same length
+arrival-00,stream_tail,320-stream_tail-fill7,2,0.899978000234114,2,"[64, 64]","[null, null]","[""missing"", ""missing""]",,0,0,same length
+arrival-00,stream_tail,320-stream_tail-fill7,3,1.3057090000074822,3,[64],"[null, null, null]","[""missing"", ""missing"", ""missing""]",,0,0,fewer than two admissible
+arrival-00,stream_tail,320-stream_tail-fill7,4,50.14972000208218,4,[192],"[1, 0, 0, 0]","[""decode"", ""reported_zero"", ""reported_zero"", ""reported_zero""]",,0,0,fewer than two admissible
+arrival-00,stream_tail,320-stream_tail-fill7,5,100.14999100167188,5,[64],"[4, 3, 3, 3, 2]","[""decode"", ""decode"", ""decode"", ""decode"", ""decode""]",61,0,0,fewer than two admissible
+arrival-00,stream_tail,320-stream_tail-fill7,6,150.29660100117326,6,[],"[7, 6, 6, 6, 5, 2]","[""decode"", ""decode"", ""decode"", ""decode"", ""decode"", ""decode""]",58,,,fewer than two admissible
+arrival-00,stream_tail,320-stream_tail-fill7,7,250.74274000144214,6,[],"[12, 11, 11, 11, 10, 7]","[""decode"", ""decode"", ""decode"", ""decode"", ""decode"", ""decode""]",53,,,fewer than two admissible
+arrival-00,stream_tail,320-stream_tail-fill7,8,1089.4905420027499,5,[192],"[65, null, null, 63, 60]","[""decode"", ""missing"", ""missing"", ""decode"", ""decode""]",,0,0,fewer than two admissible
+arrival-00,stream_tail,320-stream_tail-fill7,9,1089.671432000614,6,[],"[65, null, null, 63, 60, null]","[""decode"", ""missing"", ""missing"", ""decode"", ""decode"", ""missing""]",,,,fewer than two admissible
+arrival-00,stream_tail,320-stream_tail-fill7,10,1090.5481840018183,5,[],"[65, null, 63, 60, null]","[""decode"", ""missing"", ""decode"", ""decode"", ""missing""]",,,,fewer than two admissible
+arrival-00,stream_tail,320-stream_tail-fill7,11,1091.2576410009933,4,[256],"[65, 63, 60, null]","[""decode"", ""decode"", ""decode"", ""missing""]",,0,0,fewer than two admissible
+arrival-00,unknown7,320-unknown7-fill7,0,0.0055010023061186075,0,"[64, 128, 192, 256]",[],[],,2,2,no reliable progress
+arrival-00,unknown7,320-unknown7-fill7,1,0.38478300120914355,1,"[64, 128, 192]",[null],"[""missing""]",,0,0,no reliable progress
+arrival-00,unknown7,320-unknown7-fill7,2,0.8980250022432301,2,"[64, 128]","[null, null]","[""missing"", ""missing""]",,1,1,no reliable progress
+arrival-00,unknown7,320-unknown7-fill7,3,2.401803001703229,3,[64],"[null, null, null]","[""missing"", ""missing"", ""missing""]",,0,0,fewer than two admissible
+arrival-00,unknown7,320-unknown7-fill7,4,50.21037300321041,4,[64],"[1, 0, 0, 0]","[""decode"", ""reported_zero"", ""reported_zero"", ""reported_zero""]",,0,0,fewer than two admissible
+arrival-00,unknown7,320-unknown7-fill7,5,100.15468400160898,5,[],"[4, 3, 3, 3, 2]","[""decode"", ""decode"", ""decode"", ""decode"", ""decode""]",61,,,fewer than two admissible
+arrival-00,unknown7,320-unknown7-fill7,6,150.2392120019067,5,[],"[7, 6, 6, 6, 5]","[""decode"", ""decode"", ""decode"", ""decode"", ""decode""]",58,,,fewer than two admissible
+arrival-00,unknown7,320-unknown7-fill7,7,250.14282000120147,5,[],"[14, 13, 13, 13, 12]","[""decode"", ""decode"", ""decode"", ""decode"", ""decode""]",51,,,fewer than two admissible
+arrival-00,unknown7,320-unknown7-fill7,8,1003.2118140006787,4,"[64, 64, 192]","[65, 64, 64, 63]","[""decode"", ""decode"", ""decode"", ""decode""]",1,2,2,release too soon
+arrival-00,unknown7,320-unknown7-fill7,9,1003.3724160020938,5,[],"[65, 64, 64, 63, null]","[""decode"", ""decode"", ""decode"", ""decode"", ""missing""]",,,,fewer than two admissible
+arrival-00,unknown7,320-unknown7-fill7,10,1014.6572700032266,4,"[64, 64]","[66, 65, 65, 0]","[""decode"", ""decode"", ""decode"", ""reported_zero""]",,0,0,same length
+arrival-00,unknown7,320-unknown7-fill7,11,1014.8582920010085,5,[],"[66, 65, 65, 0, null]","[""decode"", ""decode"", ""decode"", ""reported_zero"", ""missing""]",,,,fewer than two admissible
+arrival-00,unknown7,320-unknown7-fill7,12,1968.6301560032007,4,[64],"[129, 128, 63, 62]","[""decode"", ""decode"", ""decode"", ""decode""]",2,0,0,fewer than two admissible
+arrival-00,lengths7,320-lengths7-fill7,0,0.006428999768104404,0,"[64, 64, 64, 64, 128, 192, 192, 256]",[],[],,5,5,no reliable progress
+arrival-00,lengths7,320-lengths7-fill7,1,0.43820800055982545,1,"[64, 64, 64, 64, 128, 192, 192]",[null],"[""missing""]",,0,0,no reliable progress
+arrival-00,lengths7,320-lengths7-fill7,2,0.8862350005074404,2,"[64, 64, 64, 64, 128, 192]","[null, null]","[""missing"", ""missing""]",,1,1,no reliable progress
+arrival-00,lengths7,320-lengths7-fill7,3,1.2167809982202016,3,"[64, 64, 64, 64, 128]","[null, null, null]","[""missing"", ""missing"", ""missing""]",,2,2,no reliable progress
+arrival-00,lengths7,320-lengths7-fill7,4,1.8788749985105824,4,"[64, 64, 64, 64]","[null, null, null, null]","[""missing"", ""missing"", ""missing"", ""missing""]",,0,0,same length
+arrival-00,lengths7,320-lengths7-fill7,5,4.434714999661082,5,[],"[null, null, null, null, null]","[""missing"", ""missing"", ""missing"", ""missing"", ""missing""]",,,,fewer than two admissible
+arrival-00,lengths7,320-lengths7-fill7,6,1080.9168790001422,4,"[64, 64, 64]","[64, 64, 64, 65]","[""decode"", ""decode"", ""decode"", ""decode""]",63,0,0,same length
+arrival-00,lengths7,320-lengths7-fill7,7,1081.0806670015154,5,[],"[64, 64, 64, 65, null]","[""decode"", ""decode"", ""decode"", ""decode"", ""missing""]",,,,fewer than two admissible
+arrival-00,lengths7,320-lengths7-fill7,8,2181.436676000885,4,"[64, 64]","[127, 127, 127, 62]","[""decode"", ""decode"", ""decode"", ""decode""]",2,0,0,same length
+arrival-00,lengths7,320-lengths7-fill7,9,2181.9261320015357,5,[],"[127, 127, 127, 62, null]","[""decode"", ""decode"", ""decode"", ""decode"", ""missing""]",,,,fewer than two admissible
+arrival-00,lengths7,320-lengths7-fill7,10,2220.0353349981015,4,[64],"[129, 129, 129, 1]","[""decode"", ""decode"", ""decode"", ""decode""]",63,0,0,fewer than two admissible
+arrival-00,odd7,320-odd7-fill7,0,0.0058680016081780195,0,"[64, 64, 64, 128, 128, 128, 192, 256]",[],[],,5,5,no reliable progress
+arrival-00,odd7,320-odd7-fill7,1,0.43901000026380643,1,"[64, 64, 64, 128, 128, 128, 192]",[null],"[""missing""]",,0,0,no reliable progress
+arrival-00,odd7,320-odd7-fill7,2,0.7562460014014505,2,"[64, 64, 64, 128, 128, 128]","[null, null]","[""missing"", ""missing""]",,1,1,no reliable progress
+arrival-00,odd7,320-odd7-fill7,3,1.2057900021318346,3,"[64, 64, 64, 128, 128]","[null, null, null]","[""missing"", ""missing"", ""missing""]",,2,2,no reliable progress
+arrival-00,odd7,320-odd7-fill7,4,4.074904001754476,4,"[64, 64, 64, 128]","[null, null, null, null]","[""missing"", ""missing"", ""missing"", ""missing""]",,3,3,no reliable progress
+arrival-00,odd7,320-odd7-fill7,5,4.3592149995674845,5,[],"[0, null, null, null, null]","[""reported_zero"", ""missing"", ""missing"", ""missing"", ""missing""]",,,,fewer than two admissible
+arrival-00,odd7,320-odd7-fill7,6,2054.107448999275,4,"[64, 64, 64]","[129, 128, null, null]","[""decode"", ""decode"", ""missing"", ""missing""]",,0,0,same length
+arrival-00,odd7,320-odd7-fill7,7,2054.2622710017895,5,[],"[129, 128, null, null, null]","[""decode"", ""decode"", ""missing"", ""missing"", ""missing""]",,,,fewer than two admissible
+arrival-00,odd7,320-odd7-fill7,8,2055.1828919997206,4,"[64, 64]","[129, 128, null, null]","[""decode"", ""decode"", ""missing"", ""missing""]",,0,0,same length
+arrival-00,odd7,320-odd7-fill7,9,2055.323421001958,5,[],"[129, 128, null, null, null]","[""decode"", ""decode"", ""missing"", ""missing"", ""missing""]",,,,fewer than two admissible
+arrival-00,odd7,320-odd7-fill7,10,2055.9178000003158,4,[64],"[129, 128, null, null]","[""decode"", ""decode"", ""missing"", ""missing""]",,0,0,fewer than two admissible
+arrival-00,dense6,320-dense6-fill7,0,0.005457000952446833,0,"[64, 64, 64, 128]",[],[],,2,2,no reliable progress
+arrival-00,dense6,320-dense6-fill7,1,0.5101900023873895,1,"[64, 64, 64]",[null],"[""missing""]",,0,0,same length
+arrival-00,dense6,320-dense6-fill7,2,0.9834270022111014,2,"[64, 64]","[null, null]","[""missing"", ""missing""]",,0,0,same length
+arrival-00,dense6,320-dense6-fill7,3,1.1955890004173853,3,[64],"[null, null, null]","[""missing"", ""missing"", ""missing""]",,0,0,fewer than two admissible
+arrival-00,dense6,320-dense6-fill7,4,10.127141002158169,4,[192],"[0, null, null, null]","[""reported_zero"", ""missing"", ""missing"", ""missing""]",,0,0,fewer than two admissible
+arrival-00,dense6,320-dense6-fill7,5,20.128055999521166,5,[64],"[0, null, null, null, null]","[""reported_zero"", ""missing"", ""missing"", ""missing"", ""missing""]",,0,0,fewer than two admissible
+arrival-00,dense6,320-dense6-fill7,6,30.17552299934323,6,[],"[1, 0, 0, 0, 0, null]","[""decode"", ""reported_zero"", ""reported_zero"", ""reported_zero"", ""reported_zero"", ""missing""]",,,,fewer than two admissible
+arrival-00,dense6,320-dense6-fill7,7,50.14669800220872,6,[],"[1, 0, 0, 0, 0, null]","[""decode"", ""reported_zero"", ""reported_zero"", ""reported_zero"", ""reported_zero"", ""missing""]",,,,fewer than two admissible
+arrival-00,dense6,320-dense6-fill7,8,979.9222389992792,5,[192],"[65, null, null, 64, 63]","[""decode"", ""missing"", ""missing"", ""decode"", ""decode""]",,0,0,fewer than two admissible
+arrival-00,dense6,320-dense6-fill7,9,980.0477989992942,6,[],"[65, null, null, 64, 63, null]","[""decode"", ""missing"", ""missing"", ""decode"", ""decode"", ""missing""]",,,,fewer than two admissible
+arrival-00,dense6,320-dense6-fill7,10,980.7738730014535,5,[],"[65, null, 64, 63, null]","[""decode"", ""missing"", ""decode"", ""decode"", ""missing""]",,,,fewer than two admissible
+arrival-00,dense6,320-dense6-fill7,11,980.9872270016058,4,[256],"[65, 64, 63, null]","[""decode"", ""decode"", ""decode"", ""missing""]",,0,0,fewer than two admissible
+arrival-00,sparse6,320-sparse6-fill7,0,0.005909001629333943,0,"[64, 64, 64, 128]",[],[],,2,2,no reliable progress
+arrival-00,sparse6,320-sparse6-fill7,1,0.3983940005127806,1,"[64, 64, 64]",[null],"[""missing""]",,0,0,same length
+arrival-00,sparse6,320-sparse6-fill7,2,0.8607060008216649,2,"[64, 64]","[null, null]","[""missing"", ""missing""]",,0,0,same length
+arrival-00,sparse6,320-sparse6-fill7,3,1.2250280014995951,3,[64],"[null, null, null]","[""missing"", ""missing"", ""missing""]",,0,0,fewer than two admissible
+arrival-00,sparse6,320-sparse6-fill7,4,500.19606800196925,4,[192],"[30, 31, 30, 30]","[""decode"", ""decode"", ""decode"", ""decode""]",33,0,0,fewer than two admissible
+arrival-00,sparse6,320-sparse6-fill7,5,1000.1076290027413,2,[64],"[64, 33]","[""decode"", ""decode""]",64,0,0,fewer than two admissible
+arrival-00,sparse6,320-sparse6-fill7,6,1500.1194710021082,3,[192],"[101, 70, 36]","[""decode"", ""decode"", ""decode""]",27,0,0,fewer than two admissible
+arrival-00,sparse6,320-sparse6-fill7,7,2500.1574199995957,2,[256],"[135, 64]","[""decode"", ""decode""]",57,0,0,fewer than two admissible
+arrival-01,mixed_c8,321-mixed_c8-fill7,0,0.0058200021157972515,0,"[64, 64, 64, 64, 128, 192, 192, 256]",[],[],,5,5,no reliable progress
+arrival-01,mixed_c8,321-mixed_c8-fill7,1,0.48028899982455187,1,"[64, 64, 64, 64, 128, 192, 192]",[null],"[""missing""]",,0,0,no reliable progress
+arrival-01,mixed_c8,321-mixed_c8-fill7,2,1.1807020018750336,2,"[64, 64, 64, 64, 128, 192]","[null, null]","[""missing"", ""missing""]",,1,1,no reliable progress
+arrival-01,mixed_c8,321-mixed_c8-fill7,3,1.4186350017553195,3,"[64, 64, 64, 64, 128]","[null, null, null]","[""missing"", ""missing"", ""missing""]",,2,2,no reliable progress
+arrival-01,mixed_c8,321-mixed_c8-fill7,4,1.784936001058668,4,"[64, 64, 64, 64]","[null, null, null, null]","[""missing"", ""missing"", ""missing"", ""missing""]",,0,0,same length
+arrival-01,mixed_c8,321-mixed_c8-fill7,5,2.0752740019815974,5,[],"[null, null, null, null, null]","[""missing"", ""missing"", ""missing"", ""missing"", ""missing""]",,,,fewer than two admissible
+arrival-01,mixed_c8,321-mixed_c8-fill7,6,948.5115470015444,4,"[64, 64, 64]","[65, 64, 64, 64]","[""decode"", ""decode"", ""decode"", ""decode""]",64,0,0,same length
+arrival-01,mixed_c8,321-mixed_c8-fill7,7,948.6648880010762,5,[],"[65, 64, 64, 64, null]","[""decode"", ""decode"", ""decode"", ""decode"", ""missing""]",,,,fewer than two admissible
+arrival-01,mixed_c8,321-mixed_c8-fill7,8,1971.1700530024245,4,"[64, 64]","[129, 128, 128, 63]","[""decode"", ""decode"", ""decode"", ""decode""]",1,0,0,same length
+arrival-01,mixed_c8,321-mixed_c8-fill7,9,1971.3329840014922,5,[],"[129, 128, 128, 63, null]","[""decode"", ""decode"", ""decode"", ""decode"", ""missing""]",,,,fewer than two admissible
+arrival-01,mixed_c8,321-mixed_c8-fill7,10,1992.6576239995484,4,[64],"[130, 129, 129, 0]","[""decode"", ""decode"", ""decode"", ""reported_zero""]",,0,0,fewer than two admissible
+arrival-01,stream_front,321-stream_front-fill7,0,0.009350998880108818,0,"[64, 192, 192, 256]",[],[],,0,0,no reliable progress
+arrival-01,stream_front,321-stream_front-fill7,1,0.5104750016471371,1,"[64, 192, 192]",[null],"[""missing""]",,0,0,no reliable progress
+arrival-01,stream_front,321-stream_front-fill7,2,1.112557998567354,2,"[64, 192]","[null, null]","[""missing"", ""missing""]",,1,1,no reliable progress
+arrival-01,stream_front,321-stream_front-fill7,3,1.643275001697475,3,[64],"[null, null, null]","[""missing"", ""missing"", ""missing""]",,0,0,fewer than two admissible
+arrival-01,stream_front,321-stream_front-fill7,4,50.163050000264775,4,[64],"[1, 0, 0, 0]","[""decode"", ""reported_zero"", ""reported_zero"", ""reported_zero""]",,0,0,fewer than two admissible
+arrival-01,stream_front,321-stream_front-fill7,5,100.16013299900806,5,[],"[3, 2, 2, 2, 1]","[""decode"", ""decode"", ""decode"", ""decode"", ""decode""]",62,,,fewer than two admissible
+arrival-01,stream_front,321-stream_front-fill7,6,150.13799699954689,5,[],"[6, 5, 5, 5, 4]","[""decode"", ""decode"", ""decode"", ""decode"", ""decode""]",59,,,fewer than two admissible
+arrival-01,stream_front,321-stream_front-fill7,7,250.1489220012445,5,[],"[11, 10, 10, 10, 9]","[""decode"", ""decode"", ""decode"", ""decode"", ""decode""]",54,,,fewer than two admissible
+arrival-01,stream_front,321-stream_front-fill7,8,1348.2823240010475,4,"[64, 64, 128]","[65, 64, 64, 63]","[""decode"", ""decode"", ""decode"", ""decode""]",1,0,0,release too soon
+arrival-01,stream_front,321-stream_front-fill7,9,1348.456283001724,5,[],"[65, 64, 64, 63, null]","[""decode"", ""decode"", ""decode"", ""decode"", ""missing""]",,,,fewer than two admissible
+arrival-01,stream_front,321-stream_front-fill7,10,1367.5785029990948,4,"[64, 64]","[66, 65, 65, 0]","[""decode"", ""decode"", ""decode"", ""reported_zero""]",,0,0,same length
+arrival-01,stream_front,321-stream_front-fill7,11,1367.7606099990953,5,[],"[66, 65, 65, 0, null]","[""decode"", ""decode"", ""decode"", ""reported_zero"", ""missing""]",,,,fewer than two admissible
+arrival-01,stream_front,321-stream_front-fill7,12,2595.045273999858,4,[64],"[131, 130, 130, 65]","[""decode"", ""decode"", ""decode"", ""decode""]",62,0,0,fewer than two admissible
+arrival-01,stream_tail,321-stream_tail-fill7,0,0.0060820020735263824,0,"[64, 64, 64, 128]",[],[],,2,2,no reliable progress
+arrival-01,stream_tail,321-stream_tail-fill7,1,0.3810420021181926,1,"[64, 64, 64]",[null],"[""missing""]",,0,0,same length
+arrival-01,stream_tail,321-stream_tail-fill7,2,0.7272970033227466,2,"[64, 64]","[null, null]","[""missing"", ""missing""]",,0,0,same length
+arrival-01,stream_tail,321-stream_tail-fill7,3,1.0592590006126557,3,[64],"[null, null, null]","[""missing"", ""missing"", ""missing""]",,0,0,fewer than two admissible
+arrival-01,stream_tail,321-stream_tail-fill7,4,50.16017900197767,4,[192],"[1, 0, 0, 0]","[""decode"", ""reported_zero"", ""reported_zero"", ""reported_zero""]",,0,0,fewer than two admissible
+arrival-01,stream_tail,321-stream_tail-fill7,5,100.17237100328202,5,[64],"[3, 2, 2, 2, 1]","[""decode"", ""decode"", ""decode"", ""decode"", ""decode""]",62,0,0,fewer than two admissible
+arrival-01,stream_tail,321-stream_tail-fill7,6,150.16553000168642,6,[],"[7, 6, 6, 6, 5, 2]","[""decode"", ""decode"", ""decode"", ""decode"", ""decode"", ""decode""]",58,,,fewer than two admissible
+arrival-01,stream_tail,321-stream_tail-fill7,7,250.13308000052348,6,[],"[12, 11, 11, 11, 10, 7]","[""decode"", ""decode"", ""decode"", ""decode"", ""decode"", ""decode""]",53,,,fewer than two admissible
+arrival-01,stream_tail,321-stream_tail-fill7,8,1162.6954929997737,5,[192],"[65, null, null, 63, 60]","[""decode"", ""missing"", ""missing"", ""decode"", ""decode""]",,0,0,fewer than two admissible
+arrival-01,stream_tail,321-stream_tail-fill7,9,1162.8343880001921,6,[],"[65, null, null, 63, 60, null]","[""decode"", ""missing"", ""missing"", ""decode"", ""decode"", ""missing""]",,,,fewer than two admissible
+arrival-01,stream_tail,321-stream_tail-fill7,10,1163.3288620032545,5,[],"[65, null, 63, 60, null]","[""decode"", ""missing"", ""decode"", ""decode"", ""missing""]",,,,fewer than two admissible
+arrival-01,stream_tail,321-stream_tail-fill7,11,1163.6703580006724,4,[256],"[65, 63, 60, null]","[""decode"", ""decode"", ""decode"", ""missing""]",,0,0,fewer than two admissible
+arrival-01,unknown7,321-unknown7-fill7,0,0.006351998308673501,0,"[64, 128, 192, 256]",[],[],,2,2,no reliable progress
+arrival-01,unknown7,321-unknown7-fill7,1,0.42852299884543754,1,"[64, 128, 192]",[null],"[""missing""]",,0,0,no reliable progress
+arrival-01,unknown7,321-unknown7-fill7,2,0.9565629989083391,2,"[64, 128]","[null, null]","[""missing"", ""missing""]",,1,1,no reliable progress
+arrival-01,unknown7,321-unknown7-fill7,3,3.661303999251686,3,[64],"[null, null, null]","[""missing"", ""missing"", ""missing""]",,0,0,fewer than two admissible
+arrival-01,unknown7,321-unknown7-fill7,4,50.15348399683717,4,[64],"[0, 0, 1, 0]","[""reported_zero"", ""reported_zero"", ""decode"", ""reported_zero""]",,0,0,fewer than two admissible
+arrival-01,unknown7,321-unknown7-fill7,5,100.299219997396,5,[],"[2, 2, 3, 2, 1]","[""decode"", ""decode"", ""decode"", ""decode"", ""decode""]",62,,,fewer than two admissible
+arrival-01,unknown7,321-unknown7-fill7,6,150.16331599690602,5,[],"[5, 5, 6, 5, 4]","[""decode"", ""decode"", ""decode"", ""decode"", ""decode""]",59,,,fewer than two admissible
+arrival-01,unknown7,321-unknown7-fill7,7,250.65081999855465,5,[],"[10, 10, 11, 10, 9]","[""decode"", ""decode"", ""decode"", ""decode"", ""decode""]",54,,,fewer than two admissible
+arrival-01,unknown7,321-unknown7-fill7,8,1267.7924749987142,4,"[64, 64, 192]","[64, 64, 65, 63]","[""decode"", ""decode"", ""decode"", ""decode""]",1,2,2,release too soon
+arrival-01,unknown7,321-unknown7-fill7,9,1267.997151997406,5,[],"[64, 64, 65, 63, null]","[""decode"", ""decode"", ""decode"", ""decode"", ""missing""]",,,,fewer than two admissible
+arrival-01,unknown7,321-unknown7-fill7,10,1290.5589119982324,4,"[64, 64]","[65, 65, 66, 0]","[""decode"", ""decode"", ""decode"", ""reported_zero""]",,0,0,same length
+arrival-01,unknown7,321-unknown7-fill7,11,1290.7129769992025,5,[],"[65, 65, 66, 0, null]","[""decode"", ""decode"", ""decode"", ""reported_zero"", ""missing""]",,,,fewer than two admissible
+arrival-01,unknown7,321-unknown7-fill7,12,2376.859437998064,4,[64],"[127, 127, 62, 61]","[""decode"", ""decode"", ""decode"", ""decode""]",3,0,0,fewer than two admissible
+arrival-01,lengths7,321-lengths7-fill7,0,0.00492799881612882,0,"[64, 64, 64, 64, 128, 192, 192, 256]",[],[],,5,5,no reliable progress
+arrival-01,lengths7,321-lengths7-fill7,1,0.4054489982081577,1,"[64, 64, 64, 64, 128, 192, 192]",[null],"[""missing""]",,0,0,no reliable progress
+arrival-01,lengths7,321-lengths7-fill7,2,0.9443039998586755,2,"[64, 64, 64, 64, 128, 192]","[null, null]","[""missing"", ""missing""]",,1,1,no reliable progress
+arrival-01,lengths7,321-lengths7-fill7,3,1.3208810014475603,3,"[64, 64, 64, 64, 128]","[null, null, null]","[""missing"", ""missing"", ""missing""]",,2,2,no reliable progress
+arrival-01,lengths7,321-lengths7-fill7,4,1.7132280008809175,4,"[64, 64, 64, 64]","[null, null, null, null]","[""missing"", ""missing"", ""missing"", ""missing""]",,0,0,same length
+arrival-01,lengths7,321-lengths7-fill7,5,2.286766000906937,5,[],"[null, null, null, null, null]","[""missing"", ""missing"", ""missing"", ""missing"", ""missing""]",,,,fewer than two admissible
+arrival-01,lengths7,321-lengths7-fill7,6,1120.935754999664,4,"[64, 64, 64]","[64, 64, 64, 65]","[""decode"", ""decode"", ""decode"", ""decode""]",63,0,0,same length
+arrival-01,lengths7,321-lengths7-fill7,7,1121.1087019983097,5,[],"[64, 64, 64, 65, null]","[""decode"", ""decode"", ""decode"", ""decode"", ""missing""]",,,,fewer than two admissible
+arrival-01,lengths7,321-lengths7-fill7,8,2154.3347609986085,4,"[64, 64]","[127, 127, 127, 62]","[""decode"", ""decode"", ""decode"", ""decode""]",2,0,0,same length
+arrival-01,lengths7,321-lengths7-fill7,9,2154.486448998796,5,[],"[127, 127, 127, 62, null]","[""decode"", ""decode"", ""decode"", ""decode"", ""missing""]",,,,fewer than two admissible
+arrival-01,lengths7,321-lengths7-fill7,10,2196.854894998978,4,[64],"[129, 129, 129, 1]","[""decode"", ""decode"", ""decode"", ""decode""]",63,0,0,fewer than two admissible
+arrival-01,odd7,321-odd7-fill7,0,0.00514000203111209,0,"[64, 64, 64, 128, 128, 128, 192, 256]",[],[],,5,5,no reliable progress
+arrival-01,odd7,321-odd7-fill7,1,0.5009140004403889,1,"[64, 64, 64, 128, 128, 128, 192]",[null],"[""missing""]",,0,0,no reliable progress
+arrival-01,odd7,321-odd7-fill7,2,0.9534970013191923,2,"[64, 64, 64, 128, 128, 128]","[null, null]","[""missing"", ""missing""]",,1,1,no reliable progress
+arrival-01,odd7,321-odd7-fill7,3,1.300799001910491,3,"[64, 64, 64, 128, 128]","[null, null, null]","[""missing"", ""missing"", ""missing""]",,2,2,no reliable progress
+arrival-01,odd7,321-odd7-fill7,4,4.9850360010168515,4,"[64, 64, 64, 128]","[null, null, null, null]","[""missing"", ""missing"", ""missing"", ""missing""]",,3,3,no reliable progress
+arrival-01,odd7,321-odd7-fill7,5,5.654381999192992,5,[],"[null, null, null, null, null]","[""missing"", ""missing"", ""missing"", ""missing"", ""missing""]",,,,fewer than two admissible
+arrival-01,odd7,321-odd7-fill7,6,1985.34872700111,4,"[64, 64, 64]","[129, 128, null, null]","[""decode"", ""decode"", ""missing"", ""missing""]",,0,0,same length
+arrival-01,odd7,321-odd7-fill7,7,1985.5075910018058,5,[],"[129, 128, null, null, null]","[""decode"", ""decode"", ""missing"", ""missing"", ""missing""]",,,,fewer than two admissible
+arrival-01,odd7,321-odd7-fill7,8,1986.936233999586,3,"[64, 64]","[129, 128, null]","[""decode"", ""decode"", ""missing""]",,0,0,same length
+arrival-01,odd7,321-odd7-fill7,9,1987.3351979986182,4,[64],"[129, 128, null, null]","[""decode"", ""decode"", ""missing"", ""missing""]",,0,0,fewer than two admissible
+arrival-01,dense6,321-dense6-fill7,0,0.0055390009947586805,0,"[64, 64, 64, 128]",[],[],,2,2,no reliable progress
+arrival-01,dense6,321-dense6-fill7,1,0.3632139996625483,1,"[64, 64, 64]",[null],"[""missing""]",,0,0,same length
+arrival-01,dense6,321-dense6-fill7,2,0.6612200013478287,2,"[64, 64]","[null, null]","[""missing"", ""missing""]",,0,0,same length
+arrival-01,dense6,321-dense6-fill7,3,0.929181001993129,3,[64],"[null, null, null]","[""missing"", ""missing"", ""missing""]",,0,0,fewer than two admissible
+arrival-01,dense6,321-dense6-fill7,4,10.134244002983905,4,[192],"[null, null, 0, null]","[""missing"", ""missing"", ""reported_zero"", ""missing""]",,0,0,fewer than two admissible
+arrival-01,dense6,321-dense6-fill7,5,20.157267001195578,5,[64],"[null, null, 0, null, null]","[""missing"", ""missing"", ""reported_zero"", ""missing"", ""missing""]",,0,0,fewer than two admissible
+arrival-01,dense6,321-dense6-fill7,6,30.1882720013964,6,[],"[0, 0, 1, 0, 0, null]","[""reported_zero"", ""reported_zero"", ""decode"", ""reported_zero"", ""reported_zero"", ""missing""]",,,,fewer than two admissible
+arrival-01,dense6,321-dense6-fill7,7,50.245313002960756,6,[],"[0, 0, 1, 0, 0, null]","[""reported_zero"", ""reported_zero"", ""decode"", ""reported_zero"", ""reported_zero"", ""missing""]",,,,fewer than two admissible
+arrival-01,dense6,321-dense6-fill7,8,998.8203400025668,5,[192],"[63, 63, 63, 63, 62]","[""decode"", ""decode"", ""decode"", ""decode"", ""decode""]",1,0,0,fewer than two admissible
+arrival-01,dense6,321-dense6-fill7,9,999.2779990025156,6,[],"[63, 63, 63, 63, 62, null]","[""decode"", ""decode"", ""decode"", ""decode"", ""decode"", ""missing""]",,,,fewer than two admissible
+arrival-01,dense6,321-dense6-fill7,10,1014.858163001918,4,[256],"[64, 64, 63, 0]","[""decode"", ""decode"", ""decode"", ""reported_zero""]",,0,0,fewer than two admissible
+arrival-01,sparse6,321-sparse6-fill7,0,0.00703400291968137,0,"[64, 64, 64, 128]",[],[],,2,2,no reliable progress
+arrival-01,sparse6,321-sparse6-fill7,1,0.644469000690151,1,"[64, 64, 64]",[null],"[""missing""]",,0,0,same length
+arrival-01,sparse6,321-sparse6-fill7,2,0.907257002836559,2,"[64, 64]","[null, null]","[""missing"", ""missing""]",,0,0,same length
+arrival-01,sparse6,321-sparse6-fill7,3,1.0967220005113631,3,[64],"[null, null, null]","[""missing"", ""missing"", ""missing""]",,0,0,fewer than two admissible
+arrival-01,sparse6,321-sparse6-fill7,4,500.190893002582,4,[192],"[29, 28, 28, 28]","[""decode"", ""decode"", ""decode"", ""decode""]",36,0,0,fewer than two admissible
+arrival-01,sparse6,321-sparse6-fill7,5,1000.149257000885,5,[64],"[64, 63, 63, 63, 34]","[""decode"", ""decode"", ""decode"", ""decode"", ""decode""]",1,0,0,fewer than two admissible
+arrival-01,sparse6,321-sparse6-fill7,6,1500.1129600022978,3,[192],"[98, 68, 32]","[""decode"", ""decode"", ""decode""]",30,0,0,fewer than two admissible
+arrival-01,sparse6,321-sparse6-fill7,7,2500.113007001346,2,[256],"[140, 71]","[""decode"", ""decode""]",52,0,0,fewer than two admissible
+arrival-02,sparse6,322-sparse6-fill7,0,0.0052249997679609805,0,"[64, 64, 64, 128]",[],[],,2,2,no reliable progress
+arrival-02,sparse6,322-sparse6-fill7,1,0.3426360017328989,1,"[64, 64, 64]",[null],"[""missing""]",,0,0,same length
+arrival-02,sparse6,322-sparse6-fill7,2,0.7094909997249488,2,"[64, 64]","[null, null]","[""missing"", ""missing""]",,0,0,same length
+arrival-02,sparse6,322-sparse6-fill7,3,1.0721569997258484,3,[64],"[null, null, null]","[""missing"", ""missing"", ""missing""]",,0,0,fewer than two admissible
+arrival-02,sparse6,322-sparse6-fill7,4,500.1283870005864,4,[192],"[32, 33, 32, 33]","[""decode"", ""decode"", ""decode"", ""decode""]",31,0,0,fewer than two admissible
+arrival-02,sparse6,322-sparse6-fill7,5,1000.1035179993778,2,[64],"[68, 35]","[""decode"", ""decode""]",60,0,0,fewer than two admissible
+arrival-02,sparse6,322-sparse6-fill7,6,1500.142816999869,3,[192],"[103, 70, 33]","[""decode"", ""decode"", ""decode""]",25,0,0,fewer than two admissible
+arrival-02,sparse6,322-sparse6-fill7,7,2500.1196490011353,2,[256],"[144, 73]","[""decode"", ""decode""]",48,0,0,fewer than two admissible
+arrival-02,dense6,322-dense6-fill7,0,0.0056110002333298326,0,"[64, 64, 64, 128]",[],[],,2,2,no reliable progress
+arrival-02,dense6,322-dense6-fill7,1,0.380690999008948,1,"[64, 64, 64]",[null],"[""missing""]",,0,0,same length
+arrival-02,dense6,322-dense6-fill7,2,0.7576869975309819,2,"[64, 64]","[null, null]","[""missing"", ""missing""]",,0,0,same length
+arrival-02,dense6,322-dense6-fill7,3,3.8722110002709087,3,[64],"[null, null, null]","[""missing"", ""missing"", ""missing""]",,0,0,fewer than two admissible
+arrival-02,dense6,322-dense6-fill7,4,10.130514998309081,4,[192],"[0, 0, 0, null]","[""reported_zero"", ""reported_zero"", ""reported_zero"", ""missing""]",,0,0,fewer than two admissible
+arrival-02,dense6,322-dense6-fill7,5,20.158630999503657,5,[64],"[0, 0, 0, null, null]","[""reported_zero"", ""reported_zero"", ""reported_zero"", ""missing"", ""missing""]",,0,0,fewer than two admissible
+arrival-02,dense6,322-dense6-fill7,6,30.196838000847492,6,[],"[0, 0, 0, null, null, null]","[""reported_zero"", ""reported_zero"", ""reported_zero"", ""missing"", ""missing"", ""missing""]",,,,fewer than two admissible
+arrival-02,dense6,322-dense6-fill7,7,50.196267999126576,6,[],"[1, 1, 1, 0, 0, 0]","[""decode"", ""decode"", ""decode"", ""reported_zero"", ""reported_zero"", ""reported_zero""]",,,,fewer than two admissible
+arrival-02,dense6,322-dense6-fill7,8,1060.0567779983976,4,"[192, 256]","[64, 63, 63, 63]","[""decode"", ""decode"", ""decode"", ""decode""]",1,1,1,release too soon
+arrival-02,dense6,322-dense6-fill7,9,1060.2210979996016,5,[],"[64, 63, 63, 63, null]","[""decode"", ""decode"", ""decode"", ""decode"", ""missing""]",,,,fewer than two admissible
+arrival-02,dense6,322-dense6-fill7,10,1080.514843997662,3,[192],"[65, 64, 0]","[""decode"", ""decode"", ""reported_zero""]",,0,0,fewer than two admissible
+arrival-02,odd7,322-odd7-fill7,0,0.004811998223885894,0,"[64, 64, 64, 128, 128, 128, 192, 256]",[],[],,5,5,no reliable progress
+arrival-02,odd7,322-odd7-fill7,1,0.5191239979467355,1,"[64, 64, 64, 128, 128, 128, 192]",[null],"[""missing""]",,0,0,no reliable progress
+arrival-02,odd7,322-odd7-fill7,2,0.7627189988852479,2,"[64, 64, 64, 128, 128, 128]","[null, null]","[""missing"", ""missing""]",,1,1,no reliable progress
+arrival-02,odd7,322-odd7-fill7,3,2.7744199978769757,3,"[64, 64, 64, 128, 128]","[null, null, null]","[""missing"", ""missing"", ""missing""]",,2,2,no reliable progress
+arrival-02,odd7,322-odd7-fill7,4,3.5231049987487495,4,"[64, 64, 64, 128]","[null, null, null, null]","[""missing"", ""missing"", ""missing"", ""missing""]",,3,3,no reliable progress
+arrival-02,odd7,322-odd7-fill7,5,3.7610459985444322,5,[],"[null, null, null, null, null]","[""missing"", ""missing"", ""missing"", ""missing"", ""missing""]",,,,fewer than two admissible
+arrival-02,odd7,322-odd7-fill7,6,1905.8141879977484,4,"[64, 64, 64]","[129, 129, null, null]","[""decode"", ""decode"", ""missing"", ""missing""]",,0,0,same length
+arrival-02,odd7,322-odd7-fill7,7,1905.9436259994982,5,[],"[129, 129, null, null, null]","[""decode"", ""decode"", ""missing"", ""missing"", ""missing""]",,,,fewer than two admissible
+arrival-02,odd7,322-odd7-fill7,8,1906.7134489996533,4,"[64, 64]","[129, 129, null, null]","[""decode"", ""decode"", ""missing"", ""missing""]",,0,0,same length
+arrival-02,odd7,322-odd7-fill7,9,1906.8040139973164,5,[],"[129, 129, null, null, null]","[""decode"", ""decode"", ""missing"", ""missing"", ""missing""]",,,,fewer than two admissible
+arrival-02,odd7,322-odd7-fill7,10,1907.3176669990062,4,[64],"[129, 129, null, null]","[""decode"", ""decode"", ""missing"", ""missing""]",,0,0,fewer than two admissible
+arrival-02,lengths7,322-lengths7-fill7,0,0.005263002094579861,0,"[64, 64, 64, 64, 128, 192, 192, 256]",[],[],,5,5,no reliable progress
+arrival-02,lengths7,322-lengths7-fill7,1,0.38161799966474064,1,"[64, 64, 64, 64, 128, 192, 192]",[null],"[""missing""]",,0,0,no reliable progress
+arrival-02,lengths7,322-lengths7-fill7,2,0.6985870022617746,2,"[64, 64, 64, 64, 128, 192]","[null, null]","[""missing"", ""missing""]",,1,1,no reliable progress
+arrival-02,lengths7,322-lengths7-fill7,3,1.0512619992368855,3,"[64, 64, 64, 64, 128]","[null, null, null]","[""missing"", ""missing"", ""missing""]",,2,2,no reliable progress
+arrival-02,lengths7,322-lengths7-fill7,4,1.3840050014550798,4,"[64, 64, 64, 64]","[null, null, null, null]","[""missing"", ""missing"", ""missing"", ""missing""]",,0,0,same length
+arrival-02,lengths7,322-lengths7-fill7,5,3.530480000335956,5,[],"[null, null, null, null, null]","[""missing"", ""missing"", ""missing"", ""missing"", ""missing""]",,,,fewer than two admissible
+arrival-02,lengths7,322-lengths7-fill7,6,937.8673870014609,4,"[64, 64, 64]","[64, 64, 64, 65]","[""decode"", ""decode"", ""decode"", ""decode""]",63,0,0,same length
+arrival-02,lengths7,322-lengths7-fill7,7,938.4178290019918,5,[],"[64, 64, 64, 65, null]","[""decode"", ""decode"", ""decode"", ""decode"", ""missing""]",,,,fewer than two admissible
+arrival-02,lengths7,322-lengths7-fill7,8,1837.839536001411,4,"[64, 64]","[127, 127, 127, 62]","[""decode"", ""decode"", ""decode"", ""decode""]",2,0,0,same length
+arrival-02,lengths7,322-lengths7-fill7,9,1838.058553999872,5,[],"[127, 127, 127, 62, null]","[""decode"", ""decode"", ""decode"", ""decode"", ""missing""]",,,,fewer than two admissible
+arrival-02,lengths7,322-lengths7-fill7,10,1872.124112000165,4,[64],"[129, 129, 129, 1]","[""decode"", ""decode"", ""decode"", ""decode""]",63,0,0,fewer than two admissible
+arrival-02,unknown7,322-unknown7-fill7,0,0.005685000360244885,0,"[64, 128, 192, 256]",[],[],,2,2,no reliable progress
+arrival-02,unknown7,322-unknown7-fill7,1,0.38385700099752285,1,"[64, 128, 192]",[null],"[""missing""]",,0,0,no reliable progress
+arrival-02,unknown7,322-unknown7-fill7,2,0.7726980002189521,2,"[64, 128]","[null, null]","[""missing"", ""missing""]",,1,1,no reliable progress
+arrival-02,unknown7,322-unknown7-fill7,3,1.1232879987801425,3,[64],"[null, null, null]","[""missing"", ""missing"", ""missing""]",,0,0,fewer than two admissible
+arrival-02,unknown7,322-unknown7-fill7,4,50.183175000711344,4,[64],"[0, 1, 0, 0]","[""reported_zero"", ""decode"", ""reported_zero"", ""reported_zero""]",,0,0,fewer than two admissible
+arrival-02,unknown7,322-unknown7-fill7,5,100.13741399961873,5,[],"[3, 4, 3, 3, 2]","[""decode"", ""decode"", ""decode"", ""decode"", ""decode""]",61,,,fewer than two admissible
+arrival-02,unknown7,322-unknown7-fill7,6,150.1368069984892,5,[],"[6, 7, 6, 6, 5]","[""decode"", ""decode"", ""decode"", ""decode"", ""decode""]",58,,,fewer than two admissible
+arrival-02,unknown7,322-unknown7-fill7,7,253.21353600156726,5,[],"[14, 15, 14, 14, 13]","[""decode"", ""decode"", ""decode"", ""decode"", ""decode""]",50,,,fewer than two admissible
+arrival-02,unknown7,322-unknown7-fill7,8,985.7984010013752,4,"[64, 64, 192]","[64, 65, 64, 63]","[""decode"", ""decode"", ""decode"", ""decode""]",1,2,2,release too soon
+arrival-02,unknown7,322-unknown7-fill7,9,985.9447499984526,5,[],"[64, 65, 64, 63, null]","[""decode"", ""decode"", ""decode"", ""decode"", ""missing""]",,,,fewer than two admissible
+arrival-02,unknown7,322-unknown7-fill7,10,1000.4645750013879,4,"[64, 64]","[65, 66, 65, 0]","[""decode"", ""decode"", ""decode"", ""reported_zero""]",,0,0,same length
+arrival-02,unknown7,322-unknown7-fill7,11,1000.6274510014919,5,[],"[65, 66, 65, 0, null]","[""decode"", ""decode"", ""decode"", ""reported_zero"", ""missing""]",,,,fewer than two admissible
+arrival-02,unknown7,322-unknown7-fill7,12,1911.9522159999178,4,[64],"[128, 129, 63, 62]","[""decode"", ""decode"", ""decode"", ""decode""]",2,0,0,fewer than two admissible
+arrival-02,stream_tail,322-stream_tail-fill7,0,0.005169000360183418,0,"[64, 64, 64, 128]",[],[],,2,2,no reliable progress
+arrival-02,stream_tail,322-stream_tail-fill7,1,0.357162000000244,1,"[64, 64, 64]",[null],"[""missing""]",,0,0,same length
+arrival-02,stream_tail,322-stream_tail-fill7,2,0.64230199859594,2,"[64, 64]","[null, null]","[""missing"", ""missing""]",,0,0,same length
+arrival-02,stream_tail,322-stream_tail-fill7,3,1.0371969983680174,3,[64],"[null, null, null]","[""missing"", ""missing"", ""missing""]",,0,0,fewer than two admissible
+arrival-02,stream_tail,322-stream_tail-fill7,4,50.15185699812719,4,[192],"[1, 1, 0, 0]","[""decode"", ""decode"", ""reported_zero"", ""reported_zero""]",,0,0,fewer than two admissible
+arrival-02,stream_tail,322-stream_tail-fill7,5,100.15328399822465,5,[64],"[4, 4, 3, 3, 2]","[""decode"", ""decode"", ""decode"", ""decode"", ""decode""]",60,0,0,fewer than two admissible
+arrival-02,stream_tail,322-stream_tail-fill7,6,150.14493899798254,6,[],"[7, 7, 6, 6, 5, 2]","[""decode"", ""decode"", ""decode"", ""decode"", ""decode"", ""decode""]",57,,,fewer than two admissible
+arrival-02,stream_tail,322-stream_tail-fill7,7,250.14980799824116,6,[],"[14, 14, 13, 13, 12, 9]","[""decode"", ""decode"", ""decode"", ""decode"", ""decode"", ""decode""]",50,,,fewer than two admissible
+arrival-02,stream_tail,322-stream_tail-fill7,8,973.8786169982632,5,[192],"[64, 63, 63, 62, 59]","[""decode"", ""decode"", ""decode"", ""decode"", ""decode""]",1,0,0,fewer than two admissible
+arrival-02,stream_tail,322-stream_tail-fill7,9,974.0255840006284,6,[],"[64, 63, 63, 62, 59, null]","[""decode"", ""decode"", ""decode"", ""decode"", ""decode"", ""missing""]",,,,fewer than two admissible
+arrival-02,stream_tail,322-stream_tail-fill7,10,988.771659998747,5,[],"[65, null, 63, 60, 0]","[""decode"", ""missing"", ""decode"", ""decode"", ""reported_zero""]",,,,fewer than two admissible
+arrival-02,stream_tail,322-stream_tail-fill7,11,990.7240930006083,4,[256],"[65, 63, 60, 0]","[""decode"", ""decode"", ""decode"", ""reported_zero""]",,0,0,fewer than two admissible
+arrival-02,stream_front,322-stream_front-fill7,0,0.008734001312404871,0,"[64, 192, 192, 256]",[],[],,0,0,no reliable progress
+arrival-02,stream_front,322-stream_front-fill7,1,0.4232969986333046,1,"[64, 192, 192]",[null],"[""missing""]",,0,0,no reliable progress
+arrival-02,stream_front,322-stream_front-fill7,2,0.9271720009564888,2,"[64, 192]","[null, null]","[""missing"", ""missing""]",,1,1,no reliable progress
+arrival-02,stream_front,322-stream_front-fill7,3,1.172038999357028,3,[64],"[null, null, null]","[""missing"", ""missing"", ""missing""]",,0,0,fewer than two admissible
+arrival-02,stream_front,322-stream_front-fill7,4,50.14340900015668,4,[64],"[0, 0, 0, 1]","[""reported_zero"", ""reported_zero"", ""reported_zero"", ""decode""]",,0,0,fewer than two admissible
+arrival-02,stream_front,322-stream_front-fill7,5,100.16830500171636,5,[],"[3, 3, 3, 4, 2]","[""decode"", ""decode"", ""decode"", ""decode"", ""decode""]",60,,,fewer than two admissible
+arrival-02,stream_front,322-stream_front-fill7,6,150.21230799902696,5,[],"[6, 6, 6, 7, 5]","[""decode"", ""decode"", ""decode"", ""decode"", ""decode""]",57,,,fewer than two admissible
+arrival-02,stream_front,322-stream_front-fill7,7,250.17115800073952,5,[],"[12, 12, 12, 13, 11]","[""decode"", ""decode"", ""decode"", ""decode"", ""decode""]",51,,,fewer than two admissible
+arrival-02,stream_front,322-stream_front-fill7,8,965.4032990001724,4,"[64, 64, 128]","[63, 63, 63, 62]","[""decode"", ""decode"", ""decode"", ""decode""]",2,0,0,release too soon
+arrival-02,stream_front,322-stream_front-fill7,9,965.5809079995379,5,[],"[63, 63, 63, 62, null]","[""decode"", ""decode"", ""decode"", ""decode"", ""missing""]",,,,fewer than two admissible
+arrival-02,stream_front,322-stream_front-fill7,10,997.331620001205,4,"[64, 64]","[65, 65, 65, 1]","[""decode"", ""decode"", ""decode"", ""decode""]",127,0,0,same length
+arrival-02,stream_front,322-stream_front-fill7,11,997.473423001793,5,[],"[65, 65, 65, 1, null]","[""decode"", ""decode"", ""decode"", ""decode"", ""missing""]",,,,fewer than two admissible
+arrival-02,stream_front,322-stream_front-fill7,12,1945.089688000735,4,[64],"[130, 130, 130, 66]","[""decode"", ""decode"", ""decode"", ""decode""]",62,0,0,fewer than two admissible
+arrival-02,mixed_c8,322-mixed_c8-fill7,0,0.006252997991396114,0,"[64, 64, 64, 64, 128, 192, 192, 256]",[],[],,5,5,no reliable progress
+arrival-02,mixed_c8,322-mixed_c8-fill7,1,0.4996030002075713,1,"[64, 64, 64, 64, 128, 192, 192]",[null],"[""missing""]",,0,0,no reliable progress
+arrival-02,mixed_c8,322-mixed_c8-fill7,2,0.7960479997564107,2,"[64, 64, 64, 64, 128, 192]","[null, null]","[""missing"", ""missing""]",,1,1,no reliable progress
+arrival-02,mixed_c8,322-mixed_c8-fill7,3,0.9773579986358527,3,"[64, 64, 64, 64, 128]","[null, null, null]","[""missing"", ""missing"", ""missing""]",,2,2,no reliable progress
+arrival-02,mixed_c8,322-mixed_c8-fill7,4,2.0500309983617626,4,"[64, 64, 64, 64]","[null, null, null, null]","[""missing"", ""missing"", ""missing"", ""missing""]",,0,0,same length
+arrival-02,mixed_c8,322-mixed_c8-fill7,5,2.348157999222167,5,[],"[null, null, null, null, null]","[""missing"", ""missing"", ""missing"", ""missing"", ""missing""]",,,,fewer than two admissible
+arrival-02,mixed_c8,322-mixed_c8-fill7,6,934.8041310004191,4,"[64, 64, 64]","[65, 65, 64, 64]","[""decode"", ""decode"", ""decode"", ""decode""]",64,0,0,same length
+arrival-02,mixed_c8,322-mixed_c8-fill7,7,934.948539998004,5,[],"[65, 65, 64, 64, null]","[""decode"", ""decode"", ""decode"", ""decode"", ""missing""]",,,,fewer than two admissible
+arrival-02,mixed_c8,322-mixed_c8-fill7,8,1866.4504029984528,4,"[64, 64]","[129, 129, 128, 63]","[""decode"", ""decode"", ""decode"", ""decode""]",1,0,0,same length
+arrival-02,mixed_c8,322-mixed_c8-fill7,9,1866.5985029983858,5,[],"[129, 129, 128, 63, null]","[""decode"", ""decode"", ""decode"", ""decode"", ""missing""]",,,,fewer than two admissible
+arrival-02,mixed_c8,322-mixed_c8-fill7,10,1879.8924000002444,4,[64],"[130, 130, 129, 0]","[""decode"", ""decode"", ""decode"", ""reported_zero""]",,0,0,fewer than two admissible
+arrival-03,sparse6,323-sparse6-fill7,0,0.005423997208708897,0,"[64, 64, 64, 128]",[],[],,2,2,no reliable progress
+arrival-03,sparse6,323-sparse6-fill7,1,0.37388099735835567,1,"[64, 64, 64]",[null],"[""missing""]",,0,0,same length
+arrival-03,sparse6,323-sparse6-fill7,2,0.7462319990736432,2,"[64, 64]","[null, null]","[""missing"", ""missing""]",,0,0,same length
+arrival-03,sparse6,323-sparse6-fill7,3,1.1539939987414982,3,[64],"[null, null, null]","[""missing"", ""missing"", ""missing""]",,0,0,fewer than two admissible
+arrival-03,sparse6,323-sparse6-fill7,4,500.1361229988106,4,[192],"[33, 33, 34, 33]","[""decode"", ""decode"", ""decode"", ""decode""]",30,0,0,fewer than two admissible
+arrival-03,sparse6,323-sparse6-fill7,5,1000.0988369974948,2,[64],"[66, 32]","[""decode"", ""decode""]",62,0,0,fewer than two admissible
+arrival-03,sparse6,323-sparse6-fill7,6,1500.1837509989855,3,[192],"[103, 69, 35]","[""decode"", ""decode"", ""decode""]",25,0,0,fewer than two admissible
+arrival-03,sparse6,323-sparse6-fill7,7,2500.1188139976875,2,[256],"[141, 70]","[""decode"", ""decode""]",51,0,0,fewer than two admissible
+arrival-03,dense6,323-dense6-fill7,0,0.006920003215782344,0,"[64, 64, 64, 128]",[],[],,2,2,no reliable progress
+arrival-03,dense6,323-dense6-fill7,1,0.388080003176583,1,"[64, 64, 64]",[null],"[""missing""]",,0,0,same length
+arrival-03,dense6,323-dense6-fill7,2,0.733039003534941,2,"[64, 64]","[null, null]","[""missing"", ""missing""]",,0,0,same length
+arrival-03,dense6,323-dense6-fill7,3,1.074116000381764,3,[64],"[null, null, null]","[""missing"", ""missing"", ""missing""]",,0,0,fewer than two admissible
+arrival-03,dense6,323-dense6-fill7,4,10.12883100338513,4,[192],"[null, null, null, 0]","[""missing"", ""missing"", ""missing"", ""reported_zero""]",,0,0,fewer than two admissible
+arrival-03,dense6,323-dense6-fill7,5,20.156499002041528,5,[64],"[null, null, null, 0, null]","[""missing"", ""missing"", ""missing"", ""reported_zero"", ""missing""]",,0,0,fewer than two admissible
+arrival-03,dense6,323-dense6-fill7,6,30.15844200126594,6,[],"[0, 0, 0, 1, 0, null]","[""reported_zero"", ""reported_zero"", ""reported_zero"", ""decode"", ""reported_zero"", ""missing""]",,,,fewer than two admissible
+arrival-03,dense6,323-dense6-fill7,7,50.13807100112899,6,[],"[0, 0, 0, 1, 0, null]","[""reported_zero"", ""reported_zero"", ""reported_zero"", ""decode"", ""reported_zero"", ""missing""]",,,,fewer than two admissible
+arrival-03,dense6,323-dense6-fill7,8,948.2921500020893,5,[192],"[63, 63, 63, 63, 62]","[""decode"", ""decode"", ""decode"", ""decode"", ""decode""]",1,0,0,fewer than two admissible
+arrival-03,dense6,323-dense6-fill7,9,948.4411640005419,6,[],"[63, 63, 63, 63, 62, null]","[""decode"", ""decode"", ""decode"", ""decode"", ""decode"", ""missing""]",,,,fewer than two admissible
+arrival-03,dense6,323-dense6-fill7,10,961.3355390029028,5,[],"[64, null, 64, 63, 0]","[""decode"", ""missing"", ""decode"", ""decode"", ""reported_zero""]",,,,fewer than two admissible
+arrival-03,dense6,323-dense6-fill7,11,962.0258740033023,4,[256],"[64, 64, 63, 0]","[""decode"", ""decode"", ""decode"", ""reported_zero""]",,0,0,fewer than two admissible
+arrival-03,odd7,323-odd7-fill7,0,0.005226000212132931,0,"[64, 64, 64, 128, 128, 128, 192, 256]",[],[],,5,5,no reliable progress
+arrival-03,odd7,323-odd7-fill7,1,0.38635900273220614,1,"[64, 64, 64, 128, 128, 128, 192]",[null],"[""missing""]",,0,0,no reliable progress
+arrival-03,odd7,323-odd7-fill7,2,0.683051002852153,2,"[64, 64, 64, 128, 128, 128]","[null, null]","[""missing"", ""missing""]",,1,1,no reliable progress
+arrival-03,odd7,323-odd7-fill7,3,1.0117090023413766,3,"[64, 64, 64, 128, 128]","[null, null, null]","[""missing"", ""missing"", ""missing""]",,2,2,no reliable progress
+arrival-03,odd7,323-odd7-fill7,4,1.3449090001813602,4,"[64, 64, 64, 128]","[null, null, null, null]","[""missing"", ""missing"", ""missing"", ""missing""]",,3,3,no reliable progress
+arrival-03,odd7,323-odd7-fill7,5,3.422919002332492,5,[],"[null, null, null, null, null]","[""missing"", ""missing"", ""missing"", ""missing"", ""missing""]",,,,fewer than two admissible
+arrival-03,odd7,323-odd7-fill7,6,2022.6952220000385,2,"[64, 64, 64]","[128, 129]","[""decode"", ""decode""]",63,0,0,same length
+arrival-03,odd7,323-odd7-fill7,7,2022.8547590013477,3,"[64, 64]","[128, 129, null]","[""decode"", ""decode"", ""missing""]",,0,0,same length
+arrival-03,odd7,323-odd7-fill7,8,2022.9261370004679,4,[64],"[128, 129, null, null]","[""decode"", ""decode"", ""missing"", ""missing""]",,0,0,fewer than two admissible
+arrival-03,lengths7,323-lengths7-fill7,0,0.0055630007409490645,0,"[64, 64, 64, 64, 128, 192, 192, 256]",[],[],,5,5,no reliable progress
+arrival-03,lengths7,323-lengths7-fill7,1,0.4036329992231913,1,"[64, 64, 64, 64, 128, 192, 192]",[null],"[""missing""]",,0,0,no reliable progress
+arrival-03,lengths7,323-lengths7-fill7,2,0.7365880010183901,2,"[64, 64, 64, 64, 128, 192]","[null, null]","[""missing"", ""missing""]",,1,1,no reliable progress
+arrival-03,lengths7,323-lengths7-fill7,3,1.2661559994739946,3,"[64, 64, 64, 64, 128]","[null, null, null]","[""missing"", ""missing"", ""missing""]",,2,2,no reliable progress
+arrival-03,lengths7,323-lengths7-fill7,4,1.6258360010397155,4,"[64, 64, 64, 64]","[null, null, null, null]","[""missing"", ""missing"", ""missing"", ""missing""]",,0,0,same length
+arrival-03,lengths7,323-lengths7-fill7,5,1.882205000583781,5,[],"[null, null, null, null, null]","[""missing"", ""missing"", ""missing"", ""missing"", ""missing""]",,,,fewer than two admissible
+arrival-03,lengths7,323-lengths7-fill7,6,1104.3654970017087,4,"[64, 64, 64]","[64, 64, 65, 64]","[""decode"", ""decode"", ""decode"", ""decode""]",64,0,0,same length
+arrival-03,lengths7,323-lengths7-fill7,7,1104.5883820006566,5,[],"[64, 64, 65, 64, null]","[""decode"", ""decode"", ""decode"", ""decode"", ""missing""]",,,,fewer than two admissible
+arrival-03,lengths7,323-lengths7-fill7,8,1987.6807330001611,4,"[64, 64]","[128, 128, 129, 63]","[""decode"", ""decode"", ""decode"", ""decode""]",1,0,0,same length
+arrival-03,lengths7,323-lengths7-fill7,9,1987.8301620010461,5,[],"[128, 128, 129, 63, null]","[""decode"", ""decode"", ""decode"", ""decode"", ""missing""]",,,,fewer than two admissible
+arrival-03,lengths7,323-lengths7-fill7,10,2001.8830500011973,4,[64],"[129, 129, 130, 0]","[""decode"", ""decode"", ""decode"", ""reported_zero""]",,0,0,fewer than two admissible
+arrival-03,unknown7,323-unknown7-fill7,0,0.00565799928153865,0,"[64, 128, 192, 256]",[],[],,2,2,no reliable progress
+arrival-03,unknown7,323-unknown7-fill7,1,0.3640830000222195,1,"[64, 128, 192]",[null],"[""missing""]",,0,0,no reliable progress
+arrival-03,unknown7,323-unknown7-fill7,2,0.6672800009255297,2,"[64, 128]","[null, null]","[""missing"", ""missing""]",,1,1,no reliable progress
+arrival-03,unknown7,323-unknown7-fill7,3,1.091424001060659,3,[64],"[null, null, null]","[""missing"", ""missing"", ""missing""]",,0,0,fewer than two admissible
+arrival-03,unknown7,323-unknown7-fill7,4,50.15098500007298,4,[64],"[1, 0, 1, 0]","[""decode"", ""reported_zero"", ""decode"", ""reported_zero""]",,0,0,fewer than two admissible
+arrival-03,unknown7,323-unknown7-fill7,5,100.15903699968476,5,[],"[4, 3, 4, 3, 2]","[""decode"", ""decode"", ""decode"", ""decode"", ""decode""]",61,,,fewer than two admissible
+arrival-03,unknown7,323-unknown7-fill7,6,150.21793900086777,5,[],"[8, 7, 8, 7, 6]","[""decode"", ""decode"", ""decode"", ""decode"", ""decode""]",57,,,fewer than two admissible
+arrival-03,unknown7,323-unknown7-fill7,7,250.79441300113103,5,[],"[15, 14, 15, 14, 13]","[""decode"", ""decode"", ""decode"", ""decode"", ""decode""]",50,,,fewer than two admissible
+arrival-03,unknown7,323-unknown7-fill7,8,940.8368010008417,4,"[64, 64, 192]","[65, 64, 65, 63]","[""decode"", ""decode"", ""decode"", ""decode""]",1,2,2,release too soon
+arrival-03,unknown7,323-unknown7-fill7,9,940.9935359981318,5,[],"[65, 64, 65, 63, null]","[""decode"", ""decode"", ""decode"", ""decode"", ""missing""]",,,,fewer than two admissible
+arrival-03,unknown7,323-unknown7-fill7,10,957.1356009982992,4,"[64, 64]","[66, 65, 66, 0]","[""decode"", ""decode"", ""decode"", ""reported_zero""]",,0,0,same length
+arrival-03,unknown7,323-unknown7-fill7,11,957.2610719988006,5,[],"[66, 65, 66, 0, null]","[""decode"", ""decode"", ""decode"", ""reported_zero"", ""missing""]",,,,fewer than two admissible
+arrival-03,unknown7,323-unknown7-fill7,12,1802.5269839999964,4,[64],"[128, 127, 62, 61]","[""decode"", ""decode"", ""decode"", ""decode""]",3,0,0,fewer than two admissible
+arrival-03,stream_tail,323-stream_tail-fill7,0,0.00535899744136259,0,"[64, 64, 64, 128]",[],[],,2,2,no reliable progress
+arrival-03,stream_tail,323-stream_tail-fill7,1,0.3693859980558045,1,"[64, 64, 64]",[null],"[""missing""]",,0,0,same length
+arrival-03,stream_tail,323-stream_tail-fill7,2,0.7396359978883993,2,"[64, 64]","[null, null]","[""missing"", ""missing""]",,0,0,same length
+arrival-03,stream_tail,323-stream_tail-fill7,3,1.1438239998824429,3,[64],"[null, null, null]","[""missing"", ""missing"", ""missing""]",,0,0,fewer than two admissible
+arrival-03,stream_tail,323-stream_tail-fill7,4,50.112292999983765,4,[192],"[1, 1, 1, 1]","[""decode"", ""decode"", ""decode"", ""decode""]",63,0,0,fewer than two admissible
+arrival-03,stream_tail,323-stream_tail-fill7,5,100.12547599762911,5,[64],"[4, 4, 4, 4, 2]","[""decode"", ""decode"", ""decode"", ""decode"", ""decode""]",60,0,0,fewer than two admissible
+arrival-03,stream_tail,323-stream_tail-fill7,6,150.12903100068797,6,[],"[7, 7, 7, 7, 5, 2]","[""decode"", ""decode"", ""decode"", ""decode"", ""decode"", ""decode""]",57,,,fewer than two admissible
+arrival-03,stream_tail,323-stream_tail-fill7,7,250.56487199981348,6,[],"[14, 14, 14, 14, 12, 9]","[""decode"", ""decode"", ""decode"", ""decode"", ""decode"", ""decode""]",50,,,fewer than two admissible
+arrival-03,stream_tail,323-stream_tail-fill7,8,940.887576998648,3,"[192, 256]","[64, 62, 59]","[""decode"", ""decode"", ""decode""]",5,1,1,release too soon
+arrival-03,stream_tail,323-stream_tail-fill7,9,941.0549099993659,4,[192],"[64, 62, 59, null]","[""decode"", ""decode"", ""decode"", ""missing""]",,0,0,fewer than two admissible
+arrival-03,stream_front,323-stream_front-fill7,0,0.005226000212132931,0,"[64, 192, 192, 256]",[],[],,0,0,no reliable progress
+arrival-03,stream_front,323-stream_front-fill7,1,0.5109820012876298,1,"[64, 192, 192]",[null],"[""missing""]",,0,0,no reliable progress
+arrival-03,stream_front,323-stream_front-fill7,2,2.3423769998771604,2,"[64, 192]","[null, null]","[""missing"", ""missing""]",,1,1,no reliable progress
+arrival-03,stream_front,323-stream_front-fill7,3,2.8783699999621604,3,[64],"[null, null, null]","[""missing"", ""missing"", ""missing""]",,0,0,fewer than two admissible
+arrival-03,stream_front,323-stream_front-fill7,4,50.12905600233353,4,[64],"[1, 1, 1, 0]","[""decode"", ""decode"", ""decode"", ""reported_zero""]",,0,0,fewer than two admissible
+arrival-03,stream_front,323-stream_front-fill7,5,100.15017900150269,5,[],"[3, 3, 3, 2, 1]","[""decode"", ""decode"", ""decode"", ""decode"", ""decode""]",62,,,fewer than two admissible
+arrival-03,stream_front,323-stream_front-fill7,6,150.17853400058812,5,[],"[6, 6, 6, 5, 4]","[""decode"", ""decode"", ""decode"", ""decode"", ""decode""]",59,,,fewer than two admissible
+arrival-03,stream_front,323-stream_front-fill7,7,250.1463500011596,5,[],"[12, 12, 12, 11, 10]","[""decode"", ""decode"", ""decode"", ""decode"", ""decode""]",53,,,fewer than two admissible
+arrival-03,stream_front,323-stream_front-fill7,8,985.8190410013776,4,"[64, 64, 128]","[65, 65, 65, 63]","[""decode"", ""decode"", ""decode"", ""decode""]",1,0,0,release too soon
+arrival-03,stream_front,323-stream_front-fill7,9,985.9960620015045,5,[],"[65, 65, 65, 63, null]","[""decode"", ""decode"", ""decode"", ""decode"", ""missing""]",,,,fewer than two admissible
+arrival-03,stream_front,323-stream_front-fill7,10,1004.3506540023373,4,"[64, 64]","[66, 66, 66, 0]","[""decode"", ""decode"", ""decode"", ""reported_zero""]",,0,0,same length
+arrival-03,stream_front,323-stream_front-fill7,11,1004.4733610011463,5,[],"[66, 66, 66, 0, null]","[""decode"", ""decode"", ""decode"", ""reported_zero"", ""missing""]",,,,fewer than two admissible
+arrival-03,stream_front,323-stream_front-fill7,12,1928.966080002283,4,[64],"[131, 131, 131, 65]","[""decode"", ""decode"", ""decode"", ""decode""]",61,0,0,fewer than two admissible
+arrival-03,mixed_c8,323-mixed_c8-fill7,0,0.005889996828045696,0,"[64, 64, 64, 64, 128, 192, 192, 256]",[],[],,5,5,no reliable progress
+arrival-03,mixed_c8,323-mixed_c8-fill7,1,0.40502599949832074,1,"[64, 64, 64, 64, 128, 192, 192]",[null],"[""missing""]",,0,0,no reliable progress
+arrival-03,mixed_c8,323-mixed_c8-fill7,2,0.8389059985347558,2,"[64, 64, 64, 64, 128, 192]","[null, null]","[""missing"", ""missing""]",,1,1,no reliable progress
+arrival-03,mixed_c8,323-mixed_c8-fill7,3,1.1901339967153035,3,"[64, 64, 64, 64, 128]","[null, null, null]","[""missing"", ""missing"", ""missing""]",,2,2,no reliable progress
+arrival-03,mixed_c8,323-mixed_c8-fill7,4,1.4244109988794662,4,"[64, 64, 64, 64]","[null, null, null, null]","[""missing"", ""missing"", ""missing"", ""missing""]",,0,0,same length
+arrival-03,mixed_c8,323-mixed_c8-fill7,5,1.9067359971813858,5,[],"[null, null, null, null, null]","[""missing"", ""missing"", ""missing"", ""missing"", ""missing""]",,,,fewer than two admissible
+arrival-03,mixed_c8,323-mixed_c8-fill7,6,1012.2672279976541,4,"[64, 64, 64]","[65, 64, 64, 64]","[""decode"", ""decode"", ""decode"", ""decode""]",64,0,0,same length
+arrival-03,mixed_c8,323-mixed_c8-fill7,7,1012.4288879997039,5,[],"[65, 64, 64, 64, null]","[""decode"", ""decode"", ""decode"", ""decode"", ""missing""]",,,,fewer than two admissible
+arrival-03,mixed_c8,323-mixed_c8-fill7,8,1897.1874789967842,4,"[64, 64]","[129, 128, 128, 63]","[""decode"", ""decode"", ""decode"", ""decode""]",1,0,0,same length
+arrival-03,mixed_c8,323-mixed_c8-fill7,9,1897.3411459992349,5,[],"[129, 128, 128, 63, null]","[""decode"", ""decode"", ""decode"", ""decode"", ""missing""]",,,,fewer than two admissible
+arrival-03,mixed_c8,323-mixed_c8-fill7,10,1908.6208939988865,4,[64],"[130, 129, 129, 0]","[""decode"", ""decode"", ""decode"", ""reported_zero""]",,0,0,fewer than two admissible

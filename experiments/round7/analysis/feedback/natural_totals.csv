@@ -1,0 +1,17 @@
+﻿case,arm,turn,control,calls,length,stop,stop_at_cap,transitions,tokens,ref_tokens,reward,ref_reward,same_input,same_output
+feedback7,EH,1,affinity,32,26,6,0,"{""length->length"": 26, ""stop->stop"": 6}",5921,5921,0,0,32,29
+feedback7,EH,2,affinity,32,19,13,0,"{""length->length"": 19, ""length->stop"": 2, ""stop->stop"": 11}",5204,5308,0,0,29,26
+feedback7,affinity,1,affinity,32,26,6,0,"{""length->length"": 26, ""stop->stop"": 6}",5921,5921,0,0,32,32
+feedback7,affinity,2,affinity,32,21,11,0,"{""length->length"": 21, ""stop->stop"": 11}",5308,5308,0,0,32,32
+feedback7,keep_root6,1,affinity,32,25,7,0,"{""length->length"": 25, ""length->stop"": 1, ""stop->stop"": 6}",5908,5921,0,0,32,28
+feedback7,keep_root6,2,affinity,32,19,13,0,"{""length->length"": 19, ""length->stop"": 2, ""stop->stop"": 11}",5260,5308,0,0,28,26
+feedback7,tide,1,affinity,32,26,6,0,"{""length->length"": 26, ""stop->stop"": 6}",5921,5921,0,0,32,28
+feedback7,tide,2,affinity,32,19,13,0,"{""length->length"": 19, ""length->stop"": 2, ""stop->stop"": 11}",5258,5308,0,0,28,28
+plain7,EH,1,affinity,32,21,11,0,"{""length->length"": 20, ""length->stop"": 1, ""stop->length"": 1, ""stop->stop"": 10}",5390,5455,1,1,32,29
+plain7,EH,2,affinity,32,15,17,0,"{""length->length"": 15, ""length->stop"": 1, ""stop->stop"": 16}",4436,4520,1,1,29,28
+plain7,affinity,1,affinity,32,21,11,0,"{""length->length"": 21, ""stop->stop"": 11}",5455,5455,1,1,32,32
+plain7,affinity,2,affinity,32,16,16,0,"{""length->length"": 16, ""stop->stop"": 16}",4520,4520,1,1,32,32
+plain7,keep_root6,1,affinity,32,21,11,0,"{""length->length"": 20, ""length->stop"": 1, ""stop->length"": 1, ""stop->stop"": 10}",5384,5455,1,1,32,29
+plain7,keep_root6,2,affinity,32,15,17,0,"{""length->length"": 15, ""length->stop"": 1, ""stop->stop"": 16}",4569,4520,1,1,29,28
+plain7,tide,1,affinity,32,21,11,0,"{""length->length"": 21, ""stop->stop"": 11}",5455,5455,1,1,32,28
+plain7,tide,2,affinity,32,16,16,0,"{""length->length"": 16, ""stop->stop"": 16}",4555,4520,1,1,28,28

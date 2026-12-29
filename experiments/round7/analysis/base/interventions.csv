@@ -1,0 +1,5 @@
+﻿window,decision,trigger,submitted,elapsed,active,in_queue,waiting,F,old,price,age_ms,ready_debt,tool_debt,intersection,gross,snapshot_used,new,min_triple,unstarted,remaining,lower_remaining,slack
+210-long_tool-L,23,L,3091513,323,3,3,0,137,152,148,2.421727,31,0,0,202,42,2,150,3,385,384,1
+211-long_tool-L,23,L,3101520,324,3,3,0,137,152,148,3.958508,31,0,0,202,43,2,150,3,385,384,1
+212-long_tool-L,23,L,3111527,324,3,3,0,137,152,148,6.812111,31,0,0,202,43,2,150,3,384,384,0
+213-long_tool-L,25,L,3121534,324,3,3,0,137,152,148,4.806269,31,0,0,202,43,2,150,3,385,384,1

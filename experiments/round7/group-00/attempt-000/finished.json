@@ -1,0 +1,120 @@
+{
+  "end": "2026-12-29T15:33:18.794043+00:00",
+  "rows": [
+    {
+      "window": "before-four-affinity",
+      "sha": "899b02eade808d5b3aff28d03c20e6630632453c96c48ca30f3b72eb2d6629ac",
+      "tokens_s": 234.66928024927336,
+      "stall": 0.0022664835758450324
+    },
+    {
+      "window": "300-grouped-baseline",
+      "sha": "45ab84b3667e72d0c1bd435cff77643a2661db76db4ffdda194e7cb688821163",
+      "tokens_s": 243.195188299615,
+      "stall": 0.008496513143567263
+    },
+    {
+      "window": "300-grouped-sorted7",
+      "sha": "bd0ffa06eff55882c04988f35b95d2a73edb8f65020e25387017eaeb6e443dd7",
+      "tokens_s": 273.2101524859088,
+      "stall": 0.002437680232604986
+    },
+    {
+      "window": "300-grouped-affinity",
+      "sha": "54cac6c1c8fd445c2a9fe43d94c5af1ee8e3070cc0d731dd7251a1ef376d88ff",
+      "tokens_s": 277.7388318832022,
+      "stall": 0.0015744862491035045
+    },
+    {
+      "window": "300-grouped-adaptive",
+      "sha": "516592134c580be9362c2efee6f0e0a410295d1b9280c1003c6d85e578fbe4de",
+      "tokens_s": 282.2721170442205,
+      "stall": 0.000400804353693649
+    },
+    {
+      "window": "300-grouped-cohort",
+      "sha": "bea40dfb8832a117c7484d1c0fbac0326f39002078c91750803496d1e190f2bd",
+      "tokens_s": 271.00821319603745,
+      "stall": 0.00187998715081841
+    },
+    {
+      "window": "300-grouped-tide",
+      "sha": "f61d566c42fc6bf100f47aa312e82fa7ed666d3016ed8d375c407e48d1e11df1",
+      "tokens_s": 247.98144226031494,
+      "stall": 0.00010110571498406395
+    },
+    {
+      "window": "300-grouped-full7",
+      "sha": "a0c49981e424598532cd920ca9bd0df870528450044c0cffbc4d2f5de443920f",
+      "tokens_s": 253.30639905780535,
+      "stall": 0.00021224305702304395
+    },
+    {
+      "window": "300-grouped-width7",
+      "sha": "9d3684f55c1b4fe39f590903520e180b585fc4d38e18f00346bc96a9c0293d41",
+      "tokens_s": 259.7161604996388,
+      "stall": 1.9783066913058424e-05
+    },
+    {
+      "window": "middle-four-affinity",
+      "sha": "7373bf702a9203e390349b959a77e039519c9e52a55fdd76bae3cb4c8302b453",
+      "tokens_s": 253.55174068150387,
+      "stall": 0.0002691511153523386
+    },
+    {
+      "window": "300-four-sorted7",
+      "sha": "c0fbb771e14f918de442a48cde0a772d4e8964b67927178eeca722c0af98deb1",
+      "tokens_s": 305.6769339254677,
+      "stall": 0.00021716793889724388
+    },
+    {
+      "window": "300-four-affinity",
+      "sha": "c3b85fadbe138ef7037b09b82ac57b3a912ad0816b51db43fdf0ff6f038adbc0",
+      "tokens_s": 265.2233523674989,
+      "stall": 0.001894637522039311
+    },
+    {
+      "window": "300-four-adaptive",
+      "sha": "0ce1fd92cabe8fa99dd1b5004a49dd5384d431eb5d5048251f780cd28dbca393",
+      "tokens_s": 278.1233737582356,
+      "stall": 0.00016364192645443057
+    },
+    {
+      "window": "300-four-cohort",
+      "sha": "97bd0e8465aa3acd2156dbd0cd84bb2896d1768f5180eb1d8a3e6eb3b53a841e",
+      "tokens_s": 281.12589981211005,
+      "stall": 7.330138207991542e-05
+    },
+    {
+      "window": "300-four-tide",
+      "sha": "88bf7f544248aa554bd77055378459d4d509dee7a0f3b6e821a19f7ae46e0093",
+      "tokens_s": 288.791281233676,
+      "stall": 0.0
+    },
+    {
+      "window": "300-four-full7",
+      "sha": "6e5577fe7b285b3f96a05276e7618cba3898c13ef673e2b7e65875feb39687dd",
+      "tokens_s": 137.92581352441573,
+      "stall": 0.0001590726423557959
+    },
+    {
+      "window": "300-four-width7",
+      "sha": "74d3ab88a9c50aa8010498097cddaa14a44f023add531187ccec147cd927ee17",
+      "tokens_s": 267.0983856473253,
+      "stall": 0.0
+    },
+    {
+      "window": "300-four-baseline",
+      "sha": "7b0b44bf9625c5d7ce5b3f295227b33b019bf127e1de941ccb7ec9f826355943",
+      "tokens_s": 135.43183998618946,
+      "stall": 8.001588202309044e-06
+    },
+    {
+      "window": "after-four-affinity",
+      "sha": "1a3e3190f1dd57d89c34a05245a736d018c36e951bd86225889ec5591bf3381b",
+      "tokens_s": 242.56594837165989,
+      "stall": 0.00048406593310301466
+    }
+  ],
+  "drift": 0.033650199608565856
+}

@@ -1,0 +1,120 @@
+{
+  "end": "2026-12-29T15:36:47.704978+00:00",
+  "rows": [
+    {
+      "window": "before-four-affinity",
+      "sha": "73bef970477f86575458fb9a734a011104937974db9e7abe83bc2cec26f10a0d",
+      "tokens_s": 242.57971689894836,
+      "stall": 0.00276408216482122
+    },
+    {
+      "window": "301-grouped-sorted7",
+      "sha": "b7426eb7b9cd7239c037bea8b1eabc22b75323397f00f350eff2be9954a37975",
+      "tokens_s": 299.5345594348752,
+      "stall": 0.0008544340313567094
+    },
+    {
+      "window": "301-grouped-affinity",
+      "sha": "4cb966a7b20b086f73a3231793d1af2ba3123d264681ccecceda7629a5968fe9",
+      "tokens_s": 259.7200408538897,
+      "stall": 0.0004297808683856603
+    },
+    {
+      "window": "301-grouped-adaptive",
+      "sha": "5cc13e8f89fe74029da9a7118fef555e79a08dd16382eb584f300d81f4f11adf",
+      "tokens_s": 318.40722635745664,
+      "stall": 0.0008005267619699924
+    },
+    {
+      "window": "301-grouped-cohort",
+      "sha": "f1381de8f870213c836ed92b9d073692bc5832bc8dffb80d970a67cb5fc7f104",
+      "tokens_s": 294.27619406381314,
+      "stall": 0.00020691294895111863
+    },
+    {
+      "window": "301-grouped-tide",
+      "sha": "ef2dca74a872fcf1905f33dd56590593dfb0aed8ac8a56f6b9cf36dc8a05fe52",
+      "tokens_s": 277.398660631258,
+      "stall": 0.0006678968728382486
+    },
+    {
+      "window": "301-grouped-full7",
+      "sha": "8af0b33fec37ae7458ff8321c407c75b8b36d04a7d99f9ebb68ff72c8957e5e5",
+      "tokens_s": 289.531610384455,
+      "stall": 0.0
+    },
+    {
+      "window": "301-grouped-width7",
+      "sha": "d862e465100b88ec351c6c90107e687c08a4602278fc9820afb33c3c458e74fc",
+      "tokens_s": 291.74532505129963,
+      "stall": 0.00010456106864631539
+    },
+    {
+      "window": "301-grouped-baseline",
+      "sha": "b2b1710268afee6b843bb1b95b3c0f74d892c9018278e4a0522fe953a65b1445",
+      "tokens_s": 322.1832403452457,
+      "stall": 4.876797095069637e-06
+    },
+    {
+      "window": "middle-four-affinity",
+      "sha": "1e356c45153691dde1e6d77e0aea0c007921208889564ab1a20754570f5754b3",
+      "tokens_s": 274.99705435928877,
+      "stall": 0.0001595197756732593
+    },
+    {
+      "window": "301-four-affinity",
+      "sha": "1b3eb9770c1988e35f11fd672818d7acedd7868824388113bee13a8bcdfff963",
+      "tokens_s": 269.9790192515086,
+      "stall": 0.0005406171669679866
+    },
+    {
+      "window": "301-four-adaptive",
+      "sha": "63688a7ce0e2a1a506609895e7ccbc9cc647d27340a08a845c406494afd00d99",
+      "tokens_s": 268.71853756397525,
+      "stall": 2.0468794853505925e-05
+    },
+    {
+      "window": "301-four-cohort",
+      "sha": "98605afd9d263636e726da16196385d6ed261f039d4ad7c58e68e065ac4ee617",
+      "tokens_s": 279.6896928239089,
+      "stall": 6.74642130151421e-05
+    },
+    {
+      "window": "301-four-tide",
+      "sha": "b44228f049ccd5eaabb31690d86b05fcc6e9bd11b336dc823c930feb22c5fe00",
+      "tokens_s": 277.84291918219265,
+      "stall": 0.00029018847857944824
+    },
+    {
+      "window": "301-four-full7",
+      "sha": "5d94b2fcb19a8361f2d9d34bcba77026400ef4f6f7704d366ef13476c399bfb7",
+      "tokens_s": 137.63281717645432,
+      "stall": 0.00010792885956317658
+    },
+    {
+      "window": "301-four-width7",
+      "sha": "0e55001e34737d40cb44636111ca9415ad7b7059358fb549cc5bcb2b6ad08873",
+      "tokens_s": 272.4558867571365,
+      "stall": 0.0001572474893295583
+    },
+    {
+      "window": "301-four-baseline",
+      "sha": "2fffe18d06bce0600a6c77cd72fd9efdd94dfd9093be0b9153e53e4821270717",
+      "tokens_s": 135.4220406751002,
+      "stall": 0.00025755314864722424
+    },
+    {
+      "window": "301-four-sorted7",
+      "sha": "06835e5f7b548fb11224f31ed4e81cade32b2cc3e57c8d1f41e58b5e962edd37",
+      "tokens_s": 318.79651664976166,
+      "stall": 2.957584871262437e-06
+    },
+    {
+      "window": "after-four-affinity",
+      "sha": "52a867814dd2958dcd4f3a1f439b232786a5ffa899cf1f1de00e756d0c3d7569",
+      "tokens_s": 279.2192140979898,
+      "stall": 3.381170170717845e-05
+    }
+  ],
+  "drift": 0.15104105845050664
+}

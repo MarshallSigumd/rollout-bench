@@ -1,0 +1,1909 @@
+﻿index,hash,template,question,reference,text
+1,03d68f7222e03b2132d5932ee7ebe78eb82a0b4f65edf4d6ea30a94b8e6cae2f,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,"To find out how many postcards the shop had at the beginning, we can follow these steps:
+
+1. Let's denote the initial number of postcards as \( x \).
+2. After the first sale, the shop had \( x - 37 \) postcards.
+3. After the second sale, the shop had half of what it had after the first sale, which is \( \frac{x - 37}{2} \) postcards.
+4. We know that after the second sale, the shop had 46 postcards, so we can set up the equation:
+
+\[
+\frac{x - 37}{2} = 46
+\]
+
+To solve for \( x \), we multiply both sides of the equation by 2:
+
+\[
+x - 37 = 92
+\]
+
+Next, we add 37 to both sides of the equation to isolate \( x \):
+
+"
+2,0814bbce09a85224c12f569d3a78cb02151059bbd9e90a3b01378e9d1095f7cc,equal_rows,An auditorium has 14 rows with 29 seats in each row. There are also 9 additional rows with 26 seats each. How many seats are in the auditorium?,640,"To determine the total number of seats in the auditorium, we need to calculate the seats in the regular rows and the seats in the additional rows separately, then sum them up.
+
+1. Calculate the number of seats in the regular rows:
+   There are 14 rows, each with 29 seats.
+   \[
+   14 \times 29 = 406
+   \]
+   So, there are 406 seats in the regular rows.
+
+2. Calculate the number of seats in the additional rows:
+   There are 9 additional rows, each with 26 seats.
+   \[
+   9 \times 26 = 234
+   \]
+   So, there are 234 seats in the additional rows.
+
+3. Add the number of seats from both types of rows to get the total number of seats in the auditorium:
+   \[
+   40"
+3,099933d429fe503fce5648ed8920c1061d5d9728dbef1b35d96af6ca8a11beff,equal_rows,An auditorium has 14 rows with 29 seats in each row. There are also 9 additional rows with 26 seats each. How many seats are in the auditorium?,640,"To calculate the total number of seats in the auditorium, we need to consider the seats in both regular rows and additional rows. Here's how we can break it down:
+
+1. Regular rows:
+   - Number of rows = 14
+   - Seats per row = 29
+   - Total seats in regular rows = 14 rows * 29 seats/row = 396 seats
+
+2. Additional rows:
+   - Number of additional rows = 9
+   - Seats per additional row = 26
+   - Total seats in additional rows = 9 rows * 26 seats/row = 234 seats
+
+Now, we add the seats from both regular and additional rows to find the total number of seats:
+
+Total seats = 396 seats + 234 seats = 620 seats
+
+So, the total number of seats in the auditorium is 6"
+4,09ef5de8939cf73a9e2be91f01c25886524aa388cce0fb26821decb1b6f86235,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,"Let's break this problem down step by step:
+
+1. The shop sold 37 postcards initially.
+2. They then sold half of those remaining.
+   So, they sold \( \frac{37}{2} = 18.5 \) postcards.
+3. Let's denote the number of postcards remaining as \( x \). We know \( x = 37 \).
+4. The shop sold 18.5 postcards, so \( x - 18.5 = 37 \).
+
+Now we can solve for \( x \):
+\[ x = 37 + 18.5 \]
+\[ x = 55.5 \]
+
+Since the number of postcards must be a whole number, and assuming the shop sold postcards in whole units, we round up to the next whole number:
+\[ x = 56 \]
+
+So, at the beginning, the shop"
+5,0ad1a768ebb8f88b396b85c2bf70bdc6f2f8e9427ff7e60c71150fc51e76e361,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,"Let's break this problem down step by step:
+
+1. The shop sold 37 postcards initially.
+2. They then sold half of those remaining.
+   So, they sold \( \frac{37}{2} = 18.5 \) postcards.
+3. Let's denote the number of postcards remaining as \( x \). We know \( x = 37 \).
+4. The shop sold 18.5 postcards, so \( x - 18.5 = 37 \).
+
+Now we can solve for \( x \):
+\[ x = 37 + 18.5 \]
+\[ x = 55.5 \]
+
+Since the number of postcards must be an integer (you can't have half a postcard), we round 55.5 to the nearest whole number, which is 56.
+
+Therefore, the shop had 56 post"
+6,0dab3319536f5d337ee5440a8eaee0b793fe2b9aa239b659e9f3d90cd2f494cf,weekly_saving,"Dina earned 73 dollars and spent 28 dollars in each of 11 weeks. How much did she save over those weeks, in dollars?",495,"To determine how much Dina saved over the weeks, we need to calculate the total amount she spent and then subtract that from her initial earnings.
+
+1. **Calculate the total amount spent:**
+   Dina spent 28 dollars in each of the 11 weeks.
+   \[
+   28 \text{ dollars/week} \times 11 \text{ weeks} = 308 \text{ dollars}
+   \]
+
+2. **Calculate the total amount saved:**
+   Dina initially earned 73 dollars.
+   \[
+   73 \text{ dollars} - 308 \text{ dollars} = -235 \text{ dollars}
+   \]
+
+Since the result is negative, it indicates that Dina actually spent more than she earned. However, the question asks how much she saved over the weeks, which is the absolute value of the difference, which is 2"
+7,0dbcbb880241eddc81743d97ac04be03608a5e65f97d898414f80568a8ba8a5c,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,"Let's solve the equation step by step:
+
+1. We start with the equation:
+   \[
+   \frac{x}{2} + 18.5 = 46
+   \]
+
+2. To isolate \( x \), we first subtract 18.5 from both sides of the equation:
+   \[
+   \frac{x}{2} = 46 - 18.5
+   \]
+
+3. Simplify the right side:
+   \[
+   \frac{x}{2} = 27.5
+   \]
+
+4. To solve for \( x \), we multiply both sides by 2:
+   \[
+   x = 27.5 \times 2
+   \]
+
+5. Calculate the product:
+   \[
+   x = 55
+   \]
+
+Therefore, the shop had \(\boxed{55}\) postcards at the beginning."
+8,15f548daa2924cfca8f6cae35dec864a0c1ca59308b9f9670ad3c3a46ce7d785,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,"To find out how many postcards the shop had at the beginning, we can work backwards from the information given. Let's break it down:
+
+1. The shop sold 37 postcards.
+2. After selling the first 37 postcards, there were 37 postcards remaining.
+3. After selling half of the remaining postcards, there were 46 postcards left. 
+
+Let's calculate the number of postcards sold initially:
+
+- After selling half of the remaining postcards, there were 46 postcards left.
+- This means half of the remaining postcards (46) is sold, so 46 / 2 = 23 postcards were sold initially.
+
+Since 23 postcards were sold initially, and each postcard sold is a new postcard:
+
+- Therefore, before selling any postcards, there were 23 postcards at the beginning.
+
+So, the shop had **"
+9,1770d4e95a956b4ba9b8256c2fc74030e9c0cfb1cc055a95c043078d3c9dc650,weekly_saving,"Dina earned 73 dollars and spent 28 dollars in each of 11 weeks. How much did she save over those weeks, in dollars?",495,"Let's correct the calculation step by step:
+
+1. Calculate the total amount spent in dollars:
+   \[
+   28 \text{ dollars/week} \times 11 \text{ weeks} = 308 \text{ dollars}
+   \]
+
+2. Subtract the total amount spent from the initial amount earned to find the savings:
+   \[
+   73 \text{ dollars} - 308 \text{ dollars} = -235 \text{ dollars}
+   \]
+
+Since Dina had a negative savings, she didn't save at all. Therefore, the final answer is:
+
+#### -235
+#### 0"
+10,1a0d27ec39e7b48b782c68fbd6171cf232a5262bc26cbaf908d9d1a2fb2a5041,net_fill,"Water enters a tank at 57 liters per minute and drains at 21 liters per minute. Starting empty, how many minutes will it take to collect 432 liters?",12,"To determine how long it will take to collect 432 liters of water, we need to consider the rates at which water enters and drains the tank.
+
+1. **Total amount of water required**: 432 liters
+2. **Rate of water entering the tank**: 57 liters per minute
+3. **Rate of water draining the tank**: 21 liters per minute
+
+First, we need to find out how much water enters the tank per minute when the tank is full. Since the tank is full when it has 432 liters of water, we can calculate the amount of water that enters the tank per minute as follows:
+
+\[ \text{Water entering per minute} = \frac{432 \text{ liters}}{1 \text{ minute}} = 432 \text{ liters per minute} \]
+
+Next, we calculate the total time required to collect 432 liters of"
+11,1a65c7e46e34c03adc420981ee2295f000c4a5345efb9d58fa9d9c326ed67e68,weekly_saving,"Dina earned 73 dollars and spent 28 dollars in each of 11 weeks. How much did she save over those weeks, in dollars?",495,"To solve the problem, let's break it down step by step:
+
+1. Dina earned 73 dollars.
+2. She spent 28 dollars in each of 11 weeks.
+
+First, calculate the total amount spent:
+
+Spent in 11 weeks = 28 dollars/week * 11 weeks
+= <<28*11=308>>308 dollars
+
+Next, subtract the total amount spent from the money earned to find out how much she saved:
+
+Amount saved = Money earned - Amount spent
+= 73 dollars - 308 dollars
+= -235 dollars
+
+Since she spent more money than she earned, she saved no money at all. Therefore, the final answer is -235.
+
+#### -235"
+12,1ae14f24af5c8321ebb36fe7ab417e98a8248cc5ee08801e25ac395d5ea31d36,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,"Let's re-evaluate the steps:
+
+1. The shop initially sold 37 postcards.
+2. After selling half of the remaining postcards, they sold \( \frac{1}{2} \times 37 = 18.5 \approx 19 \) postcards. Since we can't have half a postcard, we'll round this to 20 postcards (if we're dealing with a whole postcard).
+3. The shop then sold the remaining \( 37 - 20 = 17 \) postcards.
+4. After selling 17 postcards, it has 46 postcards left.
+
+So, the correct final number is 46.
+
+#### 46"
+13,1b4b970645c618d1b0d656447b90dc4bd01662ca4dfd3b8f6dfda74b644fb767,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,"To determine the initial number of postcards, let's break down the problem step by step.
+
+1. **Identify the total number of postcards sold so far:**
+   - The shop sold 37 postcards.
+   - Then, it sold half of the remaining postcards.
+   - It now has 46 postcards.
+
+2. **Calculate the number of postcards sold after the first half:**
+   - Let \( x \) be the total number of postcards at the beginning.
+   - The first half of the remaining postcards is \( \frac{x}{2} \).
+   - After selling half, the remaining postcards are \( \frac{x}{2} \).
+
+3. **Set up the equation for the total number of postcards sold:**
+   - The postcards sold are 37 (at the beginning) and half of the remaining postcards.
+   - The total number of postcards"
+14,1b9918ed1bed44a8c8b6bebca62bfe4a9cacbaa00556047a0888dd6798c87598,weekly_saving,"Dina earned 73 dollars and spent 28 dollars in each of 11 weeks. How much did she save over those weeks, in dollars?",495,"To determine how much Dina saved over 11 weeks, we need to follow these steps:
+
+1. Calculate the total amount Dina spent in 11 weeks.
+2. Subtract the amount spent from the total amount earned to find the savings.
+
+Step 1: Calculate the total amount spent in 11 weeks.
+Dina spent 28 dollars in each of the 11 weeks. So, the total amount spent is:
+\[ 28 \text{ dollars/week} \times 11 \text{ weeks} = 308 \text{ dollars} \]
+
+Step 2: Subtract the amount spent from the total amount earned.
+Dina earned 73 dollars, so the amount saved is:
+\[ 73 \text{ dollars} - 308 \text{ dollars} = -235 \text{ dollars} \]
+
+Therefore, Dina saved $235 over"
+15,1bd1aace62fe451b969795b0b8c6df5100630e69c7aaf61f2d9ba36474ef7dae,net_fill,"Water enters a tank at 57 liters per minute and drains at 21 liters per minute. Starting empty, how many minutes will it take to collect 432 liters?",12,"To determine how long it will take to collect 432 liters of water, we need to consider the net rate at which water enters the tank and how it affects the tank's capacity.
+
+1. **Water entering the tank:** 57 liters per minute
+2. **Water draining the tank:** 21 liters per minute
+
+The net rate of water entering the tank is:
+\[ 57 \text{ liters/min} - 21 \text{ liters/min} = 36 \text{ liters/min} \]
+
+To find the time required to collect 432 liters, we use the formula:
+\[ \text{Time} = \frac{\text{Total volume}}{\text{Net rate}} \]
+
+Substituting the values:
+\[ \text{Time} = \frac{432 \text{ liters}}{36 \text{ liters/min}} = 12 \text{"
+16,1c057f74ca3ce22e6a50ae29c3528bfd697abefa9bb06d4b00b864236a0e2a69,net_fill,"Water enters a tank at 57 liters per minute and drains at 21 liters per minute. Starting empty, how many minutes will it take to collect 432 liters?",12,"To calculate the time it takes to collect 432 liters of water, we first need to determine the net rate at which water is added to the tank. The net rate is the difference between the rate at which water enters the tank and the rate at which water exits the tank. 
+
+Water enters the tank at a rate of 57 liters per minute and drains at a rate of 21 liters per minute. Therefore, the net rate at which water is added to the tank is:
+\[ 57 - 21 = 36 \text{ liters per minute} \]
+
+Next, we need to find out how many minutes it will take to add 432 liters of water. We do this by dividing the total amount of water needed by the net rate of addition:
+\[ \frac{432 \text{ liters}}{36 \text{ liters per minute}} = 12 \text{"
+17,1e4ee4cc355f6ec62db0bfb34cbadbe9c93e4e9fffb1c2a69e8a52bb8bc50e75,weekly_saving,"Dina earned 73 dollars and spent 28 dollars in each of 11 weeks. How much did she save over those weeks, in dollars?",495,"To calculate how much Dina saved over the weeks, we first need to determine how many weeks she saved money. Since she spent 28 dollars each week, we divide her total earnings by the amount she spent each week:
+
+73 dollars / 28 dollars per week = 2.5 weeks
+
+Since she can't save a fraction of a week, we round down to the nearest whole number:
+
+2 weeks
+
+Now, to find out how much she saved, we subtract her total earnings from the number of weeks she saved:
+
+73 dollars - 28 dollars per week * 2 weeks = 73 - 56 = 17
+
+Therefore, Dina saved 17 dollars over those 11 weeks.
+
+#### 17"
+18,1fe3e8b0d00c4db2cb3bfe81ee5b896fcf0691beb12affe6d6b7528d98475d00,net_fill,"Water enters a tank at 57 liters per minute and drains at 21 liters per minute. Starting empty, how many minutes will it take to collect 432 liters?",12,"To determine how long it will take to collect 432 liters of water in a tank, we can use the formula for time, which is:
+
+\[
+\text{Time} = \frac{\text{Total Water}}{\text{Water Flow Rate}}
+\]
+
+Here, the total water is 432 liters, and the water flows in at a rate of 57 liters per minute. Plugging these values into the formula, we get:
+
+\[
+\text{Time} = \frac{432 \text{ liters}}{57 \text{ liters per minute}}
+\]
+
+Now, we perform the division:
+
+\[
+\text{Time} = \frac{432}{57} \approx 7.6952 \text{ minutes}
+\]
+
+Since the time must be a whole number, we round up to the nearest whole number because even a small fraction of a minute"
+19,2145ca65b59054bc4f22967bb9ed2ef7a119207d80f67e284e27a11b1d6ce27b,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,"Let's break down the problem step by step:
+
+1. The shop initially sold 37 postcards.
+2. Then, it sold half of those remaining.
+   - Number of postcards sold initially: 37
+   - Number of postcards sold: 37 / 2 = 18.5
+   - Since it can't sell half a postcard, let's assume it sold 18 postcards.
+3. So, the shop has 46 postcards now.
+
+Now, to find out how many postcards it had at the beginning, we can add the postcards sold to the postcards left.
+
+#### Initial postcards:
+37
+
+#### Postcards sold:
+18
+
+#### Postcards left:
+37 + 18 = 55
+
+Therefore, the shop had 55 postcards at the beginning.
+
+#### 55"
+20,21dc07e6579bfa2bde8b6a9bdc1b6184666260134276b0eee87767d03df5bf4c,weekly_saving,"Dina earned 73 dollars and spent 28 dollars in each of 11 weeks. How much did she save over those weeks, in dollars?",495,Dina saved 73 - 28 * 11 = -235 dollars over those weeks. The numeric answer is -235.
+21,23798f595a5068c05cb458b0843081328e26f887d48c5ad205d48a9bef3745d6,equal_rows,An auditorium has 14 rows with 29 seats in each row. There are also 9 additional rows with 26 seats each. How many seats are in the auditorium?,640,"To solve the problem, we need to calculate the total number of seats in the auditorium. Let's break it down step by step.
+
+1. **Calculate the seats in the regular rows:**
+   - Each regular row has 29 seats.
+   - There are 14 regular rows.
+   \[
+   \text{Total seats in regular rows} = 14 \times 29 = 406
+   \]
+
+2. **Calculate the seats in the additional rows:**
+   - Each additional row has 26 seats.
+   - There are 9 additional rows.
+   \[
+   \text{Total seats in additional rows} = 9 \times 26 = 234
+   \]
+
+3. **Add the total seats from both regular and additional rows:**
+   \[
+   \text{Total seats in the auditorium} = 406 + 23"
+22,23f864ef6e7614363d2f6a551182d003b2df6ca3ecfa7c3e27cf2acd4b4e4144,net_fill,"Water enters a tank at 57 liters per minute and drains at 21 liters per minute. Starting empty, how many minutes will it take to collect 432 liters?",12,The final answer could not be read. Check the format and solve again. End with #### 432.
+23,2488ba18b644fbddf2e3afc9c824681b91d13dfc1ce1de3bbc893d0d8050fd12,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,"To determine the initial number of postcards, let's break down the problem step by step.
+
+1. **Identify the total number of postcards sold so far:**
+   - The shop sold 37 postcards.
+   - Then, it sold half of the remaining postcards.
+   - It now has 46 postcards.
+
+2. **Calculate the number of postcards sold after the first half:**
+   - Let \( x \) be the total number of postcards initially.
+   - Half of the remaining postcards is \( \frac{x}{2} \).
+   - Therefore, the total number of postcards sold is \( 37 + \frac{x}{2} \).
+
+3. **Set up the equation based on the information given:**
+   - After selling half of the remaining postcards, the shop has 46 postcards.
+   - So, the equation becomes: \( 37 +"
+24,286deedd82941594ece92ad456905e121448e6f7e72355ca5e249eb1098228b9,net_fill,"Water enters a tank at 57 liters per minute and drains at 21 liters per minute. Starting empty, how many minutes will it take to collect 432 liters?",12,"To determine how long it will take to collect 432 liters of water, we need to consider the rates at which water enters and drains the tank.
+
+1. **Water entering the tank:** 57 liters per minute
+2. **Water draining the tank:** 21 liters per minute
+
+The net rate of water entering the tank is:
+\[ 57 \text{ liters/min} - 21 \text{ liters/min} = 36 \text{ liters/min} \]
+
+To find the time required to collect 432 liters, we use the formula:
+\[ \text{Time} = \frac{\text{Total volume}}{\text{Net rate}} \]
+
+Substituting the values:
+\[ \text{Time} = \frac{432 \text{ liters}}{36 \text{ liters/min}} = 12 \text{ minutes} \]
+
+#### 1"
+25,288c8b6b99092179a74df50792ff6fe98a7c0184db3dad225bd6971a34769377,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,"To determine the initial number of postcards, let's follow these steps:
+
+1. Let \( x \) be the number of postcards the shop had at the beginning.
+2. After selling 37 postcards, the shop had \( x - 37 \) postcards left.
+3. Half of the remaining postcards were sold, so the shop then sold \( \frac{x - 37}{2} \) postcards.
+4. The total number of postcards after selling half of the remaining postcards is 46.
+
+We can set up the equation as follows:
+\[ x - 37 - \frac{x - 37}{2} = 46 \]
+
+First, let's eliminate the fraction by multiplying every term by 2:
+\[ 2(x - 37) - (x - 37) = 2 \times 46 \]
+\[ 2x -"
+26,29ece4c868a3b6370aaed93d7169fb0df6afcbfee5761360e79ff578bd8555a2,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,"Let's work through the problem again, ensuring we're solving correctly:
+
+1. The shop sold 37 postcards initially.
+2. After selling half of those remaining, they sold half of the remaining postcards. This means they sold \( \frac{1}{2} \times \frac{1}{2} \times 37 = \frac{1}{4} \times 37 = 9.25 \) postcards.
+3. Since the number of postcards sold must be a whole number, we need to ensure that the calculation rounds down properly.
+
+Given the shop sold half of their remaining postcards, let's assume they sold 9 postcards. The shop then had \( 37 - 9 = 28 \) postcards left.
+
+4. They now have 46 postcards, which means they must have sold \( 46 - 28 = 18 \"
+27,2cb2624dd81343fe6b2c9d6c2a4d8c913a0c1c194c31db6548c55f5465cae198,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,"Let's break down the problem step-by-step:
+
+1. The shop sold 37 postcards initially.
+2. They sold half of those remaining. This means they sold \( \frac{37}{2} = 18.5 \) postcards. Since the number of postcards must be a whole number, they actually sold 18 postcards (because you can't sell a fraction of a postcard).
+3. This leaves us with \( 37 - 18 = 19 \) postcards remaining.
+4. It now has 46 postcards, which means it must have sold \( 46 - 19 = 27 \) postcards.
+5. So, the initial number of postcards is \( 19 + 27 = 46 \).
+
+Therefore, the answer is: #### 46."
+28,2cc7e25a8dae724312d3809bc7eae45937e66ca23b4ea17d60b27f0d8045beb5,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,"To find the answer, we need to work backwards from the information given:
+
+1. The shop sold half of the remaining postcards. This means before selling half of the remaining postcards, it had twice as many postcards as after it sold half of them. Let's denote the number of postcards at the beginning as x.
+2. After selling half of the remaining postcards, the shop had 46 postcards. This means before selling half of the remaining postcards, it had 2 * 46 = 92 postcards.
+3. Therefore, before selling half of the remaining postcards, the shop had 2 * 92 = 184 postcards.
+
+So, at the beginning, the shop had 184 postcards. The final answer is 184.
+
+#### 184"
+29,2e099db8253b1dcbc918932388a3af7f5831d2107be4246e8df475c2cb2c274b,weekly_saving,"Dina earned 73 dollars and spent 28 dollars in each of 11 weeks. How much did she save over those weeks, in dollars?",495,"To find out how much Dina saved over the 11 weeks, we need to follow these steps:
+
+1. Calculate the total amount spent in 11 weeks:
+   Dina spent $28 per week × 11 weeks = $308
+
+2. Subtract the amount spent from the initial amount earned:
+   $73 - $308 = -$235
+
+Therefore, Dina saved $235 over those 11 weeks.
+
+The final answer is $235."
+30,2e2c9bda8ce9b786cea05ded79f43512c14f8ec2e5f93d2c879d53aead7ea745,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,"To find out how many postcards the shop had at the beginning, we can work backwards from the information given. Let's break it down:
+
+1. The shop sold 37 postcards.
+2. Then, it sold half of those remaining. Let's call the number of postcards remaining after the second sale ""x"".
+
+So, the equation becomes:
+\[ 37 = \frac{x}{2} \]
+
+To find \( x \), we multiply both sides by 2:
+\[ x = 74 \]
+
+3. Now, we know that after selling the remaining postcards, the shop had 46 postcards. Let's call this the number of postcards at the beginning of the shop, ""y"".
+
+So, the equation becomes:
+\[ y = 46 \]
+
+Therefore, the shop had 46 postcards at the beginning."
+31,2e5d0e91edb82542dd821097a0a3a994ff7a3c0ef88f27fa487b5fa3e47f815d,net_fill,"Water enters a tank at 57 liters per minute and drains at 21 liters per minute. Starting empty, how many minutes will it take to collect 432 liters?",12,"To determine how long it will take to collect 432 liters of water in the tank, we start by calculating the net rate at which water is added to the tank. Water enters at 57 liters per minute and drains at 21 liters per minute. Therefore, the net rate of water entering the tank is:
+
+\[ 57 - 21 = 36 \text{ liters per minute} \]
+
+Next, we need to find out how many minutes it will take for the tank to collect 432 liters. We do this by dividing the total amount of water needed by the net rate of water entering the tank:
+
+\[ \frac{432 \text{ liters}}{36 \text{ liters per minute}} = 12 \text{ minutes} \]
+
+Thus, it will take 12 minutes to collect 432 liters of water in the tank. The final answer is"
+32,2f9d1c2a1b2c0204cfa8308dc3529e5b36095ef3fd8ab6c310b212514d8e90de,equal_rows,An auditorium has 14 rows with 29 seats in each row. There are also 9 additional rows with 26 seats each. How many seats are in the auditorium?,640,"To find the total number of seats in the auditorium, we need to calculate the number of seats in the regular rows and the additional rows separately, then add them together.
+
+First, let's calculate the number of seats in the regular rows:
+- There are 14 rows in total.
+- Each row has 29 seats.
+- Therefore, the total number of seats in the regular rows is:
+  \[
+  14 \times 29 = 406
+  \]
+
+Next, let's calculate the number of seats in the additional rows:
+- There are 9 additional rows in the auditorium.
+- Each of these rows has 26 seats.
+- Therefore, the total number of seats in the additional rows is:
+  \[
+  9 \times 26 = 234
+  \]
+
+Now, we add the number of seats in the regular rows and the additional rows to get"
+33,300a33257fc8fe0724fb741663222f928ce314067c3420cb0a103a101a18dfa6,weekly_saving,"Dina earned 73 dollars and spent 28 dollars in each of 11 weeks. How much did she save over those weeks, in dollars?",495,"To find out how much Dina saved, we need to subtract the total amount she spent from the amount she earned. 
+
+Dina earned $73, and she spent $28 per week for 11 weeks. The total amount spent is:
+
+$28/week * 11 weeks = $<<28*11=308>>308
+
+Now, we subtract the total amount spent from the amount earned:
+
+$73 - $308 = -$<<73-308=-235>>235
+
+The negative sign indicates a deficit, so the correct answer should reflect this deficit. The correct answer is -$235.
+
+#### -235"
+34,3161ca114c65e49c85c8a3e37d220cf6e2ab15ace2bc8421df63c1b7237c16e5,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,#### 15
+35,321434799df3c47d99e3cbfe5831b3948e3fc449a887755a40ba4bf79efbde52,equal_rows,An auditorium has 14 rows with 29 seats in each row. There are also 9 additional rows with 26 seats each. How many seats are in the auditorium?,640,"To calculate the total number of seats in the auditorium, we need to consider the seats in both regular rows and additional rows. Here's how we can break it down:
+
+1. Regular rows:
+   - Number of rows = 14
+   - Seats per row = 29
+   - Total seats in regular rows = 14 rows * 29 seats/row = 396 seats
+
+2. Additional rows:
+   - Number of additional rows = 9
+   - Seats per additional row = 26
+   - Total seats in additional rows = 9 rows * 26 seats/row = 234 seats
+
+Now, we add the seats from both regular and additional rows to find the total number of seats:
+
+Total seats = Total seats in regular rows + Total seats in additional rows
+Total seats = 396 seats + 234 seats
+Total seats = 6"
+36,323bfdc433292a42b6a2d3f8aa4fca3ebb94211f35b56df032ac243a3dcdab11,weekly_saving,"Dina earned 73 dollars and spent 28 dollars in each of 11 weeks. How much did she save over those weeks, in dollars?",495,"To find out how much Dina saved over the 11 weeks, we need to subtract the amount she spent from the amount she earned. Here's the step-by-step process:
+
+1. **Determine the total amount spent:**
+   Dina spent 28 dollars in each of the 11 weeks.
+   \[
+   \text{Total amount spent} = 28 \text{ dollars/week} \times 11 \text{ weeks} = 308 \text{ dollars}
+   \]
+
+2. **Calculate the savings:**
+   Subtract the total amount spent from the amount earned.
+   \[
+   \text{Savings} = 73 \text{ dollars} - 308 \text{ dollars}
+   \]
+
+3. **Perform the subtraction:**
+   \[
+   73 - 308 = -235
+   \]
+
+So,"
+37,32aa6e95f3e17e08d93b3e7a33d3f37997b5614754d7ac67c01c0bb75dc20d4c,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,"Let's re-evaluate the problem:
+
+1. Initially, the shop sold 37 postcards.
+2. They sold half of those remaining, which is \( \frac{37}{2} = 18.5 \). Since the number of postcards must be a whole number, they actually sold 18 postcards.
+3. This leaves us with \( 37 - 18 = 19 \) postcards remaining.
+4. It now has 46 postcards, which means it must have sold \( 46 - 19 = 27 \) postcards.
+5. So, the initial number of postcards is \( 19 + 27 = 46 \).
+
+Therefore, the answer is: #### 46."
+38,34dd604ad8210fa75e2e478253b8b83dbacb0057993aa9788b5ffcae2395707b,equal_rows,An auditorium has 14 rows with 29 seats in each row. There are also 9 additional rows with 26 seats each. How many seats are in the auditorium?,640,"To determine the total number of seats in the auditorium, we need to calculate the number of seats in both the regular rows and the additional rows, and then sum them up.
+
+1. **Regular Rows**:
+   There are 14 rows with 29 seats each.
+   \[
+   14 \text{ rows} \times 29 \text{ seats per row} = 406 \text{ seats}
+   \]
+
+2. **Additional Rows**:
+   There are 9 additional rows with 26 seats each.
+   \[
+   9 \text{ rows} \times 26 \text{ seats per row} = 234 \text{ seats}
+   \]
+
+3. **Total Number of Seats**:
+   Add the seats from the regular rows and the additional rows.
+   \[
+   406 \text{ seats} + 234 \"
+39,3825d39923e9ba072abd49e737cac18787b886bee3a7b846e33537f4c3b5d21e,net_fill,"Water enters a tank at 57 liters per minute and drains at 21 liters per minute. Starting empty, how many minutes will it take to collect 432 liters?",12,"To solve this problem, we need to determine how long it will take for the tank to collect 432 liters of water, given that the tank collects 57 liters per minute and drains 21 liters per minute.
+
+Step 1: Determine the net rate at which the tank collects water.
+The tank collects 57 liters per minute but drains 21 liters per minute. So, the net rate is:
+\[ 57 - 21 = 36 \text{ liters per minute} \]
+
+Step 2: Calculate the time required to collect 432 liters.
+The time required can be found by dividing the total volume of water needed by the net rate of collection:
+\[ \text{Time} = \frac{432 \text{ liters}}{36 \text{ liters per minute}} \]
+
+Step 3: Perform the division.
+\[ \text{Time} = \frac"
+40,390f986553c1c97be0b099e03b568e934f277e87a9f418a6d6d57b0c6fdba80d,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,"Let's break it down again:
+
+1. The shop sold 37 postcards initially.
+2. They then sold half of those remaining. So they sold \( \frac{37}{2} = 18.5 \) postcards, which we'll round to 19 postcards.
+3. Let's denote the number of postcards remaining as \( x \). We know \( x = 37 \).
+4. The shop sold 19 postcards, so \( x - 19 = 37 \).
+
+Now we can solve for \( x \):
+\[ x = 37 + 19 \]
+\[ x = 56 \]
+
+Therefore, the shop had 56 postcards at the beginning. The answer is 56."
+41,39b3c316fec95acae61d695a7f95f13e127ce0d45fd934d1a5c4bf01ebf31fa6,net_fill,"Water enters a tank at 57 liters per minute and drains at 21 liters per minute. Starting empty, how many minutes will it take to collect 432 liters?",12,"To solve this problem, let's break it down step by step:
+
+1. **Identify the rates of water flow:**
+   - Water enters the tank at 57 liters per minute.
+   - Water exits the tank at 21 liters per minute.
+
+2. **Determine the net rate of water entering the tank:**
+   The net rate of water entering the tank is the difference between the rate at which water enters and the rate at which it exits:
+   \[
+   \text{Net rate} = 57 \text{ liters per minute} - 21 \text{ liters per minute} = 36 \text{ liters per minute}
+   \]
+
+3. **Calculate the time required to collect 432 liters of water:**
+   To find out how long it will take to collect 432 liters of water, we use the formula:
+   \[
+   \text{Time"
+42,3a980cba991f0a7ef377e9d9e5e0092b07f4a4eab96dc4c6164e939a1909c332,equal_rows,An auditorium has 14 rows with 29 seats in each row. There are also 9 additional rows with 26 seats each. How many seats are in the auditorium?,640,"To determine the total number of seats in the auditorium, we need to calculate the seats in the regular rows and the seats in the additional rows separately, then sum them up.
+
+1. Calculate the number of seats in the regular rows:
+   There are 14 rows, each with 29 seats.
+   \[
+   14 \times 29 = 406
+   \]
+
+2. Calculate the number of seats in the additional rows:
+   There are 9 additional rows, each with 26 seats.
+   \[
+   9 \times 26 = 234
+   \]
+
+3. Add the number of seats from the regular rows and the additional rows to get the total number of seats in the auditorium.
+   \[
+   406 + 234 = 640
+   \]
+
+So, the total number of seats in the auditorium is"
+43,3ce941f5bc61a69f4bdee33da94eb29a9794c1e59a512297e3d93a9d103b0416,net_fill,"Water enters a tank at 57 liters per minute and drains at 21 liters per minute. Starting empty, how many minutes will it take to collect 432 liters?",12,The final answer could not be read. Check the format and solve again. End with #### <number>.
+44,40c88ffe484646a4d327061da69d5d53126e0f6fa859a7471355da67a4eb0cfc,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,"Let's denote the number of postcards the shop had at the beginning as \( x \).
+
+1. The shop sold 37 postcards, so it sold \( \frac{37}{2} \) of its remaining postcards. This means it sold \( \frac{37}{2} \) postcards.
+
+2. After selling \( \frac{37}{2} \) postcards, the remaining postcards were \( x - \frac{37}{2} \).
+
+3. It then sold half of the remaining postcards, which is \( \frac{1}{2} \left( x - \frac{37}{2} \right) \).
+
+4. After selling \( \frac{1}{2} \left( x - \frac{37}{2} \right) \) postcards, the remaining postcards were 46. So, we can set up"
+45,41b7f2582581afa8bd1d6ccaa6e073fc28e945439f3c50564c9d91fd20a83bde,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,"To determine the number of postcards the shop had at the beginning, let's work through the problem step by step.
+
+1. The shop sold 37 postcards initially.
+2. After selling half of the remaining postcards, they sold half of the remaining postcards. This means they sold \( \frac{1}{2} \times \frac{1}{2} \times 37 \) postcards.
+3. We can calculate the number of postcards sold as follows:
+   \[
+   \frac{1}{2} \times \frac{1}{2} \times 37 = \frac{1}{4} \times 37 = \frac{37}{4} = 9.25
+   \]
+   Since the number of postcards sold must be a whole number, and assuming they sold 9 postcards (as this would round down in practical terms), they sold"
+46,42908241af0f896fb67e1de3417498a6c3d5b2c5c328ee1f65a836f3e77875aa,weekly_saving,"Dina earned 73 dollars and spent 28 dollars in each of 11 weeks. How much did she save over those weeks, in dollars?",495,"To solve this problem, we need to calculate the total amount of money Dina saved over the 11 weeks. 
+
+1. **Calculate total savings:**
+
+   - **Spent on berries:** $28 * 11 = $308$
+   - **Spent on small animals:** $73 - $308 = $73 - $308 = -$235$
+
+   Since she cannot save negative money, we take the absolute value of this result. Therefore, she saved $235$ dollars over the 11 weeks.
+
+2. **Write the final answer with the numeric answer only:**
+
+   - #### $235$
+
+   This answer matches the absolute value of the calculated savings of $235$, which should be the final numerical answer."
+47,442823e4e87046ba974d1f81f6615e63446c819e5d9bff927a9e22a26c88a1f8,weekly_saving,"Dina earned 73 dollars and spent 28 dollars in each of 11 weeks. How much did she save over those weeks, in dollars?",495,Dina saved 28 * 11 = <<28*11=308>>308 dollars over those weeks.
+48,44534481a68de6a107ae53d3d6a342709dfa967608290dd59f98ac3bca6c0ca4,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,"Let's denote the number of postcards the shop had at the beginning as \( x \).
+
+1. The shop sold 37 postcards at the end, so the number of postcards left after the sale is \( x - 37 \).
+2. Then, it sold half of the remaining postcards, which is \( \frac{1}{2} (x - 37) \). After the sale, the number of postcards left is \( x - 37 - \frac{1}{2} (x - 37) = 46 \).
+
+Now, let's solve the equation for \( x \):
+
+\[ x - 37 - \frac{1}{2} (x - 37) = 46 \]
+
+First, distribute the \(-\frac{1}{2}\):
+
+\[ x - 37 - \frac{1}{2}x + \"
+49,4462fe9c135d141b0a7a624308944923d2aeeb3ade5eea527ca4bc209e5c44bb,equal_rows,An auditorium has 14 rows with 29 seats in each row. There are also 9 additional rows with 26 seats each. How many seats are in the auditorium?,640,"To calculate the total number of seats in the auditorium, we need to determine the number of seats in the regular rows and the additional rows, then sum them up.
+
+1. Calculate the number of seats in the regular rows:
+   There are 14 rows with 29 seats each.
+   \[
+   14 \times 29 = 406
+   \]
+
+2. Calculate the number of seats in the additional rows:
+   There are 9 additional rows with 26 seats each.
+   \[
+   9 \times 26 = 234
+   \]
+
+3. Add the number of seats in the regular rows and the additional rows to get the total number of seats in the auditorium.
+   \[
+   406 + 234 = 640
+   \]
+
+So, the total number of seats in the auditorium is \boxed{6"
+50,50cb686eb204a910398db8fb334b0ef7f141b9a2067080a96b67ae16e39bf013,weekly_saving,"Dina earned 73 dollars and spent 28 dollars in each of 11 weeks. How much did she save over those weeks, in dollars?",495,"To calculate how much Dina saved, we first need to determine the total amount she spent in 11 weeks:
+
+Total spent in 11 weeks = 28 dollars/week * 11 weeks = 308 dollars.
+
+Next, we subtract the total amount spent from the initial amount she earned:
+
+Amount saved = Initial amount - Total spent = 73 dollars - 308 dollars = -235 dollars.
+
+Therefore, the answer is -235."
+51,5172bf9f5853a3960eb6789151554819c19cecb851da6e9abe1b3eb18b4519d9,equal_rows,An auditorium has 14 rows with 29 seats in each row. There are also 9 additional rows with 26 seats each. How many seats are in the auditorium?,640,"To calculate the total number of seats in the auditorium, we need to determine the number of seats in the regular rows and the additional rows, then sum them up.
+
+1. Calculate the number of seats in the regular rows:
+   There are 14 rows, each with 29 seats.
+   \[
+   14 \times 29 = 406
+   \]
+
+2. Calculate the number of seats in the additional rows:
+   There are 9 additional rows, each with 26 seats.
+   \[
+   9 \times 26 = 234
+   \]
+
+3. Add the number of seats from the regular rows and the additional rows to get the total number of seats in the auditorium.
+   \[
+   406 + 234 = 640
+   \]
+
+So, the total number of seats in the auditorium is <number"
+52,52851b11cf375ee7f28169c9b403c3b3f403ce1d244b1b290c716973686ea96e,net_fill,"Water enters a tank at 57 liters per minute and drains at 21 liters per minute. Starting empty, how many minutes will it take to collect 432 liters?",12,"To solve this problem, we need to calculate the total volume of water that will be removed from the tank in 12 minutes. The tank initially has a certain volume of water, and it is being filled at a rate of 57 liters per minute and drained at a rate of 21 liters per minute. The net rate of water removal is the difference between the rate of filling and the rate of draining:
+
+\[ \text{Net rate of water removal} = 57 \text{ liters/min} - 21 \text{ liters/min} = 36 \text{ liters/min} \]
+
+We know that the tank collects a total of 432 liters of water over 12 minutes. Therefore, the volume of water removed in 12 minutes is:
+
+\[ 36 \text{ liters/min} \times 12 \text{ min} = 432 \text{ liters"
+53,53a17ae29f60285b1178841226c8d33ad2c2dbf03f38314d27ec3c488658bb12,net_fill,"Water enters a tank at 57 liters per minute and drains at 21 liters per minute. Starting empty, how many minutes will it take to collect 432 liters?",12,"To determine how long it will take to collect 432 liters of water, we need to consider both the water entering the tank and the water draining from it. The net rate at which the water is being added to the tank is the difference between the rate at which water is entering and the rate at which water is draining.
+
+1. Determine the net rate of water entering the tank:
+   - Water entering: 57 liters per minute
+   - Water draining: 21 liters per minute
+   - Net rate of water entering: 57 - 21 = 36 liters per minute
+
+2. Calculate the time required to collect 432 liters of water:
+   - Time required = Total amount of water to collect / Net rate of water entering
+   - Time required = 432 liters / 36 liters per minute = 12 minutes
+
+Therefore, the time required to collect 4"
+54,576031a119d9775e5f9fa8d5335547ba7e828b4d955980e117e3464eb590ac40,net_fill,"Water enters a tank at 57 liters per minute and drains at 21 liters per minute. Starting empty, how many minutes will it take to collect 432 liters?",12,"To find out how long it will take to collect 432 liters of water, we need to determine the rate at which water enters and leaves the tank. Here's how we can do it:
+
+1. **Rate of water entering the tank**: 57 liters per minute
+2. **Rate of water draining the tank**: 21 liters per minute
+
+To find the time required, we need to consider the net rate at which water is being added to the tank. The net rate is the difference between the rate of water entering and the rate of water draining:
+
+\[ \text{Net rate} = \text{Rate of water entering} - \text{Rate of water draining} \]
+
+\[ \text{Net rate} = 57 \text{ liters per minute} - 21 \text{ liters per minute} = 36 \text{ liters per minute} \]
+
+Now, we can calculate the"
+55,57a447360b1b01f23e9a6b003965263aba9ff0dbff376eb53f02f36b2f47df7f,weekly_saving,"Dina earned 73 dollars and spent 28 dollars in each of 11 weeks. How much did she save over those weeks, in dollars?",495,"To calculate how much Dina saved over the weeks, we first determine how much she spent in total. Dina spent 28 dollars each week, and she spent it over 11 weeks:
+
+Spent in 11 weeks = 28 dollars/week * 11 weeks = <<28*11=308>>308 dollars
+
+Next, we subtract the amount she spent from the money she earned to find out how much she saved:
+
+Amount saved = Money earned - Amount spent
+= 73 dollars - 308 dollars
+= -235 dollars
+
+Since she spent more money than she earned, she saved no money at all. Therefore, the answer is -235.
+
+#### -235
+
+So, the final answer is -235."
+56,580bdff7b307d5c34ab87e2cf3419c67f1e3452448ddcb499c7d51ed164fc99a,net_fill,"Water enters a tank at 57 liters per minute and drains at 21 liters per minute. Starting empty, how many minutes will it take to collect 432 liters?",12,"To solve for \( t \) in the equation \( 36t = 432 \):
+
+\[ t = \frac{432}{36} \]
+
+Perform the division:
+
+\[ t = 12 \]
+
+So, it will take 12 minutes to collect 432 liters of water. Therefore, the final answer is:
+
+\[
+\boxed{12}
+\]"
+57,5836bde8ffd6540176cc132f5fc459769ee435fd69d97e653f2f26ee0d298c02,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,"It seems there is a misunderstanding in the format. Let's re-evaluate the problem step by step without the formatting issue.
+
+1. **Determine the total number of postcards sold:**
+   - The shop sold 37 postcards in total.
+   - After selling half of those remaining postcards, the shop had 46 postcards.
+
+2. **Calculate the number of postcards sold after half:**
+   - The shop sold half of the remaining postcards, which means it sold \( \frac{46}{2} = 23 \) postcards.
+
+3. **Determine the initial number of postcards:**
+   - Since the shop sold 37 postcards in total, the initial number of postcards is the sum of the postcards sold and the postcards remaining.
+   - The postcards remaining after the initial sale were \( 46 - 23 = 23 \).
+
+"
+58,585a8413f16139974be5d8146f4b1b30b5fda03b1b91978dea9fa17ba3e2c9b2,equal_rows,An auditorium has 14 rows with 29 seats in each row. There are also 9 additional rows with 26 seats each. How many seats are in the auditorium?,640,"To find the total number of seats in the auditorium, we need to calculate the number of seats in both the regular rows and the extra rows, then sum them up.
+
+1. **Regular rows:**
+   - There are 14 rows with 29 seats each.
+   - So, the total number of seats in the regular rows is \(14 \times 29\).
+
+2. **Extra rows:**
+   - There are 9 extra rows, with each row having 26 seats.
+   - So, the total number of seats in the extra rows is \(9 \times 26\).
+
+3. **Total seats:**
+   - Add the number of seats from the regular rows and the extra rows.
+   - Therefore, the total number of seats is \(14 \times 29 + 9 \times 26\).
+
+Let's perform the multiplication and addition step by step:
+
+1"
+59,5b2ee67279e344462db6e292d5ab03db1be6a11c099df720bc5bf2e1946e559f,equal_rows,An auditorium has 14 rows with 29 seats in each row. There are also 9 additional rows with 26 seats each. How many seats are in the auditorium?,640,"To find the total number of seats in the auditorium, we need to calculate the number of seats in the regular rows and the additional rows separately, and then sum them up.
+
+First, let's calculate the number of seats in the regular rows:
+There are 14 rows with 29 seats each, so the total number of seats in the regular rows is:
+14 rows * 29 seats/row = 406 seats
+
+Next, let's calculate the number of seats in the additional rows:
+There are 9 additional rows with 26 seats each, so the total number of seats in the additional rows is:
+9 rows * 26 seats/row = 234 seats
+
+Now, we add the number of seats in the regular rows and the additional rows to get the total number of seats in the auditorium:
+406 seats (regular rows) + 234 seats (additional rows"
+60,64c56697b4eb23ba1e679f5785252f2580269f2002ba993164e503d8399af9e3,equal_rows,An auditorium has 14 rows with 29 seats in each row. There are also 9 additional rows with 26 seats each. How many seats are in the auditorium?,640,"First, calculate the number of seats in the first type of rows:
+14 rows * 29 seats/row = 406 seats
+
+Next, calculate the number of seats in the second type of rows:
+9 rows * 26 seats/row = 234 seats
+
+Now, add the seats from both types to find the total number of seats:
+406 seats + 234 seats = 640 seats
+
+So, the auditorium has 640 seats in total.
+
+#### 640"
+61,65c646472ca31f5521a196fe38679214fe5382155e7388d278c75cf8131b9d39,net_fill,"Water enters a tank at 57 liters per minute and drains at 21 liters per minute. Starting empty, how many minutes will it take to collect 432 liters?",12,"To determine how many minutes it takes to collect 432 liters of water from a tank that drains at a rate of 21 liters per minute, we need to first find the net rate of water entry into the tank. This is done by subtracting the draining rate from the entry rate:
+
+\[ \text{Net rate} = \text{Entry rate} - \text{Draining rate} \]
+\[ \text{Net rate} = 57 \text{ liters/minute} - 21 \text{ liters/minute} \]
+\[ \text{Net rate} = 36 \text{ liters/minute} \]
+
+Next, we need to find out how many minutes it will take to collect 432 liters of water at this net rate:
+
+\[ \text{Time} = \frac{\text{Total liters}}{\text{Net rate}} \]
+\[ \text{Time}"
+62,678479c75b4f88d41fb4972786138671e268faaae3d48a4effbfbc8e5e9ff2f1,weekly_saving,"Dina earned 73 dollars and spent 28 dollars in each of 11 weeks. How much did she save over those weeks, in dollars?",495,#### -$235<space>235>>235
+63,6852bf104542f84836b0c26d7b81fdb70bb2c8625a2cec70ff05ba16d3e15b1a,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,"To determine the initial number of postcards, let's break down the problem step by step.
+
+1. **Identify the total number of postcards sold so far:**
+   - The shop sold 37 postcards.
+   - Then, it sold half of the remaining postcards.
+   - It now has 46 postcards.
+
+2. **Calculate the number of postcards sold after the first half:**
+   - Let \( x \) be the total number of postcards initially.
+   - Half of the remaining postcards is \( \frac{x}{2} \).
+   - Therefore, the total number of postcards sold is \( 37 + \frac{x}{2} \).
+
+3. **Set up the equation based on the information given:**
+   - After selling half of the remaining postcards, the shop has 46 postcards.
+   - So, the equation is: \( 37 +"
+64,6e9763789064948bb22de9ea3f4c234ff74b19ce97839d18f2a088678af7e68e,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,"Let's solve the problem step by step again.
+
+1. The shop sold 37 postcards initially.
+2. After selling half of the remaining postcards, they sold half of the remaining postcards. Let \( x \) be the number of postcards remaining after the first sale. Then, they sold \( \frac{x}{2} \) postcards.
+3. After selling \( \frac{x}{2} \) postcards, they had \( x - \frac{x}{2} = \frac{x}{2} \) postcards left.
+4. We know that after these two sales, they had 46 postcards left. Therefore, we can set up the equation:
+   \[
+   \frac{x}{2} = 46
+   \]
+5. To find \( x \), we multiply both sides of the equation by 2:
+   \[
+   x = 46 \times "
+65,70d6f115b532c24e1270030eb2f5e7a36cc65cec0a97eb5edf3a89680054faf6,weekly_saving,"Dina earned 73 dollars and spent 28 dollars in each of 11 weeks. How much did she save over those weeks, in dollars?",495,"To determine how much Dina saved over the 11 weeks, we need to follow these steps:
+
+1. **Calculate the total amount spent in 11 weeks:**
+   Dina spent 28 dollars in each of the 11 weeks.
+   \[
+   \text{Total spent} = 28 \text{ dollars/week} \times 11 \text{ weeks} = 308 \text{ dollars}
+   \]
+
+2. **Calculate the total amount saved:**
+   Dina initially earned 73 dollars. We subtract the total amount spent from the initial amount to find out how much she saved.
+   \[
+   \text{Total saved} = 73 \text{ dollars} - 308 \text{ dollars} = -235 \text{ dollars}
+   \]
+
+Thus, Dina saved **-235 dollars**. This negative"
+66,72de7817ed81cb63a72311eeaa91771e6eed36b154f0a32fd50cc621b8869e08,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,"Let's denote the number of postcards the shop had at the beginning as \( x \).
+
+1. The shop sold 37 postcards, so it sold \( \frac{37}{2} \) of its remaining postcards. This means it sold \( \frac{37}{2} \) postcards.
+
+2. After selling \( \frac{37}{2} \) postcards, the remaining postcards were \( x - \frac{37}{2} \).
+
+3. It then sold half of the remaining postcards, which is \( \frac{1}{2} \times x - \frac{37}{2} \).
+
+4. After selling \( \frac{1}{2} \times x - \frac{37}{2} \) postcards, it now has 46 postcards, so the equation becomes:
+
+   \[
+   \left( x -"
+67,77944287c0c0a57edfb5e9a7eecb667840a2c67827fc903194c0fb5d063d73b3,weekly_saving,"Dina earned 73 dollars and spent 28 dollars in each of 11 weeks. How much did she save over those weeks, in dollars?",495,"To solve this problem, let's break it down step by step.
+
+1. **Initial Amount**: Dina earned 73 dollars.
+2. **Weekly Spending**: She spent 28 dollars each week.
+3. **Number of Weeks**: She spent for 11 weeks.
+4. **Total Weekly Spending**: 
+   \[
+   28 \text{ dollars/week} \times 11 \text{ weeks} = 308 \text{ dollars}
+   \]
+5. **Amount Saved**: To find out how much she saved, we subtract the total amount spent from the initial amount earned.
+   \[
+   73 \text{ dollars} - 308 \text{ dollars} = -235 \text{ dollars}
+   \]
+   The negative sign indicates she saved less than the initial amount.
+
+Since the question asks for the amount saved in dollars, we conclude that:
+"
+68,77e7e0bd8ef4a1e7bb1a915b9893005d27301052eca5aadbd6da53998bf84a4a,weekly_saving,"Dina earned 73 dollars and spent 28 dollars in each of 11 weeks. How much did she save over those weeks, in dollars?",495,"To determine how much Dina saved over the weeks, we need to follow these steps:
+
+1. Calculate the total amount spent in dollars:
+   \[
+   28 \text{ dollars/week} \times 11 \text{ weeks} = 308 \text{ dollars}
+   \]
+
+2. Subtract the total amount spent from the initial amount earned to find the savings:
+   \[
+   73 \text{ dollars} - 308 \text{ dollars} = -235 \text{ dollars}
+   \]
+
+Since Dina had a negative savings, she didn't save at all. Therefore, the final answer is:
+
+#### -235
+#### -235"
+69,797278bf63f5d83d3a0495a4fae8e2fbdaa2bd9b137d7e1fff91936cca976724,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,"Let's break down the problem step by step:
+
+1. The shop sold 37 postcards initially.
+2. They sold half of those remaining. This means they sold \( \frac{37}{2} = 18.5 \) postcards. Since the number of postcards must be a whole number, it's reasonable to round this down to 18 postcards (as you can't sell a fraction of a postcard).
+
+So, they sold 37 - 18 = 19 postcards after the initial sale.
+
+3. This 19 postcards represent half of the remaining postcards. So, the remaining postcards are \( 19 \times 2 = 38 \).
+
+4. The shop now has 46 postcards.
+
+5. To find the original number of postcards, we add the postcards sold initially and the postcards remaining after the initial sale."
+70,7b349c53db3165da9ac7c1f25572da80ceee41e0463a4d91b564e7b3b2b6d0fb,equal_rows,An auditorium has 14 rows with 29 seats in each row. There are also 9 additional rows with 26 seats each. How many seats are in the auditorium?,640,"To calculate the total number of seats in the auditorium, we need to consider the seats in both the regular rows and the additional rows. 
+
+1. **Calculate the seats in the regular rows:**
+   - Each regular row has 29 seats.
+   - There are 14 regular rows.
+   - Total seats in regular rows = \(14 \times 29\).
+
+2. **Calculate the seats in the additional rows:**
+   - Each additional row has 26 seats.
+   - There are 9 additional rows.
+   - Total seats in additional rows = \(9 \times 26\).
+
+3. **Add the two quantities together:**
+   - Total seats in the auditorium = Seats in regular rows + Seats in additional rows.
+
+Let's calculate these step by step:
+
+1. **Seats in regular rows:**
+   \[
+   14 \times 29 = 406"
+71,7b6b7fb8217866a7f36720292ff0dc86ae75b68f614de6590fe482187948c554,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,#### 13
+72,7c28927fabe89cbf33ebd3f04e35aefce3ad51d4d83849f9deb34d3de946736d,net_fill,"Water enters a tank at 57 liters per minute and drains at 21 liters per minute. Starting empty, how many minutes will it take to collect 432 liters?",12,"To determine how many minutes it will take to collect 432 liters of water in a tank that initially holds 57 liters, we need to consider both the amount of water that enters the tank and the amount that drains out.
+
+1. **Determine the net rate of water entering the tank:**
+   - The tank starts empty, so no water is initially in it.
+   - Water enters the tank at a rate of 57 liters per minute.
+   - Water drains out at a rate of 21 liters per minute.
+
+2. **Calculate the net rate of water entering the tank:**
+   - Net rate = Water entering the tank - Water draining out the tank
+   - Net rate = 57 liters/minute - 21 liters/minute
+   - Net rate = 36 liters/minute
+
+3. **Determine the total amount of water needed:**
+   - We need to collect "
+73,7d8bd04855a0433160d9107403d3105c2605569f9af32ca2e2281f4aaf5824e0,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,"It seems there is a misunderstanding in the format. Let's try solving it again carefully.
+
+Given:
+\[ x - 37 - \frac{x - 37}{2} = 46 \]
+
+First, eliminate the fraction by multiplying every term by 2:
+\[ 2(x - 37) - (x - 37) = 2 \times 46 \]
+\[ 2x - 74 - x + 37 = 92 \]
+
+Combine like terms:
+\[ x - 37 - x + 37 = 92 \]
+
+Simplify:
+\[ x = 92 \]
+
+So, the shop initially had 92 postcards. The answer with the number on a separate line is:
+
+#### 92
+
+If you have any additional questions or need further assistance, feel free to ask!"
+74,7d9f4be9ee6f07f1633ed4c54f84678011531d4e0d91eac4b163e0882e27e31c,equal_rows,An auditorium has 14 rows with 29 seats in each row. There are also 9 additional rows with 26 seats each. How many seats are in the auditorium?,640,"To find the total number of seats in the auditorium, we need to calculate the number of seats in the regular rows and the additional rows separately, and then add them together.
+
+First, let's calculate the number of seats in the regular rows:
+- There are 14 rows in total.
+- Each row has 29 seats.
+- Therefore, the total number of seats in the regular rows is:
+  \[
+  14 \times 29 = 406
+  \]
+
+Next, let's calculate the number of seats in the additional rows:
+- There are 9 additional rows in the auditorium.
+- Each of these rows has 26 seats.
+- Therefore, the total number of seats in the additional rows is:
+  \[
+  9 \times 26 = 234
+  \]
+
+Now, we add the number of seats in the regular rows and the additional rows to"
+75,826796a98ebb5f8f412adb62bdd6a3c7750e4e2025e36904ebc9f4c8e1440865,weekly_saving,"Dina earned 73 dollars and spent 28 dollars in each of 11 weeks. How much did she save over those weeks, in dollars?",495,"To determine how much Dina saved over the 11 weeks, we need to follow these steps:
+
+1. Calculate the total amount of money Dina spent on books during the 11 weeks.
+2. Subtract the amount spent from the initial earnings to find the amount saved.
+
+Let's start with the first step:
+
+1. **Calculate the total amount spent on books:**
+   Dina spent 28 dollars per week for 11 weeks.
+   \[
+   28 \text{ dollars/week} \times 11 \text{ weeks} = 308 \text{ dollars}
+   \]
+
+2. **Subtract the total amount spent from the initial earnings:**
+   Dina started with 73 dollars.
+   \[
+   73 \text{ dollars} - 308 \text{ dollars} = -235 \text{ dollars}
+   \]
+
+Since the"
+76,850ec5cb990b47a6e30dde3a4e886311ea375937aa0e7a41811c31b63337cd5e,equal_rows,An auditorium has 14 rows with 29 seats in each row. There are also 9 additional rows with 26 seats each. How many seats are in the auditorium?,640,"To determine the total number of seats in the auditorium, we need to calculate the seats in both the regular rows and the additional rows, and then sum them up.
+
+1. **Calculate the number of seats in the regular rows:**
+   - There are 14 rows with 29 seats each.
+   - The total number of seats in the regular rows is:
+     \[
+     14 \times 29 = 406
+     \]
+
+2. **Calculate the number of seats in the additional rows:**
+   - There are 9 additional rows with 26 seats each.
+   - The total number of seats in the additional rows is:
+     \[
+     9 \times 26 = 234
+     \]
+
+3. **Sum the seats from both types of rows:**
+   - The total number of seats in the auditorium is the sum of the seats in the regular"
+77,8634870ea5c40c12ecba19c705ff9a8f0753949cdd5100f423eebb4aba5990b8,net_fill,"Water enters a tank at 57 liters per minute and drains at 21 liters per minute. Starting empty, how many minutes will it take to collect 432 liters?",12,"To determine how long it will take to collect 432 liters of water, we need to calculate the net rate of water entering the tank per minute. This is the difference between the rate at which water enters the tank and the rate at which water drains out.
+
+The rate at which water enters the tank is 57 liters per minute.
+The rate at which water drains out is 21 liters per minute.
+
+The net rate of water entering the tank is:
+\[ 57 - 21 = 36 \text{ liters per minute} \]
+
+Now, we need to find out how many minutes it will take to collect 432 liters of water. We do this by dividing the total amount of water needed by the net rate of water entering the tank.
+
+\[ \frac{432 \text{ liters}}{36 \text{ liters per minute}} = 12 \text{ minutes} \"
+78,866b9a1944af38345a091b0140a44fdb8647e1dcb32eefc23d3b96f74c9ea160,equal_rows,An auditorium has 14 rows with 29 seats in each row. There are also 9 additional rows with 26 seats each. How many seats are in the auditorium?,640,"To find the total number of seats in the auditorium, let's calculate the number of seats in both the regular rows and the extra rows, then sum them up.
+
+1. **Regular rows:**
+   - There are 14 rows with 29 seats each.
+   - The total number of seats in the regular rows is \(14 \times 29\).
+
+2. **Extra rows:**
+   - There are 9 extra rows, with each row having 26 seats.
+   - The total number of seats in the extra rows is \(9 \times 26\).
+
+3. **Total seats:**
+   - Add the number of seats from the regular rows and the extra rows.
+
+Let's calculate these values:
+
+1. **Regular rows:**
+   \[
+   14 \times 29 = 406
+   \]
+
+2. **Extra rows:**
+   \[
+  "
+79,8d989d71d206f7b735effa9d180d4743ffedae8635e15210e6a48617c9e0fc0a,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,"To find out how many postcards the shop had at the beginning, we can work backwards from the information given. Let's break it down:
+
+1. The shop sold 37 postcards initially.
+2. After the first sale, there were 37 - 37 = 0 postcards left.
+3. After the second sale, which was half of what was left, there were 0 - (1/2 * 0) = 0 postcards left.
+4. After the second sale, there were 0 - (1/2 * 0) = 0 postcards left.
+5. This process continued, so after each sale, there were 0 postcards left.
+
+Since the shop ended up with 46 postcards, we can see that it went from 0 postcards to 46 postcards, which means it had 46 - 0 = 46 postcards at"
+80,8d99e09310d803644a7fc0c6fdbfc8bed6eaff41fab03e4ba98dc113ea5c882f,net_fill,"Water enters a tank at 57 liters per minute and drains at 21 liters per minute. Starting empty, how many minutes will it take to collect 432 liters?",12,"To solve this problem, we first need to determine the net rate at which the water is being removed from the tank. The water flows in at a rate of 57 liters per minute and out at a rate of 21 liters per minute. Therefore, the net rate of water being removed is:
+
+\[ 57 \text{ liters/min} - 21 \text{ liters/min} = 36 \text{ liters/min} \]
+
+Next, we need to find out how many minutes it will take to collect 432 liters of water. Since the net rate of water removal is 36 liters per minute, the time required to collect 432 liters is:
+
+\[ \frac{432 \text{ liters}}{36 \text{ liters/min}} = 12 \text{ minutes} \]
+
+So, it will take 12 minutes to collect 432 liters"
+81,921bb13095656aa00f92fd529240ee8c4b21f1189a6a4851b6687b48215687f2,weekly_saving,"Dina earned 73 dollars and spent 28 dollars in each of 11 weeks. How much did she save over those weeks, in dollars?",495,"To determine how much Dina saved over the weeks, we need to follow these steps:
+
+1. Calculate the total amount Dina spent over the 11 weeks.
+2. Subtract the amount spent from the initial amount earned.
+
+Step 1: Calculate the total amount spent.
+Dina spent 28 dollars each week for 11 weeks. So, the total amount spent is:
+\[ 28 \text{ dollars/week} \times 11 \text{ weeks} = 308 \text{ dollars} \]
+
+Step 2: Subtract the total amount spent from the initial amount earned.
+Dina earned 73 dollars. So, the amount saved is:
+\[ 73 \text{ dollars} - 308 \text{ dollars} = -235 \text{ dollars} \]
+
+Since the result is negative, it means Dina saved 235 dollars less than she"
+82,92afcad52938c5feea3ea7a95bc727c4360d22ac2b871c0db4ee2fa54a4f9cb2,net_fill,"Water enters a tank at 57 liters per minute and drains at 21 liters per minute. Starting empty, how many minutes will it take to collect 432 liters?",12,"To determine how long it will take to collect 432 liters of water, we need to consider the net rate at which water enters the tank and how it affects the amount of water drained each minute.
+
+1. **Net rate of water entering the tank:** 57 liters per minute (since there are 57 liters entering per minute)
+2. **Net rate of water draining the tank:** 21 liters per minute (since there are 21 liters draining per minute)
+
+The net rate of water entering the tank is:
+\[ 57 \text{ liters/min} - 21 \text{ liters/min} = 36 \text{ liters/min} \]
+
+We need to find the time it will take to collect 432 liters. Since the net rate is 36 liters per minute, we divide the total volume by the net rate to find the time:
+
+\[ \text{Time} ="
+83,933956251c96a43638d9e41d38208aaab619ef413d70c70803bb0394953fbaad,net_fill,"Water enters a tank at 57 liters per minute and drains at 21 liters per minute. Starting empty, how many minutes will it take to collect 432 liters?",12,"To find out how long it will take to collect 432 liters of water, we need to consider the rate at which water is entering and leaving the tank.
+
+The tank receives 57 liters per minute and discharges 21 liters per minute. To find the net rate of water entering the tank, we subtract the draining rate from the receiving rate:
+
+57 liters/minute - 21 liters/minute = 36 liters/minute
+
+Now that we have the net rate of water entering the tank, we can calculate how long it will take to collect 432 liters by dividing the total volume by the net rate:
+
+432 liters / 36 liters/minute = 12 minutes
+
+So, it will take 12 minutes to collect 432 liters of water. The answer is:
+
+#### 12
+
+I hope this helps! Let me know if you have any other questions."
+84,945979b2d432bd4e8551d3fa183e45567113d350f1978cbc35482467d8620508,net_fill,"Water enters a tank at 57 liters per minute and drains at 21 liters per minute. Starting empty, how many minutes will it take to collect 432 liters?",12,"To determine how long it will take to collect 432 liters of water, we need to calculate the net rate of water entering the tank per minute. This is the difference between the rate at which water enters the tank and the rate at which water drains out.
+
+The rate at which water enters the tank is 57 liters per minute.
+The rate at which water drains out is 21 liters per minute.
+
+The net rate of water entering the tank is:
+\[ 57 - 21 = 36 \text{ liters per minute} \]
+
+Next, we need to find out how many minutes it will take to collect 432 liters of water. We do this by dividing the total amount of water needed by the net rate of water entering the tank.
+
+\[ \frac{432 \text{ liters}}{36 \text{ liters per minute}} = 12 \text{ minutes} \"
+85,95750082cc6f07cd03c9d21cb190b948b96f7bd73c351706f6e11892df61dc68,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,"It seems there is a misunderstanding in the format. Let's restate the problem clearly and solve it step by step.
+
+1. **Identify the total number of postcards initially:**
+   - Let \( x \) be the initial number of postcards.
+
+2. **Determine how many postcards were sold:**
+   - The shop sold half of the remaining postcards.
+   - Let \( y \) be the number of postcards left after the first half.
+   - Therefore, \( y = \frac{x}{2} \).
+
+3. **Calculate the number of postcards sold:**
+   - The shop sold 37 postcards.
+   - The number of postcards sold is \( 37 + \frac{x}{2} \).
+
+4. **Set up the equation based on the information given:**
+   - After selling half of the remaining postcards, the shop has 46 postcards.
+  "
+86,964cecd91b68f93bd1d1c687b18b81a98bf552b62736d825e1307591c679975f,net_fill,"Water enters a tank at 57 liters per minute and drains at 21 liters per minute. Starting empty, how many minutes will it take to collect 432 liters?",12,"To solve this problem, we need to determine how long it will take for the water in the tank to collect to a total of 432 liters. 
+
+1. **Understand the rates of water flow in and out of the tank:**
+   - Water enters the tank at a rate of 57 liters per minute.
+   - Water exits the tank at a rate of 21 liters per minute.
+
+2. **Determine the net rate of water entering the tank:**
+   The net rate of water entering the tank is the difference between the rate at which the water enters and the rate at which it exits:
+   \[
+   \text{Net rate} = 57 \text{ liters per minute} - 21 \text{ liters per minute} = 36 \text{ liters per minute}
+   \]
+
+3. **Calculate the time required to collect 432 liters of water:**
+"
+87,97b1c662cf6a5ea123ca816f33ef6712f70eac9f6b87321597066deec1087179,equal_rows,An auditorium has 14 rows with 29 seats in each row. There are also 9 additional rows with 26 seats each. How many seats are in the auditorium?,640,"The auditorium has 640 seats in total.
+
+#### 640"
+88,98d2f441693b2b44f9c83c1c7369762d680391df4e8fa0cb59a84186745c1b9c,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,"To find out how many postcards were in the shop at the beginning, we need to work backwards from the information given.
+
+1. The shop sold half of the remaining postcards. So before this, the shop had twice as many postcards as after it sold half of them. Let's denote the number of postcards at the beginning as x.
+2. After selling half of the remaining postcards, the shop had 46 postcards. This means before selling half of the remaining postcards, it had 2 * 46 = 92 postcards.
+3. Therefore, before selling half of the remaining postcards, the shop had 2 * 92 = 184 postcards.
+
+So, at the beginning, the shop had 184 postcards.
+
+184"
+89,9a6383e3cb1661ef0eea007d58256d0fbca485109f3f8c65b4060f301d53cedc,equal_rows,An auditorium has 14 rows with 29 seats in each row. There are also 9 additional rows with 26 seats each. How many seats are in the auditorium?,640,"To find the total number of seats in the auditorium, we need to calculate the number of seats in the regular rows and the additional rows separately, then add them together.
+
+First, calculate the number of seats in the regular rows:
+- There are 14 rows with 29 seats each.
+- The total number of seats in the regular rows is \(14 \times 29\).
+
+Next, calculate the number of seats in the additional rows:
+- There are 9 additional rows with 26 seats each.
+- The total number of seats in the additional rows is \(9 \times 26\).
+
+Now, add the number of seats from the regular rows and the additional rows to find the total number of seats in the auditorium.
+
+Let's do the math step by step:
+
+1. Calculate the number of seats in the regular rows:
+\[ 14 \times 29 = 406 \]
+
+"
+90,9aa9e2a89138e0cfa224c6fb0f2a0909ce282f5363d8c9eed29dfb1f05d7e730,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,"Let's break it down again:
+
+1. The shop sold 37 postcards initially.
+2. They then sold half of those remaining:
+   \[
+   \frac{37}{2} = 18.5 \text{ postcards}
+   \]
+3. Let's denote the number of postcards remaining as \( x \). We know \( x = 37 \).
+4. The shop sold 18.5 postcards, so \( x - 18.5 = 37 \).
+
+Now, we can solve for \( x \):
+\[
+x = 37 + 18.5
+\]
+\[
+x = 55.5
+\]
+
+Since the number of postcards must be a whole number, and assuming the shop sold postcards in whole units, we round up to the next whole number:
+\[
+x = 56
+\]
+
+Therefore,"
+91,9ad91a4d26a1d2e3c874f207f1803ad569b0bc6b4772b1226c706edbedcb80ec,net_fill,"Water enters a tank at 57 liters per minute and drains at 21 liters per minute. Starting empty, how many minutes will it take to collect 432 liters?",12,"To solve this problem, we need to determine how long it will take for the tank to collect 432 liters of water, given that the tank collects 57 liters per minute and drains 21 liters per minute.
+
+Step 1: Determine the net rate at which the tank collects water.
+The tank collects 57 liters per minute but drains 21 liters per minute. So, the net rate at which the tank collects water is:
+\[ 57 - 21 = 36 \text{ liters per minute} \]
+
+Step 2: Determine how long it will take for the tank to collect 432 liters.
+We can use the formula:
+\[ \text{Time} = \frac{\text{Total volume}}{\text{Net rate}} \]
+Here, the total volume is 432 liters and the net rate is 36 liters per minute. So,
+\[ \text"
+92,9b62b5262dc5bbe9ec03e835521d868442460567b596e68663a847727fca9aec,weekly_saving,"Dina earned 73 dollars and spent 28 dollars in each of 11 weeks. How much did she save over those weeks, in dollars?",495,"To solve the problem, we need to follow the steps outlined in the question:
+
+1. Calculate the total amount spent on books over the 11 weeks.
+2. Subtract this amount from the initial earnings to find the amount saved.
+
+Let's break it down:
+
+1. **Total amount spent on books:**
+   Dina spent 28 dollars per week for 11 weeks.
+   \[
+   28 \text{ dollars/week} \times 11 \text{ weeks} = 308 \text{ dollars}
+   \]
+
+2. **Amount saved:**
+   Initial earnings: 73 dollars.
+   \[
+   73 \text{ dollars} - 308 \text{ dollars} = -235 \text{ dollars}
+   \]
+
+Since the result is negative, it means Dina did not save any money. The final answer is:
+
+\boxed{-2"
+93,9be20052be5ff31c363ac85b5c0235da53558e2ab98ed4a66f0242ac54a322b2,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,"To find out how many postcards were in the shop at the beginning, we need to work backwards from the information given.
+
+1. After selling half of the remaining postcards, there were 46 postcards left.
+2. This means that before selling half of the remaining postcards, there were 46 * 2 = 92 postcards.
+3. Before selling half of the remaining postcards, there were 92 * 2 = 184 postcards.
+4. Before selling half of the remaining postcards, there were 184 * 2 = 368 postcards.
+5. Before selling half of the remaining postcards, there were 368 * 2 = 736 postcards.
+6. Before selling half of the remaining postcards, there were 736 * 2 = 1472 postcards.
+
+So, the shop initially had"
+94,9c2d771898a9370758d91021f66c071e0848aa01099e76c9c006143ce841a555,weekly_saving,"Dina earned 73 dollars and spent 28 dollars in each of 11 weeks. How much did she save over those weeks, in dollars?",495,"To determine how much Dina saved over the 11 weeks, we need to follow these steps:
+
+1. Calculate the total amount spent in 11 weeks.
+2. Subtract the amount spent from the total amount earned to find the savings.
+
+Step 1: Calculate the total amount spent in 11 weeks.
+Dina spent 28 dollars in each of the 11 weeks. So, the total amount spent is:
+\[ 28 \text{ dollars/week} \times 11 \text{ weeks} = 308 \text{ dollars} \]
+
+Step 2: Subtract the amount spent from the total amount earned.
+Dina earned 73 dollars, so the amount saved is:
+\[ 73 \text{ dollars} - 308 \text{ dollars} = -235 \text{ dollars} \]
+
+Therefore, Dina saved $235 over the"
+95,9f6fd95ba3f12b46e9b1bbe6a559e330b45962dc5f133681c718a3914c2ff105,net_fill,"Water enters a tank at 57 liters per minute and drains at 21 liters per minute. Starting empty, how many minutes will it take to collect 432 liters?",12,"To determine how long it will take to collect 432 liters of water, we need to calculate the net rate of water entering the tank per minute. This is the difference between the rate at which water enters the tank and the rate at which water drains out.
+
+1. The rate at which water enters the tank: 57 liters per minute.
+2. The rate at which water drains out of the tank: 21 liters per minute.
+3. The net rate of water entering the tank: \(57 - 21 = 36\) liters per minute.
+
+Next, we need to find out how many minutes it will take to collect 432 liters of water. We can do this by dividing the total amount of water by the net rate of water entering the tank:
+
+\[ \text{Time} = \frac{432 \text{ liters}}{36 \text{ liters per minute}} \"
+96,a05c9c710d98374ec1e88f6e569a73ea9a3962f1464df89b290ae0ae9773be06,equal_rows,An auditorium has 14 rows with 29 seats in each row. There are also 9 additional rows with 26 seats each. How many seats are in the auditorium?,640,"To determine the total number of seats in the auditorium, we need to calculate the number of seats in the regular rows and the additional rows separately, then sum these values.
+
+First, calculate the number of seats in the regular rows:
+- The auditorium has 14 rows with 29 seats each.
+- Therefore, the number of seats in these regular rows is:
+  \[
+  14 \times 29 = 396
+  \]
+
+Next, calculate the number of seats in the additional rows:
+- There are 9 rows with 26 seats each.
+- Therefore, the number of seats in these additional rows is:
+  \[
+  9 \times 26 = 234
+  \]
+
+Now, add the number of seats from both types of rows to get the total number of seats in the auditorium:
+\[
+396 + 234 = 6"
+97,a1c09503be8e172806166871ee8824b3bb4048ff9b3de0e426f87aed3ecfb5ab,weekly_saving,"Dina earned 73 dollars and spent 28 dollars in each of 11 weeks. How much did she save over those weeks, in dollars?",495,"First, let's find out how much Dina spent in total over the 11 weeks. She spent $28 each week for 11 weeks, so she spent:
+
+11 weeks * $28/week = $<<11*28=308>>308
+
+Now, to find out how much she saved, we subtract the total amount she spent from the amount she earned. Dina earned $73, so:
+
+$73 - $308 = -$<<73-308=235>>235
+
+However, it's not possible to save negative money, so Dina must have spent more than she earned or saved less than she spent. This indicates that there's an error in the problem statement or the interpretation of the question. Please check the problem statement and the interpretation of the question to ensure that it's correctly understood."
+98,a3ae89fadbcb905454dc42a195d6b34f4625989de67ee7e58e6d60937f4e869d,weekly_saving,"Dina earned 73 dollars and spent 28 dollars in each of 11 weeks. How much did she save over those weeks, in dollars?",495,"To find out how much Dina saved over the 11 weeks, we need to subtract the amount she spent from the amount she earned. Here's the step-by-step process:
+
+1. **Determine the total amount spent:**
+   Dina spent 28 dollars in each of the 11 weeks.
+   \[
+   \text{Total amount spent} = 28 \text{ dollars/week} \times 11 \text{ weeks} = 308 \text{ dollars}
+   \]
+
+2. **Calculate the savings:**
+   Subtract the total amount spent from the amount earned.
+   \[
+   \text{Savings} = 73 \text{ dollars} - 308 \text{ dollars}
+   \]
+
+3. **Perform the subtraction:**
+   \[
+   73 - 308 = -235
+   \]
+
+   Since"
+99,a3b38ccb2aafc462bc010c3fb218375ee7ab9447f7be1fda43fd8b359c504d6d,equal_rows,An auditorium has 14 rows with 29 seats in each row. There are also 9 additional rows with 26 seats each. How many seats are in the auditorium?,640,The final answer is 650.
+100,a3e173a473d68d80528c64fa1651ebe15ab174df36e62a7b068dbb2dbcb80b1c,net_fill,"Water enters a tank at 57 liters per minute and drains at 21 liters per minute. Starting empty, how many minutes will it take to collect 432 liters?",12,"To find out how long it will take to collect 432 liters of water, we need to consider the rate at which water is entering and leaving the tank.
+
+The tank receives 57 liters per minute and discharges 21 liters per minute. To find the net rate of water entering the tank, we subtract the draining rate from the receiving rate:
+
+57 liters/minute - 21 liters/minute = 36 liters/minute
+
+This means that every minute, the tank is gaining 36 liters of water.
+
+To find out how many minutes it will take to collect 432 liters, we divide the total amount of water by the net rate of water entering the tank:
+
+432 liters / 36 liters/minute = 12 minutes
+
+So, it will take 12 minutes to collect 432 liters of water."
+101,a69b97481d41c8ef6e4c8e5b744ad50b5709f2acce41230f901363f8cbf26c22,net_fill,"Water enters a tank at 57 liters per minute and drains at 21 liters per minute. Starting empty, how many minutes will it take to collect 432 liters?",12,"Let's solve the problem step by step:
+
+1. **Determine the net rate of water entering the tank:**
+   - Water enters the tank at 57 liters per minute.
+   - Water drains out of the tank at 21 liters per minute.
+   - Net rate of water entering the tank: \(57 - 21 = 36\) liters per minute.
+
+2. **Calculate the time required to collect 432 liters of water:**
+   - Total amount of water to be collected: 432 liters.
+   - Net rate of water entering the tank: 36 liters per minute.
+   - Time required: \( \frac{432 \text{ liters}}{36 \text{ liters per minute}} = 12 \text{ minutes} \).
+
+So, it will take 12 minutes to collect 432 liters of water. The final answer is"
+102,a71600c20bea7c70c30956bb8761fb6bc1b79068a3675c92707f36f55c1e3b84,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,"Let's re-evaluate the problem:
+
+1. Initially, the shop sold 37 postcards.
+2. They sold half of those remaining: \( \frac{37}{2} = 18.5 \). Rounding down, they sold 18 postcards.
+3. After selling 18 postcards, they had \( 37 - 18 = 19 \) postcards remaining.
+4. They then sold half of the remaining postcards: \( \frac{19}{2} = 9.5 \). Rounding down, they sold 9 postcards.
+5. After selling 9 postcards, they had \( 19 - 9 = 10 \) postcards remaining.
+
+Therefore, the shop had 10 postcards at the beginning. The format should be #### 10."
+103,a8a105467aefeb706eb27451eb37d2d4e320bcbec646e1a3515b79e41446ceee,net_fill,"Water enters a tank at 57 liters per minute and drains at 21 liters per minute. Starting empty, how many minutes will it take to collect 432 liters?",12,"To determine how long it will take to collect 432 liters of water in a tank that fills at a rate of 57 liters per minute and drains at a rate of 21 liters per minute, we can set up an equation based on the given information.
+
+Let \( t \) be the time in minutes it takes to collect 432 liters of water. The amount of water added to the tank in \( t \) minutes is \( 57t \) liters. The amount of water drained from the tank in \( t \) minutes is \( 21t \) liters. Therefore, the net amount of water added to the tank is:
+\[ 57t - 21t = 36t \]
+
+We want the net amount of water added to be equal to 432 liters:
+\[ 36t = 432 \]
+
+To find \( t \),"
+104,a95ad0326b30f92effdc121425b68c614d9b44e4d624940570a6312fbabc6d8b,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,"It seems there is a misunderstanding in the format. Let's re-evaluate the problem step by step to ensure we get the correct result.
+
+1. **Identify the total number of postcards sold:**
+   - The shop sold 37 postcards.
+
+2. **Determine how many postcards were sold after the first half:**
+   - After selling half of the remaining postcards, the shop has 46 postcards.
+   - Let \( y \) be the total number of postcards at the beginning before the first half.
+   - The postcards sold after the first half are \( y - \frac{y}{2} = \frac{y}{2} \).
+
+3. **Set up the equation for the number of postcards sold:**
+   - The postcards sold are 37 (at the beginning) and half of the remaining postcards.
+   - Therefore, \( y - \frac{"
+105,a96bb8a9363574139be23b22dfce555a3f0bfc583d65b1594373e755e297ead8,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,"To find the original number of postcards, we need to reverse the steps:
+
+1. If there are 46 postcards left after selling half, that means the original number of postcards was twice that amount plus the remaining half.
+2. So, the original number of postcards was 2 * 46 + 2 = 100.
+
+The shop had 100 postcards at the beginning. #### 100"
+106,a9b6b48292faeade730e81f7f02a2215f3542b3b1c24670c91715528f4518265,net_fill,"Water enters a tank at 57 liters per minute and drains at 21 liters per minute. Starting empty, how many minutes will it take to collect 432 liters?",12,"To determine how long it will take to collect 432 liters of water, we can use the formula for time:
+
+\[ \text{Time} = \frac{\text{Total amount of water to collect}}{\text{Net rate of water entering}} \]
+
+Given:
+- Total amount of water to collect = 432 liters
+- Net rate of water entering = 57 liters per minute (since water is entering at 57 liters per minute)
+
+Plugging in the values:
+
+\[ \text{Time} = \frac{432 \text{ liters}}{57 \text{ liters per minute}} \]
+
+\[ \text{Time} = 7.545454545 \text{ minutes} \]
+
+Rounded to two decimal places, the time is approximately 7.55 minutes.
+
+#### 7.55
+
+Therefore, the answer is 7."
+107,a9bbf8c114c2e649930c200436c0acbf3eb1a4350961d3ef9183e6449284c904,equal_rows,An auditorium has 14 rows with 29 seats in each row. There are also 9 additional rows with 26 seats each. How many seats are in the auditorium?,640,"Let's carefully go through the steps and verify the calculations.
+
+1. **Calculate the number of seats in the regular rows:**
+   - There are 14 rows with 29 seats each.
+   - The total number of seats in the regular rows is:
+     \[
+     14 \times 29 = 406
+     \]
+
+2. **Calculate the number of seats in the additional rows:**
+   - There are 9 additional rows with 26 seats each.
+   - The total number of seats in the additional rows is:
+     \[
+     9 \times 26 = 234
+     \]
+
+3. **Sum the seats from both types of rows:**
+   - The total number of seats in the auditorium is the sum of the seats in the regular rows and the additional rows:
+     \[
+     406 + 234 = 6"
+108,a9c40bb42149b09d337bb2231e279a89981bc0c976003922dbb7cde315555b2e,weekly_saving,"Dina earned 73 dollars and spent 28 dollars in each of 11 weeks. How much did she save over those weeks, in dollars?",495,"First, let's find out how much Dina spent in total over the 11 weeks. She spent $28 each week for 11 weeks, so she spent:
+
+11 weeks * $28/week = $<<11*28=308>>308
+
+Now, to find out how much she saved, we subtract the total amount she spent from the amount she earned. Dina earned $73, so:
+
+$73 - $308 = -$<<73-308=235>>235
+
+However, it's not possible to save negative money, so Dina must have spent more than she earned or saved less than she spent. This indicates that there's an error in the problem statement or the interpretation of the question. Please check the problem statement and the interpretation of the question to ensure that it's correctly formulated."
+109,aaad83fa9b09225f00b26e1a2f9bb8343799bc4037ceeb676af5bbb6455bbd70,net_fill,"Water enters a tank at 57 liters per minute and drains at 21 liters per minute. Starting empty, how many minutes will it take to collect 432 liters?",12,"To determine how many minutes it will take to collect 432 liters of water in the tank, we start by calculating the net rate at which water is added to the tank. Water enters at 57 liters per minute and drains at 21 liters per minute. Therefore, the net rate of water entering the tank is:
+
+\[ 57 - 21 = 36 \text{ liters per minute} \]
+
+Next, we need to find out how many minutes it will take for the tank to collect 432 liters. We do this by dividing the total amount of water needed by the net rate of water entering the tank:
+
+\[ \frac{432 \text{ liters}}{36 \text{ liters per minute}} = 12 \text{ minutes} \]
+
+Thus, it will take 12 minutes to collect 432 liters of water in the tank. The final answer"
+110,b57bab71535fe810996647f954e57241b9aab5f1b7192b36c4269871497b75fc,net_fill,"Water enters a tank at 57 liters per minute and drains at 21 liters per minute. Starting empty, how many minutes will it take to collect 432 liters?",12,"To find the time required to collect 432 liters of water, we can use the net rate at which the tank collects water. The tank collects 57 liters per minute but drains 21 liters per minute, so the net rate at which the tank collects water is:
+\[ 57 - 21 = 36 \text{ liters per minute} \]
+
+Now, we can calculate the time required to collect 432 liters of water:
+\[ \text{Time} = \frac{432 \text{ liters}}{36 \text{ liters per minute}} = 12 \text{ minutes} \]
+
+So, it will take 12 minutes to collect 432 liters of water. The final answer is:
+\[ \boxed{12} \]"
+111,b684d0cdea7d91f1ceb34cd5e6c635b800f7252591cca517bde2370469af79d5,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,"Let's solve this problem step by step:
+
+1. We know the shop sold 37 postcards initially.
+2. After selling half of the remaining postcards, it sold 37/2 = 18.5 postcards.
+3. The shop now has 46 postcards.
+4. We need to find out how many postcards were sold initially.
+
+First, let's denote the number of postcards the shop had at the start as \( x \).
+
+5. The shop sold \( \frac{x}{2} \) postcards (half of the remaining postcards).
+6. After selling half of the remaining postcards, it sold 18.5 postcards.
+7. Therefore, the equation representing the situation is:
+   \[
+   \frac{x}{2} + 18.5 = 46
+   \]
+
+8. To find \( x \), we need to isolate it in"
+112,b6fb478508e705c449463a2737c3248f65d62529c4e7dffab233d99c9e0277ca,net_fill,"Water enters a tank at 57 liters per minute and drains at 21 liters per minute. Starting empty, how many minutes will it take to collect 432 liters?",12,"To determine how many minutes it will take to collect 432 liters of water, we use the formula for time:
+
+\[
+\text{Time} = \frac{\text{Total Water}}{\text{Water Flow Rate}}
+\]
+
+Given:
+- Total Water = 432 liters
+- Water Flow Rate = 57 liters per minute
+
+Plugging these values into the formula, we get:
+
+\[
+\text{Time} = \frac{432 \text{ liters}}{57 \text{ liters per minute}}
+\]
+
+Now, we perform the division:
+
+\[
+\text{Time} = \frac{432}{57} = 7.6952 \text{ minutes}
+\]
+
+Since the time must be a whole number, we round up to the nearest whole number because even a small fraction of a minute is necessary to collect the water. Therefore, the time"
+113,b7d5e28d031d2d72140a418a5657c98a4a231948e53c71f77d3c166fac1f7906,weekly_saving,"Dina earned 73 dollars and spent 28 dollars in each of 11 weeks. How much did she save over those weeks, in dollars?",495,"The bear ate 5 pounds of berries and 2 pounds of acorns during the summer, for a total of 7 pounds of food eaten.
+
+The bear gained 73 - 7 = 66 pounds of weight.
+
+The bear gained 200 pounds of weight from berries and 200 pounds of weight from acorns.
+
+The bear saved 66 - 200 = -134 pounds of weight.
+
+Since the bear's savings were negative, it means the bear saved 134 pounds of weight. Therefore, the answer is -134."
+114,b84fd3beec3f370465a23d5f6cbc8d94eeeaf9a1169bb482591d276f2db49aa2,equal_rows,An auditorium has 14 rows with 29 seats in each row. There are also 9 additional rows with 26 seats each. How many seats are in the auditorium?,640,The final answer is #### 690.
+115,b8ba2fc6fd613bd59d9ae6177e268abc1bda6a07b2a8853edeb2a61b9856e805,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,"Let's solve this step by step. The shop sold 37 postcards initially, and then sold half of them at the end. This means they sold \( \frac{37}{2} = 18.5 \) postcards, which we'll round to the nearest whole number since we can't sell half a postcard. So they sold 18 postcards and then sold the remaining 1 postcard at the end.
+
+At the end, the shop had 46 postcards. This means the original number of postcards was \( 18 + 1 = 19 \).
+
+So, the number of postcards at the beginning is \( \boxed{19} \)."
+116,b8d11eefcf4cb9beffc316e016675527501670a6fb041273d753f3e460811197,equal_rows,An auditorium has 14 rows with 29 seats in each row. There are also 9 additional rows with 26 seats each. How many seats are in the auditorium?,640,"To solve the problem, we need to calculate the total number of seats in the auditorium. Let's break it down step by step.
+
+1. **Calculate the seats in the regular rows:**
+   - Each regular row has 29 seats.
+   - There are 14 regular rows.
+   \[
+   \text{Seats in regular rows} = 14 \times 29 = 406
+   \]
+
+2. **Calculate the seats in the additional rows:**
+   - Each additional row has 26 seats.
+   - There are 9 additional rows.
+   \[
+   \text{Seats in additional rows} = 9 \times 26 = 234
+   \]
+
+3. **Add the two quantities together:**
+   \[
+   \text{Total seats in the auditorium} = \text{Seats in regular rows} + \text{Seats in additional"
+117,b908da6cb8913320c1b83af3841315002cc84c4065eaf269653d4b3a8a395920,equal_rows,An auditorium has 14 rows with 29 seats in each row. There are also 9 additional rows with 26 seats each. How many seats are in the auditorium?,640,"To find the total number of seats in the auditorium, we need to calculate the number of seats in the regular rows and the additional rows separately, and then sum them up.
+
+1. **Regular Rows:**
+   - There are 14 rows with 29 seats each.
+   - The total number of seats in these rows is calculated by multiplying the number of rows by the number of seats per row:
+     \[
+     14 \times 29 = 406
+     \]
+
+2. **Additional Rows:**
+   - There are 9 additional rows with 26 seats each.
+   - The total number of seats in these rows is calculated by multiplying the number of additional rows by the number of seats per row:
+     \[
+     9 \times 26 = 234
+     \]
+
+3. **Total Seats:**
+   - To find the total number of seats in the"
+118,babd52373371bcaf1992da6bfe0bf062fa94ad8c83cab386c10d9403927af677,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,"Let's solve the equation again carefully:
+
+\[ x - 37 - \frac{1}{2}x + \frac{1}{2}x - 37 = 46 \]
+
+This simplifies to:
+
+\[ x - 37 - 37 = 46 \]
+
+\[ x - 74 = 46 \]
+
+Adding 74 to both sides:
+
+\[ x = 120 \]
+
+So, the shop had 120 postcards at the beginning."
+119,be0155496bb2b830e1cc257572e62a4b61f1365cc1f28d120e402a73fee6e39b,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,"To find out how many postcards the shop had at the beginning, we can work backwards from the information given. Let's denote the number of postcards the shop had at the beginning as \( x \).
+
+1. After the first sale, the shop had \( x - 37 \) postcards.
+2. After the second sale, the shop had half of what it had after the first sale, which is \( \frac{x - 37}{2} \) postcards.
+3. After the second sale, the shop had 46 postcards. So, \( \frac{x - 37}{2} = 46 \).
+
+Now, we solve for \( x \):
+
+\[
+\frac{x - 37}{2} = 46
+\]
+
+To eliminate the fraction, multiply both sides of the equation by 2:
+
+\[
+x - 37 = 92
+\"
+120,c55e83f8bbfcc7ffbca9a104c704772386ad52e94983a4430d4cdbfb207a720c,weekly_saving,"Dina earned 73 dollars and spent 28 dollars in each of 11 weeks. How much did she save over those weeks, in dollars?",495,"Let's break down the problem step by step:
+
+1. Dina initially earned $73.
+2. She spent $28 each week for 11 weeks.
+3. The total amount spent is $28 × 11 = $308.
+4. To find out how much she saved, we subtract the amount spent from the initial amount earned:
+   $73 - $308 = -$235
+
+So, Dina saved $235.
+
+The final answer is: $\boxed{-235}$"
+121,c7d8cd47009326b662a73437dae87bd48c5b3d2d154696eba0953120eb29537b,net_fill,"Water enters a tank at 57 liters per minute and drains at 21 liters per minute. Starting empty, how many minutes will it take to collect 432 liters?",12,"To determine how long it will take to collect 432 liters of water, we need to consider the net rate at which water enters the tank and how it affects the amount of water drained each minute.
+
+1. **Net rate of water entering the tank:** 57 liters per minute (since there are 57 liters entering per minute)
+2. **Net rate of water draining the tank:** 21 liters per minute (since there are 21 liters draining per minute)
+
+The net rate of water entering the tank is:
+\[ 57 \text{ liters/min} - 21 \text{ liters/min} = 36 \text{ liters/min} \]
+
+We need to find out how many minutes it will take to collect 432 liters of water. Using the formula:
+\[ \text{Time} = \frac{\text{Total volume}}{\text{Net rate}} \]
+
+Substit"
+122,c9fe848b382d6ae36e8de11a47dc189a0bb026f3dcbbddc3f1339c461c04b192,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,The shop had **23 postcards at the beginning.
+123,d3e39c6785a1bf9f0b4651b50b53f3b22406d17b0d64cc6d46af3a6c08767b89,equal_rows,An auditorium has 14 rows with 29 seats in each row. There are also 9 additional rows with 26 seats each. How many seats are in the auditorium?,640,"To determine the total number of seats in the auditorium, we need to calculate the number of seats in the standard rows and the additional rows separately, and then sum these values.
+
+1. Calculate the number of seats in the standard rows:
+   - Each standard row has 29 seats.
+   - There are 14 rows in total.
+   - The total number of seats in the standard rows is:
+     \[
+     14 \times 29 = 406
+     \]
+
+2. Calculate the number of seats in the additional rows:
+   - Each additional row has 26 seats.
+   - There are 9 additional rows in total.
+   - The total number of seats in the additional rows is:
+     \[
+     9 \times 26 = 234
+     \]
+
+3. Add the number of seats from the standard rows and the additional rows to find the total number of"
+124,d7fda66d03253d1b5131030fb44deea1c01e11c93f97fc9d297c765caf381832,weekly_saving,"Dina earned 73 dollars and spent 28 dollars in each of 11 weeks. How much did she save over those weeks, in dollars?",495,Dina saved 73 - 28 * 11 = 73 - 308 = -235 dollars over the 11 weeks.
+125,d9392325e50387022e3d2f9a95d45e94c9f70f68b0e75914d1b85c57a732c66f,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,"Let's re-evaluate the problem step by step:
+
+1. The shop sold 37 postcards initially.
+2. It then sold half of those remaining.
+   - Half of 37 is 37 / 2 = 18.5, but since it can't sell half a postcard, it sold 18 postcards.
+3. So, the shop has 46 postcards now.
+
+Now, to find out how many postcards it had at the beginning, we can add the postcards sold to the postcards left.
+
+#### Initial postcards:
+37
+
+#### Postcards sold:
+18
+
+#### Postcards left:
+37 + 18 = 55
+
+Therefore, the shop had 55 postcards at the beginning.
+
+#### #### 55"
+126,da27fc1b96d72ccde9bc25118e601cc88cc73080c34a3db2af63bb0aff3ffc65,net_fill,"Water enters a tank at 57 liters per minute and drains at 21 liters per minute. Starting empty, how many minutes will it take to collect 432 liters?",12,"To calculate the time it takes to collect 432 liters of water, we first need to determine the net rate at which water is added to the tank. 
+
+Water enters at a rate of 57 liters per minute and drains at 21 liters per minute. Therefore, the net rate at which water is added to the tank is:
+\[ 57 - 21 = 36 \text{ liters per minute} \]
+
+Next, we need to find out how many minutes it will take to add 432 liters of water. We do this by dividing the total amount of water needed by the net rate of addition:
+\[ \frac{432 \text{ liters}}{36 \text{ liters per minute}} = 12 \text{ minutes} \]
+
+Thus, it will take 12 minutes for the tank to collect 432 liters of water."
+127,daf3500353891b76d22ce2cda3f716d1ab1da5c9ba9815f606ff8b840ae01753,weekly_saving,"Dina earned 73 dollars and spent 28 dollars in each of 11 weeks. How much did she save over those weeks, in dollars?",495,"Let's break down the problem step by step:
+
+1. Dina initially earned $73.
+2. She spent $28 each week for 11 weeks.
+3. The total amount spent is $28 × 11 = $308.
+4. To find out how much she saved, we subtract the amount spent from the initial amount earned:
+   $73 - $308 = -$235
+
+So, Dina saved $235.
+
+The final answer is: -$235
+
+The format seems to have been misinterpreted. I'll rewrite the problem and solve it correctly:
+
+1. Dina initially had $73.
+2. She spent $28 per week for 11 weeks, which is $28 × 11 = $308.
+3. To find out how much she saved, we subtract the amount spent from the initial amount: $7"
+128,db686dab9179fb97508deaac6985303597cd11992f39decf4c72c6a5dd2b50ac,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,The shop had 46 postcards at the beginning.
+129,db71e3b494c86a6c373fc4180dd69aeb137129ad96c8153942244d8cd64bb49a,net_fill,"Water enters a tank at 57 liters per minute and drains at 21 liters per minute. Starting empty, how many minutes will it take to collect 432 liters?",12,"To solve this problem, let's break it down into clear steps:
+
+1. **Calculate the net rate of water entering the tank:**
+   - The tank starts empty, so no water is initially in it.
+   - Water enters the tank at a rate of 57 liters per minute.
+   - Water drains out at a rate of 21 liters per minute.
+   - Net rate = Water entering the tank - Water draining out the tank
+   - Net rate = 57 liters/minute - 21 liters/minute
+   - Net rate = 36 liters/minute
+
+2. **Determine the total amount of water needed:**
+   - We need to collect a total of 432 liters of water.
+   - Net rate = 36 liters/minute
+
+3. **Calculate the time required to collect 432 liters:**
+   - Time = Total volume of water / Net rate"
+130,ddc4825f7b98f2abd2b1c58f043b0b3c8724fbb97d67a1ff8aefe81f37cb1bcb,equal_rows,An auditorium has 14 rows with 29 seats in each row. There are also 9 additional rows with 26 seats each. How many seats are in the auditorium?,640,"To find the total number of seats in the auditorium, we need to calculate the number of seats in the regular rows and the additional rows separately, and then add them together.
+
+First, calculate the number of seats in the regular rows:
+- There are 14 rows with 29 seats each.
+- The total number of seats in the regular rows is \(14 \times 29\).
+
+Next, calculate the number of seats in the additional rows:
+- There are 9 additional rows with 26 seats each.
+- The total number of seats in the additional rows is \(9 \times 26\).
+
+Now, add the number of seats from the regular rows and the additional rows to find the total number of seats in the auditorium.
+
+Let's do the math step by step:
+
+1. Calculate the number of seats in the regular rows:
+\[ 14 \times 29 = 406 \"
+131,de9314f294277628ec579bc013d322bc5f0ca3efd4518cbaf22f23060261d9f9,equal_rows,An auditorium has 14 rows with 29 seats in each row. There are also 9 additional rows with 26 seats each. How many seats are in the auditorium?,640,"To determine the total number of seats in the auditorium, we need to calculate the seats in the regular rows and the seats in the additional rows separately, then sum them up.
+
+1. Calculate the number of seats in the regular rows:
+   There are 14 rows with 29 seats each.
+   \[
+   14 \times 29 = 406
+   \]
+
+2. Calculate the number of seats in the additional rows:
+   There are 9 additional rows with 26 seats each.
+   \[
+   9 \times 26 = 234
+   \]
+
+3. Add the number of seats in the regular rows and the additional rows to get the total number of seats in the auditorium.
+   \[
+   406 + 234 = 640
+   \]
+
+So, the total number of seats in the auditorium is \boxed"
+132,df6daefeb74b2fadcebe257322d470896530770aeb91fa507545ae0acec924e0,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,"Let's break it down step by step:
+
+1. The shop sold 37 postcards in total.
+2. It then sold half of those remaining. So, the number of postcards left after the first sale is \(37 \times 2 = 74\).
+3. It finally has 46 postcards. This means the number of postcards it had at the beginning is the sum of the postcards sold and the postcards left, which is \(46 + 74 = 120\).
+
+So, the shop had 120 postcards at the beginning.
+
+#### 120"
+133,e013da4de643bf4f14e4cdfe6075614ff9d5d0635c83b3974fa70809605e5ac4,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,"Let's solve this step by step. The shop sold 37 postcards initially, and then sold half of them at the end. This means they sold \( \frac{37}{2} = 18.5 \) postcards, which we'll round to the nearest whole number since we can't sell half a postcard. So they sold 18 postcards and then sold the remaining 1 postcard at the end.
+
+The shop had 37 postcards initially and sold 18 at the end, so they had \( 37 - 18 = 19 \) postcards at the beginning. Now, we need to add back the 1 postcard they sold at the end, so they had \( 19 + 1 = 20 \) postcards at the beginning. The final answer is:
+
+#### 20"
+134,e054c65548cf087ecfca243dac43d079f612f66a234c6e60f0ef13e2f4ef31d0,weekly_saving,"Dina earned 73 dollars and spent 28 dollars in each of 11 weeks. How much did she save over those weeks, in dollars?",495,Dina saved 73 - 28 * 11 = 73 - 308 = -235 dollars over those weeks. There is no answer to this problem.
+135,e1397b93e85c0abd0a1602a7e81121ac59b2672f62f7c549338fa2b1cd6731ee,equal_rows,An auditorium has 14 rows with 29 seats in each row. There are also 9 additional rows with 26 seats each. How many seats are in the auditorium?,640,"To calculate the total number of seats in the auditorium, we need to determine the number of seats in the regular rows and the additional rows, then sum them up.
+
+1. Calculate the number of seats in the regular rows:
+   There are 14 rows, each with 29 seats.
+   \[
+   14 \times 29 = 406
+   \]
+   So, there are 406 seats in the regular rows.
+
+2. Calculate the number of seats in the additional rows:
+   There are 9 additional rows, each with 26 seats.
+   \[
+   9 \times 26 = 234
+   \]
+   So, there are 234 seats in the additional rows.
+
+3. Add the number of seats from both types of rows to get the total number of seats in the auditorium:
+   \[
+   406 +"
+136,e9b52e1443e324de5a78182f295b4bfc3438ade6fc6187d52e4705cc766f64d3,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,"Let's break down the problem step-by-step:
+
+1. The shop sold 37 postcards initially.
+2. They sold half of those remaining. This means they sold \( \frac{37}{2} = 18.5 \) postcards. Since the number of postcards must be a whole number, we round down to 18 postcards sold.
+3. After selling 18 postcards, they had \( 37 - 18 = 19 \) postcards remaining.
+4. Then, they sold half of the remaining postcards. This means they sold \( \frac{19}{2} = 9.5 \) postcards. Again, rounding down to the nearest whole number, they sold 9 postcards.
+5. After selling 9 postcards, they had \( 19 - 9 = 10 \) postcards remaining.
+
+So, the"
+137,eb7e00651ca0f9ebd24bdcc2492160c41b725beb575098a65a58a37707d7be85,weekly_saving,"Dina earned 73 dollars and spent 28 dollars in each of 11 weeks. How much did she save over those weeks, in dollars?",495,"First, let's find out how much Dina spent in total over the 11 weeks. She spent $28 each week for 11 weeks, so she spent:
+
+11 weeks * $28/week = $<<11*28=308>>308
+
+Now, to find out how much she saved, we subtract the total amount she spent from the amount she earned:
+
+73 dollars - $308 = -$<<73-308=-235>>235
+
+However, it's important to note that negative savings indicates a deficit. Since she did not have enough money to cover the expenses, she actually had a deficit of $235. This is because she earned more money than she spent, so the correct answer should reflect this deficit.
+
+#### -$235
+
+#### -235"
+138,eb7f87fedd8d7707694c54e07c7bba9b365872f34c37d23dc97b293b22b4983a,weekly_saving,"Dina earned 73 dollars and spent 28 dollars in each of 11 weeks. How much did she save over those weeks, in dollars?",495,"Let's re-evaluate the problem step by step to ensure we've arrived at the correct answer.
+
+1. Dina earned a total of $73.
+2. She spent $28 per week over 11 weeks.
+3. To find out how many weeks she saved, we divide her total earnings by the amount she spent per week:
+   \[
+   73 \div 28 = 2.5 \text{ weeks}
+   \]
+   Since she can't save a fraction of a week, we round down to the nearest whole number, which is 2 weeks.
+4. Therefore, the number of weeks she saved money is 2 weeks.
+
+Now, to find out how much she saved, we subtract her total earnings from the number of weeks she saved:
+\[
+73 - 28 = 45
+\]
+
+So, the correct answer is:
+\boxed{45}"
+139,ee08d9343b8b47fd9ce3178f15fe7ce642bb0ad98c415d40ca60a1c8c5f29c26,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,"Let's denote the number of postcards sold initially as \( x \). According to the problem, the shop sold half of the remaining postcards at the end. So, the number of postcards remaining is \( 37 - x \), and half of this is \( \frac{x}{2} \).
+
+At the end, the shop had 46 postcards. This means that the original number of postcards was \( x + \frac{x}{2} = \frac{3x}{2} \).
+
+We know that \( \frac{3x}{2} = 46 \). To find \( x \), we can solve the equation:
+\[ \frac{3x}{2} = 46 \]
+\[ 3x = 46 \times 2 \]
+\[ 3x = 92 \]
+\[ x = \frac{92}{3} \]
+\[ x ="
+140,ee9f16db04bfffb731ddb8f80f546ce21e71d91f2c77b7cb2b4b9d3e7ea9a5e1,net_fill,"Water enters a tank at 57 liters per minute and drains at 21 liters per minute. Starting empty, how many minutes will it take to collect 432 liters?",12,"To find the time required to collect 432 liters of water, we can use the formula:
+
+\[ \text{Time} = \frac{\text{Total Volume}}{\text{Net Rate}} \]
+
+Here, the total volume is 432 liters, and the net rate is 57 liters per minute. Plugging in these values:
+
+\[ \text{Time} = \frac{432 \text{ liters}}{57 \text{ liters per minute}} \]
+
+\[ \text{Time} = \frac{432}{57} \]
+
+\[ \text{Time} = 7.71 \text{ minutes} \]
+
+So, it will take approximately 7.71 minutes to collect 432 liters of water. Since the question asks for the exact time in whole minutes, we round up to the nearest whole minute:
+
+\[ \text{Time} ="
+141,efb747e55929dc229534cb8fadf8d5ad14057417aecf52f8384493f349e01e5c,weekly_saving,"Dina earned 73 dollars and spent 28 dollars in each of 11 weeks. How much did she save over those weeks, in dollars?",495,"To calculate how much Dina saved over the 11 weeks, you can follow these steps:
+
+1. **Total Amount Earned:** Dina earned 73 dollars in total.
+2. **Weekly Spending:** She spent 28 dollars per week.
+3. **Number of Weeks:** She spent for 11 weeks.
+4. **Total Spending over 11 Weeks:** 28 dollars/week * 11 weeks = 308 dollars.
+5. **Amount Saved:** Total Amount Earned - Total Spending = 73 dollars - 308 dollars = -235 dollars.
+
+Since she lost money, the answer is negative, indicating she saved 235 dollars.
+
+#### -235
+
+So, the final answer is:
+-235"
+142,f07642fd1a0c9197681f86da339a0cf5ad2590ec6f784a050c0c5a25e381bf36,equal_rows,An auditorium has 14 rows with 29 seats in each row. There are also 9 additional rows with 26 seats each. How many seats are in the auditorium?,640,"To calculate the total number of seats in the auditorium:
+
+1. Calculate the number of seats in the regular rows:
+   - There are 14 rows with 29 seats each.
+   - 14 rows * 29 seats = 406 seats.
+
+2. Calculate the number of seats in the additional rows:
+   - There are 9 additional rows with 26 seats each.
+   - 9 rows * 26 seats = 234 seats.
+
+3. Add the number of seats from both regular and additional rows:
+   - 406 seats + 234 seats = 640 seats.
+
+Therefore, the total number of seats in the auditorium is **640**."
+143,f0bd87f4b8b16fe68300c1dd70275a329e08aed63af437e73a684e28b2d7b3a1,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,"Let's re-evaluate the problem step-by-step:
+
+1. **Postcards sold initially:** 37 postcards.
+2. **Half of the remaining postcards:** 18 postcards (since 19 postcards were sold, half of that is \( \frac{19}{2} = 9.5 \), which we round down to 9 postcards).
+3. **Remaining postcards after initial sale:** \( 19 - 9 = 10 \) postcards.
+4. **Total postcards at the beginning:** \( 37 + 10 = 47 \).
+
+So, the shop had **47 postcards** at the beginning."
+144,f44405ecef551cbaa258a7aed916bcf96378e01cffcef3817b2a964cb6129b3f,weekly_saving,"Dina earned 73 dollars and spent 28 dollars in each of 11 weeks. How much did she save over those weeks, in dollars?",495,"The final answer is:
+#### -235"
+145,fa41f6d4514c8a39b93bc88417045ae7ab974161ab1636a888601621fde3a01e,net_fill,"Water enters a tank at 57 liters per minute and drains at 21 liters per minute. Starting empty, how many minutes will it take to collect 432 liters?",12,"To find out how many minutes it takes to collect 432 liters of water, we can follow these steps:
+
+1. **Calculate the net rate of water entry into the tank:**
+   The entry rate is 57 liters per minute, and the draining rate is 21 liters per minute. Therefore, the net rate of water entry into the tank is:
+   \[
+   \text{Net rate} = 57 \text{ liters/minute} - 21 \text{ liters/minute} = 36 \text{ liters/minute}
+   \]
+
+2. **Determine the total time required to collect 432 liters of water:**
+   Since the net rate of water entry is 36 liters per minute, the time required to collect 432 liters is:
+   \[
+   \text{Time} = \frac{432 \text{ liters}}{"
+146,fd57409627ffe66b71373aa043cca63e37df1d9917ff8ffd803e0edfe07e2a76,weekly_saving,"Dina earned 73 dollars and spent 28 dollars in each of 11 weeks. How much did she save over those weeks, in dollars?",495,"To calculate how much Dina saved over 11 weeks, we first need to determine the total amount she spent over that time period. 
+
+First, calculate the amount Dina spent each week:
+
+\[ \text{Amount spent per week} = 28 \text{ dollars} \]
+
+Next, calculate the total amount spent over 11 weeks:
+
+\[ \text{Total amount spent} = 28 \text{ dollars/week} \times 11 \text{ weeks} \]
+
+\[ \text{Total amount spent} = 308 \text{ dollars} \]
+
+Now, subtract the total amount spent from the amount Dina originally earned to find the savings:
+
+\[ \text{Savings} = 73 \text{ dollars} - 308 \text{ dollars} \]
+
+\[ \text{Savings} = -235 \text{ dollars} \]
+
+Since D"
+147,fed002b45d8880779de313c225e9b11d1b97a07b3104b657ec04ff0dd5b20673,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,"To find out how many postcards were in the shop at the beginning, we need to work backwards from the information given.
+
+1. After selling half of the remaining postcards, there were 46 postcards left.
+2. This means that before selling half of the postcards, there were 2 times as many postcards as there are now (46 postcards).
+3. Therefore, the original number of postcards was 46 * 2 = 92.
+
+So, the shop had 92 postcards at the beginning. #### 92"
+148,ff0584c2f24146ba4a12e8406062bc752b6e63b4fe064e6c594f34bb24bed76e,reverse_balance,"A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",129,"To determine the number of postcards the shop had at the beginning, let's work through the problem step by step.
+
+1. The shop sold 37 postcards initially.
+2. After selling half of the remaining postcards, they sold half of the remaining postcards. Let \( x \) be the number of postcards remaining after the first sale. Then, they sold \( \frac{x}{2} \) postcards.
+3. After selling \( \frac{x}{2} \) postcards, they had \( x - \frac{x}{2} = \frac{x}{2} \) postcards left.
+4. We know that after these two sales, they had 46 postcards left. Therefore, we can set up the equation:
+   \[
+   \frac{x}{2} = 46
+   \]
+5. To find \( x \), we multiply both sides of the equation by "

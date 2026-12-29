@@ -1,0 +1,62 @@
+{
+  "altered": 0,
+  "calls": 320,
+  "passed": true,
+  "proofs": {
+    "apc_off-00/attempt-000": "4c549538f996d75aed051ab6de88930f3fa0d5496ad89c954657899c46d3877e",
+    "apc_off-01/attempt-000": "341e255c6d881ce9991ea3c3d7f0ea81e56a6b2876367d5cf3bcd89c5874813d",
+    "apc_off-02/attempt-000": "57e6f720bb542db757d7b3891cab60cd3a026eab957de7df89e12468d9470234",
+    "apc_off-03/attempt-000": "6aea1b074bc11affb05a8595cbd4a6398081af5f23f9a8e6302a46a5610f3a88"
+  },
+  "scope": "acquisition and safety; no recommendation",
+  "series": "apc_off",
+  "starts": [
+    {
+      "attempt": "attempt-000",
+      "drift": 0.0008776412932534061,
+      "elapsed": 151.318295,
+      "end": "2026-12-29T16:54:38.295396+00:00",
+      "id": "apc_off-00",
+      "ref_s": 44.36828645700007,
+      "start": "2026-12-29T16:52:08.343589+00:00",
+      "test_s": 72.93272992899801,
+      "tests": 5
+    },
+    {
+      "attempt": "attempt-000",
+      "drift": 0.03926312526915665,
+      "elapsed": 150.454785,
+      "end": "2026-12-29T16:57:17.964104+00:00",
+      "id": "apc_off-01",
+      "ref_s": 43.645150707998255,
+      "start": "2026-12-29T16:54:48.742701+00:00",
+      "test_s": 72.79435264399581,
+      "tests": 5
+    },
+    {
+      "attempt": "attempt-000",
+      "drift": -0.029104049191674752,
+      "elapsed": 149.913609,
+      "end": "2026-12-29T16:59:56.978476+00:00",
+      "id": "apc_off-02",
+      "ref_s": 42.651709914000094,
+      "start": "2026-12-29T16:57:28.304313+00:00",
+      "test_s": 71.43599054399965,
+      "tests": 5
+    },
+    {
+      "attempt": "attempt-000",
+      "drift": 0.06419587923703496,
+      "elapsed": 157.202946,
+      "end": "2026-12-29T17:02:45.772802+00:00",
+      "id": "apc_off-03",
+      "ref_s": 46.09088350199818,
+      "start": "2026-12-29T17:00:12.034617+00:00",
+      "test_s": 73.10051487700184,
+      "tests": 5
+    }
+  ],
+  "tests": 20,
+  "tokens": 40960,
+  "total_s": 608.889635
+}

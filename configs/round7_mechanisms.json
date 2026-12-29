@@ -1,0 +1,15 @@
+{
+  "parent":"ce84f81a0e5cdd3daf14e50af8b63b766aa4c1688bbbf9e7e50401145bbcf0e5",
+  "role":"Separate paired mechanism diagnostics, no additional candidate or confirmation observations",
+  "stages":[
+    ["cross","qwen",500,4,"long_tool","V V_plain Z Z_plain G L strict E",{}],
+    ["morder","qwen",510,4,"long160","L L_plain M M_plain",{}],
+    ["mreverse","qwen",520,4,"long224","L L_plain M M_plain",{}]
+  ],
+  "cross":"Original full 0/16 x guard, same launch. Run once when validated 0 and 16 differ on real decisions. G compared with L on the original load. Keep all unchanged arms.",
+  "morder":"Open only with >=2 independent within-long160 action disagreements for M vs L, S and T separately, otherwise no performance claim",
+  "mreverse":"Same threshold within long224; no pooled rescue",
+  "single_pair":"Pair and single plus full next sibling marginal cost are identical tests for two siblings at a time with invariant protected path set. Only the first is committed. Shadow marginal remains on each state.",
+  "paired_effect":"For each metric per launch use (V - V_plain) - (Z - Z_plain). 95% exact percentile interval with launches as units. Interpretation is descriptive; no ranking.",
+  "source_rule":"Inherit all parent source and plan locks. Independent repeat range. Freeze before base-00. Never change the parent matrix."
+}

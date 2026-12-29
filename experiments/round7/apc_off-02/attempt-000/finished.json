@@ -1,0 +1,54 @@
+{
+  "end": "2026-12-29T16:59:56.978476+00:00",
+  "rows": [
+    {
+      "window": "before-four-affinity",
+      "sha": "c641820f718be36de207d5b8c530513cc5bdbf9d3052efce62037250bd607a10",
+      "tokens_s": 147.0054073142537,
+      "stall": 0.0014518937371803754
+    },
+    {
+      "window": "382-grouped-baseline",
+      "sha": "c58fdbf40b066bce170775329a6cc3ecdc18cb0d6d2619f67c329ac1851ecea3",
+      "tokens_s": 143.70667851003915,
+      "stall": 0.00033119898562860585
+    },
+    {
+      "window": "382-grouped-tide",
+      "sha": "392f780da5f87dce55f2a6af680a89282fa4dc53abff80adb9c93b8d876d5ac5",
+      "tokens_s": 140.82254804431028,
+      "stall": 0.02326790057989164
+    },
+    {
+      "window": "middle-four-affinity",
+      "sha": "e159ed18cd16b65834c5b0db001353590fa6748467f1f14472059a1e077ad7cd",
+      "tokens_s": 142.50750415499402,
+      "stall": 0.0002850845920522512
+    },
+    {
+      "window": "382-grouped-full7",
+      "sha": "a2ae78412535dafe4a3906a2ef6ef90ec2f4b2a756105d011bb4e093bb53c56a",
+      "tokens_s": 146.98887656564582,
+      "stall": 0.0
+    },
+    {
+      "window": "382-grouped-affinity",
+      "sha": "071172783244ee5fe58d2e8aba099aabb24bba5603c514d6dd33ea764bf7e8aa",
+      "tokens_s": 145.22906616895523,
+      "stall": 8.29677770594129e-05
+    },
+    {
+      "window": "382-grouped-sorted7",
+      "sha": "eff044544b391a418f55c9e003da8911b5c5e731a2875cd9d500c65e012bb945",
+      "tokens_s": 140.20937819983655,
+      "stall": 0.0024427787224357263
+    },
+    {
+      "window": "after-four-affinity",
+      "sha": "7e09f44f3f9b0fcfdce13cf79fd20e8bdf65f78e0d582e2c66978d3a7b8b4c01",
+      "tokens_s": 142.72695470833747,
+      "stall": 0.0005212879009855294
+    }
+  ],
+  "drift": -0.029104049191674752
+}

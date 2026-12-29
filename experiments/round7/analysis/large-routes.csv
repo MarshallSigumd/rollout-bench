@@ -1,0 +1,9 @@
+﻿case,route,initial,concurrency,branches_reachable,budget,calls,prompt
+fanout_c32,native,32,32,False,16384,32,147456
+gsm_c32,cohort,32,32,False,16384,32,147456
+independent_c32,native,32,32,False,16384,32,147456
+long_c32,wave,32,32,False,49152,32,212992
+mixed_c32,cohort,64,32,False,32768,64,294912
+shared_c16,opening,32,16,False,16384,32,147456
+shared_c32,opening,32,32,False,16384,32,147456
+tool_c32,cohort,32,32,False,57344,64,163840
