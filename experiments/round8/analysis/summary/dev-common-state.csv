@@ -1,0 +1,9 @@
+﻿job,case,first,inputs,ready,age,bypass,fit,aged,active,sleeping,structure,all_age,both_in_order,d_aged,official,relaxed,to_first,first_to_second,second_to_third,G,fourth_to_last,after_last,steps
+dev-00,fixed0,False,True,False,False,True,True,True,True,True,False,False,True,False,True,True,2,0,0,191,0,0,193
+dev-00,rotate0,True,True,False,False,False,False,True,False,False,False,False,True,False,False,False,0,176,192,0,-84,0,284
+dev-01,fixed1,False,True,False,False,True,True,True,True,True,False,False,True,False,True,True,1,0,0,192,0,0,193
+dev-01,rotate1,True,False,False,False,True,True,True,True,True,False,False,True,False,False,False,0,0,0,0,1,0,1
+dev-02,rotate2,True,True,False,False,True,True,True,True,True,False,False,True,False,True,True,0,0,0,191,-1,0,190
+dev-02,fixed2,False,True,False,False,True,True,True,True,True,False,False,True,False,True,True,-1,0,0,191,1,0,191
+dev-03,rotate3,False,True,False,False,False,True,False,True,True,False,False,True,False,False,False,0,0,0,191,0,0,191
+dev-03,fixed3,False,True,False,False,True,True,True,True,True,False,False,True,False,True,False,2,0,0,191,0,0,193

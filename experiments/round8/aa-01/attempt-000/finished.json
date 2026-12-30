@@ -1,0 +1,48 @@
+{
+  "end": "2026-12-29T18:40:37.105707+00:00",
+  "rows": [
+    {
+      "window": "before-four-affinity",
+      "sha": "16d21db3c8fd298842b69fed5aa355f907365a42733e015d4181ca2806b38cae",
+      "tokens_s": 268.88003074806323,
+      "stall": 0.007072542605663168
+    },
+    {
+      "window": "801-long_tool-blind_B",
+      "sha": "7ee110860e13f68adb845fc8d1001da8120d8baa5c7ccd8c86348679b89703ef",
+      "tokens_s": 267.6096351767299,
+      "stall": 0.0022195396792538745
+    },
+    {
+      "window": "801-long_tool-blind_A",
+      "sha": "2ae959397f69ba281817476fc8c3f76a441a2b2f13ac30a2288e26d4aa407de8",
+      "tokens_s": 283.76615139444596,
+      "stall": 0.004154929483332642
+    },
+    {
+      "window": "middle-four-affinity",
+      "sha": "780ab530877cf4e8e70411156e94cde75df8661b72449ad7bbf31470f188df0b",
+      "tokens_s": 281.12281718231264,
+      "stall": 0.0003185967083399159
+    },
+    {
+      "window": "801-partial7-blind_A",
+      "sha": "a7ba4e4a56ed92fb2bc4e726d57b8da28b7e3a0ce400f6235eba39ff49cdd7d8",
+      "tokens_s": 285.8626607582505,
+      "stall": 3.93619484051888e-05
+    },
+    {
+      "window": "801-partial7-blind_B",
+      "sha": "2120f348dc10b9631038ce44c6bcf5cddeb6ec1732f8f521e616de85c818cb6d",
+      "tokens_s": 281.9995433791102,
+      "stall": 0.00011855547209444037
+    },
+    {
+      "window": "after-four-affinity",
+      "sha": "a85f89d41082785e91dfa660c438c930a8e8b98a1a68f59a5a856fff5716eaca",
+      "tokens_s": 286.0691964572343,
+      "stall": 6.229827227535472e-05
+    }
+  ],
+  "drift": 0.06392875536851239
+}

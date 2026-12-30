@@ -1,0 +1,112 @@
+{
+  "job": "aa-02",
+  "model": "qwen",
+  "pool": 148,
+  "apc": "on",
+  "kv_budget_bytes": 29294592,
+  "revision5": 2,
+  "revision6": 1,
+  "protocol": "718d67af31c55fa1bd2b8adc5df1b9601217747a063d630f1cc83d7fcad09162",
+  "gpu": {
+    "gpu_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "driver": "621.47",
+    "memory_mib": "6144",
+    "initial_free_mib": "4513"
+  },
+  "packages": {
+    "vllm": "0.12.0",
+    "torch": "2.9.0",
+    "transformers": "4.57.3",
+    "nvidia-cuda-runtime-cu12": "12.8.90"
+  },
+  "created_utc": "2026-12-29T18:40:47.600755+00:00",
+  "order": [
+    [
+      199,
+      "four",
+      "affinity",
+      "before-four-affinity",
+      "before"
+    ],
+    [
+      802,
+      "partial7",
+      "blind_B",
+      "802-partial7-blind_B",
+      "test"
+    ],
+    [
+      802,
+      "partial7",
+      "blind_A",
+      "802-partial7-blind_A",
+      "test"
+    ],
+    [
+      199,
+      "four",
+      "affinity",
+      "middle-four-affinity",
+      "middle"
+    ],
+    [
+      802,
+      "long_tool",
+      "blind_A",
+      "802-long_tool-blind_A",
+      "test"
+    ],
+    [
+      802,
+      "long_tool",
+      "blind_B",
+      "802-long_tool-blind_B",
+      "test"
+    ],
+    [
+      199,
+      "four",
+      "affinity",
+      "after-four-affinity",
+      "after"
+    ]
+  ],
+  "warmups": 4,
+  "interval_s": 0.2,
+  "python": "3.12.3",
+  "host_kib": {
+    "MemTotal": 6071292,
+    "SwapTotal": 0
+  },
+  "flags": [
+    "--dtype",
+    "half",
+    "--enforce-eager",
+    "--gpu-memory-utilization",
+    "0.45",
+    "--max-model-len",
+    "2048",
+    "--max-num-seqs",
+    "16",
+    "--max-num-batched-tokens",
+    "2048",
+    "--block-size",
+    "16",
+    "--kv-cache-memory-bytes",
+    "29294592",
+    "--enable-prefix-caching",
+    "--no-async-scheduling",
+    "--enable-prompt-tokens-details",
+    "--disable-uvicorn-access-log",
+    "--generation-config",
+    "vllm",
+    "--seed",
+    "42",
+    "--swap-space",
+    "0",
+    "--scheduler-cls",
+    "rollout_bench.protect6.GuardedScheduler"
+  ],
+  "service_model": "Qwen2.5-0.5B-Instruct",
+  "max_context": 2048
+}

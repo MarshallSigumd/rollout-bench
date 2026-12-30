@@ -1,0 +1,10 @@
+﻿stage,old_L,early_4,actual_L,others_same_as_L,joint_wait,arms
+base,4,0,4,0,0,"{""L"":4}"
+cross,8,0,4,4,0,"{""G"":4,""L"":4}"
+early,7,0,7,0,0,"{""L"":7}"
+first,4,0,0,4,0,"{""hard"":4}"
+observation,2,2,0,0,6,"{""strictE"":2}"
+predict,26,0,7,19,0,"{""G"":3,""H"":5,""L"":7,""M"":6,""S"":3,""T"":2}"
+scope,12,4,4,4,0,"{""L"":4,""L_plain"":4,""tool16"":4}"
+unequal,2,2,0,0,0,"{""EC"":1,""EH"":1}"
+wait,3,3,0,0,0,"{""E"":2,""EH"":1}"

@@ -1,0 +1,11 @@
+{
+  "calls": 320,
+  "clean": 0,
+  "elapsed": 497.461686,
+  "output": 59561,
+  "passed": true,
+  "safe": true,
+  "stage": "p4",
+  "starts": 4,
+  "tests": 20
+}

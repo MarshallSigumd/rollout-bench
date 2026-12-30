@@ -1,0 +1,9 @@
+﻿job,case,success,assigned,different,execution,immediate,gap,steps,safe,order,delta,saved,same_first,same_state,same_answers,same_inputs,delta18,interaction,d18_minus_d16,s18_minus_s16,flags
+dev-00,fixed0,True,True,True,True,True,True,True,True,SD,191,193,False,False,True,True,1,190,-191,-1,proc_mib
+dev-00,rotate0,False,False,True,True,False,False,True,True,DS,0,284,True,False,True,True,-18,18,-18,0,proc_mib
+dev-01,fixed1,True,True,True,True,True,True,True,True,DS,192,193,False,False,True,True,1,191,-191,0,proc_mib
+dev-01,rotate1,False,False,False,False,False,False,True,True,SD,0,1,True,False,False,False,-191,191,-191,0,proc_mib
+dev-02,fixed2,True,True,True,True,True,True,True,True,SD,191,191,False,False,True,True,0,191,-191,0,proc_mib
+dev-02,rotate2,True,True,True,True,True,True,True,True,DS,191,190,True,False,True,True,192,-1,1,0,proc_mib
+dev-03,fixed3,True,True,True,True,True,True,True,True,DS,191,193,False,False,True,True,0,191,-191,0,end|proc_mib
+dev-03,rotate3,False,False,True,True,True,True,True,True,SD,191,191,False,False,True,True,0,191,0,191,end|proc_mib

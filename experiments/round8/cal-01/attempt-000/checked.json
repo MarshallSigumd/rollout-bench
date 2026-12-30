@@ -1,0 +1,60 @@
+{
+  "decoded": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+  "summary": {
+    "attempt": "attempt-000",
+    "board_flags": "",
+    "calls": 0,
+    "checks": 5,
+    "drift": -0.014364149499621837,
+    "duration": 58.569674,
+    "end": "2026-12-29T18:34:19.679894+00:00",
+    "external": 0,
+    "flags": "proc_mib",
+    "job": "cal-01",
+    "max_gap_ms": 201.72562099833158,
+    "mid": -0.01544986688573946,
+    "missing_proc": 3,
+    "output": 0,
+    "pool": 148,
+    "psi_max": 0.003347933648142494,
+    "ref": [
+      284.76910677635504,
+      278.3601863996357,
+      280.6786407537457
+    ],
+    "safe": true,
+    "tests": 0,
+    "unknown": 0,
+    "utc": "2026-12-29T18:33:22.811598+00:00",
+    "wall": 21.845766179998463
+  },
+  "verified": [
+    {
+      "calls": 16,
+      "preemptions": 0,
+      "replay": 0,
+      "safe": true,
+      "steps": 514,
+      "tokens": 2048,
+      "window": "before-four-affinity"
+    },
+    {
+      "calls": 16,
+      "preemptions": 0,
+      "replay": 0,
+      "safe": true,
+      "steps": 516,
+      "tokens": 2048,
+      "window": "middle-four-affinity"
+    },
+    {
+      "calls": 16,
+      "preemptions": 0,
+      "replay": 0,
+      "safe": true,
+      "steps": 515,
+      "tokens": 2048,
+      "window": "after-four-affinity"
+    }
+  ]
+}

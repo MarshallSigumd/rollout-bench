@@ -4,7 +4,19 @@
 
 本地使用 **vLLM 0.12.0 V1、Qwen2.5-0.5B-Instruct、SmolLM2-135M-Instruct 和 Qwen2.5-3B-Instruct-AWQ**。单卡同步调度，KV 使用 FP16。所有场景都可固定输入、输出预算和随机种子。服务只监听回环地址，测试结束后自动释放。
 
+## 第八轮 · 第二条回访怎样影响第四条与末条
+
+[第八轮报告](docs/round8.md) · [离线时间线](experiments/round8/index.html) · [八臂实测图](experiments/round8/analysis/dispatch.svg) · [分段图](experiments/round8/analysis/segments.svg) · [冻结判据](docs/round8-protocol.md) · [复核指南](docs/round8-reproduction.md) · [第九轮任务书](docs/round9-plan.md)
+
+在 RTX 3060 Laptop、Qwen2.5-0.5B 和 vLLM 0.12.0 上完成 100 个测试窗及 45 个参照窗。原 250 ms 条件中，同题优先 S16 相对异题干预 D16 的整窗节步中位数为 193，轮换等待时仅 1/4 次满足联合条件。[八臂对照](docs/round8-p1.md)显示，S16 相对 Affinity 吞吐比只有 0.654。保留原默认策略，同实现测量未通过，未启动独立确认、边界或 3B。
+
+[成组及混排](docs/round8-secondary.md)复核提前提交是否真的转为共同执行。[真实反馈闭环](docs/round8-feedback.md)单列触顶、语义结论与格式提示。全部 160 条首答均收到格式反馈，没有达到数字错误提示回放门槛。
+
+下载完整项目后运行 `python -B -m rollout_bench.reproduce8 --full`，可离线复核原始记录、判定和图表。默认不启动 GPU。Windows 也可用 [Round8.cmd](Round8.cmd) 校验归档。
+
 ## 第七轮 · 让回访提早并行，追踪整批耗时
+
+引用第七轮的回访放行标签、零等待结果、成组时间比和反馈覆盖率时，请同时查看[第七轮勘误与更正表](docs/round7-errata.md)。原始实验与主判定不变。
 
 [研究报告](docs/round7.md) · [离线时间线](experiments/round7/index.html) · [配对区间图](experiments/round7/analysis/effects.svg) · [阶段与成本](experiments/round7/analysis/overview.csv) · [复算指南](docs/round7-methods.md) · [第八轮任务书](docs/round8-plan.md)
 

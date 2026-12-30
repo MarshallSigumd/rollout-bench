@@ -1,0 +1,12 @@
+﻿order,vs_longest,same_prefix,first_windows,jobs,vs_joint,earliest
+span,0,0,0,[],0,[]
+tide_hard,128,88,36,"[""arrival-00"",""arrival-01"",""arrival-02"",""arrival-03""]",128,"[[""320-stream_front-tide"",1],[""320-stream_front-neutral7"",1],[""320-stream_front-neutral7"",2]]"
+neutral7,496,326,184,"[""arrival-00"",""arrival-01"",""arrival-02"",""arrival-03""]",496,"[[""320-mixed_c8-span"",0],[""320-mixed_c8-span"",2],[""320-mixed_c8-span"",3]]"
+short7,675,446,192,"[""arrival-00"",""arrival-01"",""arrival-02"",""arrival-03""]",675,"[[""320-mixed_c8-span"",0],[""320-mixed_c8-span"",1],[""320-mixed_c8-span"",2]]"
+age7,71,30,30,"[""arrival-00"",""arrival-01"",""arrival-02"",""arrival-03""]",71,"[[""320-stream_front-age7"",8],[""320-stream_front-fill7"",8],[""320-stream_front-span"",8]]"
+fill7,0,0,0,[],0,[]
+protect_running,7,0,0,[],7,[]
+protect_one,0,0,0,[],0,[]
+conservative,0,0,0,[],0,[]
+bands,0,0,0,[],0,[]
+joint,0,0,0,[],0,[]

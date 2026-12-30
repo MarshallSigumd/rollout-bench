@@ -1,0 +1,105 @@
+{
+  "decoded": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+  "summary": {
+    "attempt": "attempt-000",
+    "board_flags": "",
+    "calls": 80,
+    "checks": 22,
+    "drift": -0.03448469207680682,
+    "duration": 122.971513,
+    "end": "2026-12-29T19:08:23.477823+00:00",
+    "external": 0,
+    "flags": "proc_mib",
+    "job": "p4-02",
+    "max_gap_ms": 203.44146600109525,
+    "mid": -0.02709612787946325,
+    "missing_proc": 8,
+    "output": 14981,
+    "pool": 148,
+    "psi_max": 0.0019963304728729497,
+    "ref": [
+      284.9578662907589,
+      273.2423060924007,
+      275.1311820168582
+    ],
+    "safe": true,
+    "tests": 5,
+    "unknown": 0,
+    "utc": "2026-12-29T19:06:22.065845+00:00",
+    "wall": 88.38946103699709
+  },
+  "verified": [
+    {
+      "calls": 16,
+      "preemptions": 0,
+      "replay": 0,
+      "safe": true,
+      "steps": 516,
+      "tokens": 2048,
+      "window": "before-four-affinity"
+    },
+    {
+      "calls": 16,
+      "preemptions": 0,
+      "replay": 0,
+      "safe": true,
+      "steps": 965,
+      "tokens": 3051,
+      "window": "852-p8_n3_3-affinity"
+    },
+    {
+      "calls": 16,
+      "preemptions": 0,
+      "replay": 0,
+      "safe": true,
+      "steps": 946,
+      "tokens": 2886,
+      "window": "852-p8_o_2-affinity"
+    },
+    {
+      "calls": 16,
+      "preemptions": 0,
+      "replay": 0,
+      "safe": true,
+      "steps": 516,
+      "tokens": 2048,
+      "window": "middle-four-affinity"
+    },
+    {
+      "calls": 16,
+      "preemptions": 0,
+      "replay": 0,
+      "safe": true,
+      "steps": 964,
+      "tokens": 3022,
+      "window": "852-p8_n3_0-affinity"
+    },
+    {
+      "calls": 16,
+      "preemptions": 0,
+      "replay": 0,
+      "safe": true,
+      "steps": 968,
+      "tokens": 3061,
+      "window": "852-p8_n3_2-affinity"
+    },
+    {
+      "calls": 16,
+      "preemptions": 0,
+      "replay": 0,
+      "safe": true,
+      "steps": 943,
+      "tokens": 2961,
+      "window": "852-p8_n3_1-affinity"
+    },
+    {
+      "calls": 16,
+      "preemptions": 0,
+      "replay": 0,
+      "safe": true,
+      "steps": 516,
+      "tokens": 2048,
+      "window": "after-four-affinity"
+    }
+  ]
+}

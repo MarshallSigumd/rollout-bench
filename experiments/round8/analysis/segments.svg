@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="812" viewBox="0 0 1120 812">
+<title>相同起步间隔并不保证相同完成步数</title><desc>固定 250 ms　·　同一启动内对照 V 与 V18　·　每个彩色区间按实际首次起步和末步切分，横轴为调度步</desc>
+<rect width="100%" height="100%" fill="#f6f8f7"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="36" y="39" fill="#08786b" font-weight="700" font-size="14" text-anchor="start">ROLLOUTBENCH   /   08     +     QWEN 0.5B</text>
+<text x="36" y="82" fill="#143747" font-weight="700" font-size="29" text-anchor="start">相同起步间隔并不保证相同完成步数</text>
+<text x="36" y="114" fill="#496472" font-weight="400" font-size="16" text-anchor="start">固定 250 ms　·　同一启动内对照 V 与 V18　·　每个彩色区间按实际首次起步和末步切分，横轴为调度步</text>
+<rect x="42.00" y="147" width="20.00" height="16" rx="2" fill="#a3bcc3"/>
+<text x="70" y="161" fill="#143747" font-weight="400" font-size="15" text-anchor="start">首条之前</text>
+<rect x="212.00" y="147" width="20.00" height="16" rx="2" fill="#417892"/>
+<text x="240" y="161" fill="#143747" font-weight="400" font-size="15" text-anchor="start">首至二</text>
+<rect x="382.00" y="147" width="20.00" height="16" rx="2" fill="#265069"/>
+<text x="410" y="161" fill="#143747" font-weight="400" font-size="15" text-anchor="start">二至三</text>
+<rect x="552.00" y="147" width="20.00" height="16" rx="2" fill="#d06432"/>
+<text x="580" y="161" fill="#143747" font-weight="400" font-size="15" text-anchor="start">三至四</text>
+<rect x="722.00" y="147" width="20.00" height="16" rx="2" fill="#098375"/>
+<text x="750" y="161" fill="#143747" font-weight="400" font-size="15" text-anchor="start">四至末</text>
+<rect x="892.00" y="147" width="20.00" height="16" rx="2" fill="#9ccfbe"/>
+<text x="920" y="161" fill="#143747" font-weight="400" font-size="15" text-anchor="start">末条以后</text>
+<rect x="172.00" y="208" width="1.00" height="484" rx="0" fill="#dbe6e7"/>
+<text x="172" y="200" fill="#496472" font-weight="400" font-size="14" text-anchor="middle">0</text>
+<rect x="315.00" y="208" width="1.00" height="484" rx="0" fill="#dbe6e7"/>
+<text x="315" y="200" fill="#496472" font-weight="400" font-size="14" text-anchor="middle">200</text>
+<rect x="458.00" y="208" width="1.00" height="484" rx="0" fill="#dbe6e7"/>
+<text x="458" y="200" fill="#496472" font-weight="400" font-size="14" text-anchor="middle">400</text>
+<rect x="601.00" y="208" width="1.00" height="484" rx="0" fill="#dbe6e7"/>
+<text x="601" y="200" fill="#496472" font-weight="400" font-size="14" text-anchor="middle">600</text>
+<rect x="744.00" y="208" width="1.00" height="484" rx="0" fill="#dbe6e7"/>
+<text x="744" y="200" fill="#496472" font-weight="400" font-size="14" text-anchor="middle">800</text>
+<rect x="887.00" y="208" width="1.00" height="484" rx="0" fill="#dbe6e7"/>
+<text x="887" y="200" fill="#496472" font-weight="400" font-size="14" text-anchor="middle">1000</text>
+<text x="38" y="247" fill="#143747" font-weight="700" font-size="17" text-anchor="start">01    V</text>
+<rect x="172.00" y="228" width="58.63" height="28" rx="0" fill="#a3bcc3"/>
+<text x="201.315" y="247" fill="#143747" font-weight="700" font-size="14" text-anchor="middle">82</text>
+<rect x="230.63" y="228" width="137.28" height="28" rx="0" fill="#417892"/>
+<text x="299.27" y="247" fill="white" font-weight="700" font-size="14" text-anchor="middle">192</text>
+<rect x="367.91" y="228" width="137.28" height="28" rx="0" fill="#265069"/>
+<text x="436.54999999999995" y="247" fill="white" font-weight="700" font-size="14" text-anchor="middle">192</text>
+<rect x="505.19" y="228" width="137.28" height="28" rx="0" fill="#d06432"/>
+<text x="573.8299999999999" y="247" fill="white" font-weight="700" font-size="14" text-anchor="middle">192</text>
+<rect x="642.47" y="228" width="138.71" height="28" rx="0" fill="#098375"/>
+<text x="711.8249999999999" y="247" fill="white" font-weight="700" font-size="14" text-anchor="middle">194</text>
+<rect x="781.18" y="228" width="137.28" height="28" rx="0" fill="#9ccfbe"/>
+<text x="849.8199999999999" y="247" fill="#143747" font-weight="700" font-size="14" text-anchor="middle">192</text>
+<text x="1072" y="247" fill="#143747" font-weight="700" font-size="17" text-anchor="end">1044 步</text>
+<text x="38" y="292" fill="#143747" font-weight="700" font-size="17" text-anchor="start">01    V18</text>
+<rect x="172.00" y="273" width="59.34" height="28" rx="0" fill="#a3bcc3"/>
+<text x="201.6725" y="292" fill="#143747" font-weight="700" font-size="14" text-anchor="middle">83</text>
+<rect x="231.34" y="273" width="137.28" height="28" rx="0" fill="#417892"/>
+<text x="299.985" y="292" fill="white" font-weight="700" font-size="14" text-anchor="middle">192</text>
+<rect x="368.62" y="273" width="137.28" height="28" rx="0" fill="#265069"/>
+<text x="437.265" y="292" fill="white" font-weight="700" font-size="14" text-anchor="middle">192</text>
+<rect x="505.90" y="273" width="0.71" height="28" rx="0" fill="#d06432"/>
+<rect x="506.62" y="273" width="138.00" height="28" rx="0" fill="#098375"/>
+<text x="575.6175" y="292" fill="white" font-weight="700" font-size="14" text-anchor="middle">193</text>
+<rect x="644.62" y="273" width="137.28" height="28" rx="0" fill="#9ccfbe"/>
+<text x="713.255" y="292" fill="#143747" font-weight="700" font-size="14" text-anchor="middle">192</text>
+<text x="1072" y="292" fill="#143747" font-weight="700" font-size="17" text-anchor="end">853 步</text>
+<text x="38" y="367" fill="#143747" font-weight="700" font-size="17" text-anchor="start">02    V</text>
+<rect x="172.00" y="348" width="59.34" height="28" rx="0" fill="#a3bcc3"/>
+<text x="201.6725" y="367" fill="#143747" font-weight="700" font-size="14" text-anchor="middle">83</text>
+<rect x="231.34" y="348" width="137.28" height="28" rx="0" fill="#417892"/>
+<text x="299.985" y="367" fill="white" font-weight="700" font-size="14" text-anchor="middle">192</text>
+<rect x="368.62" y="348" width="137.28" height="28" rx="0" fill="#265069"/>
+<text x="437.265" y="367" fill="white" font-weight="700" font-size="14" text-anchor="middle">192</text>
+<rect x="505.90" y="348" width="137.28" height="28" rx="0" fill="#d06432"/>
+<text x="574.545" y="367" fill="white" font-weight="700" font-size="14" text-anchor="middle">192</text>
+<rect x="643.18" y="348" width="138.71" height="28" rx="0" fill="#098375"/>
+<text x="712.54" y="367" fill="white" font-weight="700" font-size="14" text-anchor="middle">194</text>
+<rect x="781.89" y="348" width="137.28" height="28" rx="0" fill="#9ccfbe"/>
+<text x="850.535" y="367" fill="#143747" font-weight="700" font-size="14" text-anchor="middle">192</text>
+<text x="1072" y="367" fill="#143747" font-weight="700" font-size="17" text-anchor="end">1045 步</text>
+<text x="38" y="412" fill="#143747" font-weight="700" font-size="17" text-anchor="start">02    V18</text>
+<rect x="172.00" y="393" width="59.34" height="28" rx="0" fill="#a3bcc3"/>
+<text x="201.6725" y="412" fill="#143747" font-weight="700" font-size="14" text-anchor="middle">83</text>
+<rect x="231.34" y="393" width="137.28" height="28" rx="0" fill="#417892"/>
+<text x="299.985" y="412" fill="white" font-weight="700" font-size="14" text-anchor="middle">192</text>
+<rect x="368.62" y="393" width="137.28" height="28" rx="0" fill="#265069"/>
+<text x="437.265" y="412" fill="white" font-weight="700" font-size="14" text-anchor="middle">192</text>
+<rect x="505.90" y="393" width="0.71" height="28" rx="0" fill="#d06432"/>
+<rect x="506.62" y="393" width="275.27" height="28" rx="0" fill="#098375"/>
+<text x="644.2574999999999" y="412" fill="white" font-weight="700" font-size="14" text-anchor="middle">385</text>
+<rect x="781.89" y="393" width="137.28" height="28" rx="0" fill="#9ccfbe"/>
+<text x="850.535" y="412" fill="#143747" font-weight="700" font-size="14" text-anchor="middle">192</text>
+<text x="1072" y="412" fill="#143747" font-weight="700" font-size="17" text-anchor="end">1045 步</text>
+<text x="38" y="487" fill="#143747" font-weight="700" font-size="17" text-anchor="start">03    V</text>
+<rect x="172.00" y="468" width="56.48" height="28" rx="0" fill="#a3bcc3"/>
+<text x="200.2425" y="487" fill="#143747" font-weight="700" font-size="14" text-anchor="middle">79</text>
+<rect x="228.49" y="468" width="137.28" height="28" rx="0" fill="#417892"/>
+<text x="297.125" y="487" fill="white" font-weight="700" font-size="14" text-anchor="middle">192</text>
+<rect x="365.76" y="468" width="137.28" height="28" rx="0" fill="#265069"/>
+<text x="434.405" y="487" fill="white" font-weight="700" font-size="14" text-anchor="middle">192</text>
+<rect x="503.04" y="468" width="137.28" height="28" rx="0" fill="#d06432"/>
+<text x="571.685" y="487" fill="white" font-weight="700" font-size="14" text-anchor="middle">192</text>
+<rect x="640.32" y="468" width="138.71" height="28" rx="0" fill="#098375"/>
+<text x="709.68" y="487" fill="white" font-weight="700" font-size="14" text-anchor="middle">194</text>
+<rect x="779.03" y="468" width="137.28" height="28" rx="0" fill="#9ccfbe"/>
+<text x="847.675" y="487" fill="#143747" font-weight="700" font-size="14" text-anchor="middle">192</text>
+<text x="1072" y="487" fill="#143747" font-weight="700" font-size="17" text-anchor="end">1041 步</text>
+<text x="38" y="532" fill="#143747" font-weight="700" font-size="17" text-anchor="start">03    V18</text>
+<rect x="172.00" y="513" width="59.34" height="28" rx="0" fill="#a3bcc3"/>
+<text x="201.6725" y="532" fill="#143747" font-weight="700" font-size="14" text-anchor="middle">83</text>
+<rect x="231.34" y="513" width="137.28" height="28" rx="0" fill="#417892"/>
+<text x="299.985" y="532" fill="white" font-weight="700" font-size="14" text-anchor="middle">192</text>
+<rect x="368.62" y="513" width="137.28" height="28" rx="0" fill="#265069"/>
+<text x="437.265" y="532" fill="white" font-weight="700" font-size="14" text-anchor="middle">192</text>
+<rect x="505.90" y="513" width="0.71" height="28" rx="0" fill="#d06432"/>
+<rect x="506.62" y="513" width="275.27" height="28" rx="0" fill="#098375"/>
+<text x="644.2574999999999" y="532" fill="white" font-weight="700" font-size="14" text-anchor="middle">385</text>
+<rect x="781.89" y="513" width="137.28" height="28" rx="0" fill="#9ccfbe"/>
+<text x="850.535" y="532" fill="#143747" font-weight="700" font-size="14" text-anchor="middle">192</text>
+<text x="1072" y="532" fill="#143747" font-weight="700" font-size="17" text-anchor="end">1045 步</text>
+<text x="38" y="607" fill="#143747" font-weight="700" font-size="17" text-anchor="start">04    V</text>
+<rect x="172.00" y="588" width="59.34" height="28" rx="0" fill="#a3bcc3"/>
+<text x="201.6725" y="607" fill="#143747" font-weight="700" font-size="14" text-anchor="middle">83</text>
+<rect x="231.34" y="588" width="137.28" height="28" rx="0" fill="#417892"/>
+<text x="299.985" y="607" fill="white" font-weight="700" font-size="14" text-anchor="middle">192</text>
+<rect x="368.62" y="588" width="137.28" height="28" rx="0" fill="#265069"/>
+<text x="437.265" y="607" fill="white" font-weight="700" font-size="14" text-anchor="middle">192</text>
+<rect x="505.90" y="588" width="137.28" height="28" rx="0" fill="#d06432"/>
+<text x="574.545" y="607" fill="white" font-weight="700" font-size="14" text-anchor="middle">192</text>
+<rect x="643.18" y="588" width="138.71" height="28" rx="0" fill="#098375"/>
+<text x="712.54" y="607" fill="white" font-weight="700" font-size="14" text-anchor="middle">194</text>
+<rect x="781.89" y="588" width="137.28" height="28" rx="0" fill="#9ccfbe"/>
+<text x="850.535" y="607" fill="#143747" font-weight="700" font-size="14" text-anchor="middle">192</text>
+<text x="1072" y="607" fill="#143747" font-weight="700" font-size="17" text-anchor="end">1045 步</text>
+<text x="38" y="652" fill="#143747" font-weight="700" font-size="17" text-anchor="start">04    V18</text>
+<rect x="172.00" y="633" width="55.05" height="28" rx="0" fill="#a3bcc3"/>
+<text x="199.5275" y="652" fill="#143747" font-weight="700" font-size="14" text-anchor="middle">77</text>
+<rect x="227.06" y="633" width="137.28" height="28" rx="0" fill="#417892"/>
+<text x="295.695" y="652" fill="white" font-weight="700" font-size="14" text-anchor="middle">192</text>
+<rect x="364.34" y="633" width="137.28" height="28" rx="0" fill="#265069"/>
+<text x="432.975" y="652" fill="white" font-weight="700" font-size="14" text-anchor="middle">192</text>
+<rect x="501.62" y="633" width="0.71" height="28" rx="0" fill="#d06432"/>
+<rect x="502.33" y="633" width="138.00" height="28" rx="0" fill="#098375"/>
+<text x="571.3275" y="652" fill="white" font-weight="700" font-size="14" text-anchor="middle">193</text>
+<rect x="640.33" y="633" width="137.28" height="28" rx="0" fill="#9ccfbe"/>
+<text x="708.965" y="652" fill="#143747" font-weight="700" font-size="14" text-anchor="middle">192</text>
+<text x="1072" y="652" fill="#143747" font-weight="700" font-size="17" text-anchor="end">847 步</text>
+<text x="38" y="746" fill="#496472" font-weight="400" font-size="16" text-anchor="start">每行六段之和等于该窗口的完整步数。橙色为 G，少于显示宽度的段保留实际比例。</text>
+<text x="38" y="779" fill="#496472" font-weight="400" font-size="16" text-anchor="start">两臂分别真实闭环，工具时钟和首答可能不同。各段差异描述全窗路径，不能单独归因于某一次改选。</text>
+</g></svg>

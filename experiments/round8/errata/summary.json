@@ -1,0 +1,95 @@
+{
+  "candidate": "EH",
+  "changed_labels": {
+    "observation": 2,
+    "scope": 4,
+    "unequal": 2,
+    "wait": 3
+  },
+  "failed": [
+    "output_tokens_s",
+    "second_p95",
+    "history_miss"
+  ],
+  "feedback": {
+    "actual_prompts_for_wrong_pairs": {
+      "format": 18,
+      "incorrect": 4
+    },
+    "all": [
+      256,
+      64
+    ],
+    "ambiguous_task": [
+      9,
+      3
+    ],
+    "capped": [
+      4,
+      1
+    ],
+    "clear_task_uncapped": [
+      8,
+      2
+    ],
+    "clear_task_wrong": [
+      4,
+      1
+    ],
+    "numeric": [
+      21,
+      6
+    ],
+    "semantic_corrections": 0,
+    "strict_gains": 0,
+    "strict_losses": 0,
+    "text_pairs": 84,
+    "wrong_pairs": 22
+  },
+  "legacy_L_sources": {
+    "early_4": 11,
+    "late_local": 46,
+    "policy_G": 7,
+    "policy_hard": 4
+  },
+  "long_now_vs_V": {
+    "E": 1,
+    "EH": 0,
+    "ER": 0
+  },
+  "promote": false,
+  "raw_windows": 960,
+  "strongest": "ER",
+  "tables": {
+    "decisions": 9219,
+    "eligibility": 2781,
+    "feedback": 256,
+    "feedback_pairs": 84,
+    "gates": 15,
+    "interventions": 287,
+    "joint": 17,
+    "labels": 9,
+    "legacy_L": 68,
+    "panels": 7,
+    "predictions": 872,
+    "time": 4,
+    "undefined": 571,
+    "windows": 412,
+    "zero_wait": 16
+  },
+  "throughput_ratio": [
+    0.9623025092544354,
+    0.8882616022973052,
+    0.9791444729977963
+  ],
+  "time_ratio": [
+    1.0393277179897717,
+    1.0212997443966072,
+    1.1257944702480738
+  ],
+  "undefined": {
+    "both_zero": 553,
+    "positive_over_zero": 8,
+    "undefined": 10
+  }
+}

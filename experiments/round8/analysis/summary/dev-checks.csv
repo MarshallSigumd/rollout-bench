@@ -1,0 +1,9 @@
+﻿job,case,official,allow_execution_ties_or_reordering,named_fit,s_priority,d_priority,neither_priority
+dev-00,fixed0,True,True,False,False,False,True
+dev-00,rotate0,False,False,False,False,False,False
+dev-01,fixed1,True,True,False,False,False,True
+dev-01,rotate1,False,False,True,False,False,False
+dev-02,rotate2,True,True,True,False,False,True
+dev-02,fixed2,True,True,False,False,False,True
+dev-03,rotate3,False,False,False,True,False,False
+dev-03,fixed3,True,True,False,True,False,False

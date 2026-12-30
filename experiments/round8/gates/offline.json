@@ -1,0 +1,19 @@
+{
+  "arms": [
+    "S16",
+    "D16",
+    "S18",
+    "D18",
+    "V",
+    "V18",
+    "hard",
+    "affinity"
+  ],
+  "at": "2026-12-29T18:31:47.306436+00:00",
+  "opportunities": 20,
+  "original_V": 4,
+  "passed": true,
+  "protocol": "718d67af31c55fa1bd2b8adc5df1b9601217747a063d630f1cc83d7fcad09162",
+  "ready": "cal",
+  "starts": 35
+}

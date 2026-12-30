@@ -1,0 +1,226 @@
+{
+  "new": [
+    {
+      "id": "N01",
+      "template": "tickets",
+      "question": "A fair sold 53 admission tickets. Adult tickets cost 8 dollars and child tickets cost 5 dollars. Revenue from these tickets was 334 dollars. How many adult tickets were sold?",
+      "reference": "23",
+      "checks": [
+        "全按儿童票收265美元，差69美元。每换一张多3美元，成人票有23张。",
+        "全按成人票收424美元，实收少90美元。儿童票有30张，成人票为53减30得23张。"
+      ],
+      "clear": true
+    },
+    {
+      "id": "N02",
+      "template": "synchrony",
+      "question": "A blue lamp flashes every 16 seconds and a white lamp flashes every 24 seconds. They flash together now. After how many seconds will they next flash together?",
+      "reference": "48",
+      "checks": [
+        "16与24的最大公因数为8，最小公倍数为16乘24再除以8得48秒。",
+        "白灯在24秒时蓝灯不亮，到48秒时蓝灯也闪，首次重合是48秒。"
+      ],
+      "clear": true
+    },
+    {
+      "id": "N03",
+      "template": "rectangle",
+      "question": "The perimeter of a rectangle is 156 meters. Its length exceeds its width by 18 meters. What is its area in square meters?",
+      "reference": "1440",
+      "checks": [
+        "长宽和78，长宽差18，长48宽30，面积1440。",
+        "与周长相同的正方形边长39，长宽各增加和减少9，面积为39的平方减9的平方，得1440。"
+      ],
+      "clear": true
+    },
+    {
+      "id": "N04",
+      "template": "incomplete_row",
+      "question": "A printer places 279 labels on a sheet in rows, filling each row with 13 labels before moving to the next row. How many labels are in the last row?",
+      "reference": "6",
+      "checks": [
+        "279除以13，商21余6，末排6张。",
+        "排满22排需286张，少7张，所以末排为13减7得6张。"
+      ],
+      "clear": true
+    },
+    {
+      "id": "N05",
+      "template": "tax",
+      "question": "A jacket is marked at 280 dollars. The store takes 25 percent off that price, then charges sales tax of 10 percent of the discounted price. How many dollars does the buyer pay in total?",
+      "reference": "231",
+      "checks": [
+        "打折后为210美元，税21美元，共231美元。",
+        "先算原价含税为308美元，再从含税总额中扣四分之一即77美元，剩231美元。"
+      ],
+      "clear": true
+    },
+    {
+      "id": "N06",
+      "template": "odd_sequence",
+      "question": "The sum of 7 consecutive positive odd integers is 567. What is the largest integer in this sequence?",
+      "reference": "87",
+      "checks": [
+        "中间数为567除以7得81，向上三个奇数间隔为6，最大87。",
+        "若都等于最大值，总和需补上0、2、4、6、8、10、12，补42后将609除以7得87。"
+      ],
+      "clear": true
+    },
+    {
+      "id": "N07",
+      "template": "beads",
+      "question": "A jar contains red and blue beads in the ratio 4 to 15, respectively. Adding 88 red beads, without removing any beads, makes the two colors equally numerous. How many blue beads are there?",
+      "reference": "120",
+      "checks": [
+        "11份差额为88颗，每份8颗，蓝珠15份共120颗。",
+        "若红珠32颗，加88变成120颗，与蓝珠120颗相等。32比120化简为4比15，比例与差额唯一确定数量。"
+      ],
+      "clear": true
+    },
+    {
+      "id": "N08",
+      "template": "tare",
+      "question": "A crate with 63 identical tiles weighs 283 kilograms. The same crate with 41 of those tiles weighs 195 kilograms. What is the weight of the empty crate in kilograms?",
+      "reference": "31",
+      "checks": [
+        "22块相差88千克，每块4千克。195减去41乘4，得31千克。",
+        "取63个小装箱和41个大装箱，瓷砖数相同。重量差为63乘195减41乘283得682千克，除以22个空箱得31千克。"
+      ],
+      "clear": true
+    },
+    {
+      "id": "N09",
+      "template": "handshakes",
+      "question": "At a meeting of 32 delegates, each pair of different delegates shakes hands exactly once. How many handshakes take place in all?",
+      "reference": "496",
+      "checks": [
+        "每人握31次，每次有两人，32乘31除以2得496次。",
+        "按到场顺序数与之前来宾的握手，次数从0到31。配成16对，每对和31，合计496次。"
+      ],
+      "clear": true
+    },
+    {
+      "id": "N10",
+      "template": "doubling",
+      "question": "A culture starts with 43 cells. In each of 3 rounds every cell divides into exactly two cells, replacing the original cell. No cells die. How many cells are present after all the rounds?",
+      "reference": "344",
+      "checks": [
+        "逐轮数量为86、172、344。",
+        "每个原始细胞对应8个末代细胞，43组各8个，合计344。"
+      ],
+      "clear": true
+    },
+    {
+      "id": "N11",
+      "template": "page_digits",
+      "question": "The pages of a report are numbered from 1 through 143, inclusive. Each page number is printed once in decimal without leading zeros. How many digits are printed in all the page numbers?",
+      "reference": "321",
+      "checks": [
+        "个位数9页，两位数90页，三位数44页，合计9加180加132得321。",
+        "先按143页每页3位得429，去掉前9页的18个多余位和接着90页的90个多余位，余321。"
+      ],
+      "clear": true
+    },
+    {
+      "id": "N12",
+      "template": "platform",
+      "question": "A train is 252 meters long. From the instant its front reaches the near end of a 348 meter platform until its rear clears the far end, 30 seconds pass. At constant speed, how many meters does the train travel per second?",
+      "reference": "20",
+      "checks": [
+        "车头共行进348加252得600米，30秒走600米，每秒20米。",
+        "车头每秒走20米需17.4秒走完站台，再用12.6秒带动车尾通过，恰好30秒。行程固定时速度唯一。"
+      ],
+      "clear": true
+    },
+    {
+      "id": "N13",
+      "template": "multiples",
+      "question": "How many integers from 103 through 489, including both endpoints, are divisible by 17?",
+      "reference": "22",
+      "checks": [
+        "489以内正倍数有28个，102以内有6个，相减为22个。",
+        "最小为119，最大为476。间隔数为357除以17得21，含两端共22个。"
+      ],
+      "clear": true
+    },
+    {
+      "id": "N14",
+      "template": "overlap",
+      "question": "A club has 162 members. Of them, 95 read comics, 84 read novels, and 33 read neither. How many members read both comics and novels?",
+      "reference": "50",
+      "checks": [
+        "读任一种的共129人，两类人数和179减129，重合50人。",
+        "不读漫画的67人中33人都不读，故只读小说34人，84减34得两者都读的50人。"
+      ],
+      "clear": true
+    },
+    {
+      "id": "N15",
+      "template": "dilution",
+      "question": "A 72 gram solution contains 75 percent sugar by mass. After 128 grams of pure water are added, what percentage of the final mass is sugar? Give the value in percent.",
+      "reference": "27",
+      "checks": [
+        "糖为72乘四分之三得54克，终质量200克，54占27%。",
+        "起初水18克，加入128克后水146克，占200克的73%，余下糖为27%。"
+      ],
+      "clear": true
+    },
+    {
+      "id": "N16",
+      "template": "cube_edges",
+      "question": "A large cube consists of 35 identical small cubes along each edge, with no gaps. All the outer faces of the large cube are painted. How many small cubes have exactly 2 painted faces?",
+      "reference": "396",
+      "checks": [
+        "每条棱除去两个顶角有33个，12条棱共396个。",
+        "每个大面有4段各33个符合条件的小面。6个大面合计792个小面，每个目标小方块占2面，得396个。"
+      ],
+      "clear": true
+    }
+  ],
+  "old": [
+    {
+      "id": "O01",
+      "template": "net_fill",
+      "question": "Water enters a tank at 57 liters per minute and drains at 21 liters per minute. Starting empty, how many minutes will it take to collect 432 liters?",
+      "reference": "12",
+      "checks": [
+        "净进水量每分钟36升，432除以36得12分钟。",
+        "12分钟进水684升、排水252升，差432升，净流量恒正故用时唯一。"
+      ],
+      "clear": true
+    },
+    {
+      "id": "O02",
+      "template": "equal_rows",
+      "question": "An auditorium has 14 rows with 29 seats in each row. There are also 9 additional rows with 26 seats each. How many seats are in the auditorium?",
+      "reference": "640",
+      "checks": [
+        "常规区406座，加上另区234座，共640座。",
+        "23排每排先按26座，计598座，再补14排各3座得640座。"
+      ],
+      "clear": true
+    },
+    {
+      "id": "O03",
+      "template": "reverse_balance",
+      "question": "A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",
+      "reference": "129",
+      "checks": [
+        "第二次卖前有92张，恢复先卖的37张得129张。",
+        "两次共卖37加46得83张，加现有46张共129张。"
+      ],
+      "clear": true
+    },
+    {
+      "id": "O04",
+      "template": "weekly_saving",
+      "question": "Dina earned 73 dollars and spent 28 dollars in each of 11 weeks. How much did she save over those weeks, in dollars?",
+      "reference": "495",
+      "checks": [
+        "按两项均每周发生，每周结余45美元，11周合计495美元。",
+        "同一解释下11周共收入803、支出308，结余495。若收入仅一次则为负235，原文有歧义，仅保留旧对照。"
+      ],
+      "clear": false
+    }
+  ]
+}

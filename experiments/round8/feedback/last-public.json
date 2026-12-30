@@ -1,0 +1,914 @@
+[
+  {
+    "index": 1,
+    "question": "Dina earned 73 dollars and spent 28 dollars in each of 11 weeks. How much did she save over those weeks, in dollars?",
+    "reference": "495",
+    "text": "To solve the math problem, we need to determine the total amount Dina saved over the 11 weeks. We'll follow these steps:\n\n1. **Calculate the total amount spent:**\n   Dina spent 28 dollars each week for 11 weeks.\n   \\[\n   28 \\text{ dollars/week} \\times 11 \\text{ weeks} = 308 \\text{ dollars}\n   \\]\n\n2. **Determine the amount saved:**\n   Dina initially earned 73 dollars, and she spent $308.\n   \\[\n   73 \\text{ dollars} - 308 \\text{ dollars} = -235 \\text{ dollars}\n   \\]\n\n   Since the result is negative, this means Dina spent more than she earned, so she lost money in total.\n\nTherefore, the amount Dina saved over the 11 weeks"
+  },
+  {
+    "index": 2,
+    "question": "A printer places 279 labels on a sheet in rows, filling each row with 13 labels before moving to the next row. How many labels are in the last row?",
+    "reference": "6",
+    "text": "To find out how many labels are in the last row, we need to calculate the total number of labels placed on the sheet and then determine how many rows are needed to place all 279 labels.\n\nFirst, let's find out how many labels are placed in each of the first 7 rows:\n\n- Rows 1 to 6: \\(6 \\text{ rows} \\times 13 \\text{ labels/row} = 78 \\text{ labels}\\)\n- Row 7: \\(13 \\text{ labels}\\)\n\nAdding these together:\n\\[78 \\text{ labels} + 13 \\text{ labels} = 91 \\text{ labels}\\]\n\nNow, we need to find out how many rows are needed to place all 279 labels:\n\n\\[\\frac{279 \\text{ labels}}{91 \\text{ labels/row}} = 3 \\text"
+  },
+  {
+    "index": 3,
+    "question": "A club has 162 members. Of them, 95 read comics, 84 read novels, and 33 read neither. How many members read both comics and novels?",
+    "reference": "50",
+    "text": "To solve for the number of members who read both comics and novels, we will use the principle of inclusion and exclusion. Here's a step-by-step breakdown:\n\n1. **Total number of members in the club**: \\( 162 \\)\n2. **Number of members who read comics**: \\( 95 \\)\n3. **Number of members who read novels**: \\( 84 \\)\n4. **Number of members who read neither**: \\( 33 \\)\n\nFirst, we calculate the number of members who read at least one of the two forms of reading:\n\\[ |C \\cup N| = |C| + |N| - |C \\cap N| \\]\n\nGiven:\n\\[ |C \\cap N| = |C| + |N| - |C \\cup N| \\]\n\nHowever, since we do not have the individual values of \\( |C| \\) and \\( |N| \\),"
+  },
+  {
+    "index": 4,
+    "question": "The perimeter of a rectangle is 156 meters. Its length exceeds its width by 18 meters. What is its area in square meters?",
+    "reference": "1440",
+    "text": "Sure, let's solve the system of equations step by step.\n\nWe have:\n1. \\( l + w = 78 \\)\n2. \\( l = w + 18 \\)\n\nFirst, we can substitute the expression for \\( l \\) from the second equation into the first equation:\n\\[\n(w + 18) + w = 78\n\\]\n\nSimplify and solve for \\( w \\):\n\\[\n2w + 18 = 78\n\\]\n\\[\n2w = 78 - 18\n\\]\n\\[\n2w = 60\n\\]\n\\[\nw = 30\n\\]\n\nNow that we have \\( w = 30 \\), we can substitute this value back into the second equation to find \\( l \\):\n\\[\nl = w + 18\n\\]\n\\[\nl = 30 + 18\n\\]\n"
+  },
+  {
+    "index": 5,
+    "question": "A 72 gram solution contains 75 percent sugar by mass. After 128 grams of pure water are added, what percentage of the final mass is sugar? Give the value in percent.",
+    "reference": "27",
+    "text": "Sure, let's go through the steps again carefully:\n\n1. **Calculate the initial amount of sugar in the 72 grams solution:**\n   - The solution is 75% sugar by mass.\n   - The mass of the solution is 72 grams.\n   - Therefore, the amount of sugar is \\( 72 \\times 0.75 = 54 \\) grams.\n\n2. **Calculate the amount of sugar after adding 128 grams of pure water:**\n   - The amount of water added is 128 grams.\n   - The mass of the solution remains 72 grams.\n   - The amount of sugar remains 54 grams (since the solution is 75% sugar by mass).\n\n3. **Calculate the total mass of the solution after adding the water:**\n   - The total mass of the solution is 72 grams (initial) + 128 grams"
+  },
+  {
+    "index": 6,
+    "question": "The perimeter of a rectangle is 156 meters. Its length exceeds its width by 18 meters. What is its area in square meters?",
+    "reference": "1440",
+    "text": "Let's go through the problem step-by-step to solve for the area of the rectangle.\n\n1. **Perimeter Equation:**\n   \\[\n   2l + 2w = 156\n   \\]\n   Simplify this equation:\n   \\[\n   l + w = 78\n   \\]\n\n2. **Difference of Length and Width:**\n   \\[\n   l = w + 18\n   \\]\n\n3. **Substitute \\( l \\) from the difference into the perimeter equation:**\n   \\[\n   (w + 18) + w = 78\n   \\]\n   Simplify this:\n   \\[\n   2w + 18 = 78\n   \\]\n\n4. **Solve for \\( w \\):**\n   Subtract 18 from both sides:\n   \\[\n   2w = 60\n   \\]\n   Divide"
+  },
+  {
+    "index": 7,
+    "question": "At a meeting of 32 delegates, each pair of different delegates shakes hands exactly once. How many handshakes take place in all?",
+    "reference": "496",
+    "text": "To determine the total number of handshakes, we use the combination formula:\n\n\\[\n\\binom{32}{2} = \\frac{32!}{2!(32-2)!} = \\frac{32!}{2! \\cdot 30!}\n\\]\n\nSimplifying the factorials, we get:\n\n\\[\n\\binom{32}{2} = \\frac{32 \\times 31}{2 \\times 1} = \\frac{992}{2} = 496\n\\]\n\nTherefore, the total number of handshakes is:\n\n\\[\n\\boxed{496}\n\\]"
+  },
+  {
+    "index": 8,
+    "question": "A jacket is marked at 280 dollars. The store takes 25 percent off that price, then charges sales tax of 10 percent of the discounted price. How many dollars does the buyer pay in total?",
+    "reference": "231",
+    "text": "To find the total amount the buyer pays, we need to follow these steps:\n\n1. Calculate the price after a 25% discount:\n   \\[\n   \\text{Discounted Price} = 280 \\times (1 - 0.25) = 280 \\times 0.75 = 210 \\text{ dollars}\n   \\]\n\n2. Calculate the sales tax on the discounted price:\n   \\[\n   \\text{Sales Tax} = 210 \\times 0.10 = 21 \\text{ dollars}\n   \\]\n\n3. Add the sales tax to the discounted price to get the total cost:\n   \\[\n   \\text{Total Cost} = 210 + 21 = 231 \\text{ dollars}\n   \\]\n\nTherefore, the total amount the buyer pays is \\(\\boxed{231}\\)."
+  },
+  {
+    "index": 9,
+    "question": "A large cube consists of 35 identical small cubes along each edge, with no gaps. All the outer faces of the large cube are painted. How many small cubes have exactly 2 painted faces?",
+    "reference": "396",
+    "text": "To determine how many small cubes have exactly 2 painted faces on a large cube with 35 small cubes along each edge, we need to consider the different possible configurations of the large cube and count the small cubes with exactly 2 painted faces in each case. The large cube has a total of \\(35^3 = 42875\\) small cubes.\n\n### Case 2: The large cube is a 5x5x5 cube\n- Each small cube has 6 faces, so if the large cube were a 5x5x5 cube, it would have \\(6 \\times 5^3 = 6 \\times 125 = 750\\) faces.\n- Since the large cube is a 5x5x5 cube, it has \\(6 \\times 5^3 = 6 \\times 125 = 750\\) faces.\n- In a "
+  },
+  {
+    "index": 10,
+    "question": "A blue lamp flashes every 16 seconds and a white lamp flashes every 24 seconds. They flash together now. After how many seconds will they next flash together?",
+    "reference": "48",
+    "text": "To solve the problem, we need to find the least common multiple (LCM) of the intervals at which the lamps flash, which are 16 seconds and 24 seconds. The LCM is the smallest number that is a multiple of both 16 and 24.\n\n### Step-by-Step Solution:\n\n1. **Prime Factorization**:\n   - The prime factorization of 16 is \\(16 = 2^4\\).\n   - The prime factorization of 24 is \\(24 = 2^3 \\times 3\\).\n\n2. **LCM Calculation**:\n   - The LCM is found by taking the highest power of each prime that appears in the factorizations.\n   - Therefore, the LCM of 16 and 24 is \\(2^4 \\times 3 = 48\\).\n\nThus, the blue and white lamps will next flash together after"
+  },
+  {
+    "index": 11,
+    "question": "An auditorium has 14 rows with 29 seats in each row. There are also 9 additional rows with 26 seats each. How many seats are in the auditorium?",
+    "reference": "640",
+    "text": "To solve the problem, we need to calculate the total number of seats in the auditorium based on the given seating arrangements. Let's break it down step by step.\n\n1. **Calculate the number of seats in the first type of rows:**\n   - There are 14 rows with 29 seats each.\n   - Total seats in the first type: \\( 14 \\times 29 \\)\n\n2. **Calculate the number of seats in the second type of rows:**\n   - There are 9 rows with 26 seats each.\n   - Total seats in the second type: \\( 9 \\times 26 \\)\n\n3. **Sum the total number of seats from both types:**\n   - Total seats in the auditorium: \\( (14 \\times 29) + (9 \\times 26) \\)\n\nNow, let's perform the multiplication and addition:\n\n1. Calculate \\("
+  },
+  {
+    "index": 12,
+    "question": "An auditorium has 14 rows with 29 seats in each row. There are also 9 additional rows with 26 seats each. How many seats are in the auditorium?",
+    "reference": "640",
+    "text": "To find the total number of seats in the auditorium, we need to calculate the number of seats in the regular rows and the additional rows separately, and then sum them up.\n\nFirst, calculate the number of seats in the regular rows:\n\\[ 14 \\times 29 = 406 \\]\n\nNext, calculate the number of seats in the additional rows:\n\\[ 9 \\times 26 = 234 \\]\n\nNow, add the number of seats from the regular rows and the additional rows:\n\\[ 406 + 234 = 640 \\]\n\nTherefore, the total number of seats in the auditorium is:\n\\[ \\boxed{640} \\]"
+  },
+  {
+    "index": 13,
+    "question": "A jacket is marked at 280 dollars. The store takes 25 percent off that price, then charges sales tax of 10 percent of the discounted price. How many dollars does the buyer pay in total?",
+    "reference": "231",
+    "text": "Certainly! Let's re-examine the problem step by step, ensuring we follow the correct mathematical steps.\n\n1. **Initial Price**: The jacket is marked at $280.\n\n2. **First Discount**: The store takes 25 percent off the price.\n   \\[\n   \\text{Discount Amount} = 280 \\times 0.25 = 70 \\text{ dollars}\n   \\]\n   \\[\n   \\text{Discounted Price} = 280 - 70 = 210 \\text{ dollars}\n   \\]\n\n3. **Sales Tax**: The sales tax rate is 10 percent of the discounted price.\n   \\[\n   \\text{Sales Tax} = 210 \\times 0.10 = 21 \\text{ dollars}\n   \\]\n   \\[\n   \\text{Total Price} = 210 + "
+  },
+  {
+    "index": 14,
+    "question": "A crate with 63 identical tiles weighs 283 kilograms. The same crate with 41 of those tiles weighs 195 kilograms. What is the weight of the empty crate in kilograms?",
+    "reference": "31",
+    "text": "To solve this problem, we need to determine the weight of the empty crate. Let's break it down step by step.\n\n1. **Determine the weight of one tile:**\n   - We know that 63 tiles weigh 283 kilograms.\n   - Therefore, the weight of one tile is:\n     \\[\n     \\text{Weight of one tile} = \\frac{283 \\text{ kilograms}}{63}\n     \\]\n\n2. **Calculate the weight of one tile:**\n   - \\[\n     \\text{Weight of one tile} = \\frac{283}{63} \\approx 4.54 \\text{ kilograms}\n   \\]\n\n3. **Determine the weight of the empty crate:**\n   - The weight of the crate with 63 tiles is 283 kilograms.\n   - The weight of the crate with 41 tiles is given as"
+  },
+  {
+    "index": 15,
+    "question": "A culture starts with 43 cells. In each of 3 rounds every cell divides into exactly two cells, replacing the original cell. No cells die. How many cells are present after all the rounds?",
+    "reference": "344",
+    "text": "To solve the problem, we need to understand the process of cell division. In each round, every cell divides into exactly two cells. This means that after each round, the number of cells is multiplied by 2.\n\nWe start with 43 cells. After the first round, the number of cells will be:\n\\[\n43 \\times 2 = 86\n\\]\nAfter the second round, the number of cells will be:\n\\[\n86 \\times 2 = 172\n\\]\nAfter the third round, the number of cells will be:\n\\[\n172 \\times 2 = 344\n\\]\n\nThus, after all the rounds, the number of cells will be 344.\n\nThe final answer is:\n\\[\n\\boxed{344}\n\\]"
+  },
+  {
+    "index": 16,
+    "question": "A fair sold 53 admission tickets. Adult tickets cost 8 dollars and child tickets cost 5 dollars. Revenue from these tickets was 334 dollars. How many adult tickets were sold?",
+    "reference": "23",
+    "text": "To solve the system of linear equations, we can use the substitution or elimination method. Here, we will use the substitution method.\n\nWe start with the equations:\n1. \\( x + y = 53 \\)\n2. \\( 8x + 5y = 334 \\)\n\nFrom the first equation, we can express \\( y \\) in terms of \\( x \\):\n\\[ y = 53 - x \\]\n\nNext, we substitute \\( y = 53 - x \\) into the second equation:\n\\[ 8x + 5(53 - x) = 334 \\]\n\nNow, distribute and simplify:\n\\[ 8x + 265 - 5x = 334 \\]\n\\[ 3x + 265 = 334 \\]\n\nSubtract 265 from both sides:\n\\[ 3x = 69 \\]\n\nDiv"
+  },
+  {
+    "index": 17,
+    "question": "A crate with 63 identical tiles weighs 283 kilograms. The same crate with 41 of those tiles weighs 195 kilograms. What is the weight of the empty crate in kilograms?",
+    "reference": "31",
+    "text": "To determine the weight of the empty crate, we start by finding the weight of one tile. The crate with 63 tiles weighs 283 kilograms, so the weight of one tile is:\n\\[\nw = \\frac{283}{63}\n\\]\nNow, we need to find the weight of the empty crate. The empty crate has a certain number of tiles (not all of which are actually present in the crate), so we need to subtract the total weight of the tiles that are in the crate from the total weight of the crate. However, the specific weight of the tiles that are in the crate is not provided in the problem, so we assume that the weight of the tiles that are in the crate is \\( x \\). Therefore, the weight of the empty crate is:\n\\[\n\\text{Weight of the empty crate} = 283 - x\n\\]\nTo find \\( x \\), we"
+  },
+  {
+    "index": 18,
+    "question": "A train is 252 meters long. From the instant its front reaches the near end of a 348 meter platform until its rear clears the far end, 30 seconds pass. At constant speed, how many meters does the train travel per second?",
+    "reference": "20",
+    "text": "To solve the math problem, let's break it down step by step:\n\n1. **Calculate the total distance traveled by the front of the train:**\n   The train is 252 meters long, and it reaches the near end of the 348-meter platform before the rear clears the far end. So, the distance traveled by the front is:\n   \\[ 252 \\, \\text{meters} \\]\n\n2. **Calculate the total distance traveled by the rear of the train:**\n   The rear of the train is the part of the train that has not yet reached the far end. It needs to clear the far end of the platform, which is 348 meters long. Therefore, the distance traveled by the rear is:\n   \\[ 348 \\, \\text{meters} \\]\n\n3. **Use the time taken to determine the speed of the train:**\n  "
+  },
+  {
+    "index": 19,
+    "question": "The sum of 7 consecutive positive odd integers is 567. What is the largest integer in this sequence?",
+    "reference": "87",
+    "text": "To find the largest integer in the sequence of 7 consecutive positive odd integers whose sum is 567, we can use the following steps:\n\n1. **Define the sequence**: Let the first odd integer in the sequence be \\(x\\). Then the sequence of 7 consecutive odd integers can be written as \\(x, x+2, x+4, x+6, x+8, x+10, x+12\\).\n\n2. **Sum of the sequence**: The sum of these 7 consecutive odd integers is given by:\n   \\[\n   x + (x+2) + (x+4) + (x+6) + (x+8) + (x+10) + (x+12) = 7x + (0+2+4+6+8+10+12) = 7x + 42\n   \\]\n  "
+  },
+  {
+    "index": 20,
+    "question": "A culture starts with 43 cells. In each of 3 rounds every cell divides into exactly two cells, replacing the original cell. No cells die. How many cells are present after all the rounds?",
+    "reference": "344",
+    "text": "To solve this problem, we need to understand the process of cell division and how it affects the total number of cells. Each cell divides into exactly two cells in each round, and no cells die.\n\nLet's break it down step by step:\n\n1. **Initial number of cells**: 43\n2. **After the first round**:\n   - Each of the 43 cells divides into 2 cells.\n   - Total number of cells: \\(43 \\times 2 = 86\\)\n3. **After the second round**:\n   - Each of the 86 cells divides into 2 cells.\n   - Total number of cells: \\(86 \\times 2 = 172\\)\n4. **After the third round**:\n   - Each of the 172 cells divides into 2 cells.\n   - Total number of cells: \\(172 \\times 2 = "
+  },
+  {
+    "index": 21,
+    "question": "A fair sold 53 admission tickets. Adult tickets cost 8 dollars and child tickets cost 5 dollars. Revenue from these tickets was 334 dollars. How many adult tickets were sold?",
+    "reference": "23",
+    "text": "To solve the given system of linear equations:\n\n1. \\( 8A + 5C = 334 \\)\n2. \\( A + C = 53 \\)\n\nwe can use the substitution or elimination method. Here, I'll use the substitution method.\n\nFirst, solve the second equation for \\( C \\):\n\\[ C = 53 - A \\]\n\nNext, substitute \\( C = 53 - A \\) into the first equation:\n\\[ 8A + 5(53 - A) = 334 \\]\n\nSimplify and solve for \\( A \\):\n\\[ 8A + 265 - 5A = 334 \\]\n\\[ 3A + 265 = 334 \\]\n\\[ 3A = 334 - 265 \\]\n\\[ 3A = 69 \\]\n\\[ A = \\frac{"
+  },
+  {
+    "index": 22,
+    "question": "How many integers from 103 through 489, including both endpoints, are divisible by 17?",
+    "reference": "22",
+    "text": "To find how many integers from 103 through 489, including both endpoints, are divisible by 17, we need to follow these steps:\n\n1. **Identify the range**: The integers we are considering are from 103 to 489, inclusive. We need to find how many of these integers are divisible by 17.\n\n2. **Divisibility rule**: To determine if a number \\( n \\) is divisible by 17, we need to check if \\( n \\equiv 0 \\pmod{17} \\). This means that \\( n \\) can be written as \\( n = 17k \\) for some integer \\( k \\).\n\n3. **Find the smallest and largest \\( n \\) in the range**: The smallest integer in the range is 103 and the largest is 489. We need to find the smallest and largest"
+  },
+  {
+    "index": 23,
+    "question": "A printer places 279 labels on a sheet in rows, filling each row with 13 labels before moving to the next row. How many labels are in the last row?",
+    "reference": "6",
+    "text": "To find the number of labels in the last row, we can use the total number of labels and the number of rows to calculate the number of labels in the last row. The total number of labels is 279, and the number of rows is 3. Therefore, the number of labels in the last row is:\n\n\\[\n\\text{Number of labels in the last row} = \\left\\lfloor \\frac{279}{3} \\right\\rfloor\n\\]\n\nCalculating the division, we get:\n\n\\[\n\\frac{279}{3} = 93\n\\]\n\nSo, the number of labels in the last row is:\n\n\\[\n93\n\\]\n\nThe final answer is:\n\n\\[\n\\boxed{93}\n\\]"
+  },
+  {
+    "index": 24,
+    "question": "An auditorium has 14 rows with 29 seats in each row. There are also 9 additional rows with 26 seats each. How many seats are in the auditorium?",
+    "reference": "640",
+    "text": "To find the total number of seats in the auditorium, we need to add the number of seats in the rows with 29 seats and the number of seats in the rows with 26 seats.\n\nFirst, calculate the number of seats in the rows with 29 seats:\n\\[ 14 \\text{ rows} \\times 29 \\text{ seats/row} = 406 \\text{ seats} \\]\n\nNext, calculate the number of seats in the rows with 26 seats:\n\\[ 9 \\text{ rows} \\times 26 \\text{ seats/row} = 234 \\text{ seats} \\]\n\nNow, add these two totals to find the total number of seats in the auditorium:\n\\[ 406 \\text{ seats} + 234 \\text{ seats} = 640 \\text{ seats} \\]\n\nSo, the"
+  },
+  {
+    "index": 25,
+    "question": "The sum of 7 consecutive positive odd integers is 567. What is the largest integer in this sequence?",
+    "reference": "87",
+    "text": "To find the largest integer in the sequence of 7 consecutive positive odd integers whose sum is 567, we can start by denoting the first odd integer in the sequence as \\( x \\). The sequence of 7 consecutive odd integers can then be written as:\n\\[ x, x+2, x+4, x+6, x+8, x+10, x+12 \\]\n\nThe sum of these integers is given by:\n\\[ x + (x+2) + (x+4) + (x+6) + (x+8) + (x+10) + (x+12) \\]\n\nWe can simplify the sum as follows:\n\\[ x + (x+2) + (x+4) + (x+6) + (x+8) + (x+10) + (x+12) = 7x + 42"
+  },
+  {
+    "index": 26,
+    "question": "An auditorium has 14 rows with 29 seats in each row. There are also 9 additional rows with 26 seats each. How many seats are in the auditorium?",
+    "reference": "640",
+    "text": "To solve the problem, we need to calculate the total number of seats in the auditorium based on the given rows and seats per row.\n\n1. **Calculate the number of seats in the first type of rows (14 rows with 29 seats each):**\n\\[\n14 \\text{ rows} \\times 29 \\text{ seats/row} = 406 \\text{ seats}\n\\]\n\n2. **Calculate the number of seats in the second type of rows (9 rows with 26 seats each):**\n\\[\n9 \\text{ rows} \\times 26 \\text{ seats/row} = 234 \\text{ seats}\n\\]\n\n3. **Add the number of seats from both types of rows to find the total number of seats in the auditorium:**\n\\[\n406 \\text{ seats} + 234 \\text{ seats} = "
+  },
+  {
+    "index": 27,
+    "question": "A jar contains red and blue beads in the ratio 4 to 15, respectively. Adding 88 red beads, without removing any beads, makes the two colors equally numerous. How many blue beads are there?",
+    "reference": "120",
+    "text": "Let's solve the problem again, following the provided instructions.\n\n1. **Define the ratio:**\n   The ratio of red beads to blue beads is given as \\(4:15\\).\n\n2. **Set up the equation:**\n   Let \\(R\\) be the number of red beads and \\(B\\) be the number of blue beads. According to the ratio, we have:\n   \\[\n   \\frac{R}{B} = \\frac{4}{15}\n   \\]\n\n3. **Add 88 red beads:**\n   Adding 88 red beads to the original ratio means we are changing the total number of red beads to \\(R + 88\\).\n\n4. **Find the new ratio:**\n   The new ratio of red beads to blue beads is:\n   \\[\n   \\frac{R + 88}{B}\n   \\]\n\n5. **Since the total number of red beads remains"
+  },
+  {
+    "index": 28,
+    "question": "A 72 gram solution contains 75 percent sugar by mass. After 128 grams of pure water are added, what percentage of the final mass is sugar? Give the value in percent.",
+    "reference": "27",
+    "text": "To find the final percentage of sugar in the solution, we need to follow these steps:\n\n1. **Calculate the mass of sugar in the final solution:**\n   - The original solution mass is 72 grams.\n   - After adding 128 grams of pure water, the new total solution mass is 200 grams.\n   - The mass of sugar remains 54 grams after adding the water.\n\n2. **Calculate the final percentage of sugar in the final solution:**\n   - The mass of sugar is 54 grams.\n   - The total mass of the solution is 200 grams.\n   - The final percentage of sugar is given by the formula:\n     \\[\n     \\text{Final percentage} = \\left( \\frac{\\text{Mass of sugar}}{\\text{Total mass of solution}} \\right) \\times 100\n     \\]\n     Substituting the values:\n    "
+  },
+  {
+    "index": 29,
+    "question": "A club has 162 members. Of them, 95 read comics, 84 read novels, and 33 read neither. How many members read both comics and novels?",
+    "reference": "50",
+    "text": "To find the number of members who read both comics and novels, we can use the principle of inclusion-exclusion. Let's denote the number of members who read comics by \\( |A| = 95 \\), the number of members who read novels by \\( |B| = 84 \\), and the number of members who read neither by \\( |A \\cup B| = 162 \\).\n\nThe principle of inclusion-exclusion for two sets states:\n\\[ |A \\cup B| = |A| + |B| - |A \\cap B|. \\]\n\nWe know \\( |A \\cup B| = 162 \\), so we can substitute the known values into the equation:\n\\[ 162 = 95 + 84 - |A \\cap B|. \\]\n\nSimplifying the right-hand side:\n\\[ 162 = 179 - |A \\cap"
+  },
+  {
+    "index": 30,
+    "question": "A crate with 63 identical tiles weighs 283 kilograms. The same crate with 41 of those tiles weighs 195 kilograms. What is the weight of the empty crate in kilograms?",
+    "reference": "31",
+    "text": "To solve this problem, we need to determine the weight of the empty crate. Let's break it down step by step.\n\n1. **Determine the weight of one tile:**\n   - We know that 63 tiles weigh 283 kilograms.\n   - Therefore, the weight of one tile is:\n     \\[\n     \\text{Weight of one tile} = \\frac{283 \\text{ kilograms}}{63}\n     \\]\n\n2. **Calculate the weight of one tile:**\n   - \\[\n     \\text{Weight of one tile} = \\frac{283}{63} \\approx 4.54 \\text{ kilograms}\n   \\]\n\n3. **Determine the weight of the empty crate:**\n   - The crate contains 63 tiles, and we need to find the total weight of these tiles when the crate is empty.\n   - Since 63 tiles"
+  },
+  {
+    "index": 31,
+    "question": "A blue lamp flashes every 16 seconds and a white lamp flashes every 24 seconds. They flash together now. After how many seconds will they next flash together?",
+    "reference": "48",
+    "text": "Sure, let's proceed with solving the LCM of 16 and 24.\n\n1. **Find the prime factorizations:**\n   - \\(16 = 2^4\\)\n   - \\(24 = 2^3 \\times 3\\)\n\n2. **Determine the highest powers of all prime factors:**\n   - For the factor \\(2\\): The highest power is \\(2^4\\) (from 16).\n   - For the factor 3: The highest power is \\(3^1\\) (from 24).\n\n3. **Combine the highest powers:**\n   - \\(2^4 \\times 3^1\\)\n\n4. **Simplify the expression:**\n   - \\(2^4 = 16\\)\n   - \\(3^1 = 3\\)\n   - Multiply these together: \\(16 \\times 3 = 48\\)\n\n"
+  },
+  {
+    "index": 32,
+    "question": "An auditorium has 14 rows with 29 seats in each row. There are also 9 additional rows with 26 seats each. How many seats are in the auditorium?",
+    "reference": "640",
+    "text": "To find the total number of seats in the auditorium, we need to sum the number of seats in the main rows and the additional rows. Let's calculate step by step:\n\n1. Calculate the number of seats in the main rows:\n   \\[\n   14 \\times 29 = 406\n   \\]\n\n2. Calculate the number of seats in the additional rows:\n   \\[\n   9 \\times 26 = 234\n   \\]\n\n3. Add the two results together to get the total number of seats:\n   \\[\n   406 + 234 = 640\n   \\]\n\nSo, the total number of seats in the auditorium is 640. Therefore, the answer should be written as:\n\n\\[\n\\boxed{640}\n\\]"
+  },
+  {
+    "index": 33,
+    "question": "At a meeting of 32 delegates, each pair of different delegates shakes hands exactly once. How many handshakes take place in all?",
+    "reference": "496",
+    "text": "To solve the problem, we'll use the combination formula \\( C(n, k) = \\frac{n!}{k!(n-k)!} \\) where \\( n = 32 \\) (the number of delegates) and \\( k = 2 \\) (since each handshake involves choosing 2 delegates).\n\nLet's calculate \\( C(32, 2) \\):\n\n\\[\nC(32, 2) = \\frac{32!}{2!(32-2)!} = \\frac{32!}{2! \\cdot 30!}\n\\]\n\nNow, we can simplify this by canceling out the common factorial terms:\n\n\\[\nC(32, 2) = \\frac{32 \\times 31 \\times 30!}{2! \\times 30!} = \\frac{32 \\times 31}{2!}\n\\]\n\n"
+  },
+  {
+    "index": 34,
+    "question": "A printer places 279 labels on a sheet in rows, filling each row with 13 labels before moving to the next row. How many labels are in the last row?",
+    "reference": "6",
+    "text": "The final answer could not be read. Check the format and solve again. End with #### <number> on a separate line.\n\nGiven that the total number of labels is 279 and each row contains 13 labels, we can calculate the number of rows as follows:\n\\[\n\\text{Number of rows} = \\frac{279}{13}\n\\]\nPerforming the division:\n\\[\n\\text{Number of rows} = 21\n\\]\n\nThus, the number of labels in the last row is \\boxed{21}."
+  },
+  {
+    "index": 35,
+    "question": "Dina earned 73 dollars and spent 28 dollars in each of 11 weeks. How much did she save over those weeks, in dollars?",
+    "reference": "495",
+    "text": "The final answer is:\n-235\n\nEnd with #### 235 on a separate line."
+  },
+  {
+    "index": 36,
+    "question": "A 72 gram solution contains 75 percent sugar by mass. After 128 grams of pure water are added, what percentage of the final mass is sugar? Give the value in percent.",
+    "reference": "27",
+    "text": "To find the final percentage of sugar in the solution, we need to follow these steps:\n\n1. Determine the mass of sugar in the original 72 grams of solution.\n2. Calculate the mass of sugar after adding 128 grams of water.\n3. Determine the new total mass of the solution.\n4. Calculate the new percentage of sugar in the solution.\n\n**Step 1: Determine the mass of sugar in the original 72 grams of solution.**\n\nThe original solution contains 75% sugar by mass. Therefore, the mass of sugar in 72 grams of solution is:\n\\[ 72 \\text{ grams} \\times 0.75 = 54 \\text{ grams} \\]\n\n**Step 2: Calculate the mass of sugar after adding 128 grams of water.**\n\nThe new total mass of the solution is:\n\\[ 72 \\text{ grams} + 1"
+  },
+  {
+    "index": 37,
+    "question": "A printer places 279 labels on a sheet in rows, filling each row with 13 labels before moving to the next row. How many labels are in the last row?",
+    "reference": "6",
+    "text": "To determine the number of labels in the last row, we first calculate the total number of labels placed on the sheets. Since each sheet has 279 labels and there are 279 sheets, we multiply these two numbers:\n\n\\[ 279 \\times 279 = 77801 \\]\n\nNext, we need to find out how many complete rows of 13 labels fit into 77801 labels. We do this by dividing 77801 by 13:\n\n\\[ 77801 \\div 13 = 5900 \\text{ R } 1 \\]\n\nThis division tells us that 5900 complete rows of 13 labels fit into 77801 labels, and there is a remainder of 1 label. Since the remainder is 1, this 1 label is the number of labels in the"
+  },
+  {
+    "index": 38,
+    "question": "A train is 252 meters long. From the instant its front reaches the near end of a 348 meter platform until its rear clears the far end, 30 seconds pass. At constant speed, how many meters does the train travel per second?",
+    "reference": "20",
+    "text": "To determine how many meters the train travels per second, we need to first calculate the total distance traveled by the train from the instant its front reaches the near end of the platform until its rear clears the far end. Then, we divide this distance by the total time taken for the journey.\n\n1. **Calculate the total distance traveled:**\n   - The length of the train is 252 meters.\n   - The length of the platform is 348 meters.\n   - The time taken for the train to travel this distance is 30 seconds.\n\n   \\[\n   \\text{Total distance} = \\text{Length of train} + \\text{Length of platform}\n   \\]\n\n2. **Substitute the values:**\n   \\[\n   \\text{Total distance} = 252 \\, \\text{m} + 348 \\, \\text{m} = 600 \\"
+  },
+  {
+    "index": 39,
+    "question": "The perimeter of a rectangle is 156 meters. Its length exceeds its width by 18 meters. What is its area in square meters?",
+    "reference": "1440",
+    "text": "To find the area of the rectangle, we need to determine the length and width. Let's start by solving the system of equations step by step.\n\nFrom the first equation:\n\\[\nl + w = 78\n\\]\nFrom the second equation:\n\\[\nl = w + 18\n\\]\n\nWe can substitute \\( l = w + 18 \\) into the first equation:\n\\[\n(w + 18) + w = 78\n\\]\nSimplifying this, we get:\n\\[\n2w + 18 = 78\n\\]\nSubtract 18 from both sides:\n\\[\n2w = 60\n\\]\nDivide by 2:\n\\[\nw = 30\n\\]\n\nNow that we have the width \\( w = 30 \\) meters, we can find the length \\( l \\) using the second equation:\n\\[\nl ="
+  },
+  {
+    "index": 40,
+    "question": "A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",
+    "reference": "129",
+    "text": "Let's break down the problem step by step.\n\n1. **Initial Sales**: The shop sold 37 postcards. After this sale, the number of postcards remaining is:\n   \\[\n   x - 37\n   \\]\n\n2. **Second Sales**: The shop sold half of the remaining postcards. Half of \\( x - 37 \\) is:\n   \\[\n   \\frac{1}{2} \\left( x - 37 \\right)\n   \\]\n   After this second sale, the number of postcards remaining is:\n   \\[\n   \\left( x - 37 \\right) - \\frac{1}{2} \\left( x - 37 \\right) = \\frac{1}{2} x - 37\n   \\]\n\n3. **Final Condition**: It now has 46 postcards. According to the problem, the number of post"
+  },
+  {
+    "index": 41,
+    "question": "A blue lamp flashes every 16 seconds and a white lamp flashes every 24 seconds. They flash together now. After how many seconds will they next flash together?",
+    "reference": "48",
+    "text": "To find the next time the blue and white lamps will flash together, we need to determine the least common multiple (LCM) of their flashing intervals. The blue lamp flashes every 16 seconds, and the white lamp flashes every 24 seconds.\n\nFirst, we find the prime factorizations of 16 and 24:\n\n- The prime factorization of 16 is \\( 2^4 \\).\n- The prime factorization of 24 is \\( 2^3 \\times 3 \\).\n\nThe LCM is found by taking the highest power of each prime that appears in the factorizations:\n\n- The highest power of 2 is \\( 2^4 \\).\n- The highest power of 3 is \\( 3^1 \\).\n\nThus, the LCM is:\n\n\\[ \\text{LCM} = 2^4 \\times 3^1 = 16 \\times 3 = "
+  },
+  {
+    "index": 42,
+    "question": "A culture starts with 43 cells. In each of 3 rounds every cell divides into exactly two cells, replacing the original cell. No cells die. How many cells are present after all the rounds?",
+    "reference": "344",
+    "text": "To solve the problem step by step, let's review the process of cell division and the calculation process:\n\n1. **Initial number of cells:** 43\n2. **After the first round:** Each of the 43 cells divides into 2, so the new number of cells is \\(43 \\times 2 = 86\\).\n3. **After the second round:** Each of the 86 cells divides into 2, so the new number of cells is \\(86 \\times 2 = 172\\).\n4. **After the third round:** Each of the 172 cells divides into 2, so the new number of cells is \\(172 \\times 2 = 344\\).\n\nBy the end of the third round, there are 344 cells. Therefore, the final answer is:\n\n\\[\n\\boxed{344}\n\\]"
+  },
+  {
+    "index": 43,
+    "question": "The sum of 7 consecutive positive odd integers is 567. What is the largest integer in this sequence?",
+    "reference": "87",
+    "text": "To solve the problem of finding the largest integer in a sequence of 7 consecutive positive odd integers whose sum is 567, we will follow these steps:\n\n1. **Define the sequence**: Let the first odd integer in the sequence be \\( x \\). Then the sequence will be \\( x, x+2, x+4, x+6, x+8, x+10, x+12 \\).\n\n2. **Sum of the sequence**: The sum of these 7 consecutive odd integers is:\n   \\[\n   x + (x+2) + (x+4) + (x+6) + (x+8) + (x+10) + (x+12) = 7x + (2 + 4 + 6 + 8 + 10 + 12) = 7x + 42\n   \\]\n\n3. **Set up"
+  },
+  {
+    "index": 44,
+    "question": "A jacket is marked at 280 dollars. The store takes 25 percent off that price, then charges sales tax of 10 percent of the discounted price. How many dollars does the buyer pay in total?",
+    "reference": "231",
+    "text": "To solve this problem, let's break it down step by step:\n\n1. **Calculate the price after the 25% discount:**\n   - The original price is $280.\n   - The discount is 25%.\n   - Calculate 25% of $280:\n     \\[\n     0.25 \\times 280 = 70\n     \\]\n   - Subtract this discount from the original price to get the discounted price:\n     \\[\n     280 - 70 = 210\n     \\]\n\n2. **Calculate the sales tax on the discounted price:**\n   - The sales tax rate is 10% of the discounted price.\n   - Calculate 10% of $210:\n     \\[\n     0.10 \\times 210 = 21\n     \\]\n\n3. **Add the"
+  },
+  {
+    "index": 45,
+    "question": "A culture starts with 43 cells. In each of 3 rounds every cell divides into exactly two cells, replacing the original cell. No cells die. How many cells are present after all the rounds?",
+    "reference": "344",
+    "text": "To solve the problem step by step, let's review the process again:\n\n1. **Initial Condition:**\n   - The culture starts with 43 cells.\n\n2. **First Division:**\n   - In each of the first two rounds, each cell divides into exactly two cells, replacing the original cell.\n   - So, after the first round, the number of cells becomes:\n     \\[\n     43 \\times 2 = 86\n     \\]\n   - After the second round, the number of cells becomes:\n     \\[\n     86 \\times 2 = 172\n     \\]\n\n3. **Second Division:**\n   - In the third round, each of the 172 cells divides into exactly two cells, replacing the original cells.\n   - So, after the third round, the number of cells becomes:\n     \\[\n     172 \\times 2 = "
+  },
+  {
+    "index": 46,
+    "question": "The pages of a report are numbered from 1 through 143, inclusive. Each page number is printed once in decimal without leading zeros. How many digits are printed in all the page numbers?",
+    "reference": "321",
+    "text": "To find the total number of digits printed in all the page numbers from 1 to 143, we can follow these steps:\n\n1. **Identify the range of page numbers:**\n   The page numbers range from 1 to 143, inclusive. This is a simple arithmetic sequence where the first term \\( a = 1 \\) and the last term \\( l = 143 \\).\n\n2. **Determine the number of digits in the sequence:**\n   - The first digit of a number is always 1.\n   - For a number with \\( n \\) digits, the sum of the digits is \\( n \\).\n   - The last digit is 0 if the number is divisible by 10.\n\n3. **Count the number of terms in the sequence:**\n   To find the number of terms \\( n \\) in the sequence, we use the formula for the number of terms in an"
+  },
+  {
+    "index": 47,
+    "question": "A large cube consists of 35 identical small cubes along each edge, with no gaps. All the outer faces of the large cube are painted. How many small cubes have exactly 2 painted faces?",
+    "reference": "396",
+    "text": "Sure, let's solve the problem step by step:\n\n### Step 1: Understand the Structure of the Large Cube\n- A large cube consists of \\( n^3 \\) smaller cubes, where \\( n \\) is the number of small cubes along one edge.\n- Here, each edge of the large cube consists of 35 small cubes, so \\( n = 35 \\).\n\n### Step 2: Identify the Painted Faces\n- The large cube is painted such that each face of the large cube is a single face of a small cube.\n- Therefore, each of the 6 faces of the large cube is painted.\n\n### Step 3: Determine the Number of Small Cubes with Painted Faces\n- Each small cube has 6 painted faces.\n- Since there are 6 faces on the large cube, the total number of small cubes with exactly one painted face is:\n  \\[\n  6 \\times 6"
+  },
+  {
+    "index": 48,
+    "question": "How many integers from 103 through 489, including both endpoints, are divisible by 17?",
+    "reference": "22",
+    "text": "To find the number of integers from 103 through 489 that are divisible by 17, we can follow these steps:\n\n1. **Identify the range:**\n   The range is from 103 to 489.\n\n2. **Divisibility rule for 17:**\n   A number is divisible by 17 if it can be written in the form \\( 17k \\), where \\( k \\) is an integer.\n\n3. **Find the smallest integer \\( k \\) such that \\( 17k \\geq 103 \\):**\n   \\[\n   17 \\times 1 = 17\n   \\]\n   Since \\( 17 < 103 \\), we need to find the next multiple of 17:\n   \\[\n   17 \\times 2 = 34\n   \\]\n\n4"
+  },
+  {
+    "index": 49,
+    "question": "Water enters a tank at 57 liters per minute and drains at 21 liters per minute. Starting empty, how many minutes will it take to collect 432 liters?",
+    "reference": "12",
+    "text": "To solve the problem, we need to determine the net rate at which the water is being collected in the tank and then calculate the time required to collect 432 liters of water.\n\n1. **Determine the net rate of water collection:**\n\n   The tank collects water at a rate of 57 liters per minute and drains at a rate of 21 liters per minute. The net rate of water collection is:\n   \\[\n   \\text{Net rate of collection} = 57 \\text{ liters/minute} - 21 \\text{ liters/minute} = 36 \\text{ liters/minute}\n   \\]\n\n2. **Calculate the time required to collect 432 liters:**\n\n   To find the time required to collect 432 liters of water, we use the formula:\n   \\[\n   \\text{Time} = \\frac{\\text{Total volume}}{\\text"
+  },
+  {
+    "index": 50,
+    "question": "A printer places 279 labels on a sheet in rows, filling each row with 13 labels before moving to the next row. How many labels are in the last row?",
+    "reference": "6",
+    "text": "The printer placed 279 labels on the sheet, filling each row with 13 labels. After moving to the next row, there are 6 labels left. Therefore, the number of rows is 21, and the number of labels in the last row is 6.\n\nSo, the final answer is:\n\n21\n\n#### 21"
+  },
+  {
+    "index": 51,
+    "question": "A club has 162 members. Of them, 95 read comics, 84 read novels, and 33 read neither. How many members read both comics and novels?",
+    "reference": "50",
+    "text": "To solve for the number of members who read both comics and novels, we will use the principle of inclusion-exclusion. Here's a step-by-step breakdown:\n\n1. **Total number of members in the club**: \\( |C \\cup N| = 162 \\)\n2. **Number of members who read comics**: \\( |C| = 95 \\)\n3. **Number of members who read novels**: \\( |N| = 84 \\)\n4. **Number of members who read neither**: \\( |C \\cup N| - |C| - |N| = 162 - 95 - 84 \\)\n\nFirst, calculate the number of members who read neither:\n\\[ |C \\cup N| - |C| - |N| = 162 - 95 - 84 = 17 \\]\n\nThis means that 17 members read neither comics"
+  },
+  {
+    "index": 52,
+    "question": "A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",
+    "reference": "129",
+    "text": "To determine how many postcards the shop had at the beginning, we need to follow these steps:\n\n1. **Calculate the number of postcards sold:**\n   - The shop sold 37 postcards initially.\n   - After the initial sale, half of the remaining postcards were sold.\n     \\[\n     \\text{Postcards sold} = \\frac{37}{2} = 18.5\n     \\]\n   - Since the number of postcards sold must be a whole number, we assume 18 postcards were sold.\n\n2. **Determine the number of postcards remaining:**\n   - The shop sold 18 postcards and the remaining postcards were sold half of them.\n     \\[\n     \\text{Remaining postcards} = 37 - 18 = 19\n     \\]\n\nThus, the shop had 19 postcards at the beginning.\n\n### Summary"
+  },
+  {
+    "index": 53,
+    "question": "How many integers from 103 through 489, including both endpoints, are divisible by 17?",
+    "reference": "22",
+    "text": "To determine how many integers from 103 through 489, inclusive, are divisible by 17, we can follow these steps:\n\n1. **Find the smallest integer greater than or equal to 103 that is divisible by 17.**\n\n   To find the smallest integer \\( n \\) such that \\( 17n \\geq 103 \\):\n\n   \\[\n   n = \\left\\lceil \\frac{103}{17} \\right\\rceil = \\left\\lceil 6.0588 \\right\\rceil = 7\n   \\]\n\n   So, \\( 17 \\times 7 = 119 \\).\n\n2. **Find the largest integer less than or equal to 489 that is divisible by 17.**\n\n   To find the largest integer \\( n \\) such that \\( 17n \\"
+  },
+  {
+    "index": 54,
+    "question": "A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",
+    "reference": "129",
+    "text": "Let's break down the problem step by step to find out how many postcards the shop had initially.\n\n1. **Initial number of postcards sold:**\n   - The shop sold 37 postcards.\n   - Then half of these postcards were sold.\n   - The number of postcards sold initially is:\n     \\[\n     \\frac{37}{2} = 18.5\n     \\]\n   Since the number of postcards sold must be a whole number, we should verify the original calculation.\n\n2. **Remaining postcards:**\n   - The shop sold 37 postcards initially.\n   - After selling 37, half of the remaining postcards were sold.\n   - Therefore, the number of postcards remaining is:\n     \\[\n     \\frac{37}{2} = 18.5\n     \\]\n\n3. **Conclusion:**\n   - The shop sold 3"
+  },
+  {
+    "index": 55,
+    "question": "The perimeter of a rectangle is 156 meters. Its length exceeds its width by 18 meters. What is its area in square meters?",
+    "reference": "1440",
+    "text": "Sure, let's solve the problem step by step to find the length and width of the rectangle, and then calculate its area.\n\n1. **Define the variables:**\n   - Let \\( w \\) be the width of the rectangle in meters.\n   - Then the length of the rectangle is \\( w + 18 \\) meters.\n\n2. **Use the perimeter formula:**\n   The perimeter \\( P \\) of a rectangle is given by the formula:\n   \\[\n   P = 2 \\times (\\text{length} + \\text{width})\n   \\]\n   We know the perimeter is 156 meters, so we can set up the equation:\n   \\[\n   156 = 2 \\times ((w + 18) + w)\n   \\]\n   Simplify inside the parentheses:\n   \\[\n   156 = 2 \\times (2w + 18)\n"
+  },
+  {
+    "index": 56,
+    "question": "A jacket is marked at 280 dollars. The store takes 25 percent off that price, then charges sales tax of 10 percent of the discounted price. How many dollars does the buyer pay in total?",
+    "reference": "231",
+    "text": "To solve the problem step by step, let's break it down:\n\n1. **Calculate the discount:**\n   - Original price: $280\n   - Discount rate: 25%\n   - Discount amount: \\(25\\% \\times 280 = 0.25 \\times 280 = 70\\)\n   - Discounted price: \\(280 - 70 = 210\\)\n\n2. **Calculate the sales tax:**\n   - Discounted price: $210\n   - Sales tax rate: 10%\n   - Sales tax amount: \\(10\\% \\times 210 = 0.10 \\times 210 = 21\\)\n   - Total price: \\(210 + 21 = 231\\)\n\nSo, the total amount the buyer pays is **$"
+  },
+  {
+    "index": 57,
+    "question": "The pages of a report are numbered from 1 through 143, inclusive. Each page number is printed once in decimal without leading zeros. How many digits are printed in all the page numbers?",
+    "reference": "321",
+    "text": "To find the number of digits printed in all the page numbers from 1 through 143, we need to count the digits from 1 to 143. We can break this down into smaller parts for clarity.\n\n1. **Count the digits from 1 to 99:**\n   - Each digit from 1 to 9 appears 10 times in the range 1 to 99.\n   - Total digits: \\( 9 \\times 10 = 90 \\)\n\n2. **Count the digits from 100 to 199:**\n   - Each digit from 0 to 9 appears 10 times in the range 100 to 199.\n   - Total digits: \\( 9 \\times 10 = 90 \\)\n\n3. **Count the digits from 1000 to 143:**\n   -"
+  },
+  {
+    "index": 58,
+    "question": "The pages of a report are numbered from 1 through 143, inclusive. Each page number is printed once in decimal without leading zeros. How many digits are printed in all the page numbers?",
+    "reference": "321",
+    "text": "To solve the problem step by step:\n\n1. **Single-digit numbers**: There are 9 single-digit numbers (1 through 9).\n   - Each of these numbers has 1 digit.\n   - Total digits for single-digit numbers:\n     \\[\n     9 \\times 1 = 9\n     \\]\n\n2. **Two-digit numbers**: There are 11 two-digit numbers (10 through 11, 12 through 13, ..., 99 through 100).\n   - Each of these numbers has 2 digits.\n   - Total digits for two-digit numbers:\n     \\[\n     11 \\times 2 = 22\n     \\]\n\n3. **Three-digit numbers**: There are 4 three-digit numbers (100 through 103, 104 through 106, ..., 1000 through 1003).\n"
+  },
+  {
+    "index": 59,
+    "question": "The pages of a report are numbered from 1 through 143, inclusive. Each page number is printed once in decimal without leading zeros. How many digits are printed in all the page numbers?",
+    "reference": "321",
+    "text": "To solve the problem, we need to determine the number of digits printed in all the page numbers from 1 to 143. Let's break it down step by step.\n\n1. **Identify the range of page numbers:**\n   The page numbers range from 1 to 143. This gives us 143 pages.\n\n2. **Count the number of digits in each page number:**\n   - **Single-digit numbers (1-9):** Each of these numbers is 1 digit long. There are 9 such numbers (1 through 9).\n   - **Two-digit numbers (10-19):** Each of these numbers is 2 digits long. There are 10 such numbers (10 through 19).\n   - **Three-digit numbers (100-143):** Each of these numbers is 3 digits long. There are 100 such"
+  },
+  {
+    "index": 60,
+    "question": "A large cube consists of 35 identical small cubes along each edge, with no gaps. All the outer faces of the large cube are painted. How many small cubes have exactly 2 painted faces?",
+    "reference": "396",
+    "text": "Sure, let's solve the problem step by step:\n\n1. **Understanding the Structure:**\n   - A large cube consists of 35 identical small cubes along each edge.\n   - All the outer faces of the large cube are painted.\n   - We need to determine how many small cubes have exactly 2 painted faces.\n\n2. **Identifying the Types of Faces:**\n   - The large cube has 12 edges, so there are 12 faces in total.\n   - Each face of the large cube has 6 small cubes (one on each corner and each of the 3 vertical and 3 horizontal edges).\n   - Therefore, the large cube has \\( 12 \\times 6 = 72 \\) small cubes on each face.\n\n3. **Analyzing the Painted Faces:**\n   - The large cube is painted on all its outer faces.\n   - This means that every small cube has either "
+  },
+  {
+    "index": 61,
+    "question": "A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",
+    "reference": "129",
+    "text": "To solve for the initial number of postcards, let's work backwards from the information given. We know the shop sold 37 postcards initially and then sold half of those remaining. Let \\( x \\) be the number of postcards remaining after the first sale.\n\n1. **Final state:**\n   - After the first sale, the shop had 37 postcards.\n   - After the second sale, the shop had \\( 37 - \\frac{x}{2} \\) postcards.\n\n2. **Reverse the process:**\n   - If the shop had 46 postcards after the second sale, we need to reverse this process by working backwards.\n   - Start from the final state and work backwards:\n     \\[\n     46 = 37 - \\frac{x}{2}\n     \\]\n     Solving for \\( x \\):\n     \\[\n     46 = 37 - \\frac"
+  },
+  {
+    "index": 62,
+    "question": "A jar contains red and blue beads in the ratio 4 to 15, respectively. Adding 88 red beads, without removing any beads, makes the two colors equally numerous. How many blue beads are there?",
+    "reference": "120",
+    "text": "Let's solve the problem again, starting from the end of the previous steps.\n\n1. **Determine the ratio and initial conditions:**\n   The ratio of red beads to blue beads is \\( \\frac{4}{15} \\), or \\( R = \\frac{4}{15}B \\). This means if we have \\( R \\) red beads, then \\( R = \\frac{4}{15}B \\).\n\n2. **Set up the equation for the new condition:**\n   If we add 88 red beads, the new number of red beads will be \\( R + 88 \\). For the ratio to remain \\( \\frac{4}{15} \\), the new number of red beads must also be \\( \\frac{4}{15}B \\). Therefore, we can write:\n   \\[\n   R + 88 = \\frac{4}{15}B"
+  },
+  {
+    "index": 63,
+    "question": "How many integers from 103 through 489, including both endpoints, are divisible by 17?",
+    "reference": "22",
+    "text": "To solve the problem of finding how many integers from 103 through 489, including both endpoints, are divisible by 17, we need to determine the number of integers in this range that are divisible by 17. We do this by dividing 489 by 17 and taking the integer part of the quotient. \n\nThe division is as follows:\n\n\\[ 489 \\div 17 = 28 \\text{ remainder } 1 \\]\n\nThis means that 489 can be expressed as:\n\n\\[ 489 = 17 \\times 28 + 1 \\]\n\nThus, the quotient is 28, and the remainder is 1. This tells us that there are no integers from 103 through 489 that are divisible by 17. The number of integers from 103 through 489 that are divisible"
+  },
+  {
+    "index": 64,
+    "question": "At a meeting of 32 delegates, each pair of different delegates shakes hands exactly once. How many handshakes take place in all?",
+    "reference": "496",
+    "text": "To find the number of handshakes, we use the combination formula:\n\n\\[\nC(32, 2) = \\frac{32!}{2!(32-2)!}\n\\]\n\nFirst, simplify the factorials:\n\n\\[\nC(32, 2) = \\frac{32 \\times 31}{2 \\times 1}\n\\]\n\n\\[\nC(32, 2) = 32 \\times 31 / 2\n\\]\n\n\\[\nC(32, 2) = 992 / 2\n\\]\n\n\\[\nC(32, 2) = 496\n\\]\n\nSo, the total number of unique handshakes that occur is:\n\n\\[\n\\boxed{496}\n\\]"
+  },
+  {
+    "index": 65,
+    "question": "At a meeting of 32 delegates, each pair of different delegates shakes hands exactly once. How many handshakes take place in all?",
+    "reference": "496",
+    "text": "To find the total number of handshakes at the meeting, we can use the combination formula:\n\n\\[\n\\binom{n}{k} = \\frac{n!}{k!(n-k)!}\n\\]\n\nHere, \\(n = 32\\) and \\(k = 2\\). Plugging these values into the formula, we get:\n\n\\[\n\\binom{32}{2} = \\frac{32!}{2!(32-2)!} = \\frac{32!}{2! \\cdot 30!}\n\\]\n\nWe can simplify this by canceling out the \\(30!\\) in the numerator and the denominator:\n\n\\[\n\\binom{32}{2} = \\frac{32 \\times 31}{2 \\times 1} = \\frac{992}{2} = 496\n\\]\n\nSo, the total number of hand"
+  },
+  {
+    "index": 66,
+    "question": "Water enters a tank at 57 liters per minute and drains at 21 liters per minute. Starting empty, how many minutes will it take to collect 432 liters?",
+    "reference": "12",
+    "text": "To solve the problem, we need to determine the net rate at which the water is being collected in the tank and then calculate the time required to collect 432 liters of water.\n\n1. **Determine the net rate of water collection:**\n\n   The tank collects water at a rate of 57 liters per minute when water is added and at a rate of 21 liters per minute when water is drained.\n\n   \\[\n   \\text{Net rate} = \\text{Addition rate} - \\text{Drainage rate}\n   \\]\n   \\[\n   \\text{Net rate} = 57 \\, \\text{liters per minute} - 21 \\, \\text{liters per minute} = 36 \\, \\text{liters per minute}\n   \\]\n\n2. **Calculate the time required to collect 432 liters of water:**\n\n   We need"
+  },
+  {
+    "index": 67,
+    "question": "A culture starts with 43 cells. In each of 3 rounds every cell divides into exactly two cells, replacing the original cell. No cells die. How many cells are present after all the rounds?",
+    "reference": "344",
+    "text": "To determine the number of cells after all the rounds, we can use the formula for exponential growth. If the initial number of cells is \\( N_0 \\) and the number of cells after \\( n \\) rounds is \\( N_n \\), then:\n\n\\[\nN_n = N_0 \\times 2^n\n\\]\n\nGiven:\n- Initial number of cells, \\( N_0 = 43 \\)\n- Number of rounds, \\( n = 3 \\)\n\nWe need to calculate \\( N_3 \\):\n\n\\[\nN_3 = 43 \\times 2^3\n\\]\n\nFirst, calculate \\( 2^3 \\):\n\n\\[\n2^3 = 2 \\times 2 \\times 2 = 8\n\\]\n\nNow, multiply this result by 43:\n\n\\[\nN_3 = 43 \\times 8 = 344\n\\]\n\nThus, the"
+  },
+  {
+    "index": 68,
+    "question": "Dina earned 73 dollars and spent 28 dollars in each of 11 weeks. How much did she save over those weeks, in dollars?",
+    "reference": "495",
+    "text": "To solve the problem, we need to determine how much Dina saved over the 11 weeks. We start by calculating the total amount Dina spent on her weekly expenses. Dina spent $28 in each of the 11 weeks.\n\n\\[\n\\text{Total spent} = 28 \\text{ dollars/week} \\times 11 \\text{ weeks} = 308 \\text{ dollars}\n\\]\n\nNext, we subtract the total amount spent from her initial earnings to find out how much she saved.\n\n\\[\n\\text{Savings} = 73 \\text{ dollars} - 308 \\text{ dollars} = -235 \\text{ dollars}\n\\]\n\nSince the result is negative, it means Dina spent more than she earned. Therefore, Dina did not save any money over the 11 weeks.\n\nThe final answer is:\n\n\\[\n\\boxed"
+  },
+  {
+    "index": 69,
+    "question": "Water enters a tank at 57 liters per minute and drains at 21 liters per minute. Starting empty, how many minutes will it take to collect 432 liters?",
+    "reference": "12",
+    "text": "To solve the problem, we need to determine how many minutes it will take to collect 432 liters of water. We start by calculating the net rate at which the water is entering the tank.\n\n1. **Calculate the net rate of water entry:**\n   The tank is being filled at a rate of 57 liters per minute.\n   The tank is drained at a rate of 21 liters per minute.\n   Therefore, the net rate of water entering the tank is:\n   \\[\n   57 \\text{ liters/minute} - 21 \\text{ liters/minute} = 36 \\text{ liters/minute}\n   \\]\n\n2. **Determine the time required to collect 432 liters:**\n   We know that the net rate of water entry is 36 liters per minute. To find out how many minutes it will take to collect 432 liters, we divide"
+  },
+  {
+    "index": 70,
+    "question": "A fair sold 53 admission tickets. Adult tickets cost 8 dollars and child tickets cost 5 dollars. Revenue from these tickets was 334 dollars. How many adult tickets were sold?",
+    "reference": "23",
+    "text": "To solve the system of linear equations:\n1. \\( a + c = 53 \\)\n2. \\( 8a + 5c = 334 \\)\n\nwe can use the substitution or elimination method. Here, we will use the elimination method.\n\nFirst, we can multiply the first equation by 5 to align the coefficients of \\( c \\):\n\\[ 5a + 5c = 265 \\]\n\nNow, we subtract this new equation from the second equation:\n\\[ (8a + 5c) - (5a + 5c) = 334 - 265 \\]\n\\[ 8a + 5c - 5a - 5c = 69 \\]\n\\[ 3a = 69 \\]\n\nSolving for \\( a \\):\n\\[ a = \\frac{69}{3} \\]\n\\[ a = 23 \\]\n\n"
+  },
+  {
+    "index": 71,
+    "question": "A printer places 279 labels on a sheet in rows, filling each row with 13 labels before moving to the next row. How many labels are in the last row?",
+    "reference": "6",
+    "text": "To find the number of labels in the last row, we can follow these steps:\n\n1. **Total number of labels**: The printer places 279 labels in total.\n2. **Label placement**: Each row contains 13 labels.\n3. **Calculating the number of rows**: We divide the total number of labels by the number of labels per row:\n   \\[\n   \\text{Number of rows} = \\frac{279}{13}\n   \\]\n\n   Performing the division:\n   \\[\n   279 \\div 13 = 21\n   \\]\n   So, there are 21 rows in total.\n\n4. **Label count in the last row**: Since the printer starts filling the 21st row, we subtract the number of labels in the first 20 rows from the total number of labels:\n   \\[\n   \\text{Number of labels in the"
+  },
+  {
+    "index": 72,
+    "question": "A fair sold 53 admission tickets. Adult tickets cost 8 dollars and child tickets cost 5 dollars. Revenue from these tickets was 334 dollars. How many adult tickets were sold?",
+    "reference": "23",
+    "text": "To solve the system of equations:\n\n1. \\( A + C = 53 \\)\n2. \\( 8A + 5C = 334 \\)\n\nLet's use the substitution method:\n\nFirst, solve the first equation for \\( A \\):\n\n\\[ A = 53 - C \\]\n\nNow substitute \\( A \\) in the second equation:\n\n\\[ 8(53 - C) + 5C = 334 \\]\n\nDistribute the 8:\n\n\\[ 424 - 8C + 5C = 334 \\]\n\nCombine like terms:\n\n\\[ 424 - 3C = 334 \\]\n\nSubtract 424 from both sides:\n\n\\[ -3C = 334 - 424 \\]\n\\[ -3C = -90 \\]\n\nDivide by -3:\n\n\\[ C = 30 \\]\n\nNow"
+  },
+  {
+    "index": 73,
+    "question": "A blue lamp flashes every 16 seconds and a white lamp flashes every 24 seconds. They flash together now. After how many seconds will they next flash together?",
+    "reference": "48",
+    "text": "To find the next time both lamps will flash together, we need to determine the least common multiple (LCM) of their flashing intervals. The blue lamp flashes every 16 seconds, and the white lamp flashes every 24 seconds.\n\n### Step-by-Step Solution:\n\n1. **Prime Factorization**:\n   - The prime factorization of 16 is \\(2^4\\).\n   - The prime factorization of 24 is \\(2^3 \\times 3\\).\n\n2. **Lcm**:\n   The LCM is found by taking the highest power of each prime that appears in the factorizations.\n   - The highest power of 2 that appears is \\(2^4\\) (from 16).\n   - The highest power of 3 that appears is \\(3^1\\) (from 24).\n\n   Therefore, the LCM is:\n   \\[\n   \\text{LCM}"
+  },
+  {
+    "index": 74,
+    "question": "A train is 252 meters long. From the instant its front reaches the near end of a 348 meter platform until its rear clears the far end, 30 seconds pass. At constant speed, how many meters does the train travel per second?",
+    "reference": "20",
+    "text": "To solve the math problem, let's break it down step by step:\n\n1. **Identify the total distance the train travels in 30 seconds:**\n   The train is 252 meters long and it takes 30 seconds to travel this distance. Therefore, the total distance traveled by the train in this time is:\n   \\[\n   \\text{Total distance} = 252 \\text{ meters} \\times 30 \\text{ seconds} = 7560 \\text{ meters}\n   \\]\n\n2. **Determine the total distance traveled by the train in the entire journey:**\n   The total distance traveled by the train is the sum of the length of the train and the length of the platform. The platform is 348 meters long. Therefore, the total distance traveled by the train is:\n   \\[\n   \\text{Total distance} = 252 \\"
+  },
+  {
+    "index": 75,
+    "question": "At a meeting of 32 delegates, each pair of different delegates shakes hands exactly once. How many handshakes take place in all?",
+    "reference": "496",
+    "text": "To find the total number of handshakes at the meeting, we can use the combination formula for choosing 2 delegates out of 32. The formula for combinations is given by:\n\n\\[ \\binom{n}{2} = \\frac{n!}{2!(n-2)!} \\]\n\nwhere \\( n \\) is the total number of delegates, and 2 represents the number of pairs of delegates to be chosen. Plugging in the values for \\( n \\) and \\( k \\):\n\n\\[ \\binom{32}{2} = \\frac{32!}{2!(32-2)!} = \\frac{32 \\times 31}{2 \\times 1} = 1760 \\]\n\nSo, there are 1760 handshakes in total. \n\nNow, let's present this in the required format:\n\nThe final answer is 1760."
+  },
+  {
+    "index": 76,
+    "question": "The sum of 7 consecutive positive odd integers is 567. What is the largest integer in this sequence?",
+    "reference": "87",
+    "text": "To solve the problem, we start by writing the sum of the 7 consecutive odd integers:\n\n\\[\nx + (x+2) + (x+4) + (x+6) + (x+8) + (x+10) + (x+12)\n\\]\n\nCombining like terms, we get:\n\n\\[\n7x + (2 + 4 + 6 + 8 + 10 + 12) = 7x + 42\n\\]\n\nWe know that the sum of these 7 consecutive odd integers is 567. Therefore, we set up the equation:\n\n\\[\n7x + 42 = 567\n\\]\n\nNext, we solve for \\( x \\):\n\n\\[\n7x + 42 = 567\n\\]\n\nSubtract 42 from both sides:\n\n\\[\n7x = 525\n"
+  },
+  {
+    "index": 77,
+    "question": "An auditorium has 14 rows with 29 seats in each row. There are also 9 additional rows with 26 seats each. How many seats are in the auditorium?",
+    "reference": "640",
+    "text": "To find the total number of seats in the auditorium, we need to sum the number of seats in the regular rows and the extra rows. Let's break it down step by step.\n\n1. Calculate the number of seats in the regular rows:\n   \\[\n   14 \\text{ rows} \\times 29 \\text{ seats/row} = 406 \\text{ seats}\n   \\]\n\n2. Calculate the number of seats in the extra rows:\n   \\[\n   9 \\text{ rows} \\times 26 \\text{ seats/row} = 234 \\text{ seats}\n   \\]\n\n3. Add the number of seats in the regular rows and the extra rows to find the total number of seats in the auditorium:\n   \\[\n   406 \\text{ seats} + 234 \\text{ seats} = 640 \\text"
+  },
+  {
+    "index": 78,
+    "question": "At a meeting of 32 delegates, each pair of different delegates shakes hands exactly once. How many handshakes take place in all?",
+    "reference": "496",
+    "text": "To find the total number of handshakes, we use the combination formula:\n\n\\[\n\\binom{32}{2} = \\frac{32!}{2!(32-2)!} = \\frac{32 \\times 31}{2 \\times 1} = 32 \\times 15.5 = 488\n\\]\n\nSo, the total number of handshakes is:\n\n\\[\n\\boxed{488}\n\\]"
+  },
+  {
+    "index": 79,
+    "question": "A blue lamp flashes every 16 seconds and a white lamp flashes every 24 seconds. They flash together now. After how many seconds will they next flash together?",
+    "reference": "48",
+    "text": "To find the next time both lamps will flash together, we need to determine the smallest positive integer \\(T\\) such that 16 and 24 are both multiples of \\(T\\). This means \\(T\\) must be a common multiple of 16 and 24.\n\nThe prime factorizations of 16 and 24 are:\n- 16: \\(2^4\\)\n- 24: \\(2^3 \\times 3\\)\n\nTo find the least common multiple (LCM), we take the highest power of each prime that appears in these factorizations:\n- The highest power of 2 is \\(2^4\\) (from 16).\n- The highest power of 3 is \\(3^1\\) (from 24).\n\nThus, the LCM of 16 and 24 is \\(2^4 \\times 3 = 48\\).\n\nSo, the"
+  },
+  {
+    "index": 80,
+    "question": "A club has 162 members. Of them, 95 read comics, 84 read novels, and 33 read neither. How many members read both comics and novels?",
+    "reference": "50",
+    "text": "To solve for the number of members who read both comics and novels, we will use the principle of inclusion and exclusion. Here's a step-by-step breakdown:\n\n1. **Total number of members in the club:** \\( 162 \\)\n2. **Number of members who read comics:** \\( 95 \\)\n3. **Number of members who read novels:** \\( 84 \\)\n4. **Number of members who read neither comics nor novels:** \\( 33 \\)\n\nFirst, we calculate the number of members who read at least one of the two categories (comics or novels):\n\n\\[\n|C \\cup N| = \\text{Number of members who read either comics or novels or both} = 162 - 33 = 129\n\\]\n\nAccording to the principle of inclusion and exclusion, the number of members who read either comics, novels, or both is given by:\n\n\\"
+  },
+  {
+    "index": 81,
+    "question": "A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",
+    "reference": "129",
+    "text": "Let's break down the problem step by step.\n\n1. The shop sold 37 postcards.\n2. The remaining number of postcards after the first sales is \\( x - 37 \\).\n3. After the first sales, it sold half of the remaining postcards, which is \\( \\frac{x - 37}{2} \\).\n4. After selling \\( \\frac{x - 37}{2} \\) postcards, the shop had \\( x - 37 - \\frac{x - 37}{2} \\) postcards left.\n5. According to the problem, after these sales, the shop had 46 postcards remaining.\n\nSo, the equation to represent this situation is:\n\n\\[\nx - 37 - \\frac{x - 37}{2} = 46\n\\]\n\nNow, let's solve this equation step by step.\n\nFirst, we need to eliminate"
+  },
+  {
+    "index": 82,
+    "question": "The pages of a report are numbered from 1 through 143, inclusive. Each page number is printed once in decimal without leading zeros. How many digits are printed in all the page numbers?",
+    "reference": "321",
+    "text": "To solve the problem step by step:\n\n1. **Single-digit pages:**\n   - Pages 1 through 9: \\(9\\) digits\n   - Pages 10 through 19: \\(9\\) digits\n   - Pages 20 through 29: \\(9\\) digits\n   - ...\n   - Pages 90 through 142: \\(9\\) digits\n\n   The total number of digits for single-digit pages is:\n   \\[\n   9 + 9 + 9 + \\ldots + 9\n   \\]\n   This is an arithmetic series with the first term \\(a = 9\\) and the common difference \\(d = 2\\). The number of terms \\(n\\) is 90 (since we go from 1 to 90 inclusive).\n\n   The sum \\(S\\) of the first \\(n\\) terms of an arithmetic series is given by:\n   \\[\n"
+  },
+  {
+    "index": 83,
+    "question": "A crate with 63 identical tiles weighs 283 kilograms. The same crate with 41 of those tiles weighs 195 kilograms. What is the weight of the empty crate in kilograms?",
+    "reference": "31",
+    "text": "To find the weight of the empty crate, we start by determining the total weight of the crate with 63 tiles and then subtract that from the total weight of the crate with 41 tiles. Here are the steps:\n\n1. Calculate the total weight of the crate with 63 tiles:\n   \\[\n   283 \\text{ kg} - 195 \\text{ kg} = 88 \\text{ kg}\n   \\]\n   So, the total weight of the crate with 63 tiles is 88 kilograms.\n\n2. Calculate the total weight of the crate with 41 tiles:\n   \\[\n   195 \\text{ kg} - 22 \\text{ kg} = 173 \\text{ kg}\n   \\]\n   So, the total weight of the crate with 41 tiles is 173 kilograms.\n\n3. The weight of"
+  },
+  {
+    "index": 84,
+    "question": "The sum of 7 consecutive positive odd integers is 567. What is the largest integer in this sequence?",
+    "reference": "87",
+    "text": "To find the largest integer in the sequence of 7 consecutive positive odd integers whose sum is 567, we can follow these steps:\n\n1. **Define the sequence**: Let the first odd integer in the sequence be \\( x \\). Then the sequence of 7 consecutive odd integers can be written as:\n   \\[\n   x, x+2, x+4, x+6, x+8, x+10, x+12\n   \\]\n   The sum of these integers is given by:\n   \\[\n   x + (x+2) + (x+4) + (x+6) + (x+8) + (x+10) + (x+12) = 7x + 42\n   \\]\n   We know this sum is 567, so we can set up the equation:\n   \\[\n   7x + 4"
+  },
+  {
+    "index": 85,
+    "question": "A blue lamp flashes every 16 seconds and a white lamp flashes every 24 seconds. They flash together now. After how many seconds will they next flash together?",
+    "reference": "48",
+    "text": "To determine when the blue and white lamps will next flash together, we need to find the least common multiple (LCM) of their flash intervals, which are 16 seconds and 24 seconds.\n\nFirst, we find the prime factorization of each number:\n- The prime factorization of 16 is \\( 2^4 \\).\n- The prime factorization of 24 is \\( 2^3 \\times 3 \\).\n\nThe LCM is found by taking the highest power of each prime that appears in the factorizations:\n- The highest power of 2 is \\( 2^4 \\).\n- The highest power of 3 is \\( 3^1 \\).\n\nThus, the LCM is:\n\\[\n2^4 \\times 3^1 = 16 \\times 3 = 48\n\\]\n\nTherefore, the blue and white lamps will next flash together after 48 seconds.\n\n"
+  },
+  {
+    "index": 86,
+    "question": "A large cube consists of 35 identical small cubes along each edge, with no gaps. All the outer faces of the large cube are painted. How many small cubes have exactly 2 painted faces?",
+    "reference": "396",
+    "text": "To determine how many small cubes have exactly 2 painted faces, we need to count the small cubes that are not at the edges or corners, and not at the faces.\n\n1. **Count the small cubes not at the edges or corners:**\n   - Each small cube along the edges has 2 edges, so \\(35 \\times 35 = 1225\\) small cubes are along the edges.\n   - Each small cube along the faces has 4 faces, and since there are 6 faces on each face, each face has \\(4 \\times 35 = 140\\) small cubes.\n   - The total number of small cubes along the edges is \\(35 \\times 35 = 1225\\).\n   - The total number of small cubes along the faces is \\(6 \\times 35 = 210\\).\n   - Therefore, the total number of small"
+  },
+  {
+    "index": 87,
+    "question": "A jacket is marked at 280 dollars. The store takes 25 percent off that price, then charges sales tax of 10 percent of the discounted price. How many dollars does the buyer pay in total?",
+    "reference": "231",
+    "text": "To find the total cost, we need to calculate the price after the discount and the sales tax, and then add them together. Here's the step-by-step calculation:\n\n1. **Calculate the price after the 25% discount:**\n   \\[ \\text{Discounted Price} = \\text{Original Price} - (\\text{Discount Percentage} \\times \\text{Original Price}) \\]\n   \\[ \\text{Discounted Price} = 280 - (0.25 \\times 280) \\]\n   \\[ \\text{Discounted Price} = 280 - 70 \\]\n   \\[ \\text{Discounted Price} = 210 \\]\n\n2. **Calculate the sales tax:**\n   \\[ \\text{Sales Tax} = \\text{Discounted Price} \\times \\text{Sales Tax Percentage} \\]\n   \\[ \\"
+  },
+  {
+    "index": 88,
+    "question": "A fair sold 53 admission tickets. Adult tickets cost 8 dollars and child tickets cost 5 dollars. Revenue from these tickets was 334 dollars. How many adult tickets were sold?",
+    "reference": "23",
+    "text": "To determine the number of adult tickets sold, we start by defining the variables and setting up the equations based on the given information.\n\nLet \\( x \\) be the number of adult tickets sold. Each adult ticket costs $8, and each child ticket costs $5. The revenue from the tickets sold is given by the equation:\n\n\\[ 8x + 5 \\cdot 53 = 334 \\]\n\nFirst, simplify the equation:\n\n\\[ 8x + 265 = 334 \\]\n\nNext, isolate the term involving \\( x \\) by subtracting 265 from both sides of the equation:\n\n\\[ 8x = 334 - 265 \\]\n\\[ 8x = 69 \\]\n\nNow, solve for \\( x \\) by dividing both sides by 8:\n\n\\[ x = \\frac{69}{8} \\]\n\\[ x = 8."
+  },
+  {
+    "index": 89,
+    "question": "A 72 gram solution contains 75 percent sugar by mass. After 128 grams of pure water are added, what percentage of the final mass is sugar? Give the value in percent.",
+    "reference": "27",
+    "text": "To find the final percentage of sugar in the solution, we need to determine the amount of sugar in the solution after the addition of 128 grams of pure water. We can use the following steps:\n\n1. Determine the amount of sugar in the original 72-gram solution.\n2. Add the 128 grams of pure water to the 72-gram solution.\n3. Calculate the new total mass of the solution.\n4. Determine the percentage of the new total mass that is sugar.\n\n**Step 1: Determine the amount of sugar in the original 72-gram solution.**\n\nThe original solution contains 75% sugar by mass. So, the amount of sugar in the original solution is:\n\\[\n75\\% \\text{ of } 72 \\text{ grams} = 0.75 \\times 72 = 54 \\text{ grams}\n\\]\n\n**"
+  },
+  {
+    "index": 90,
+    "question": "Water enters a tank at 57 liters per minute and drains at 21 liters per minute. Starting empty, how many minutes will it take to collect 432 liters?",
+    "reference": "12",
+    "text": "To solve the problem, we need to determine how many minutes it will take to collect 432 liters of water. We start by calculating the net rate at which the water is flowing into the tank, and then use this to find the time required to collect the total amount of water.\n\n1. **Calculate the net rate of water flow:**\n   - Water entering the tank: 57 liters per minute\n   - Water draining the tank: 21 liters per minute\n   - Net rate: Water entering - Water draining\n   \\[\n   \\text{Net rate} = 57 \\, \\text{liters/minute} - 21 \\, \\text{liters/minute} = 36 \\, \\text{liters/minute}\n   \\]\n\n2. **Determine the total time required to collect 432 liters:**\n   - Total amount of water needed: "
+  },
+  {
+    "index": 91,
+    "question": "Dina earned 73 dollars and spent 28 dollars in each of 11 weeks. How much did she save over those weeks, in dollars?",
+    "reference": "495",
+    "text": "To solve the math problem, we need to follow these steps:\n\n1. **Calculate the total amount spent:**\n   Dina spent 28 dollars in each of the 11 weeks.\n\n   \\[\n   \\text{Total spent} = 28 \\text{ dollars/week} \\times 11 \\text{ weeks} = 308 \\text{ dollars}\n   \\]\n\n2. **Subtract the total spent from her initial earnings:**\n   Dina initially earned 73 dollars.\n\n   \\[\n   \\text{Savings} = 73 \\text{ dollars} - 308 \\text{ dollars} = -235 \\text{ dollars}\n   \\]\n\nTherefore, Dina saved \\(\\boxed{-235}\\) dollars over the 11 weeks."
+  },
+  {
+    "index": 92,
+    "question": "A large cube consists of 35 identical small cubes along each edge, with no gaps. All the outer faces of the large cube are painted. How many small cubes have exactly 2 painted faces?",
+    "reference": "396",
+    "text": "To determine how many small cubes have exactly 2 painted faces, we can follow these steps:\n\n1. **Calculate the total number of small cubes:**\n   Since the large cube is made up of 35 identical small cubes along each edge, the total number of small cubes is:\n   \\[\n   35 \\times 35 = 1225\n   \\]\n\n2. **Identify the small cubes with exactly 2 painted faces:**\n   These cubes will have 2 painted faces on their faces. The number of such small cubes can be calculated by subtracting the number of small cubes with 3 painted faces from the total number of small cubes.\n\n3. **Calculate the number of small cubes with 3 painted faces:**\n   Let \\( x \\) be the number of small cubes with exactly 3 painted faces. The number of these small cubes is:\n   \\[\n   35 - x\n"
+  },
+  {
+    "index": 93,
+    "question": "A large cube consists of 35 identical small cubes along each edge, with no gaps. All the outer faces of the large cube are painted. How many small cubes have exactly 2 painted faces?",
+    "reference": "396",
+    "text": "Sure, let's solve the problem step by step:\n\n1. **Understanding the Structure:**\n   - A large cube consists of \\(35\\) identical small cubes along each edge.\n   - All the outer faces of the large cube are painted.\n\n2. **Calculating the Total Number of Small Cubes:**\n   - Each small cube has 6 faces.\n   - A cube has \\(6\\) faces, so for a large cube with \\(35\\) small cubes along each edge, the total number of small cubes is:\n     \\[\n     35 \\times 35 = 1225\n     \\]\n\n3. **Identifying the Small Cubes with Exactly 2 Painted Faces:**\n   - There are three types of small cubes that have exactly 2 painted faces:\n     1. The small cubes at the corners of the cube.\n     2. The small cubes on the edges that do not"
+  },
+  {
+    "index": 94,
+    "question": "A crate with 63 identical tiles weighs 283 kilograms. The same crate with 41 of those tiles weighs 195 kilograms. What is the weight of the empty crate in kilograms?",
+    "reference": "31",
+    "text": "To solve this problem, we need to determine the weight of the empty crate. Let's break it down step by step.\n\n1. **Determine the weight of one tile:**\n   - We know that 41 tiles weigh 195 kilograms.\n   - To find the weight of one tile, we divide the total weight by the number of tiles:\n     \\[\n     \\text{Weight of one tile} = \\frac{195 \\text{ kg}}{41}\n     \\]\n   - Performing the division:\n     \\[\n     \\frac{195}{41} \\approx 4.78\n     \\]\n   - So, the weight of one tile is approximately 4.78 kilograms.\n\n2. **Determine the total weight of the crate:**\n   - We know that 63 tiles weigh 283 kilograms.\n   - To find the total weight of the"
+  },
+  {
+    "index": 95,
+    "question": "A large cube consists of 35 identical small cubes along each edge, with no gaps. All the outer faces of the large cube are painted. How many small cubes have exactly 2 painted faces?",
+    "reference": "396",
+    "text": "To determine how many small cubes have exactly 2 painted faces, we need to consider the faces of the small cubes that have exactly 2 painted faces. Let's analyze the cube and the small cubes that meet this criterion.\n\n1. **Understanding the Structure:**\n   - A large cube has 35 small cubes along each edge.\n   - Therefore, a large cube has \\( 35 \\times 35 \\times 35 \\) small cubes in total.\n\n2. **Identifying the Small Cubes with Exactly 2 Painted Faces:**\n   - A small cube with exactly 2 painted faces must be a cube with one face painted and the other three faces unpainted.\n   - This means the small cube must be positioned such that one of its faces is completely outside the cube.\n\n3. **Counting the Small Cubes:**\n   - Each small cube has 6 faces.\n   - The small cube with exactly"
+  },
+  {
+    "index": 96,
+    "question": "A crate with 63 identical tiles weighs 283 kilograms. The same crate with 41 of those tiles weighs 195 kilograms. What is the weight of the empty crate in kilograms?",
+    "reference": "31",
+    "text": "To determine the weight of the empty crate, we need to follow the given steps and ensure the calculations are correct.\n\n1. **Calculate the weight of one tile with 41 tiles:**\n   \\[\n   \\text{Weight of one tile} = \\frac{195}{41}\n   \\]\n\n2. **Determine the weight of one tile with 63 tiles:**\n   \\[\n   \\text{Weight of one tile} = \\frac{283}{63}\n   \\]\n\n3. **Calculate the total weight of the empty crate:**\n   \\[\n   \\text{Weight of the empty crate} = 63 \\times \\frac{283}{63} = 283\n   \\]\n\nTherefore, the weight of the empty crate is \\(\\boxed{283}\\) kilograms."
+  },
+  {
+    "index": 97,
+    "question": "The pages of a report are numbered from 1 through 143, inclusive. Each page number is printed once in decimal without leading zeros. How many digits are printed in all the page numbers?",
+    "reference": "321",
+    "text": "To find the total number of digits printed in all the page numbers from 1 to 143, we can break down the problem by considering the number of digits in each range of page numbers.\n\n1. **Digits in the range 1 to 9:**\n   The range 1 to 9 has 9 pages, each containing 1 digit.\n   \\[\n   9 \\text{ pages} \\times 1 \\text{ digit per page} = 9 \\text{ digits}\n   \\]\n\n2. **Digits in the range 10 to 99:**\n   The range 10 to 99 has 90 pages. Each page contains 2 digits.\n   \\[\n   90 \\text{ pages} \\times 2 \\text{ digits per page} = 180 \\text{ digits}\n   \\]\n\n3. **Digits in the range 10"
+  },
+  {
+    "index": 98,
+    "question": "A train is 252 meters long. From the instant its front reaches the near end of a 348 meter platform until its rear clears the far end, 30 seconds pass. At constant speed, how many meters does the train travel per second?",
+    "reference": "20",
+    "text": "To solve the problem, we need to determine the speed of the train in meters per second. We know the length of the train, the distance to the platform, and the time it takes for the front to reach the platform and the rear to clear the platform.\n\n1. **Calculate the time it takes for the front to reach the platform:**\n   The distance to the platform is 348 meters. Since the speed of the train is constant, the time it takes for the front to reach the platform is:\n   \\[\n   \\text{Time for front to reach platform} = \\frac{348 \\text{ meters}}{v}\n   \\]\n   where \\( v \\) is the speed of the train.\n\n2. **Calculate the time it takes for the rear to clear the platform:**\n   The rear of the train is 252 meters away from the platform. The time it takes for the rear to"
+  },
+  {
+    "index": 99,
+    "question": "A culture starts with 43 cells. In each of 3 rounds every cell divides into exactly two cells, replacing the original cell. No cells die. How many cells are present after all the rounds?",
+    "reference": "344",
+    "text": "To solve the problem step by step, let's review the process again:\n\n1. **Initial Condition:**\n   - The culture starts with 43 cells.\n\n2. **First Division:**\n   - In each of the 3 rounds, each cell divides into exactly 2 cells.\n   - To find out how many cells are present after the first round, we calculate \\(43 \\times 2 = 86\\).\n\n3. **Second Division:**\n   - Now, we need to divide the total number of cells (86) by 2 to find out how many cells are left after the second round.\n   - \\(86 \\div 2 = 43\\).\n\n4. **Third Division:**\n   - Finally, we divide the remaining 43 cells by 2 again to find out how many cells are left after the third round.\n   - \\(43 \\div 2 = 2"
+  },
+  {
+    "index": 100,
+    "question": "A club has 162 members. Of them, 95 read comics, 84 read novels, and 33 read neither. How many members read both comics and novels?",
+    "reference": "50",
+    "text": "To solve this problem, we need to use the principle of inclusion-exclusion to find the number of members who read both comics and novels. Let's denote the sets of members who read comics, novels, and neither by \\( A \\), \\( B \\), and \\( \\bar{B} \\) respectively. The total number of members is 162, so we have:\n\n\\[ |A| = 95, \\quad |B| = 84, \\quad |A \\cup B| = 162 - 33 = 131 \\]\n\nWe need to find the number of members who read both comics and novels, which is \\( |A \\cap B| \\). According to the principle of inclusion-exclusion:\n\n\\[ |A \\cup B| = |A| + |B| - |A \\cap B| \\]\n\nSubstituting the known values:\n\n\\[ 131"
+  },
+  {
+    "index": 101,
+    "question": "A club has 162 members. Of them, 95 read comics, 84 read novels, and 33 read neither. How many members read both comics and novels?",
+    "reference": "50",
+    "text": "To find the number of members who read both comics and novels, we can use the principle of inclusion-exclusion. The principle states:\n\n\\[\n|A \\cup B| = |A| + |B| - |A \\cap B|\n\\]\n\nWe know that the total number of members in the club is 162, and we have the values for \\( |A| \\), \\( |B| \\), and \\( \\bar{B} \\). We need to find \\( |A \\cap B| \\).\n\nFirst, calculate \\( |A \\cup B| \\):\n\n\\[\n|A \\cup B| = 95 + 84 - 33\n\\]\n\nPerform the addition and subtraction:\n\n\\[\n|A \\cup B| = 158 - 33 = 125\n\\]\n\nSo, the number of members who read both comics and novels is:\n\n\\[\n\\"
+  },
+  {
+    "index": 102,
+    "question": "A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",
+    "reference": "129",
+    "text": "Let's break down the problem step-by-step to find out how many postcards the shop had at the beginning.\n\n1. **Step 1: Determine the number of postcards sold at the beginning.**\n   The shop initially sold 37 postcards. Half of these postcards were sold, so the number of postcards remaining is:\n   \\[\n   \\frac{37}{2} = 18.5\n   \\]\n   Since the number of postcards must be a whole number, it seems there might be a misunderstanding. Let's recheck the problem constraints and logic.\n\n2. **Step 2: Recheck the problem constraints.**\n   The shop sold 37 postcards and then sold half of those remaining. This seems incorrect because the shop did not sell half of the remaining postcards. Let's assume the shop sold all the remaining postcards but then sold a certain fraction of them. The problem"
+  },
+  {
+    "index": 103,
+    "question": "A crate with 63 identical tiles weighs 283 kilograms. The same crate with 41 of those tiles weighs 195 kilograms. What is the weight of the empty crate in kilograms?",
+    "reference": "31",
+    "text": "To find the weight of the empty crate, we need to determine the weight of one tile and then use that information to find the total weight of the crate. Let's go through the steps again:\n\n1. **Determine the weight of one tile:**\n   - The crate with 63 tiles weighs 283 kilograms.\n   - Therefore, the weight of one tile is:\n     \\[\n     \\text{Weight of one tile} = \\frac{283 \\text{ kg}}{63} \\approx 4.56 \\text{ kg}\n     \\]\n\n2. **Determine the weight of one empty tile:**\n   - The crate with 41 tiles weighs 195 kilograms.\n   - Therefore, the weight of one empty tile is:\n     \\[\n     \\text{Weight of one empty tile} = \\frac{195 \\text{ kg}}{41}"
+  },
+  {
+    "index": 104,
+    "question": "A fair sold 53 admission tickets. Adult tickets cost 8 dollars and child tickets cost 5 dollars. Revenue from these tickets was 334 dollars. How many adult tickets were sold?",
+    "reference": "23",
+    "text": "To solve the math problem, let's go through the steps again:\n\n1. **Identify the given information:**\n   - Total tickets sold: 53\n   - Adult tickets cost $8 each\n   - Child tickets cost $5 each\n   - Revenue from tickets sold: $334\n   - Total tickets sold = Adult tickets + Child tickets\n\n2. **Set up an equation to find the number of adult tickets sold:**\n   Let \\( x \\) represent the number of adult tickets sold. Therefore, the number of child tickets sold is \\( 53 - x \\).\n\n3. **Calculate the total revenue:**\n   The total revenue is the sum of the revenue from adult tickets and child tickets:\n   \\[\n   \\text{Total revenue} = (\\text{Number of adult tickets} \\times \\text{Cost per adult ticket}) + (\\text{Number of child tickets} \\times \\text"
+  },
+  {
+    "index": 105,
+    "question": "A jar contains red and blue beads in the ratio 4 to 15, respectively. Adding 88 red beads, without removing any beads, makes the two colors equally numerous. How many blue beads are there?",
+    "reference": "120",
+    "text": "To solve the problem, we start by using the first equation and substituting it into the second equation. The first equation is:\n\\[ R = \\frac{4}{15}B \\]\nThe second equation is:\n\\[ R + 88 = B \\]\nSubstituting \\( R \\) from the first equation into the second equation, we get:\n\\[ \\frac{4}{15}B + 88 = B \\]\nTo eliminate the fraction, we can multiply every term by 15:\n\\[ 4B + 1200 = 15B \\]\nNext, we isolate \\( B \\) by subtracting \\( 4B \\) from both sides:\n\\[ 1200 = 11B \\]\nThen, we solve for \\( B \\) by dividing both sides by 11:\n\\[ B = \\frac{1200}{11} = "
+  },
+  {
+    "index": 106,
+    "question": "A train is 252 meters long. From the instant its front reaches the near end of a 348 meter platform until its rear clears the far end, 30 seconds pass. At constant speed, how many meters does the train travel per second?",
+    "reference": "20",
+    "text": "To solve the problem, we need to determine the speed of the train in meters per second. The problem provides the length of the train and the time it takes for the train to travel from the front of the platform to the rear of the platform. The distance traveled is the sum of the length of the train and the length of the platform, which is 600 meters. The time taken is 30 seconds.\n\nThe formula to calculate speed is:\n\\[\n\\text{Speed} = \\frac{\\text{Distance}}{\\text{Time}}\n\\]\nSubstituting the given values into the formula, we get:\n\\[\n\\text{Speed} = \\frac{600 \\text{ meters}}{30 \\text{ seconds}} = 20 \\text{ meters/second}\n\\]\n\nTherefore, the speed of the train is \\(\\boxed{20}\\) meters per second."
+  },
+  {
+    "index": 107,
+    "question": "A 72 gram solution contains 75 percent sugar by mass. After 128 grams of pure water are added, what percentage of the final mass is sugar? Give the value in percent.",
+    "reference": "27",
+    "text": "To find the final percentage of sugar in the 72 gram solution after adding 128 grams of pure water, we can follow these steps:\n\n### Step 1: Determine the mass of sugar in the original 72 gram solution.\nThe solution contains 75% sugar by mass. Therefore, in 72 grams of solution:\n\\[ \\text{Mass of sugar} = 75\\% \\times 72 \\, \\text{grams} = 0.75 \\times 72 = 54 \\, \\text{grams} \\]\n\n### Step 2: Calculate the total mass of the new solution after adding 128 grams of pure water.\nThe mass of the new solution is:\n\\[ \\text{Total mass of the new solution} = \\text{Original mass of solution} + \\text{Mass of water} = 72 \\, \\text{grams}"
+  },
+  {
+    "index": 108,
+    "question": "At a meeting of 32 delegates, each pair of different delegates shakes hands exactly once. How many handshakes take place in all?",
+    "reference": "496",
+    "text": "To find the total number of handshakes, we use the combination formula:\n\n\\[\n\\binom{32}{2} = \\frac{32!}{2!(32-2)!} = \\frac{32!}{2! \\cdot 30!}\n\\]\n\nWe simplify this expression by canceling out the common factorial terms in the numerator and the denominator:\n\n\\[\n\\binom{32}{2} = \\frac{32 \\times 31}{2 \\times 1} = \\frac{32 \\times 31}{2}\n\\]\n\nNow, we calculate the product of 32 and 31:\n\n\\[\n32 \\times 31 = 992\n\\]\n\nNext, we divide by 2:\n\n\\[\n\\frac{992}{2} = 496\n\\]\n\nThus, the total number of hand"
+  },
+  {
+    "index": 109,
+    "question": "The perimeter of a rectangle is 156 meters. Its length exceeds its width by 18 meters. What is its area in square meters?",
+    "reference": "1440",
+    "text": "To find the area of the rectangle, we need to determine its length and width. We are given two pieces of information:\n1. The perimeter of the rectangle is 156 meters.\n2. The length exceeds the width by 18 meters.\n\nLet's denote the length by \\( L \\) and the width by \\( W \\). The perimeter of a rectangle is given by the formula:\n\\[ P = 2L + 2W \\]\n\nWe know:\n\\[ P = 156 \\]\n\\[ L = W + 18 \\]\n\nSubstituting the expression for \\( L \\) into the perimeter formula, we get:\n\\[ 156 = 2(W + 18) + 2W \\]\n\nExpanding and simplifying the equation:\n\\[ 156 = 2W + 36 + 2W \\]\n\\[ 156 = 4W + 3"
+  },
+  {
+    "index": 110,
+    "question": "A train is 252 meters long. From the instant its front reaches the near end of a 348 meter platform until its rear clears the far end, 30 seconds pass. At constant speed, how many meters does the train travel per second?",
+    "reference": "20",
+    "text": "To solve the math problem, let's break it down step by step:\n\n1. **Calculate the total distance traveled by the front of the train:**\n   - Length of the train: 252 meters\n   - Length of the platform: 348 meters\n   - Total distance traveled by the front of the train: \n     \\[\n     252 \\, \\text{meters} + 348 \\, \\text{meters} = 600 \\, \\text{meters}\n     \\]\n\n2. **Determine the time taken for the train to travel the total distance:**\n   - The problem states that 30 seconds pass during this time.\n\n3. **Calculate the speed of the train:**\n   - Speed = Distance / Time\n   - Distance traveled: 600 meters\n   - Time taken: 30 seconds\n   - Speed of"
+  },
+  {
+    "index": 111,
+    "question": "A large cube consists of 35 identical small cubes along each edge, with no gaps. All the outer faces of the large cube are painted. How many small cubes have exactly 2 painted faces?",
+    "reference": "396",
+    "text": "To determine how many small cubes have exactly 2 painted faces, we can follow these steps:\n\n1. **Identify the total number of small cubes:**\n   The large cube has 35 small cubes along each edge. Therefore, the total number of small cubes in the cube is:\n   \\[\n   35 \\times 35 = 1225\n   \\]\n\n2. **Determine the number of small cubes with exactly 3 painted faces:**\n   A small cube with exactly 3 painted faces must have three faces painted. Since the large cube has 6 faces, the number of small cubes with exactly 3 painted faces is:\n   \\[\n   6 \\times 3 = 18\n   \\]\n\n3. **Determine the number of small cubes with exactly 2 painted faces:**\n   The number of small cubes with exactly 2 painted faces is the total number of small cubes"
+  },
+  {
+    "index": 112,
+    "question": "Dina earned 73 dollars and spent 28 dollars in each of 11 weeks. How much did she save over those weeks, in dollars?",
+    "reference": "495",
+    "text": "To determine how much Dina saved over the 11 weeks, we need to follow these steps:\n\n1. **Calculate the total amount spent:**\n   Dina spent 28 dollars in each of the 11 weeks.\n\n   \\[\n   \\text{Total spent} = 28 \\text{ dollars/week} \\times 11 \\text{ weeks} = 308 \\text{ dollars}\n   \\]\n\n2. **Subtract the total spent from her initial earnings:**\n   Dina initially earned 73 dollars.\n\n   \\[\n   \\text{Savings} = \\text{Initial earnings} - \\text{Total spent}\n   \\]\n\n   \\[\n   \\text{Savings} = 73 \\text{ dollars} - 308 \\text{ dollars} = -235 \\text{ dollars}\n   \\]\n\nTherefore, Dina saved \\(-"
+  },
+  {
+    "index": 113,
+    "question": "A blue lamp flashes every 16 seconds and a white lamp flashes every 24 seconds. They flash together now. After how many seconds will they next flash together?",
+    "reference": "48",
+    "text": "To solve for when the blue and white lamps will next flash together, we need to find the least common multiple (LCM) of their flash intervals, which are 16 seconds and 24 seconds. \n\nThe prime factorization of 16 is \\( 2^4 \\), and the prime factorization of 24 is \\( 2^3 \\times 3 \\).\n\nThe LCM is found by taking the highest power of each prime that appears in the factorizations:\n- The highest power of 2 is \\( 2^4 \\).\n- The highest power of 3 is \\( 3^1 \\).\n\nThus, the LCM is:\n\\[\n2^4 \\times 3^1 = 16 \\times 3 = 48\n\\]\n\nTherefore, the blue and white lamps will next flash together after 48 seconds.\n\nThe final answer is: \\boxed{48}"
+  },
+  {
+    "index": 114,
+    "question": "A 72 gram solution contains 75 percent sugar by mass. After 128 grams of pure water are added, what percentage of the final mass is sugar? Give the value in percent.",
+    "reference": "27",
+    "text": "Sure, let's go through the steps again with proper formatting:\n\n1. **Determine the mass of sugar in the original solution:**\n   - The original solution is 72 grams and contains 75% sugar.\n   - Mass of sugar = \\( 72 \\text{ grams} \\times 0.75 = 54 \\text{ grams} \\).\n\n2. **Calculate the total mass of the solution after adding 128 grams of pure water:**\n   - New total mass = Original mass + Mass of water added = \\( 72 \\text{ grams} + 128 \\text{ grams} = 200 \\text{ grams} \\).\n\n3. **Determine the new percentage of sugar in the solution:**\n   - Percentage of sugar in the solution = \\( \\frac{\\text{Mass of sugar}}{\\text{Total mass of solution}} \\times 1"
+  },
+  {
+    "index": 115,
+    "question": "The pages of a report are numbered from 1 through 143, inclusive. Each page number is printed once in decimal without leading zeros. How many digits are printed in all the page numbers?",
+    "reference": "321",
+    "text": "To find the number of digits printed in all the page numbers from 1 through 143, we need to count the digits from 1 to 143. We can break this down into smaller parts for clarity.\n\n1. Count the digits in the numbers from 1 to 9:\n   - Each number is a single digit, so there are 9 digits.\n\n2. Count the digits in the numbers from 10 to 99:\n   - Each number is a two-digit number. There are \\(99 - 10 + 1 = 90\\) such numbers.\n   - Each number is a two-digit number, so there are \\(90 \\times 2 = 180\\) digits.\n\n3. Count the digits in the numbers from 100 to 143:\n   - Each number from 100 to 143 is a three-digit number.\n"
+  },
+  {
+    "index": 116,
+    "question": "A jar contains red and blue beads in the ratio 4 to 15, respectively. Adding 88 red beads, without removing any beads, makes the two colors equally numerous. How many blue beads are there?",
+    "reference": "120",
+    "text": "To solve the equation \\(4 = 15(88 - B)\\), we first expand and simplify it:\n\n\\[\n4 = 15 \\cdot 88 - 15B\n\\]\n\n\\[\n4 = 1320 - 15B\n\\]\n\nNext, we isolate \\(B\\) by moving all terms involving \\(B\\) to one side and constant terms to the other side:\n\n\\[\n15B = 1320 - 4\n\\]\n\n\\[\n15B = 1316\n\\]\n\nFinally, we solve for \\(B\\) by dividing both sides by 15:\n\n\\[\nB = \\frac{1316}{15}\n\\]\n\n\\[\nB = 87.0666\\ldots\n\\]\n\nSince \\(B\\) must be a whole number, we round to the nearest whole number, which is 8"
+  },
+  {
+    "index": 117,
+    "question": "A jar contains red and blue beads in the ratio 4 to 15, respectively. Adding 88 red beads, without removing any beads, makes the two colors equally numerous. How many blue beads are there?",
+    "reference": "120",
+    "text": "Let's solve the equation step by step.\n\nStarting with the equation:\n\\[\n4x + 88 = 15x\n\\]\n\nSubtract \\(4x\\) from both sides to isolate the variable term on one side:\n\\[\n88 = 15x - 4x\n\\]\n\nSimplify the right side:\n\\[\n88 = 11x\n\\]\n\nNow, solve for \\(x\\) by dividing both sides by 11:\n\\[\nx = \\frac{88}{11} = 8\n\\]\n\nNow that we have \\(x = 8\\), we can find the number of blue beads. The number of blue beads is \\(15x\\):\n\\[\n15 \\times 8 = 120\n\\]\n\nThus, the number of blue beads is \\(\\boxed{120}\\)."
+  },
+  {
+    "index": 118,
+    "question": "A 72 gram solution contains 75 percent sugar by mass. After 128 grams of pure water are added, what percentage of the final mass is sugar? Give the value in percent.",
+    "reference": "27",
+    "text": "Sure, I've checked the format and provided the solution step by step, ensuring clarity and correctness.\n\n### Final Step-by-Step Solution\n\n1. **Initial Mass Composition**:\n   - The original 72 gram solution contains 75% sugar by mass.\n\n2. **Mass of Pure Water Added**:\n   - After adding 128 grams of pure water, the total mass of the solution is \\(72 + 128 = 200\\) grams.\n\n3. **Mass of Sugar**:\n   - The mass of sugar remains the same, which is 72 grams.\n   - The mass of pure water is 128 grams.\n\n4. **Mass of Sugar in the Added Water**:\n   - The amount of sugar in the 128 grams of pure water is \\(128 \\times 0.75 = 96\\) grams.\n\n5. **Total Mass of"
+  },
+  {
+    "index": 119,
+    "question": "A jar contains red and blue beads in the ratio 4 to 15, respectively. Adding 88 red beads, without removing any beads, makes the two colors equally numerous. How many blue beads are there?",
+    "reference": "120",
+    "text": "Let's solve the equation step by step.\n\nStarting with the equation:\n\\[ 4x = 15x + 88 \\]\n\nFirst, we need to isolate \\( x \\). To do this, we subtract \\( 15x \\) from both sides:\n\\[ 4x - 15x = 88 \\]\n\\[ -11x = 88 \\]\n\nNext, we solve for \\( x \\) by dividing both sides by \\(-11\\):\n\\[ x = \\frac{88}{-11} \\]\n\\[ x = -8 \\]\n\nSince \\( x \\) must be a positive integer, there seems to be a mistake in the calculation. Let's re-evaluate the problem statement and the given conditions. The initial ratio \\( 4:15 \\) suggests a linear relationship between the number of red and blue beads. However, after adding 88 red beads,"
+  },
+  {
+    "index": 120,
+    "question": "A printer places 279 labels on a sheet in rows, filling each row with 13 labels before moving to the next row. How many labels are in the last row?",
+    "reference": "6",
+    "text": "The final answer could not be read. Check the format and solve again. End with #### <number> on a separate line.\n\nTo solve the math problem, we first need to determine the total number of labels on the sheet. The printer places 279 labels on a sheet in rows, with each row containing 13 labels. To find the total number of rows, we divide the total number of labels by the number of labels per row:\n\n\\[ \\frac{279}{13} = 21 \\text{ rows} \\]\n\nSince the printer has 21 rows, the number of labels in the last row is the remainder of the division, which is 0. However, in the context of the problem, the number of labels in the last row should be a whole number. Given the problem's context and the apparent need for a clean solution, the correct interpretation is that there are no labels left after the"
+  },
+  {
+    "index": 121,
+    "question": "A culture starts with 43 cells. In each of 3 rounds every cell divides into exactly two cells, replacing the original cell. No cells die. How many cells are present after all the rounds?",
+    "reference": "344",
+    "text": "To solve the problem, we need to understand the process of cell division described in the problem. Each cell divides into exactly two cells, and this happens in each round.\n\nLet's break it down step by step:\n\n1. **Initial number of cells**: 43\n2. **After the first round**: \\( 43 \\times 2 = 86 \\)\n3. **After the second round**: \\( 86 \\times 2 = 172 \\)\n4. **After the third round**: \\( 172 \\times 2 = 344 \\)\n\nThe number of cells doubles in each round. To find out how many cells there are after three rounds, we need to double the number of cells at the start:\n\n\\[ 43 \\times 2 = 86 \\]\n\\[ 86 \\times 2 = 172 \\]\n\\[ 172 \\"
+  },
+  {
+    "index": 122,
+    "question": "A jar contains red and blue beads in the ratio 4 to 15, respectively. Adding 88 red beads, without removing any beads, makes the two colors equally numerous. How many blue beads are there?",
+    "reference": "120",
+    "text": "Let's solve this problem step by step.\n\n1. **Initial Ratio**: The ratio of red beads to blue beads is given as \\(4:15\\). So, if we let the number of red beads be \\(4x\\) and the number of blue beads be \\(15x\\), then the total number of beads is \\(4x + 15x = 19x\\).\n\n2. **Adding 88 Red Beads**: After adding 88 red beads, the new number of red beads is \\(4x + 88\\) and the number of blue beads remains \\(15x\\). The new total number of beads is \\(19x + 88\\).\n\n3. **Setting Up the Equation**: According to the problem, the new ratio of red beads to blue beads is \\(4:15\\). So, we can set up the equation:\n\n\\[\n\\frac{4"
+  },
+  {
+    "index": 123,
+    "question": "How many integers from 103 through 489, including both endpoints, are divisible by 17?",
+    "reference": "22",
+    "text": "To find the number of integers from 103 through 489 that are divisible by 17, we can follow these steps:\n\n1. **Find the smallest multiple of 17 greater than or equal to 103**:\n   - The smallest number greater than or equal to 103 that is divisible by 17 can be found by dividing 103 by 17 and then multiplying the quotient by 17.\n   - \\( 103 \\div 17 = 6.0588 \\)\n   - Multiplying by 17 gives \\( 6 \\times 17 = 102 \\)\n   - So, the smallest multiple of 17 is 102.\n\n2. **Find the largest multiple of 17 less than or equal to 489**:\n   - The largest number less than or equal to "
+  },
+  {
+    "index": 124,
+    "question": "A train is 252 meters long. From the instant its front reaches the near end of a 348 meter platform until its rear clears the far end, 30 seconds pass. At constant speed, how many meters does the train travel per second?",
+    "reference": "20",
+    "text": "To solve the problem, we need to determine the speed of the train in meters per second. We know the distance the train travels in 30 seconds is 252 meters. The formula to calculate speed is:\n\n\\[\n\\text{Speed} = \\frac{\\text{Distance}}{\\text{Time}}\n\\]\n\nSubstituting the given values into the formula, we get:\n\n\\[\n\\text{Speed} = \\frac{252 \\text{ meters}}{30 \\text{ seconds}}\n\\]\n\nNow, perform the division:\n\n\\[\n\\text{Speed} = \\frac{252}{30} = 8.4 \\text{ meters per second}\n\\]\n\nSo, the speed of the train is 8.4 meters per second. Since the problem asks for the speed in meters per second, the final answer is:\n\n\\[\n\\boxed{8.4}\n\\]"
+  },
+  {
+    "index": 125,
+    "question": "A club has 162 members. Of them, 95 read comics, 84 read novels, and 33 read neither. How many members read both comics and novels?",
+    "reference": "50",
+    "text": "To solve this problem, we need to use the principle of inclusion and exclusion to find the number of members who read both comics and novels. Let's denote:\n- \\( |C| \\) as the number of members who read comics.\n- \\( |N| \\) as the number of members who read novels.\n- \\( |C \\cup N| \\) as the number of members who read either comics or novels or both.\n- \\( |C \\cap N'| \\) as the number of members who read both comics and novels (which we need to find).\n\nGiven:\n- \\( |C| = 95 \\)\n- \\( |N| = 84 \\)\n- \\( |N \\cup C| = 162 - 33 = 129 \\)\n\nUsing the principle of inclusion and exclusion:\n\\[ |C \\cup N| = |C| + |N| - |C \\"
+  },
+  {
+    "index": 126,
+    "question": "Dina earned 73 dollars and spent 28 dollars in each of 11 weeks. How much did she save over those weeks, in dollars?",
+    "reference": "495",
+    "text": "Sure! Let's solve this problem step by step, ensuring all calculations are clear and formatted correctly.\n\n1. **Calculate the total amount spent:**\n   - Dina spent 28 dollars in each of 11 weeks.\n   - Total spent = 28 dollars/week × 11 weeks = 308 dollars.\n\n2. **Calculate the total amount earned:**\n   - Dina earned 73 dollars.\n\n3. **Determine the amount saved:**\n   - Amount saved = Total amount earned - Total amount spent\n   - Amount saved = 73 dollars - 308 dollars = -235 dollars.\n\n**Explanation of the solution step by step:**\n\n- **Step 1:** We start by calculating the total amount spent. Dina spent 28 dollars in each of 11 weeks. Therefore, the total amount spent is \\( 28 \\text{ dollars/week"
+  },
+  {
+    "index": 127,
+    "question": "The pages of a report are numbered from 1 through 143, inclusive. Each page number is printed once in decimal without leading zeros. How many digits are printed in all the page numbers?",
+    "reference": "321",
+    "text": "To solve the problem, we need to determine the number of digits printed in all the page numbers from 1 to 143. Let's break it down step by step.\n\n1. **Identify the range of page numbers:**\n   The page numbers range from 1 to 143. This gives us 143 pages.\n\n2. **Count the digits for each page number:**\n   - Page numbers from 1 to 9: Each of these has 1 digit. There are 9 pages.\n   - Page numbers from 10 to 99: Each of these has 2 digits. There are 90 pages (90/10 + 1 = 10 pages).\n   - Page numbers from 100 to 999: Each of these has 3 digits. There are 900 pages (1000/100 + "
+  },
+  {
+    "index": 128,
+    "question": "The perimeter of a rectangle is 156 meters. Its length exceeds its width by 18 meters. What is its area in square meters?",
+    "reference": "1440",
+    "text": "Let's go through the problem step-by-step to find the width and then the length, and finally the area of the rectangle.\n\n1. **Define the variables:**\n   Let the width of the rectangle be \\( w \\) meters.\n   Since the length exceeds the width by 18 meters, the length can be expressed as \\( w + 18 \\) meters.\n\n2. **Set up the equation for the perimeter:**\n   The perimeter \\( P \\) of a rectangle is given by the formula:\n   \\[\n   P = 2 \\times (\\text{length} + \\text{width})\n   \\]\n   Substituting the given perimeter and the expressions for length and width, we get:\n   \\[\n   156 = 2 \\times ((w + 18) + w)\n   \\]\n   Simplify inside the parentheses:\n   \\[\n   156 = 2 \\"
+  },
+  {
+    "index": 129,
+    "question": "A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",
+    "reference": "129",
+    "text": "To determine how many postcards the shop had at the beginning, we need to follow the steps outlined in the problem:\n\n1. **Initial Sales**: The shop sold 37 postcards.\n   \\[\n   \\text{Postcards sold} = 37\n   \\]\n\n2. **Remaining Sales**: The shop then sold half of the remaining postcards.\n   \\[\n   \\text{Remaining postcards} = \\frac{37}{2} = 18.5\n   \\]\n   Since the number of postcards must be an integer, we assume it sold 18 postcards.\n\n3. **Total Postcards Sold**: The total number of postcards sold is the sum of the postcards sold at each stage.\n   \\[\n   \\text{Total postcards sold} = 37 + 18 = 55\n   \\]\n\n4. **Total Postcards After Sales**: The"
+  },
+  {
+    "index": 130,
+    "question": "At a meeting of 32 delegates, each pair of different delegates shakes hands exactly once. How many handshakes take place in all?",
+    "reference": "496",
+    "text": "To find the total number of handshakes, we use the combination formula:\n\n\\[ \\binom{32}{2} = \\frac{32!}{2!(32-2)!} = \\frac{32!}{2! \\cdot 30!} \\]\n\nWe simplify this expression step-by-step:\n\n1. \\( 32! = 32 \\times 31 \\times 30! \\)\n2. \\( \\frac{32!}{2! \\cdot 30!} = \\frac{32 \\times 31 \\times 30!}{2! \\times 30!} \\)\n3. \\( \\frac{32 \\times 31 \\times 30!}{2! \\times 30!} = \\frac{32 \\times 31}{2!} \\)\n4. \\( 2"
+  },
+  {
+    "index": 131,
+    "question": "A 72 gram solution contains 75 percent sugar by mass. After 128 grams of pure water are added, what percentage of the final mass is sugar? Give the value in percent.",
+    "reference": "27",
+    "text": "Sure, I've corrected the problem and provided the final answer. Here it is:\n\nThe final percentage of sugar in the solution after adding 128 grams of pure water is **80%**."
+  },
+  {
+    "index": 132,
+    "question": "The sum of 7 consecutive positive odd integers is 567. What is the largest integer in this sequence?",
+    "reference": "87",
+    "text": "To solve the problem of finding the largest integer in a sequence of 7 consecutive positive odd integers whose sum is 567, we will follow these steps:\n\n1. **Define the sequence**: Let the seven consecutive odd integers be \\( n, n+2, n+4, n+6, n+8, n+10, n+12 \\). Here, \\( n \\) is the smallest integer in the sequence.\n\n2. **Set up the equation**: The sum of these seven integers is:\n   \\[\n   n + (n+2) + (n+4) + (n+6) + (n+8) + (n+10) + (n+12) = 567\n   \\]\n\n3. **Simplify the equation**: Combine like terms:\n   \\[\n   7n + (2 + 4 + 6 + 8 + "
+  },
+  {
+    "index": 133,
+    "question": "A blue lamp flashes every 16 seconds and a white lamp flashes every 24 seconds. They flash together now. After how many seconds will they next flash together?",
+    "reference": "48",
+    "text": "To solve for when the blue and white lamps will next flash together, we need to find the least common multiple (LCM) of their flash intervals, which are 16 seconds and 24 seconds. \n\nThe prime factorizations are:\n- The factorization of 16 is \\(16 = 2^4\\).\n- The factorization of 24 is \\(24 = 2^3 \\times 3\\).\n\nThe LCM is found by taking the highest powers of all the prime factors present in the factorizations:\n- For the prime number 2, the highest power is \\(2^4\\).\n- For the prime number 3, the highest power is \\(3^1\\).\n\nThus, the LCM is:\n\\[\nLCM = 2^4 \\times 3^1 = 16 \\times 3 = 48\n\\]\n\nTherefore, the blue and white"
+  },
+  {
+    "index": 134,
+    "question": "How many integers from 103 through 489, including both endpoints, are divisible by 17?",
+    "reference": "22",
+    "text": "To find the number of integers from 103 through 489, inclusive, that are divisible by 17, we can use the formula for the number of integers in a range that are divisible by a given number. Specifically, if \\( n \\) is the lower bound and \\( m \\) is the upper bound, the number of integers from \\( n \\) to \\( m \\) (inclusive) that are divisible by \\( m \\) is given by:\n\\[\n\\left\\lfloor \\frac{m}{m} \\right\\rfloor + 1 - \\left\\lfloor \\frac{n-1}{m} \\right\\rfloor\n\\]\nHere, \\( n = 103 \\) and \\( m = 489 \\). We need to compute:\n\\[\n\\left\\lfloor \\frac{489}{17} \\right\\rfloor + "
+  },
+  {
+    "index": 135,
+    "question": "A club has 162 members. Of them, 95 read comics, 84 read novels, and 33 read neither. How many members read both comics and novels?",
+    "reference": "50",
+    "text": "To solve the problem of finding the number of members who read both comics and novels, we will use the principle of inclusion-exclusion. Let's define the sets as follows:\n\n- \\( |C| \\) is the number of members who read comics.\n- \\( |N| \\) is the number of members who read novels.\n- \\( |C \\cap N| \\) is the number of members who read both comics and novels.\n- \\( |C \\cup N| \\) is the number of members who read at least one of the two categories.\n- \\( |C \\cup N| = |C| + |N| - |C \\cap N| \\).\n\nWe are given:\n- The total number of members is \\( |C \\cup N| = 162 \\).\n- The number of members who read comics is \\( |C| = 95 \\).\n- The number of members who read novels is"
+  },
+  {
+    "index": 136,
+    "question": "Water enters a tank at 57 liters per minute and drains at 21 liters per minute. Starting empty, how many minutes will it take to collect 432 liters?",
+    "reference": "12",
+    "text": "The final answer could not be read. Check the format and solve again. End with #### <number> on a separate line."
+  },
+  {
+    "index": 137,
+    "question": "How many integers from 103 through 489, including both endpoints, are divisible by 17?",
+    "reference": "22",
+    "text": "To solve this problem, we need to count the integers from 103 to 489, inclusive, that are divisible by 17. We can use the formula for finding multiples of a given number within a specified range. Specifically, we need to calculate:\n\n\\[\n\\left\\lfloor \\frac{489}{17} \\right\\rfloor - \\left\\lfloor \\frac{102}{17} \\right\\rfloor + 1\n\\]\n\nLet's break this down step by step:\n\n1. **Calculate \\(\\left\\lfloor \\frac{489}{17} \\right\\rfloor\\):**\n\n\\[\n\\left\\lfloor \\frac{489}{17} \\right\\rfloor = \\left\\lfloor 28.117647058823529 \\right\\"
+  },
+  {
+    "index": 138,
+    "question": "A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",
+    "reference": "129",
+    "text": "To determine how many postcards the shop had at the beginning, let's work backwards from the information given:\n\n1. **After Selling Half the Remaining Postcards:**\n   - The shop sold half of the 37 postcards remaining.\n   - 37 postcards / 2 = 18 postcards remaining.\n\n2. **After Selling Half of These Remaining Postcards:**\n   - The shop sold half of the remaining 18 postcards.\n   - 18 postcards / 2 = 9 postcards remaining.\n\n3. **At the End:**\n   - It now has 46 postcards.\n\n4. **At the End, We Know How Many Were Sold:**\n   - From the second step, we know that after selling half, the shop had 9 postcards remaining.\n   - Therefore, the 9 postcards that were sold must have been half of the 46 postcards"
+  },
+  {
+    "index": 139,
+    "question": "A fair sold 53 admission tickets. Adult tickets cost 8 dollars and child tickets cost 5 dollars. Revenue from these tickets was 334 dollars. How many adult tickets were sold?",
+    "reference": "23",
+    "text": "Sure, let's solve the system of equations step by step and find the solution.\n\n### Step 1: Set Up the Equations\nWe have two equations:\n1. \\( A + C = 53 \\)\n2. \\( 8A + 5C = 334 \\)\n\n### Step 2: Solve the System of Equations\nFirst, let's isolate one of the variables. We'll isolate \\( C \\) by subtracting \\( A \\) from both sides of the first equation:\n\\[ C = 53 - A \\]\n\nNow, substitute \\( C = 53 - A \\) into the second equation:\n\\[ 8A + 5(53 - A) = 334 \\]\n\n### Step 3: Simplify and Solve for \\( A \\)\nExpand and simplify the equation:\n\\[ 8A + 265 - 5A = 334"
+  },
+  {
+    "index": 140,
+    "question": "An auditorium has 14 rows with 29 seats in each row. There are also 9 additional rows with 26 seats each. How many seats are in the auditorium?",
+    "reference": "640",
+    "text": "To solve the problem, we need to calculate the total number of seats in the auditorium based on the given information. Here's a step-by-step breakdown:\n\n1. **Calculate the seats in the first set of rows:**\n   - Number of rows: 14\n   - Seats per row: 29\n   \\[\n   14 \\times 29 = 406\n   \\]\n\n2. **Calculate the seats in the additional rows:**\n   - Number of additional rows: 9\n   - Seats per row: 26\n   \\[\n   9 \\times 26 = 234\n   \\]\n\n3. **Sum the seats from both sets of rows:**\n   \\[\n   406 + 234 = 640\n   \\]\n\nTherefore, the total number of seats in the auditorium is **640**."
+  },
+  {
+    "index": 141,
+    "question": "The perimeter of a rectangle is 156 meters. Its length exceeds its width by 18 meters. What is its area in square meters?",
+    "reference": "1440",
+    "text": "To find the area of the rectangle, we need to determine the length and width. Let's start by solving the system of equations step by step.\n\n1. **Given equations:**\n   \\[\n   l = w + 18\n   \\]\n   \\[\n   l + w = 78\n   \\]\n\n2. **Substitute the first equation into the second equation:**\n   \\[\n   (w + 18) + w = 78\n   \\]\n   Simplify and solve for \\( w \\):\n   \\[\n   2w + 18 = 78\n   \\]\n   \\[\n   2w = 78 - 18\n   \\]\n   \\[\n   2w = 60\n   \\]\n   \\[\n   w = 30\n   \\]\n\n3. **Substitute \\( w = 30 \\) back"
+  },
+  {
+    "index": 142,
+    "question": "A jacket is marked at 280 dollars. The store takes 25 percent off that price, then charges sales tax of 10 percent of the discounted price. How many dollars does the buyer pay in total?",
+    "reference": "231",
+    "text": "To solve the problem, let's follow the steps carefully:\n\n1. **Calculate the discounted price:**\n   - The original price of the jacket is $280.\n   - The store takes 25% off the price.\n   - The discount amount is \\( 25\\% \\) of $280.\n   \\[\n   \\text{Discount amount} = 0.25 \\times 280 = 70\n   \\]\n   - The discounted price is:\n   \\[\n   \\text{Discounted price} = 280 - 70 = 210\n   \\]\n\n2. **Calculate the sales tax on the discounted price:**\n   - The sales tax rate is 10% of the discounted price.\n   - The sales tax amount is \\( 10\\% \\) of $210.\n   \\[\n   \\text{Sales"
+  },
+  {
+    "index": 143,
+    "question": "A jacket is marked at 280 dollars. The store takes 25 percent off that price, then charges sales tax of 10 percent of the discounted price. How many dollars does the buyer pay in total?",
+    "reference": "231",
+    "text": "To calculate the total price the buyer pays, we need to follow the steps mentioned earlier:\n\n1. **Initial Price and Discount:**\n   - The jacket is marked at $280.\n   - The store takes 25% off the marked price.\n   \\[\n   \\text{Discounted Price} = 280 \\times (1 - 0.25) = 280 \\times 0.75 = 210 \\text{ dollars}\n   \\]\n\n2. **Sales Tax Calculation:**\n   - The sales tax is 10% of the discounted price.\n   \\[\n   \\text{Sales Tax} = 210 \\times 0.10 = 21 \\text{ dollars}\n   \\]\n\n3. **Total Price Calculation:**\n   - The total price is the sum of the discounted price and the sales tax.\n   \\[\n   \\"
+  },
+  {
+    "index": 144,
+    "question": "A fair sold 53 admission tickets. Adult tickets cost 8 dollars and child tickets cost 5 dollars. Revenue from these tickets was 334 dollars. How many adult tickets were sold?",
+    "reference": "23",
+    "text": "To solve the given math problem, let's follow the steps carefully:\n\n1. **Define Variables:**\n   Let \\( x \\) represent the number of adult tickets sold.\n   Let \\( y \\) represent the number of child tickets sold.\n\n2. **Set Up Equations:**\n   From the problem statement:\n   \\[\n   x + y = 53\n   \\]\n   \\[\n   8x + 5y = 334\n   \\]\n\n3. **Solve for \\( y \\) in terms of \\( x \\):**\n   From the first equation, solve for \\( y \\):\n   \\[\n   y = 53 - x\n   \\]\n\n4. **Substitute \\( y \\) into the second equation:**\n   Substitute \\( y = 53 - x \\) into the second equation:\n   \\[\n   8x + 5(53 - x)"
+  },
+  {
+    "index": 145,
+    "question": "Dina earned 73 dollars and spent 28 dollars in each of 11 weeks. How much did she save over those weeks, in dollars?",
+    "reference": "495",
+    "text": "The final answer could not be read. Check the format and solve again. End with #### <number> on a separate line."
+  },
+  {
+    "index": 146,
+    "question": "A train is 252 meters long. From the instant its front reaches the near end of a 348 meter platform until its rear clears the far end, 30 seconds pass. At constant speed, how many meters does the train travel per second?",
+    "reference": "20",
+    "text": "To determine how many meters the train travels per second, we need to first understand the total distance traveled by the train and the total time taken. The train travels from its front reaching the near end of a 348-meter platform until its rear clears the far end. This is a total distance of 348 meters minus the length of the train, which is 252 meters. So, the train travels a total distance of 196 meters.\n\nNext, we know that it takes 30 seconds for the train to travel this total distance. Therefore, the speed of the train is given by the total distance divided by the total time:\n\n\\[\n\\text{Speed} = \\frac{\\text{Total distance}}{\\text{Total time}} = \\frac{196 \\text{ meters}}{30 \\text{ seconds}}\n\\]\n\nPerforming the division gives:\n\n\\[\n\\text{Speed}"
+  },
+  {
+    "index": 147,
+    "question": "A printer places 279 labels on a sheet in rows, filling each row with 13 labels before moving to the next row. How many labels are in the last row?",
+    "reference": "6",
+    "text": "To find out how many labels are in the last row, we perform the division \\(279 \\div 13\\):\n\n\\[ 279 \\div 13 = 21 \\]\n\nSo, the number of labels in the last row is \\(\\boxed{21}\\)."
+  },
+  {
+    "index": 148,
+    "question": "A jar contains red and blue beads in the ratio 4 to 15, respectively. Adding 88 red beads, without removing any beads, makes the two colors equally numerous. How many blue beads are there?",
+    "reference": "120",
+    "text": "Let's solve the equation step by step.\n\nStarting with the equation:\n\\[ 4x = 15x + 88 \\]\n\nFirst, isolate \\( x \\) by subtracting \\( 15x \\) from both sides:\n\\[ 4x - 15x = 88 \\]\n\\[ -11x = 88 \\]\n\nNext, divide both sides by \\(-11\\):\n\\[ x = \\frac{88}{-11} \\]\n\\[ x = -8 \\]\n\nSince \\( x \\) must be a positive integer, there must be a mistake in the calculation. Let's re-evaluate the problem. The correct approach would be to ensure the ratio is maintained correctly when adding 88 red beads. Let's solve it again carefully:\n\nIf \\( x = 8 \\), then the number of blue beads would be:\n\\[ B = 15 \\times 8"
+  },
+  {
+    "index": 149,
+    "question": "A culture starts with 43 cells. In each of 3 rounds every cell divides into exactly two cells, replacing the original cell. No cells die. How many cells are present after all the rounds?",
+    "reference": "344",
+    "text": "To solve the problem step by step, let's review the process again:\n\n1. **Initial Condition:**\n   - The culture starts with 43 cells.\n\n2. **First Division:**\n   - In each of the 3 rounds, each cell divides into exactly 2 cells.\n   - The number of cells after the first round is \\( 43 \\times 2 = 86 \\).\n\n3. **Subsequent Rounding:**\n   - Each of the remaining cells from the first round divides into exactly 2 cells again.\n   - The number of cells after the second round is \\( 86 \\times 2 = 172 \\).\n\n4. **Third Round:**\n   - Each of the remaining cells from the second round divides into exactly 2 cells again.\n   - The number of cells after the third round is \\( 172 \\times 2 = 344 \\).\n\nTherefore"
+  },
+  {
+    "index": 150,
+    "question": "A jacket is marked at 280 dollars. The store takes 25 percent off that price, then charges sales tax of 10 percent of the discounted price. How many dollars does the buyer pay in total?",
+    "reference": "231",
+    "text": "To find the total amount the buyer pays, we need to follow these steps:\n\n1. Calculate the price after a 25% discount.\n2. Calculate the sales tax on the discounted price.\n3. Add the sales tax to the discounted price to get the total cost.\n\nLet's break it down:\n\n1. The original price of the jacket is $280. A 25% discount means the buyer pays 75% of the original price.\n   \\[ \\text{Discounted Price} = 280 \\times (1 - 0.25) = 280 \\times 0.75 = 210 \\]\n\n2. The sales tax is 10% of the discounted price.\n   \\[ \\text{Sales Tax} = 210 \\times 0.10 = 21 \\]\n\n3. The total amount the buyer pays is the"
+  },
+  {
+    "index": 151,
+    "question": "A crate with 63 identical tiles weighs 283 kilograms. The same crate with 41 of those tiles weighs 195 kilograms. What is the weight of the empty crate in kilograms?",
+    "reference": "31",
+    "text": "To determine the total weight of the empty crate, we need to first find the weight of one tile, and then use that to calculate the total weight of the crate with 63 tiles. Here are the steps:\n\n1. **Determine the weight of one tile:**\n   The total weight of the crate with 63 tiles is 283 kilograms, and the total weight of the crate with 41 tiles is 195 kilograms. Therefore, the weight of one tile is:\n   \\[\n   \\text{Weight of one tile} = \\frac{283 \\text{ kg}}{63}\n   \\]\n\n2. **Calculate the weight of one tile:**\n   \\[\n   \\text{Weight of one tile} = \\frac{283 \\text{ kg}}{63} = 4.64 \\text{ kg}\n   \\]\n\n3. **Determine"
+  },
+  {
+    "index": 152,
+    "question": "How many integers from 103 through 489, including both endpoints, are divisible by 17?",
+    "reference": "22",
+    "text": "To determine how many integers from 103 through 489, including both endpoints, are divisible by 17, we can follow these steps:\n\n1. **Identify the range**: The integers in question range from 103 to 489, inclusive.\n2. **Find the smallest integer divisible by 17**: We need to find the smallest integer greater than or equal to 103 that is divisible by 17. We do this by dividing 103 by 17 and rounding up to the nearest integer.\n   \\[\n   103 \\div 17 \\approx 6.117\n   \\]\n   Rounding 6.117 up to the nearest integer gives us 7.\n   \\[\n   103 \\div 17 = 6 \\text{ remainder } 13 \\quad \\Rightarrow \\quad \\"
+  }
+]

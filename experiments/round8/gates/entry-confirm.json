@@ -1,0 +1,9 @@
+{
+  "allowed": false,
+  "requires": {
+    "aa": "52d2dff2369524edc00df5d9be63cb8ec9db129dcf6d321fcb7384a3e83369fa",
+    "cal": "3ad3d653f207e4cd4c69809a7de60af399147800857dcf4404a39e68ed92241a",
+    "dev": "1fb045b86a264329b5f1140d7a7e35c59428846ffcc665015ca59315d2714cc0"
+  },
+  "stage": "confirm"
+}

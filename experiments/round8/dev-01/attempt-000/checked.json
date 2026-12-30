@@ -1,0 +1,204 @@
+{
+  "decoded": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+  "summary": {
+    "attempt": "attempt-000",
+    "board_flags": "",
+    "calls": 256,
+    "checks": 54,
+    "drift": -0.017761869554015708,
+    "duration": 250.84979,
+    "end": "2026-12-29T18:52:40.724007+00:00",
+    "external": 0,
+    "flags": "proc_mib",
+    "job": "dev-01",
+    "max_gap_ms": 209.26520099965273,
+    "mid": -0.05453048079030043,
+    "missing_proc": 19,
+    "output": 32768,
+    "pool": 148,
+    "psi_max": 0.006608918459598004,
+    "ref": [
+      289.3282530355638,
+      271.18086617321103,
+      284.1892423468549
+    ],
+    "safe": true,
+    "tests": 16,
+    "unknown": 0,
+    "utc": "2026-12-29T18:48:31.203712+00:00",
+    "wall": 211.6517187999998
+  },
+  "verified": [
+    {
+      "calls": 16,
+      "preemptions": 0,
+      "replay": 0,
+      "safe": true,
+      "steps": 516,
+      "tokens": 2048,
+      "window": "before-four-affinity"
+    },
+    {
+      "calls": 16,
+      "preemptions": 0,
+      "replay": 0,
+      "safe": true,
+      "steps": 1044,
+      "tokens": 2048,
+      "window": "811-fixed1-D16"
+    },
+    {
+      "calls": 16,
+      "preemptions": 0,
+      "replay": 0,
+      "safe": true,
+      "steps": 852,
+      "tokens": 2048,
+      "window": "811-fixed1-S18"
+    },
+    {
+      "calls": 16,
+      "preemptions": 0,
+      "replay": 0,
+      "safe": true,
+      "steps": 847,
+      "tokens": 2048,
+      "window": "811-fixed1-D18"
+    },
+    {
+      "calls": 16,
+      "preemptions": 0,
+      "replay": 0,
+      "safe": true,
+      "steps": 1045,
+      "tokens": 2048,
+      "window": "811-fixed1-V"
+    },
+    {
+      "calls": 16,
+      "preemptions": 0,
+      "replay": 0,
+      "safe": true,
+      "steps": 1045,
+      "tokens": 2048,
+      "window": "811-fixed1-V18"
+    },
+    {
+      "calls": 16,
+      "preemptions": 0,
+      "replay": 0,
+      "safe": true,
+      "steps": 517,
+      "tokens": 2048,
+      "window": "811-fixed1-hard"
+    },
+    {
+      "calls": 16,
+      "preemptions": 0,
+      "replay": 0,
+      "safe": true,
+      "steps": 515,
+      "tokens": 2048,
+      "window": "811-fixed1-affinity"
+    },
+    {
+      "calls": 16,
+      "preemptions": 0,
+      "replay": 0,
+      "safe": true,
+      "steps": 851,
+      "tokens": 2048,
+      "window": "811-fixed1-S16"
+    },
+    {
+      "calls": 16,
+      "preemptions": 0,
+      "replay": 0,
+      "safe": true,
+      "steps": 516,
+      "tokens": 2048,
+      "window": "middle-four-affinity"
+    },
+    {
+      "calls": 16,
+      "preemptions": 0,
+      "replay": 0,
+      "safe": true,
+      "steps": 1028,
+      "tokens": 2048,
+      "window": "811-rotate1-S18"
+    },
+    {
+      "calls": 16,
+      "preemptions": 0,
+      "replay": 0,
+      "safe": true,
+      "steps": 1028,
+      "tokens": 2048,
+      "window": "811-rotate1-D18"
+    },
+    {
+      "calls": 16,
+      "preemptions": 0,
+      "replay": 0,
+      "safe": true,
+      "steps": 1028,
+      "tokens": 2048,
+      "window": "811-rotate1-V"
+    },
+    {
+      "calls": 16,
+      "preemptions": 0,
+      "replay": 0,
+      "safe": true,
+      "steps": 1028,
+      "tokens": 2048,
+      "window": "811-rotate1-V18"
+    },
+    {
+      "calls": 16,
+      "preemptions": 0,
+      "replay": 0,
+      "safe": true,
+      "steps": 516,
+      "tokens": 2048,
+      "window": "811-rotate1-hard"
+    },
+    {
+      "calls": 16,
+      "preemptions": 0,
+      "replay": 0,
+      "safe": true,
+      "steps": 517,
+      "tokens": 2048,
+      "window": "811-rotate1-affinity"
+    },
+    {
+      "calls": 16,
+      "preemptions": 0,
+      "replay": 0,
+      "safe": true,
+      "steps": 1027,
+      "tokens": 2048,
+      "window": "811-rotate1-S16"
+    },
+    {
+      "calls": 16,
+      "preemptions": 0,
+      "replay": 0,
+      "safe": true,
+      "steps": 1028,
+      "tokens": 2048,
+      "window": "811-rotate1-D16"
+    },
+    {
+      "calls": 16,
+      "preemptions": 0,
+      "replay": 0,
+      "safe": true,
+      "steps": 516,
+      "tokens": 2048,
+      "window": "after-four-affinity"
+    }
+  ]
+}

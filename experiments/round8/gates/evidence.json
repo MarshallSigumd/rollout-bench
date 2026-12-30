@@ -1,0 +1,59 @@
+{
+  "V": 4,
+  "before_sampling": "24 Windows CPU tests and 24 WSL CPU tests passed",
+  "checked_tests": [
+    "test_choice8",
+    "test_errata8",
+    "test_feedback8",
+    "test_secondary8"
+  ],
+  "controls": {
+    "independent": 20,
+    "long_tool": 12
+  },
+  "hash_count": 111,
+  "hits": [
+    "280-partial7-E",
+    "280-partial7-EC",
+    "280-partial7-EH",
+    "280-partial7-ER",
+    "280-partial7-V",
+    "281-partial7-E",
+    "281-partial7-EC",
+    "281-partial7-EH",
+    "281-partial7-ER",
+    "281-partial7-V",
+    "282-partial7-E",
+    "282-partial7-EC",
+    "282-partial7-EH",
+    "282-partial7-ER",
+    "282-partial7-V",
+    "283-partial7-E",
+    "283-partial7-EC",
+    "283-partial7-EH",
+    "283-partial7-ER",
+    "283-partial7-V"
+  ],
+  "opportunities": 20,
+  "plans": 59,
+  "raw": 52,
+  "scope": "Independent cross-check of archived pre-run evidence. Not a new freeze.",
+  "source": "718d67af31c55fa1bd2b8adc5df1b9601217747a063d630f1cc83d7fcad09162",
+  "thresholds": [
+    11,
+    11,
+    15,
+    20,
+    20,
+    20,
+    20
+  ],
+  "windows": {
+    "aa": 16,
+    "bound": 64,
+    "cal": 0,
+    "confirm": 96,
+    "dev": 64,
+    "p4": 20
+  }
+}

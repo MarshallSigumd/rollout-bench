@@ -1,0 +1,3 @@
+﻿old,trajectories,questions,unique_pairs,unique_id_pairs,numeric_cues,below_cap_cues,semantic_errors,semantic_errors_cued,eligible_questions,eligible,selected,gain,loss,format_gain,number_gain,ambiguous_gain,ambiguous,semantic_gain,semantic_loss,corrected_after_cue,first_reward,first_tokens,first_at_cap,first_stop_at_cap,first_disagreement,first_ambiguous,first_length,first_stop,first_unique_texts,last_reward,last_tokens,last_at_cap,last_stop_at_cap,last_disagreement,last_ambiguous,last_length,last_stop,last_unique_texts
+False,128,16,125,125,0,0,6,0,0,0,0,0,0,0,0,0,114,0,0,0,0,24476,125,0,0,111,125,3,120,0,23872,116,3,0,94,113,15,125
+True,32,4,30,30,0,0,7,0,0,0,0,0,0,0,0,0,24,0,0,0,0,6142,31,0,0,19,31,1,29,0,5071,23,0,0,19,23,9,27

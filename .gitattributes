@@ -1,2 +1,4 @@
 * text=auto eol=lf
 *.cmd text eol=crlf
+# Preserve the exact measurement and reader bytes in the R8 SHA-256 inventory.
+experiments/round8/** -text

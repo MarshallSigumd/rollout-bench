@@ -1,0 +1,24 @@
+{
+  "end": "2026-12-29T18:34:19.679894+00:00",
+  "rows": [
+    {
+      "window": "before-four-affinity",
+      "sha": "322ebd144bc2326b6933ae23d93dc3d138401519fda0c3b7e88b9b89b4b7ca86",
+      "tokens_s": 284.76910677635504,
+      "stall": 0.00282224539074203
+    },
+    {
+      "window": "middle-four-affinity",
+      "sha": "133e9d14199fb9a3b1f686534e5ce6847acb2816078fa3c29a6060a330f093a5",
+      "tokens_s": 278.3601863996357,
+      "stall": 0.003347933648142494
+    },
+    {
+      "window": "after-four-affinity",
+      "sha": "1bbbd17ac920ff118b4733568df49ee8d3b1feb302b3556ca13e75758e90cbe2",
+      "tokens_s": 280.6786407537457,
+      "stall": 0.0013355533955787364
+    }
+  ],
+  "drift": -0.014364149499621837
+}

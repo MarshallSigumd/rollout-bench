@@ -1,0 +1,8 @@
+﻿artifact,inspected,impact
+index.html,96,base、early 的首个放宽步及九项判据一致
+analysis/after_pair.csv,138,仅这两组，触发决策号一致
+analysis/effects.svg,sorted7,原图为吞吐比，时间比见补图
+analysis/mixed.svg,short7,混排执行时间线，不按回访资格分组
+analysis/*/predictions.csv,872,预测向量保留，来源与资格分列
+analysis/*/interventions.csv,287,以窗口和决定号连接更正表
+analysis/*/effects.csv,571,缺分母行只报绝对变化

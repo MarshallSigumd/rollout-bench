@@ -1,0 +1,7 @@
+{
+  "allowed": true,
+  "requires": {
+    "offline": "77bc9dfc3bbc50596f4a1e972b7c06f205a83d3ec5da19dd6c17d29d6827398c"
+  },
+  "stage": "cal"
+}

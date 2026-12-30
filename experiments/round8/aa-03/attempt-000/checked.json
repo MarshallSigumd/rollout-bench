@@ -1,0 +1,96 @@
+{
+  "decoded": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+  "summary": {
+    "attempt": "attempt-000",
+    "board_flags": "",
+    "calls": 64,
+    "checks": 13,
+    "drift": 0.008092928651733056,
+    "duration": 87.055396,
+    "end": "2026-12-29T18:43:51.066749+00:00",
+    "external": 0,
+    "flags": "proc_mib",
+    "job": "aa-03",
+    "max_gap_ms": 204.9584220003453,
+    "mid": 0.016186984620576883,
+    "missing_proc": 7,
+    "output": 8192,
+    "pool": 148,
+    "psi_max": 0.0057220039705830165,
+    "ref": [
+      279.438781291655,
+      285.10605010037574,
+      281.7002594111756
+    ],
+    "safe": true,
+    "tests": 4,
+    "unknown": 0,
+    "utc": "2026-12-29T18:42:25.541420+00:00",
+    "wall": 50.75003492500764
+  },
+  "verified": [
+    {
+      "calls": 16,
+      "preemptions": 0,
+      "replay": 0,
+      "safe": true,
+      "steps": 516,
+      "tokens": 2048,
+      "window": "before-four-affinity"
+    },
+    {
+      "calls": 16,
+      "preemptions": 0,
+      "replay": 0,
+      "safe": true,
+      "steps": 516,
+      "tokens": 2048,
+      "window": "803-partial7-blind_A"
+    },
+    {
+      "calls": 16,
+      "preemptions": 0,
+      "replay": 0,
+      "safe": true,
+      "steps": 516,
+      "tokens": 2048,
+      "window": "803-partial7-blind_B"
+    },
+    {
+      "calls": 16,
+      "preemptions": 0,
+      "replay": 0,
+      "safe": true,
+      "steps": 515,
+      "tokens": 2048,
+      "window": "middle-four-affinity"
+    },
+    {
+      "calls": 16,
+      "preemptions": 0,
+      "replay": 0,
+      "safe": true,
+      "steps": 516,
+      "tokens": 2048,
+      "window": "803-long_tool-blind_B"
+    },
+    {
+      "calls": 16,
+      "preemptions": 0,
+      "replay": 0,
+      "safe": true,
+      "steps": 516,
+      "tokens": 2048,
+      "window": "803-long_tool-blind_A"
+    },
+    {
+      "calls": 16,
+      "preemptions": 0,
+      "replay": 0,
+      "safe": true,
+      "steps": 516,
+      "tokens": 2048,
+      "window": "after-four-affinity"
+    }
+  ]
+}

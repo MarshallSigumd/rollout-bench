@@ -1,0 +1,54 @@
+{
+  "end": "2026-12-29T19:10:38.803451+00:00",
+  "rows": [
+    {
+      "window": "before-four-affinity",
+      "sha": "fb534d3adcf8f2ef03cbd7d221705de50004cde141609ebe7cf242b90473e899",
+      "tokens_s": 283.5094505946936,
+      "stall": 0.006885901900137328
+    },
+    {
+      "window": "853-p8_n4_2-affinity",
+      "sha": "0c5b19629127c75e72c644855d9b3dacfdf50b72f1b2631445482aab17b90bfd",
+      "tokens_s": 216.10887246482412,
+      "stall": 0.0010718201587829473
+    },
+    {
+      "window": "853-p8_n4_3-affinity",
+      "sha": "d99196859c7f5531cdbf8c1f699d5c080cc8f7c0d4bc543d10305a7978c692f3",
+      "tokens_s": 205.82573540654352,
+      "stall": 0.002760959278851838
+    },
+    {
+      "window": "middle-four-affinity",
+      "sha": "ca70c27e43e1f86360a24fba0808da7aca6d98606c372cc28a75a39904903d90",
+      "tokens_s": 256.1445842042771,
+      "stall": 0.0010308318667049082
+    },
+    {
+      "window": "853-p8_n4_1-affinity",
+      "sha": "796698ee5d0a0bec1164f08fa44537e98885b990a34b6ddad79af3f834dbd1cf",
+      "tokens_s": 229.74908243546255,
+      "stall": 0.00028598974323997684
+    },
+    {
+      "window": "853-p8_n4_0-affinity",
+      "sha": "c4684de67ee010355d6602b22c2c19920803edd4f73516a98bc82757cd80c56a",
+      "tokens_s": 236.61553654680546,
+      "stall": 1.2092656001903795e-05
+    },
+    {
+      "window": "853-p8_o_3-affinity",
+      "sha": "3fd263a71d5fe5ef6a8724832b3cbc4ef6b0fa2e75b5cf56cb9bcf69389f7c3c",
+      "tokens_s": 224.3485499644077,
+      "stall": 0.0002744353091411881
+    },
+    {
+      "window": "after-four-affinity",
+      "sha": "b120ebfd8a5e5238fdd72e5dc77d09e35e7ef07c4ad8323972b73bea9586fd81",
+      "tokens_s": 275.8859209830369,
+      "stall": 6.412192304097928e-05
+    }
+  ],
+  "drift": -0.02688986062251353
+}

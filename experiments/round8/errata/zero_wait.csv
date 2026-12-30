@@ -1,0 +1,17 @@
+﻿stage,job,window,case,arm,decisions,third,fourth,late,submitted,first_vs_V,first_vs_L,first_vs_third,first_vs_fourth,first_vs_E,first_vs_EH,first_vs_EC,first_vs_ER
+wait,wait-00,290-long_now-V,long_now,V,18,0,0,0,0,,,,,,,,
+wait,wait-00,290-long_now-E,long_now,E,19,0,0,0,0,,,,,,,,
+wait,wait-00,290-long_now-EH,long_now,EH,18,0,0,0,0,,,,,,,,
+wait,wait-00,290-long_now-ER,long_now,ER,18,0,0,0,0,,,,,,,,
+wait,wait-01,291-long_now-E,long_now,E,16,1,1,1,2,14,14,15,14,,,,14
+wait,wait-01,291-long_now-EH,long_now,EH,18,0,0,0,0,,,,,,,,
+wait,wait-01,291-long_now-ER,long_now,ER,19,0,0,0,0,,,,,,,,
+wait,wait-01,291-long_now-V,long_now,V,21,0,0,0,0,,,,,,,,
+wait,wait-02,292-long_now-V,long_now,V,17,0,0,0,0,,,,,,,,
+wait,wait-02,292-long_now-ER,long_now,ER,17,0,0,0,0,,,,,,,,
+wait,wait-02,292-long_now-EH,long_now,EH,19,0,0,0,0,,,,,,,,
+wait,wait-02,292-long_now-E,long_now,E,18,0,0,0,0,,,,,,,,
+wait,wait-03,293-long_now-ER,long_now,ER,20,0,0,0,0,,,,,,,,
+wait,wait-03,293-long_now-EH,long_now,EH,18,0,0,0,0,,,,,,,,
+wait,wait-03,293-long_now-E,long_now,E,19,0,0,0,0,,,,,,,,
+wait,wait-03,293-long_now-V,long_now,V,18,0,0,0,0,,,,,,,,

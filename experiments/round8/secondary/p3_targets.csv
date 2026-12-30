@@ -1,0 +1,6 @@
+﻿arm,n,point,interval,failed
+tide,9,8,6,"[""stream_tail/p95_64""]"
+neutral7,9,6,1,"[""mixed_c8/p95"",""mixed_c8/p95_256"",""stream_front/p95_64""]"
+short7,9,6,3,"[""mixed_c8/p95"",""mixed_c8/p95_192"",""mixed_c8/p95_256""]"
+age7,9,7,5,"[""mixed_c8/p95_64"",""stream_tail/p95_64""]"
+fill7,9,7,5,"[""mixed_c8/p95_64"",""stream_front/p95_64""]"

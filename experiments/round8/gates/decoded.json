@@ -1,0 +1,12 @@
+{
+  "calls": 2320,
+  "first_messages": {
+    "format": 160
+  },
+  "marker_first": 0,
+  "marker_last": 9,
+  "messages": 160,
+  "prompts": 160,
+  "texts": 2320,
+  "tokenizer": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
+}

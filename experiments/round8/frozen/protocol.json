@@ -1,0 +1,7306 @@
+{
+  "before": {
+    "available_kib": 4202440,
+    "compute": "",
+    "gpu": "1474, 14.09, 37.90, 210, 7",
+    "utc": "2026-12-29T18:31:46.933753+00:00"
+  },
+  "cases": {
+    "b464_0": {
+      "concurrency": 8,
+      "description": "b464_0",
+      "fixed": true,
+      "groups": 4,
+      "kind": "tool",
+      "name": "b464_0",
+      "ordering": "interleaved",
+      "output_tokens": [
+        64,
+        192
+      ],
+      "parent7": "long_tool",
+      "prompt_tokens": 512,
+      "samples_per_prompt": 2,
+      "shared_pair7": 464,
+      "tool_wait_ms": 250,
+      "waits8": "constant"
+    },
+    "b464_1": {
+      "concurrency": 8,
+      "description": "b464_1",
+      "fixed": true,
+      "groups": 4,
+      "kind": "tool",
+      "name": "b464_1",
+      "ordering": "interleaved",
+      "output_tokens": [
+        64,
+        192
+      ],
+      "parent7": "long_tool",
+      "prompt_tokens": 512,
+      "samples_per_prompt": 2,
+      "shared_pair7": 464,
+      "tool_wait_ms": 250,
+      "waits8": "constant"
+    },
+    "b464_2": {
+      "concurrency": 8,
+      "description": "b464_2",
+      "fixed": true,
+      "groups": 4,
+      "kind": "tool",
+      "name": "b464_2",
+      "ordering": "interleaved",
+      "output_tokens": [
+        64,
+        192
+      ],
+      "parent7": "long_tool",
+      "prompt_tokens": 512,
+      "samples_per_prompt": 2,
+      "shared_pair7": 464,
+      "tool_wait_ms": 250,
+      "waits8": "constant"
+    },
+    "b464_3": {
+      "concurrency": 8,
+      "description": "b464_3",
+      "fixed": true,
+      "groups": 4,
+      "kind": "tool",
+      "name": "b464_3",
+      "ordering": "interleaved",
+      "output_tokens": [
+        64,
+        192
+      ],
+      "parent7": "long_tool",
+      "prompt_tokens": 512,
+      "samples_per_prompt": 2,
+      "shared_pair7": 464,
+      "tool_wait_ms": 250,
+      "waits8": "constant"
+    },
+    "b496_0": {
+      "concurrency": 8,
+      "description": "b496_0",
+      "fixed": true,
+      "groups": 4,
+      "kind": "tool",
+      "name": "b496_0",
+      "ordering": "interleaved",
+      "output_tokens": [
+        64,
+        192
+      ],
+      "parent7": "long_tool",
+      "prompt_tokens": 512,
+      "samples_per_prompt": 2,
+      "shared_pair7": 496,
+      "tool_wait_ms": 250,
+      "waits8": "constant"
+    },
+    "b496_1": {
+      "concurrency": 8,
+      "description": "b496_1",
+      "fixed": true,
+      "groups": 4,
+      "kind": "tool",
+      "name": "b496_1",
+      "ordering": "interleaved",
+      "output_tokens": [
+        64,
+        192
+      ],
+      "parent7": "long_tool",
+      "prompt_tokens": 512,
+      "samples_per_prompt": 2,
+      "shared_pair7": 496,
+      "tool_wait_ms": 250,
+      "waits8": "constant"
+    },
+    "b496_2": {
+      "concurrency": 8,
+      "description": "b496_2",
+      "fixed": true,
+      "groups": 4,
+      "kind": "tool",
+      "name": "b496_2",
+      "ordering": "interleaved",
+      "output_tokens": [
+        64,
+        192
+      ],
+      "parent7": "long_tool",
+      "prompt_tokens": 512,
+      "samples_per_prompt": 2,
+      "shared_pair7": 496,
+      "tool_wait_ms": 250,
+      "waits8": "constant"
+    },
+    "b496_3": {
+      "concurrency": 8,
+      "description": "b496_3",
+      "fixed": true,
+      "groups": 4,
+      "kind": "tool",
+      "name": "b496_3",
+      "ordering": "interleaved",
+      "output_tokens": [
+        64,
+        192
+      ],
+      "parent7": "long_tool",
+      "prompt_tokens": 512,
+      "samples_per_prompt": 2,
+      "shared_pair7": 496,
+      "tool_wait_ms": 250,
+      "waits8": "constant"
+    },
+    "c4_0": {
+      "concurrency": 4,
+      "description": "c4_0",
+      "fixed": true,
+      "groups": 4,
+      "kind": "tool",
+      "name": "c4_0",
+      "ordering": "interleaved",
+      "output_tokens": [
+        64,
+        192
+      ],
+      "parent7": "long_tool",
+      "prompt_tokens": 512,
+      "samples_per_prompt": 2,
+      "shared_pair7": 480,
+      "tool_wait_ms": 250,
+      "waits8": "constant"
+    },
+    "c4_1": {
+      "concurrency": 4,
+      "description": "c4_1",
+      "fixed": true,
+      "groups": 4,
+      "kind": "tool",
+      "name": "c4_1",
+      "ordering": "interleaved",
+      "output_tokens": [
+        64,
+        192
+      ],
+      "parent7": "long_tool",
+      "prompt_tokens": 512,
+      "samples_per_prompt": 2,
+      "shared_pair7": 480,
+      "tool_wait_ms": 250,
+      "waits8": "constant"
+    },
+    "c4_2": {
+      "concurrency": 4,
+      "description": "c4_2",
+      "fixed": true,
+      "groups": 4,
+      "kind": "tool",
+      "name": "c4_2",
+      "ordering": "interleaved",
+      "output_tokens": [
+        64,
+        192
+      ],
+      "parent7": "long_tool",
+      "prompt_tokens": 512,
+      "samples_per_prompt": 2,
+      "shared_pair7": 480,
+      "tool_wait_ms": 250,
+      "waits8": "constant"
+    },
+    "c4_3": {
+      "concurrency": 4,
+      "description": "c4_3",
+      "fixed": true,
+      "groups": 4,
+      "kind": "tool",
+      "name": "c4_3",
+      "ordering": "interleaved",
+      "output_tokens": [
+        64,
+        192
+      ],
+      "parent7": "long_tool",
+      "prompt_tokens": 512,
+      "samples_per_prompt": 2,
+      "shared_pair7": 480,
+      "tool_wait_ms": 250,
+      "waits8": "constant"
+    },
+    "fixed0": {
+      "concurrency": 8,
+      "description": "fixed0",
+      "fixed": true,
+      "groups": 4,
+      "kind": "tool",
+      "name": "fixed0",
+      "ordering": "interleaved",
+      "output_tokens": [
+        64,
+        192
+      ],
+      "parent7": "long_tool",
+      "prompt_tokens": 512,
+      "samples_per_prompt": 2,
+      "shared_pair7": 480,
+      "tool_wait_ms": 250,
+      "waits8": "constant"
+    },
+    "fixed1": {
+      "concurrency": 8,
+      "description": "fixed1",
+      "fixed": true,
+      "groups": 4,
+      "kind": "tool",
+      "name": "fixed1",
+      "ordering": "interleaved",
+      "output_tokens": [
+        64,
+        192
+      ],
+      "parent7": "long_tool",
+      "prompt_tokens": 512,
+      "samples_per_prompt": 2,
+      "shared_pair7": 480,
+      "tool_wait_ms": 250,
+      "waits8": "constant"
+    },
+    "fixed2": {
+      "concurrency": 8,
+      "description": "fixed2",
+      "fixed": true,
+      "groups": 4,
+      "kind": "tool",
+      "name": "fixed2",
+      "ordering": "interleaved",
+      "output_tokens": [
+        64,
+        192
+      ],
+      "parent7": "long_tool",
+      "prompt_tokens": 512,
+      "samples_per_prompt": 2,
+      "shared_pair7": 480,
+      "tool_wait_ms": 250,
+      "waits8": "constant"
+    },
+    "fixed3": {
+      "concurrency": 8,
+      "description": "fixed3",
+      "fixed": true,
+      "groups": 4,
+      "kind": "tool",
+      "name": "fixed3",
+      "ordering": "interleaved",
+      "output_tokens": [
+        64,
+        192
+      ],
+      "parent7": "long_tool",
+      "prompt_tokens": 512,
+      "samples_per_prompt": 2,
+      "shared_pair7": 480,
+      "tool_wait_ms": 250,
+      "waits8": "constant"
+    },
+    "four": {
+      "concurrency": 8,
+      "description": "四题各四次，长前缀交错",
+      "fixed": true,
+      "groups": 4,
+      "kind": "math",
+      "name": "four",
+      "ordering": "interleaved",
+      "output_tokens": [
+        128
+      ],
+      "prompt_tokens": 1024,
+      "samples_per_prompt": 4,
+      "tool_wait_ms": 0
+    },
+    "hold00": {
+      "concurrency": 8,
+      "description": "hold00",
+      "fixed": true,
+      "groups": 4,
+      "kind": "tool",
+      "name": "hold00",
+      "ordering": "interleaved",
+      "output_tokens": [
+        64,
+        192
+      ],
+      "parent7": "long_tool",
+      "prompt_tokens": 512,
+      "samples_per_prompt": 2,
+      "shared_pair7": 480,
+      "tool_wait_ms": 250,
+      "waits8": "constant"
+    },
+    "hold01": {
+      "concurrency": 8,
+      "description": "hold01",
+      "fixed": true,
+      "groups": 4,
+      "kind": "tool",
+      "name": "hold01",
+      "ordering": "interleaved",
+      "output_tokens": [
+        64,
+        192
+      ],
+      "parent7": "long_tool",
+      "prompt_tokens": 512,
+      "samples_per_prompt": 2,
+      "shared_pair7": 480,
+      "tool_wait_ms": 250,
+      "waits8": "constant"
+    },
+    "hold02": {
+      "concurrency": 8,
+      "description": "hold02",
+      "fixed": true,
+      "groups": 4,
+      "kind": "tool",
+      "name": "hold02",
+      "ordering": "interleaved",
+      "output_tokens": [
+        64,
+        192
+      ],
+      "parent7": "long_tool",
+      "prompt_tokens": 512,
+      "samples_per_prompt": 2,
+      "shared_pair7": 480,
+      "tool_wait_ms": 250,
+      "waits8": "constant"
+    },
+    "hold03": {
+      "concurrency": 8,
+      "description": "hold03",
+      "fixed": true,
+      "groups": 4,
+      "kind": "tool",
+      "name": "hold03",
+      "ordering": "interleaved",
+      "output_tokens": [
+        64,
+        192
+      ],
+      "parent7": "long_tool",
+      "prompt_tokens": 512,
+      "samples_per_prompt": 2,
+      "shared_pair7": 480,
+      "tool_wait_ms": 250,
+      "waits8": "constant"
+    },
+    "hold04": {
+      "concurrency": 8,
+      "description": "hold04",
+      "fixed": true,
+      "groups": 4,
+      "kind": "tool",
+      "name": "hold04",
+      "ordering": "interleaved",
+      "output_tokens": [
+        64,
+        192
+      ],
+      "parent7": "long_tool",
+      "prompt_tokens": 512,
+      "samples_per_prompt": 2,
+      "shared_pair7": 480,
+      "tool_wait_ms": 250,
+      "waits8": "constant"
+    },
+    "hold05": {
+      "concurrency": 8,
+      "description": "hold05",
+      "fixed": true,
+      "groups": 4,
+      "kind": "tool",
+      "name": "hold05",
+      "ordering": "interleaved",
+      "output_tokens": [
+        64,
+        192
+      ],
+      "parent7": "long_tool",
+      "prompt_tokens": 512,
+      "samples_per_prompt": 2,
+      "shared_pair7": 480,
+      "tool_wait_ms": 250,
+      "waits8": "constant"
+    },
+    "hold06": {
+      "concurrency": 8,
+      "description": "hold06",
+      "fixed": true,
+      "groups": 4,
+      "kind": "tool",
+      "name": "hold06",
+      "ordering": "interleaved",
+      "output_tokens": [
+        64,
+        192
+      ],
+      "parent7": "long_tool",
+      "prompt_tokens": 512,
+      "samples_per_prompt": 2,
+      "shared_pair7": 480,
+      "tool_wait_ms": 250,
+      "waits8": "constant"
+    },
+    "hold07": {
+      "concurrency": 8,
+      "description": "hold07",
+      "fixed": true,
+      "groups": 4,
+      "kind": "tool",
+      "name": "hold07",
+      "ordering": "interleaved",
+      "output_tokens": [
+        64,
+        192
+      ],
+      "parent7": "long_tool",
+      "prompt_tokens": 512,
+      "samples_per_prompt": 2,
+      "shared_pair7": 480,
+      "tool_wait_ms": 250,
+      "waits8": "constant"
+    },
+    "hold08": {
+      "concurrency": 8,
+      "description": "hold08",
+      "fixed": true,
+      "groups": 4,
+      "kind": "tool",
+      "name": "hold08",
+      "ordering": "interleaved",
+      "output_tokens": [
+        64,
+        192
+      ],
+      "parent7": "long_tool",
+      "prompt_tokens": 512,
+      "samples_per_prompt": 2,
+      "shared_pair7": 480,
+      "tool_wait_ms": 250,
+      "waits8": "constant"
+    },
+    "hold09": {
+      "concurrency": 8,
+      "description": "hold09",
+      "fixed": true,
+      "groups": 4,
+      "kind": "tool",
+      "name": "hold09",
+      "ordering": "interleaved",
+      "output_tokens": [
+        64,
+        192
+      ],
+      "parent7": "long_tool",
+      "prompt_tokens": 512,
+      "samples_per_prompt": 2,
+      "shared_pair7": 480,
+      "tool_wait_ms": 250,
+      "waits8": "constant"
+    },
+    "hold10": {
+      "concurrency": 8,
+      "description": "hold10",
+      "fixed": true,
+      "groups": 4,
+      "kind": "tool",
+      "name": "hold10",
+      "ordering": "interleaved",
+      "output_tokens": [
+        64,
+        192
+      ],
+      "parent7": "long_tool",
+      "prompt_tokens": 512,
+      "samples_per_prompt": 2,
+      "shared_pair7": 480,
+      "tool_wait_ms": 250,
+      "waits8": "constant"
+    },
+    "hold11": {
+      "concurrency": 8,
+      "description": "hold11",
+      "fixed": true,
+      "groups": 4,
+      "kind": "tool",
+      "name": "hold11",
+      "ordering": "interleaved",
+      "output_tokens": [
+        64,
+        192
+      ],
+      "parent7": "long_tool",
+      "prompt_tokens": 512,
+      "samples_per_prompt": 2,
+      "shared_pair7": 480,
+      "tool_wait_ms": 250,
+      "waits8": "constant"
+    },
+    "long_tool": {
+      "concurrency": 8,
+      "description": "long_tool",
+      "fixed": true,
+      "groups": 4,
+      "kind": "tool",
+      "name": "long_tool",
+      "ordering": "interleaved",
+      "output_tokens": [
+        64,
+        192
+      ],
+      "prompt_tokens": 512,
+      "samples_per_prompt": 2,
+      "tool_wait_ms": 250
+    },
+    "p8_n1_0": {
+      "cell8": 0,
+      "concurrency": 8,
+      "description": "p8_n1_0",
+      "fixed": false,
+      "format8": true,
+      "groups": 4,
+      "kind": "feedback",
+      "name": "p8_n1_0",
+      "old8": false,
+      "ordering": "interleaved",
+      "output_tokens": [
+        192,
+        192
+      ],
+      "position8": 4,
+      "prompt_tokens": 512,
+      "questions7": [
+        {
+          "checks": [
+            "全按儿童票收265美元，差69美元。每换一张多3美元，成人票有23张。",
+            "全按成人票收424美元，实收少90美元。儿童票有30张，成人票为53减30得23张。"
+          ],
+          "clear": true,
+          "id": "N01",
+          "question": "A fair sold 53 admission tickets. Adult tickets cost 8 dollars and child tickets cost 5 dollars. Revenue from these tickets was 334 dollars. How many adult tickets were sold?",
+          "reference": "23",
+          "template": "tickets"
+        },
+        {
+          "checks": [
+            "16与24的最大公因数为8，最小公倍数为16乘24再除以8得48秒。",
+            "白灯在24秒时蓝灯不亮，到48秒时蓝灯也闪，首次重合是48秒。"
+          ],
+          "clear": true,
+          "id": "N02",
+          "question": "A blue lamp flashes every 16 seconds and a white lamp flashes every 24 seconds. They flash together now. After how many seconds will they next flash together?",
+          "reference": "48",
+          "template": "synchrony"
+        },
+        {
+          "checks": [
+            "长宽和78，长宽差18，长48宽30，面积1440。",
+            "与周长相同的正方形边长39，长宽各增加和减少9，面积为39的平方减9的平方，得1440。"
+          ],
+          "clear": true,
+          "id": "N03",
+          "question": "The perimeter of a rectangle is 156 meters. Its length exceeds its width by 18 meters. What is its area in square meters?",
+          "reference": "1440",
+          "template": "rectangle"
+        },
+        {
+          "checks": [
+            "279除以13，商21余6，末排6张。",
+            "排满22排需286张，少7张，所以末排为13减7得6张。"
+          ],
+          "clear": true,
+          "id": "N04",
+          "question": "A printer places 279 labels on a sheet in rows, filling each row with 13 labels before moving to the next row. How many labels are in the last row?",
+          "reference": "6",
+          "template": "incomplete_row"
+        }
+      ],
+      "repeat8": 850,
+      "samples_per_prompt": 2,
+      "step8": false,
+      "tool_wait_ms": 80
+    },
+    "p8_n1_1": {
+      "cell8": 1,
+      "concurrency": 8,
+      "description": "p8_n1_1",
+      "fixed": false,
+      "format8": true,
+      "groups": 4,
+      "kind": "feedback",
+      "name": "p8_n1_1",
+      "old8": false,
+      "ordering": "interleaved",
+      "output_tokens": [
+        192,
+        192
+      ],
+      "position8": 1,
+      "prompt_tokens": 512,
+      "questions7": [
+        {
+          "checks": [
+            "全按儿童票收265美元，差69美元。每换一张多3美元，成人票有23张。",
+            "全按成人票收424美元，实收少90美元。儿童票有30张，成人票为53减30得23张。"
+          ],
+          "clear": true,
+          "id": "N01",
+          "question": "A fair sold 53 admission tickets. Adult tickets cost 8 dollars and child tickets cost 5 dollars. Revenue from these tickets was 334 dollars. How many adult tickets were sold?",
+          "reference": "23",
+          "template": "tickets"
+        },
+        {
+          "checks": [
+            "16与24的最大公因数为8，最小公倍数为16乘24再除以8得48秒。",
+            "白灯在24秒时蓝灯不亮，到48秒时蓝灯也闪，首次重合是48秒。"
+          ],
+          "clear": true,
+          "id": "N02",
+          "question": "A blue lamp flashes every 16 seconds and a white lamp flashes every 24 seconds. They flash together now. After how many seconds will they next flash together?",
+          "reference": "48",
+          "template": "synchrony"
+        },
+        {
+          "checks": [
+            "长宽和78，长宽差18，长48宽30，面积1440。",
+            "与周长相同的正方形边长39，长宽各增加和减少9，面积为39的平方减9的平方，得1440。"
+          ],
+          "clear": true,
+          "id": "N03",
+          "question": "The perimeter of a rectangle is 156 meters. Its length exceeds its width by 18 meters. What is its area in square meters?",
+          "reference": "1440",
+          "template": "rectangle"
+        },
+        {
+          "checks": [
+            "279除以13，商21余6，末排6张。",
+            "排满22排需286张，少7张，所以末排为13减7得6张。"
+          ],
+          "clear": true,
+          "id": "N04",
+          "question": "A printer places 279 labels on a sheet in rows, filling each row with 13 labels before moving to the next row. How many labels are in the last row?",
+          "reference": "6",
+          "template": "incomplete_row"
+        }
+      ],
+      "repeat8": 850,
+      "samples_per_prompt": 2,
+      "step8": true,
+      "tool_wait_ms": 80
+    },
+    "p8_n1_2": {
+      "cell8": 2,
+      "concurrency": 8,
+      "description": "p8_n1_2",
+      "fixed": false,
+      "format8": false,
+      "groups": 4,
+      "kind": "feedback",
+      "name": "p8_n1_2",
+      "old8": false,
+      "ordering": "interleaved",
+      "output_tokens": [
+        192,
+        192
+      ],
+      "position8": 2,
+      "prompt_tokens": 512,
+      "questions7": [
+        {
+          "checks": [
+            "全按儿童票收265美元，差69美元。每换一张多3美元，成人票有23张。",
+            "全按成人票收424美元，实收少90美元。儿童票有30张，成人票为53减30得23张。"
+          ],
+          "clear": true,
+          "id": "N01",
+          "question": "A fair sold 53 admission tickets. Adult tickets cost 8 dollars and child tickets cost 5 dollars. Revenue from these tickets was 334 dollars. How many adult tickets were sold?",
+          "reference": "23",
+          "template": "tickets"
+        },
+        {
+          "checks": [
+            "16与24的最大公因数为8，最小公倍数为16乘24再除以8得48秒。",
+            "白灯在24秒时蓝灯不亮，到48秒时蓝灯也闪，首次重合是48秒。"
+          ],
+          "clear": true,
+          "id": "N02",
+          "question": "A blue lamp flashes every 16 seconds and a white lamp flashes every 24 seconds. They flash together now. After how many seconds will they next flash together?",
+          "reference": "48",
+          "template": "synchrony"
+        },
+        {
+          "checks": [
+            "长宽和78，长宽差18，长48宽30，面积1440。",
+            "与周长相同的正方形边长39，长宽各增加和减少9，面积为39的平方减9的平方，得1440。"
+          ],
+          "clear": true,
+          "id": "N03",
+          "question": "The perimeter of a rectangle is 156 meters. Its length exceeds its width by 18 meters. What is its area in square meters?",
+          "reference": "1440",
+          "template": "rectangle"
+        },
+        {
+          "checks": [
+            "279除以13，商21余6，末排6张。",
+            "排满22排需286张，少7张，所以末排为13减7得6张。"
+          ],
+          "clear": true,
+          "id": "N04",
+          "question": "A printer places 279 labels on a sheet in rows, filling each row with 13 labels before moving to the next row. How many labels are in the last row?",
+          "reference": "6",
+          "template": "incomplete_row"
+        }
+      ],
+      "repeat8": 850,
+      "samples_per_prompt": 2,
+      "step8": false,
+      "tool_wait_ms": 80
+    },
+    "p8_n1_3": {
+      "cell8": 3,
+      "concurrency": 8,
+      "description": "p8_n1_3",
+      "fixed": false,
+      "format8": false,
+      "groups": 4,
+      "kind": "feedback",
+      "name": "p8_n1_3",
+      "old8": false,
+      "ordering": "interleaved",
+      "output_tokens": [
+        192,
+        192
+      ],
+      "position8": 3,
+      "prompt_tokens": 512,
+      "questions7": [
+        {
+          "checks": [
+            "全按儿童票收265美元，差69美元。每换一张多3美元，成人票有23张。",
+            "全按成人票收424美元，实收少90美元。儿童票有30张，成人票为53减30得23张。"
+          ],
+          "clear": true,
+          "id": "N01",
+          "question": "A fair sold 53 admission tickets. Adult tickets cost 8 dollars and child tickets cost 5 dollars. Revenue from these tickets was 334 dollars. How many adult tickets were sold?",
+          "reference": "23",
+          "template": "tickets"
+        },
+        {
+          "checks": [
+            "16与24的最大公因数为8，最小公倍数为16乘24再除以8得48秒。",
+            "白灯在24秒时蓝灯不亮，到48秒时蓝灯也闪，首次重合是48秒。"
+          ],
+          "clear": true,
+          "id": "N02",
+          "question": "A blue lamp flashes every 16 seconds and a white lamp flashes every 24 seconds. They flash together now. After how many seconds will they next flash together?",
+          "reference": "48",
+          "template": "synchrony"
+        },
+        {
+          "checks": [
+            "长宽和78，长宽差18，长48宽30，面积1440。",
+            "与周长相同的正方形边长39，长宽各增加和减少9，面积为39的平方减9的平方，得1440。"
+          ],
+          "clear": true,
+          "id": "N03",
+          "question": "The perimeter of a rectangle is 156 meters. Its length exceeds its width by 18 meters. What is its area in square meters?",
+          "reference": "1440",
+          "template": "rectangle"
+        },
+        {
+          "checks": [
+            "279除以13，商21余6，末排6张。",
+            "排满22排需286张，少7张，所以末排为13减7得6张。"
+          ],
+          "clear": true,
+          "id": "N04",
+          "question": "A printer places 279 labels on a sheet in rows, filling each row with 13 labels before moving to the next row. How many labels are in the last row?",
+          "reference": "6",
+          "template": "incomplete_row"
+        }
+      ],
+      "repeat8": 850,
+      "samples_per_prompt": 2,
+      "step8": true,
+      "tool_wait_ms": 80
+    },
+    "p8_n2_0": {
+      "cell8": 0,
+      "concurrency": 8,
+      "description": "p8_n2_0",
+      "fixed": false,
+      "format8": true,
+      "groups": 4,
+      "kind": "feedback",
+      "name": "p8_n2_0",
+      "old8": false,
+      "ordering": "interleaved",
+      "output_tokens": [
+        192,
+        192
+      ],
+      "position8": 1,
+      "prompt_tokens": 512,
+      "questions7": [
+        {
+          "checks": [
+            "打折后为210美元，税21美元，共231美元。",
+            "先算原价含税为308美元，再从含税总额中扣四分之一即77美元，剩231美元。"
+          ],
+          "clear": true,
+          "id": "N05",
+          "question": "A jacket is marked at 280 dollars. The store takes 25 percent off that price, then charges sales tax of 10 percent of the discounted price. How many dollars does the buyer pay in total?",
+          "reference": "231",
+          "template": "tax"
+        },
+        {
+          "checks": [
+            "中间数为567除以7得81，向上三个奇数间隔为6，最大87。",
+            "若都等于最大值，总和需补上0、2、4、6、8、10、12，补42后将609除以7得87。"
+          ],
+          "clear": true,
+          "id": "N06",
+          "question": "The sum of 7 consecutive positive odd integers is 567. What is the largest integer in this sequence?",
+          "reference": "87",
+          "template": "odd_sequence"
+        },
+        {
+          "checks": [
+            "11份差额为88颗，每份8颗，蓝珠15份共120颗。",
+            "若红珠32颗，加88变成120颗，与蓝珠120颗相等。32比120化简为4比15，比例与差额唯一确定数量。"
+          ],
+          "clear": true,
+          "id": "N07",
+          "question": "A jar contains red and blue beads in the ratio 4 to 15, respectively. Adding 88 red beads, without removing any beads, makes the two colors equally numerous. How many blue beads are there?",
+          "reference": "120",
+          "template": "beads"
+        },
+        {
+          "checks": [
+            "22块相差88千克，每块4千克。195减去41乘4，得31千克。",
+            "取63个小装箱和41个大装箱，瓷砖数相同。重量差为63乘195减41乘283得682千克，除以22个空箱得31千克。"
+          ],
+          "clear": true,
+          "id": "N08",
+          "question": "A crate with 63 identical tiles weighs 283 kilograms. The same crate with 41 of those tiles weighs 195 kilograms. What is the weight of the empty crate in kilograms?",
+          "reference": "31",
+          "template": "tare"
+        }
+      ],
+      "repeat8": 851,
+      "samples_per_prompt": 2,
+      "step8": false,
+      "tool_wait_ms": 80
+    },
+    "p8_n2_1": {
+      "cell8": 1,
+      "concurrency": 8,
+      "description": "p8_n2_1",
+      "fixed": false,
+      "format8": true,
+      "groups": 4,
+      "kind": "feedback",
+      "name": "p8_n2_1",
+      "old8": false,
+      "ordering": "interleaved",
+      "output_tokens": [
+        192,
+        192
+      ],
+      "position8": 0,
+      "prompt_tokens": 512,
+      "questions7": [
+        {
+          "checks": [
+            "打折后为210美元，税21美元，共231美元。",
+            "先算原价含税为308美元，再从含税总额中扣四分之一即77美元，剩231美元。"
+          ],
+          "clear": true,
+          "id": "N05",
+          "question": "A jacket is marked at 280 dollars. The store takes 25 percent off that price, then charges sales tax of 10 percent of the discounted price. How many dollars does the buyer pay in total?",
+          "reference": "231",
+          "template": "tax"
+        },
+        {
+          "checks": [
+            "中间数为567除以7得81，向上三个奇数间隔为6，最大87。",
+            "若都等于最大值，总和需补上0、2、4、6、8、10、12，补42后将609除以7得87。"
+          ],
+          "clear": true,
+          "id": "N06",
+          "question": "The sum of 7 consecutive positive odd integers is 567. What is the largest integer in this sequence?",
+          "reference": "87",
+          "template": "odd_sequence"
+        },
+        {
+          "checks": [
+            "11份差额为88颗，每份8颗，蓝珠15份共120颗。",
+            "若红珠32颗，加88变成120颗，与蓝珠120颗相等。32比120化简为4比15，比例与差额唯一确定数量。"
+          ],
+          "clear": true,
+          "id": "N07",
+          "question": "A jar contains red and blue beads in the ratio 4 to 15, respectively. Adding 88 red beads, without removing any beads, makes the two colors equally numerous. How many blue beads are there?",
+          "reference": "120",
+          "template": "beads"
+        },
+        {
+          "checks": [
+            "22块相差88千克，每块4千克。195减去41乘4，得31千克。",
+            "取63个小装箱和41个大装箱，瓷砖数相同。重量差为63乘195减41乘283得682千克，除以22个空箱得31千克。"
+          ],
+          "clear": true,
+          "id": "N08",
+          "question": "A crate with 63 identical tiles weighs 283 kilograms. The same crate with 41 of those tiles weighs 195 kilograms. What is the weight of the empty crate in kilograms?",
+          "reference": "31",
+          "template": "tare"
+        }
+      ],
+      "repeat8": 851,
+      "samples_per_prompt": 2,
+      "step8": true,
+      "tool_wait_ms": 80
+    },
+    "p8_n2_2": {
+      "cell8": 2,
+      "concurrency": 8,
+      "description": "p8_n2_2",
+      "fixed": false,
+      "format8": false,
+      "groups": 4,
+      "kind": "feedback",
+      "name": "p8_n2_2",
+      "old8": false,
+      "ordering": "interleaved",
+      "output_tokens": [
+        192,
+        192
+      ],
+      "position8": 4,
+      "prompt_tokens": 512,
+      "questions7": [
+        {
+          "checks": [
+            "打折后为210美元，税21美元，共231美元。",
+            "先算原价含税为308美元，再从含税总额中扣四分之一即77美元，剩231美元。"
+          ],
+          "clear": true,
+          "id": "N05",
+          "question": "A jacket is marked at 280 dollars. The store takes 25 percent off that price, then charges sales tax of 10 percent of the discounted price. How many dollars does the buyer pay in total?",
+          "reference": "231",
+          "template": "tax"
+        },
+        {
+          "checks": [
+            "中间数为567除以7得81，向上三个奇数间隔为6，最大87。",
+            "若都等于最大值，总和需补上0、2、4、6、8、10、12，补42后将609除以7得87。"
+          ],
+          "clear": true,
+          "id": "N06",
+          "question": "The sum of 7 consecutive positive odd integers is 567. What is the largest integer in this sequence?",
+          "reference": "87",
+          "template": "odd_sequence"
+        },
+        {
+          "checks": [
+            "11份差额为88颗，每份8颗，蓝珠15份共120颗。",
+            "若红珠32颗，加88变成120颗，与蓝珠120颗相等。32比120化简为4比15，比例与差额唯一确定数量。"
+          ],
+          "clear": true,
+          "id": "N07",
+          "question": "A jar contains red and blue beads in the ratio 4 to 15, respectively. Adding 88 red beads, without removing any beads, makes the two colors equally numerous. How many blue beads are there?",
+          "reference": "120",
+          "template": "beads"
+        },
+        {
+          "checks": [
+            "22块相差88千克，每块4千克。195减去41乘4，得31千克。",
+            "取63个小装箱和41个大装箱，瓷砖数相同。重量差为63乘195减41乘283得682千克，除以22个空箱得31千克。"
+          ],
+          "clear": true,
+          "id": "N08",
+          "question": "A crate with 63 identical tiles weighs 283 kilograms. The same crate with 41 of those tiles weighs 195 kilograms. What is the weight of the empty crate in kilograms?",
+          "reference": "31",
+          "template": "tare"
+        }
+      ],
+      "repeat8": 851,
+      "samples_per_prompt": 2,
+      "step8": false,
+      "tool_wait_ms": 80
+    },
+    "p8_n2_3": {
+      "cell8": 3,
+      "concurrency": 8,
+      "description": "p8_n2_3",
+      "fixed": false,
+      "format8": false,
+      "groups": 4,
+      "kind": "feedback",
+      "name": "p8_n2_3",
+      "old8": false,
+      "ordering": "interleaved",
+      "output_tokens": [
+        192,
+        192
+      ],
+      "position8": 2,
+      "prompt_tokens": 512,
+      "questions7": [
+        {
+          "checks": [
+            "打折后为210美元，税21美元，共231美元。",
+            "先算原价含税为308美元，再从含税总额中扣四分之一即77美元，剩231美元。"
+          ],
+          "clear": true,
+          "id": "N05",
+          "question": "A jacket is marked at 280 dollars. The store takes 25 percent off that price, then charges sales tax of 10 percent of the discounted price. How many dollars does the buyer pay in total?",
+          "reference": "231",
+          "template": "tax"
+        },
+        {
+          "checks": [
+            "中间数为567除以7得81，向上三个奇数间隔为6，最大87。",
+            "若都等于最大值，总和需补上0、2、4、6、8、10、12，补42后将609除以7得87。"
+          ],
+          "clear": true,
+          "id": "N06",
+          "question": "The sum of 7 consecutive positive odd integers is 567. What is the largest integer in this sequence?",
+          "reference": "87",
+          "template": "odd_sequence"
+        },
+        {
+          "checks": [
+            "11份差额为88颗，每份8颗，蓝珠15份共120颗。",
+            "若红珠32颗，加88变成120颗，与蓝珠120颗相等。32比120化简为4比15，比例与差额唯一确定数量。"
+          ],
+          "clear": true,
+          "id": "N07",
+          "question": "A jar contains red and blue beads in the ratio 4 to 15, respectively. Adding 88 red beads, without removing any beads, makes the two colors equally numerous. How many blue beads are there?",
+          "reference": "120",
+          "template": "beads"
+        },
+        {
+          "checks": [
+            "22块相差88千克，每块4千克。195减去41乘4，得31千克。",
+            "取63个小装箱和41个大装箱，瓷砖数相同。重量差为63乘195减41乘283得682千克，除以22个空箱得31千克。"
+          ],
+          "clear": true,
+          "id": "N08",
+          "question": "A crate with 63 identical tiles weighs 283 kilograms. The same crate with 41 of those tiles weighs 195 kilograms. What is the weight of the empty crate in kilograms?",
+          "reference": "31",
+          "template": "tare"
+        }
+      ],
+      "repeat8": 851,
+      "samples_per_prompt": 2,
+      "step8": true,
+      "tool_wait_ms": 80
+    },
+    "p8_n3_0": {
+      "cell8": 0,
+      "concurrency": 8,
+      "description": "p8_n3_0",
+      "fixed": false,
+      "format8": true,
+      "groups": 4,
+      "kind": "feedback",
+      "name": "p8_n3_0",
+      "old8": false,
+      "ordering": "interleaved",
+      "output_tokens": [
+        192,
+        192
+      ],
+      "position8": 2,
+      "prompt_tokens": 512,
+      "questions7": [
+        {
+          "checks": [
+            "每人握31次，每次有两人，32乘31除以2得496次。",
+            "按到场顺序数与之前来宾的握手，次数从0到31。配成16对，每对和31，合计496次。"
+          ],
+          "clear": true,
+          "id": "N09",
+          "question": "At a meeting of 32 delegates, each pair of different delegates shakes hands exactly once. How many handshakes take place in all?",
+          "reference": "496",
+          "template": "handshakes"
+        },
+        {
+          "checks": [
+            "逐轮数量为86、172、344。",
+            "每个原始细胞对应8个末代细胞，43组各8个，合计344。"
+          ],
+          "clear": true,
+          "id": "N10",
+          "question": "A culture starts with 43 cells. In each of 3 rounds every cell divides into exactly two cells, replacing the original cell. No cells die. How many cells are present after all the rounds?",
+          "reference": "344",
+          "template": "doubling"
+        },
+        {
+          "checks": [
+            "个位数9页，两位数90页，三位数44页，合计9加180加132得321。",
+            "先按143页每页3位得429，去掉前9页的18个多余位和接着90页的90个多余位，余321。"
+          ],
+          "clear": true,
+          "id": "N11",
+          "question": "The pages of a report are numbered from 1 through 143, inclusive. Each page number is printed once in decimal without leading zeros. How many digits are printed in all the page numbers?",
+          "reference": "321",
+          "template": "page_digits"
+        },
+        {
+          "checks": [
+            "车头共行进348加252得600米，30秒走600米，每秒20米。",
+            "车头每秒走20米需17.4秒走完站台，再用12.6秒带动车尾通过，恰好30秒。行程固定时速度唯一。"
+          ],
+          "clear": true,
+          "id": "N12",
+          "question": "A train is 252 meters long. From the instant its front reaches the near end of a 348 meter platform until its rear clears the far end, 30 seconds pass. At constant speed, how many meters does the train travel per second?",
+          "reference": "20",
+          "template": "platform"
+        }
+      ],
+      "repeat8": 852,
+      "samples_per_prompt": 2,
+      "step8": false,
+      "tool_wait_ms": 80
+    },
+    "p8_n3_1": {
+      "cell8": 1,
+      "concurrency": 8,
+      "description": "p8_n3_1",
+      "fixed": false,
+      "format8": true,
+      "groups": 4,
+      "kind": "feedback",
+      "name": "p8_n3_1",
+      "old8": false,
+      "ordering": "interleaved",
+      "output_tokens": [
+        192,
+        192
+      ],
+      "position8": 4,
+      "prompt_tokens": 512,
+      "questions7": [
+        {
+          "checks": [
+            "每人握31次，每次有两人，32乘31除以2得496次。",
+            "按到场顺序数与之前来宾的握手，次数从0到31。配成16对，每对和31，合计496次。"
+          ],
+          "clear": true,
+          "id": "N09",
+          "question": "At a meeting of 32 delegates, each pair of different delegates shakes hands exactly once. How many handshakes take place in all?",
+          "reference": "496",
+          "template": "handshakes"
+        },
+        {
+          "checks": [
+            "逐轮数量为86、172、344。",
+            "每个原始细胞对应8个末代细胞，43组各8个，合计344。"
+          ],
+          "clear": true,
+          "id": "N10",
+          "question": "A culture starts with 43 cells. In each of 3 rounds every cell divides into exactly two cells, replacing the original cell. No cells die. How many cells are present after all the rounds?",
+          "reference": "344",
+          "template": "doubling"
+        },
+        {
+          "checks": [
+            "个位数9页，两位数90页，三位数44页，合计9加180加132得321。",
+            "先按143页每页3位得429，去掉前9页的18个多余位和接着90页的90个多余位，余321。"
+          ],
+          "clear": true,
+          "id": "N11",
+          "question": "The pages of a report are numbered from 1 through 143, inclusive. Each page number is printed once in decimal without leading zeros. How many digits are printed in all the page numbers?",
+          "reference": "321",
+          "template": "page_digits"
+        },
+        {
+          "checks": [
+            "车头共行进348加252得600米，30秒走600米，每秒20米。",
+            "车头每秒走20米需17.4秒走完站台，再用12.6秒带动车尾通过，恰好30秒。行程固定时速度唯一。"
+          ],
+          "clear": true,
+          "id": "N12",
+          "question": "A train is 252 meters long. From the instant its front reaches the near end of a 348 meter platform until its rear clears the far end, 30 seconds pass. At constant speed, how many meters does the train travel per second?",
+          "reference": "20",
+          "template": "platform"
+        }
+      ],
+      "repeat8": 852,
+      "samples_per_prompt": 2,
+      "step8": true,
+      "tool_wait_ms": 80
+    },
+    "p8_n3_2": {
+      "cell8": 2,
+      "concurrency": 8,
+      "description": "p8_n3_2",
+      "fixed": false,
+      "format8": false,
+      "groups": 4,
+      "kind": "feedback",
+      "name": "p8_n3_2",
+      "old8": false,
+      "ordering": "interleaved",
+      "output_tokens": [
+        192,
+        192
+      ],
+      "position8": 3,
+      "prompt_tokens": 512,
+      "questions7": [
+        {
+          "checks": [
+            "每人握31次，每次有两人，32乘31除以2得496次。",
+            "按到场顺序数与之前来宾的握手，次数从0到31。配成16对，每对和31，合计496次。"
+          ],
+          "clear": true,
+          "id": "N09",
+          "question": "At a meeting of 32 delegates, each pair of different delegates shakes hands exactly once. How many handshakes take place in all?",
+          "reference": "496",
+          "template": "handshakes"
+        },
+        {
+          "checks": [
+            "逐轮数量为86、172、344。",
+            "每个原始细胞对应8个末代细胞，43组各8个，合计344。"
+          ],
+          "clear": true,
+          "id": "N10",
+          "question": "A culture starts with 43 cells. In each of 3 rounds every cell divides into exactly two cells, replacing the original cell. No cells die. How many cells are present after all the rounds?",
+          "reference": "344",
+          "template": "doubling"
+        },
+        {
+          "checks": [
+            "个位数9页，两位数90页，三位数44页，合计9加180加132得321。",
+            "先按143页每页3位得429，去掉前9页的18个多余位和接着90页的90个多余位，余321。"
+          ],
+          "clear": true,
+          "id": "N11",
+          "question": "The pages of a report are numbered from 1 through 143, inclusive. Each page number is printed once in decimal without leading zeros. How many digits are printed in all the page numbers?",
+          "reference": "321",
+          "template": "page_digits"
+        },
+        {
+          "checks": [
+            "车头共行进348加252得600米，30秒走600米，每秒20米。",
+            "车头每秒走20米需17.4秒走完站台，再用12.6秒带动车尾通过，恰好30秒。行程固定时速度唯一。"
+          ],
+          "clear": true,
+          "id": "N12",
+          "question": "A train is 252 meters long. From the instant its front reaches the near end of a 348 meter platform until its rear clears the far end, 30 seconds pass. At constant speed, how many meters does the train travel per second?",
+          "reference": "20",
+          "template": "platform"
+        }
+      ],
+      "repeat8": 852,
+      "samples_per_prompt": 2,
+      "step8": false,
+      "tool_wait_ms": 80
+    },
+    "p8_n3_3": {
+      "cell8": 3,
+      "concurrency": 8,
+      "description": "p8_n3_3",
+      "fixed": false,
+      "format8": false,
+      "groups": 4,
+      "kind": "feedback",
+      "name": "p8_n3_3",
+      "old8": false,
+      "ordering": "interleaved",
+      "output_tokens": [
+        192,
+        192
+      ],
+      "position8": 0,
+      "prompt_tokens": 512,
+      "questions7": [
+        {
+          "checks": [
+            "每人握31次，每次有两人，32乘31除以2得496次。",
+            "按到场顺序数与之前来宾的握手，次数从0到31。配成16对，每对和31，合计496次。"
+          ],
+          "clear": true,
+          "id": "N09",
+          "question": "At a meeting of 32 delegates, each pair of different delegates shakes hands exactly once. How many handshakes take place in all?",
+          "reference": "496",
+          "template": "handshakes"
+        },
+        {
+          "checks": [
+            "逐轮数量为86、172、344。",
+            "每个原始细胞对应8个末代细胞，43组各8个，合计344。"
+          ],
+          "clear": true,
+          "id": "N10",
+          "question": "A culture starts with 43 cells. In each of 3 rounds every cell divides into exactly two cells, replacing the original cell. No cells die. How many cells are present after all the rounds?",
+          "reference": "344",
+          "template": "doubling"
+        },
+        {
+          "checks": [
+            "个位数9页，两位数90页，三位数44页，合计9加180加132得321。",
+            "先按143页每页3位得429，去掉前9页的18个多余位和接着90页的90个多余位，余321。"
+          ],
+          "clear": true,
+          "id": "N11",
+          "question": "The pages of a report are numbered from 1 through 143, inclusive. Each page number is printed once in decimal without leading zeros. How many digits are printed in all the page numbers?",
+          "reference": "321",
+          "template": "page_digits"
+        },
+        {
+          "checks": [
+            "车头共行进348加252得600米，30秒走600米，每秒20米。",
+            "车头每秒走20米需17.4秒走完站台，再用12.6秒带动车尾通过，恰好30秒。行程固定时速度唯一。"
+          ],
+          "clear": true,
+          "id": "N12",
+          "question": "A train is 252 meters long. From the instant its front reaches the near end of a 348 meter platform until its rear clears the far end, 30 seconds pass. At constant speed, how many meters does the train travel per second?",
+          "reference": "20",
+          "template": "platform"
+        }
+      ],
+      "repeat8": 852,
+      "samples_per_prompt": 2,
+      "step8": true,
+      "tool_wait_ms": 80
+    },
+    "p8_n4_0": {
+      "cell8": 0,
+      "concurrency": 8,
+      "description": "p8_n4_0",
+      "fixed": false,
+      "format8": true,
+      "groups": 4,
+      "kind": "feedback",
+      "name": "p8_n4_0",
+      "old8": false,
+      "ordering": "interleaved",
+      "output_tokens": [
+        192,
+        192
+      ],
+      "position8": 3,
+      "prompt_tokens": 512,
+      "questions7": [
+        {
+          "checks": [
+            "489以内正倍数有28个，102以内有6个，相减为22个。",
+            "最小为119，最大为476。间隔数为357除以17得21，含两端共22个。"
+          ],
+          "clear": true,
+          "id": "N13",
+          "question": "How many integers from 103 through 489, including both endpoints, are divisible by 17?",
+          "reference": "22",
+          "template": "multiples"
+        },
+        {
+          "checks": [
+            "读任一种的共129人，两类人数和179减129，重合50人。",
+            "不读漫画的67人中33人都不读，故只读小说34人，84减34得两者都读的50人。"
+          ],
+          "clear": true,
+          "id": "N14",
+          "question": "A club has 162 members. Of them, 95 read comics, 84 read novels, and 33 read neither. How many members read both comics and novels?",
+          "reference": "50",
+          "template": "overlap"
+        },
+        {
+          "checks": [
+            "糖为72乘四分之三得54克，终质量200克，54占27%。",
+            "起初水18克，加入128克后水146克，占200克的73%，余下糖为27%。"
+          ],
+          "clear": true,
+          "id": "N15",
+          "question": "A 72 gram solution contains 75 percent sugar by mass. After 128 grams of pure water are added, what percentage of the final mass is sugar? Give the value in percent.",
+          "reference": "27",
+          "template": "dilution"
+        },
+        {
+          "checks": [
+            "每条棱除去两个顶角有33个，12条棱共396个。",
+            "每个大面有4段各33个符合条件的小面。6个大面合计792个小面，每个目标小方块占2面，得396个。"
+          ],
+          "clear": true,
+          "id": "N16",
+          "question": "A large cube consists of 35 identical small cubes along each edge, with no gaps. All the outer faces of the large cube are painted. How many small cubes have exactly 2 painted faces?",
+          "reference": "396",
+          "template": "cube_edges"
+        }
+      ],
+      "repeat8": 853,
+      "samples_per_prompt": 2,
+      "step8": false,
+      "tool_wait_ms": 80
+    },
+    "p8_n4_1": {
+      "cell8": 1,
+      "concurrency": 8,
+      "description": "p8_n4_1",
+      "fixed": false,
+      "format8": true,
+      "groups": 4,
+      "kind": "feedback",
+      "name": "p8_n4_1",
+      "old8": false,
+      "ordering": "interleaved",
+      "output_tokens": [
+        192,
+        192
+      ],
+      "position8": 2,
+      "prompt_tokens": 512,
+      "questions7": [
+        {
+          "checks": [
+            "489以内正倍数有28个，102以内有6个，相减为22个。",
+            "最小为119，最大为476。间隔数为357除以17得21，含两端共22个。"
+          ],
+          "clear": true,
+          "id": "N13",
+          "question": "How many integers from 103 through 489, including both endpoints, are divisible by 17?",
+          "reference": "22",
+          "template": "multiples"
+        },
+        {
+          "checks": [
+            "读任一种的共129人，两类人数和179减129，重合50人。",
+            "不读漫画的67人中33人都不读，故只读小说34人，84减34得两者都读的50人。"
+          ],
+          "clear": true,
+          "id": "N14",
+          "question": "A club has 162 members. Of them, 95 read comics, 84 read novels, and 33 read neither. How many members read both comics and novels?",
+          "reference": "50",
+          "template": "overlap"
+        },
+        {
+          "checks": [
+            "糖为72乘四分之三得54克，终质量200克，54占27%。",
+            "起初水18克，加入128克后水146克，占200克的73%，余下糖为27%。"
+          ],
+          "clear": true,
+          "id": "N15",
+          "question": "A 72 gram solution contains 75 percent sugar by mass. After 128 grams of pure water are added, what percentage of the final mass is sugar? Give the value in percent.",
+          "reference": "27",
+          "template": "dilution"
+        },
+        {
+          "checks": [
+            "每条棱除去两个顶角有33个，12条棱共396个。",
+            "每个大面有4段各33个符合条件的小面。6个大面合计792个小面，每个目标小方块占2面，得396个。"
+          ],
+          "clear": true,
+          "id": "N16",
+          "question": "A large cube consists of 35 identical small cubes along each edge, with no gaps. All the outer faces of the large cube are painted. How many small cubes have exactly 2 painted faces?",
+          "reference": "396",
+          "template": "cube_edges"
+        }
+      ],
+      "repeat8": 853,
+      "samples_per_prompt": 2,
+      "step8": true,
+      "tool_wait_ms": 80
+    },
+    "p8_n4_2": {
+      "cell8": 2,
+      "concurrency": 8,
+      "description": "p8_n4_2",
+      "fixed": false,
+      "format8": false,
+      "groups": 4,
+      "kind": "feedback",
+      "name": "p8_n4_2",
+      "old8": false,
+      "ordering": "interleaved",
+      "output_tokens": [
+        192,
+        192
+      ],
+      "position8": 0,
+      "prompt_tokens": 512,
+      "questions7": [
+        {
+          "checks": [
+            "489以内正倍数有28个，102以内有6个，相减为22个。",
+            "最小为119，最大为476。间隔数为357除以17得21，含两端共22个。"
+          ],
+          "clear": true,
+          "id": "N13",
+          "question": "How many integers from 103 through 489, including both endpoints, are divisible by 17?",
+          "reference": "22",
+          "template": "multiples"
+        },
+        {
+          "checks": [
+            "读任一种的共129人，两类人数和179减129，重合50人。",
+            "不读漫画的67人中33人都不读，故只读小说34人，84减34得两者都读的50人。"
+          ],
+          "clear": true,
+          "id": "N14",
+          "question": "A club has 162 members. Of them, 95 read comics, 84 read novels, and 33 read neither. How many members read both comics and novels?",
+          "reference": "50",
+          "template": "overlap"
+        },
+        {
+          "checks": [
+            "糖为72乘四分之三得54克，终质量200克，54占27%。",
+            "起初水18克，加入128克后水146克，占200克的73%，余下糖为27%。"
+          ],
+          "clear": true,
+          "id": "N15",
+          "question": "A 72 gram solution contains 75 percent sugar by mass. After 128 grams of pure water are added, what percentage of the final mass is sugar? Give the value in percent.",
+          "reference": "27",
+          "template": "dilution"
+        },
+        {
+          "checks": [
+            "每条棱除去两个顶角有33个，12条棱共396个。",
+            "每个大面有4段各33个符合条件的小面。6个大面合计792个小面，每个目标小方块占2面，得396个。"
+          ],
+          "clear": true,
+          "id": "N16",
+          "question": "A large cube consists of 35 identical small cubes along each edge, with no gaps. All the outer faces of the large cube are painted. How many small cubes have exactly 2 painted faces?",
+          "reference": "396",
+          "template": "cube_edges"
+        }
+      ],
+      "repeat8": 853,
+      "samples_per_prompt": 2,
+      "step8": false,
+      "tool_wait_ms": 80
+    },
+    "p8_n4_3": {
+      "cell8": 3,
+      "concurrency": 8,
+      "description": "p8_n4_3",
+      "fixed": false,
+      "format8": false,
+      "groups": 4,
+      "kind": "feedback",
+      "name": "p8_n4_3",
+      "old8": false,
+      "ordering": "interleaved",
+      "output_tokens": [
+        192,
+        192
+      ],
+      "position8": 1,
+      "prompt_tokens": 512,
+      "questions7": [
+        {
+          "checks": [
+            "489以内正倍数有28个，102以内有6个，相减为22个。",
+            "最小为119，最大为476。间隔数为357除以17得21，含两端共22个。"
+          ],
+          "clear": true,
+          "id": "N13",
+          "question": "How many integers from 103 through 489, including both endpoints, are divisible by 17?",
+          "reference": "22",
+          "template": "multiples"
+        },
+        {
+          "checks": [
+            "读任一种的共129人，两类人数和179减129，重合50人。",
+            "不读漫画的67人中33人都不读，故只读小说34人，84减34得两者都读的50人。"
+          ],
+          "clear": true,
+          "id": "N14",
+          "question": "A club has 162 members. Of them, 95 read comics, 84 read novels, and 33 read neither. How many members read both comics and novels?",
+          "reference": "50",
+          "template": "overlap"
+        },
+        {
+          "checks": [
+            "糖为72乘四分之三得54克，终质量200克，54占27%。",
+            "起初水18克，加入128克后水146克，占200克的73%，余下糖为27%。"
+          ],
+          "clear": true,
+          "id": "N15",
+          "question": "A 72 gram solution contains 75 percent sugar by mass. After 128 grams of pure water are added, what percentage of the final mass is sugar? Give the value in percent.",
+          "reference": "27",
+          "template": "dilution"
+        },
+        {
+          "checks": [
+            "每条棱除去两个顶角有33个，12条棱共396个。",
+            "每个大面有4段各33个符合条件的小面。6个大面合计792个小面，每个目标小方块占2面，得396个。"
+          ],
+          "clear": true,
+          "id": "N16",
+          "question": "A large cube consists of 35 identical small cubes along each edge, with no gaps. All the outer faces of the large cube are painted. How many small cubes have exactly 2 painted faces?",
+          "reference": "396",
+          "template": "cube_edges"
+        }
+      ],
+      "repeat8": 853,
+      "samples_per_prompt": 2,
+      "step8": true,
+      "tool_wait_ms": 80
+    },
+    "p8_o_0": {
+      "cell8": 0,
+      "concurrency": 8,
+      "description": "p8_o_0",
+      "fixed": false,
+      "format8": true,
+      "groups": 4,
+      "kind": "feedback",
+      "name": "p8_o_0",
+      "old8": true,
+      "ordering": "interleaved",
+      "output_tokens": [
+        192,
+        192
+      ],
+      "position8": 0,
+      "prompt_tokens": 512,
+      "questions7": [
+        {
+          "checks": [
+            "净进水量每分钟36升，432除以36得12分钟。",
+            "12分钟进水684升、排水252升，差432升，净流量恒正故用时唯一。"
+          ],
+          "clear": true,
+          "id": "O01",
+          "question": "Water enters a tank at 57 liters per minute and drains at 21 liters per minute. Starting empty, how many minutes will it take to collect 432 liters?",
+          "reference": "12",
+          "template": "net_fill"
+        },
+        {
+          "checks": [
+            "常规区406座，加上另区234座，共640座。",
+            "23排每排先按26座，计598座，再补14排各3座得640座。"
+          ],
+          "clear": true,
+          "id": "O02",
+          "question": "An auditorium has 14 rows with 29 seats in each row. There are also 9 additional rows with 26 seats each. How many seats are in the auditorium?",
+          "reference": "640",
+          "template": "equal_rows"
+        },
+        {
+          "checks": [
+            "第二次卖前有92张，恢复先卖的37张得129张。",
+            "两次共卖37加46得83张，加现有46张共129张。"
+          ],
+          "clear": true,
+          "id": "O03",
+          "question": "A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",
+          "reference": "129",
+          "template": "reverse_balance"
+        },
+        {
+          "checks": [
+            "按两项均每周发生，每周结余45美元，11周合计495美元。",
+            "同一解释下11周共收入803、支出308，结余495。若收入仅一次则为负235，原文有歧义，仅保留旧对照。"
+          ],
+          "clear": false,
+          "id": "O04",
+          "question": "Dina earned 73 dollars and spent 28 dollars in each of 11 weeks. How much did she save over those weeks, in dollars?",
+          "reference": "495",
+          "template": "weekly_saving"
+        }
+      ],
+      "repeat8": 850,
+      "samples_per_prompt": 2,
+      "step8": false,
+      "tool_wait_ms": 80
+    },
+    "p8_o_1": {
+      "cell8": 1,
+      "concurrency": 8,
+      "description": "p8_o_1",
+      "fixed": false,
+      "format8": true,
+      "groups": 4,
+      "kind": "feedback",
+      "name": "p8_o_1",
+      "old8": true,
+      "ordering": "interleaved",
+      "output_tokens": [
+        192,
+        192
+      ],
+      "position8": 3,
+      "prompt_tokens": 512,
+      "questions7": [
+        {
+          "checks": [
+            "净进水量每分钟36升，432除以36得12分钟。",
+            "12分钟进水684升、排水252升，差432升，净流量恒正故用时唯一。"
+          ],
+          "clear": true,
+          "id": "O01",
+          "question": "Water enters a tank at 57 liters per minute and drains at 21 liters per minute. Starting empty, how many minutes will it take to collect 432 liters?",
+          "reference": "12",
+          "template": "net_fill"
+        },
+        {
+          "checks": [
+            "常规区406座，加上另区234座，共640座。",
+            "23排每排先按26座，计598座，再补14排各3座得640座。"
+          ],
+          "clear": true,
+          "id": "O02",
+          "question": "An auditorium has 14 rows with 29 seats in each row. There are also 9 additional rows with 26 seats each. How many seats are in the auditorium?",
+          "reference": "640",
+          "template": "equal_rows"
+        },
+        {
+          "checks": [
+            "第二次卖前有92张，恢复先卖的37张得129张。",
+            "两次共卖37加46得83张，加现有46张共129张。"
+          ],
+          "clear": true,
+          "id": "O03",
+          "question": "A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",
+          "reference": "129",
+          "template": "reverse_balance"
+        },
+        {
+          "checks": [
+            "按两项均每周发生，每周结余45美元，11周合计495美元。",
+            "同一解释下11周共收入803、支出308，结余495。若收入仅一次则为负235，原文有歧义，仅保留旧对照。"
+          ],
+          "clear": false,
+          "id": "O04",
+          "question": "Dina earned 73 dollars and spent 28 dollars in each of 11 weeks. How much did she save over those weeks, in dollars?",
+          "reference": "495",
+          "template": "weekly_saving"
+        }
+      ],
+      "repeat8": 851,
+      "samples_per_prompt": 2,
+      "step8": true,
+      "tool_wait_ms": 80
+    },
+    "p8_o_2": {
+      "cell8": 2,
+      "concurrency": 8,
+      "description": "p8_o_2",
+      "fixed": false,
+      "format8": false,
+      "groups": 4,
+      "kind": "feedback",
+      "name": "p8_o_2",
+      "old8": true,
+      "ordering": "interleaved",
+      "output_tokens": [
+        192,
+        192
+      ],
+      "position8": 1,
+      "prompt_tokens": 512,
+      "questions7": [
+        {
+          "checks": [
+            "净进水量每分钟36升，432除以36得12分钟。",
+            "12分钟进水684升、排水252升，差432升，净流量恒正故用时唯一。"
+          ],
+          "clear": true,
+          "id": "O01",
+          "question": "Water enters a tank at 57 liters per minute and drains at 21 liters per minute. Starting empty, how many minutes will it take to collect 432 liters?",
+          "reference": "12",
+          "template": "net_fill"
+        },
+        {
+          "checks": [
+            "常规区406座，加上另区234座，共640座。",
+            "23排每排先按26座，计598座，再补14排各3座得640座。"
+          ],
+          "clear": true,
+          "id": "O02",
+          "question": "An auditorium has 14 rows with 29 seats in each row. There are also 9 additional rows with 26 seats each. How many seats are in the auditorium?",
+          "reference": "640",
+          "template": "equal_rows"
+        },
+        {
+          "checks": [
+            "第二次卖前有92张，恢复先卖的37张得129张。",
+            "两次共卖37加46得83张，加现有46张共129张。"
+          ],
+          "clear": true,
+          "id": "O03",
+          "question": "A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",
+          "reference": "129",
+          "template": "reverse_balance"
+        },
+        {
+          "checks": [
+            "按两项均每周发生，每周结余45美元，11周合计495美元。",
+            "同一解释下11周共收入803、支出308，结余495。若收入仅一次则为负235，原文有歧义，仅保留旧对照。"
+          ],
+          "clear": false,
+          "id": "O04",
+          "question": "Dina earned 73 dollars and spent 28 dollars in each of 11 weeks. How much did she save over those weeks, in dollars?",
+          "reference": "495",
+          "template": "weekly_saving"
+        }
+      ],
+      "repeat8": 852,
+      "samples_per_prompt": 2,
+      "step8": false,
+      "tool_wait_ms": 80
+    },
+    "p8_o_3": {
+      "cell8": 3,
+      "concurrency": 8,
+      "description": "p8_o_3",
+      "fixed": false,
+      "format8": false,
+      "groups": 4,
+      "kind": "feedback",
+      "name": "p8_o_3",
+      "old8": true,
+      "ordering": "interleaved",
+      "output_tokens": [
+        192,
+        192
+      ],
+      "position8": 4,
+      "prompt_tokens": 512,
+      "questions7": [
+        {
+          "checks": [
+            "净进水量每分钟36升，432除以36得12分钟。",
+            "12分钟进水684升、排水252升，差432升，净流量恒正故用时唯一。"
+          ],
+          "clear": true,
+          "id": "O01",
+          "question": "Water enters a tank at 57 liters per minute and drains at 21 liters per minute. Starting empty, how many minutes will it take to collect 432 liters?",
+          "reference": "12",
+          "template": "net_fill"
+        },
+        {
+          "checks": [
+            "常规区406座，加上另区234座，共640座。",
+            "23排每排先按26座，计598座，再补14排各3座得640座。"
+          ],
+          "clear": true,
+          "id": "O02",
+          "question": "An auditorium has 14 rows with 29 seats in each row. There are also 9 additional rows with 26 seats each. How many seats are in the auditorium?",
+          "reference": "640",
+          "template": "equal_rows"
+        },
+        {
+          "checks": [
+            "第二次卖前有92张，恢复先卖的37张得129张。",
+            "两次共卖37加46得83张，加现有46张共129张。"
+          ],
+          "clear": true,
+          "id": "O03",
+          "question": "A shop sold 37 postcards, then sold half of those remaining. It now has 46 postcards. How many did it have at the beginning?",
+          "reference": "129",
+          "template": "reverse_balance"
+        },
+        {
+          "checks": [
+            "按两项均每周发生，每周结余45美元，11周合计495美元。",
+            "同一解释下11周共收入803、支出308，结余495。若收入仅一次则为负235，原文有歧义，仅保留旧对照。"
+          ],
+          "clear": false,
+          "id": "O04",
+          "question": "Dina earned 73 dollars and spent 28 dollars in each of 11 weeks. How much did she save over those weeks, in dollars?",
+          "reference": "495",
+          "template": "weekly_saving"
+        }
+      ],
+      "repeat8": 853,
+      "samples_per_prompt": 2,
+      "step8": true,
+      "tool_wait_ms": 80
+    },
+    "partial7": {
+      "concurrency": 8,
+      "description": "partial7",
+      "fixed": true,
+      "groups": 4,
+      "kind": "tool",
+      "name": "partial7",
+      "ordering": "interleaved",
+      "output_tokens": [
+        64,
+        192
+      ],
+      "parent7": "long_tool",
+      "prompt_tokens": 512,
+      "samples_per_prompt": 2,
+      "shared_pair7": 480,
+      "tool_wait_ms": 250
+    },
+    "pool152_0": {
+      "concurrency": 8,
+      "description": "pool152_0",
+      "fixed": true,
+      "groups": 4,
+      "kind": "tool",
+      "name": "pool152_0",
+      "ordering": "interleaved",
+      "output_tokens": [
+        64,
+        192
+      ],
+      "parent7": "long_tool",
+      "prompt_tokens": 512,
+      "samples_per_prompt": 2,
+      "shared_pair7": 480,
+      "tool_wait_ms": 250,
+      "waits8": "constant"
+    },
+    "pool152_1": {
+      "concurrency": 8,
+      "description": "pool152_1",
+      "fixed": true,
+      "groups": 4,
+      "kind": "tool",
+      "name": "pool152_1",
+      "ordering": "interleaved",
+      "output_tokens": [
+        64,
+        192
+      ],
+      "parent7": "long_tool",
+      "prompt_tokens": 512,
+      "samples_per_prompt": 2,
+      "shared_pair7": 480,
+      "tool_wait_ms": 250,
+      "waits8": "constant"
+    },
+    "pool152_2": {
+      "concurrency": 8,
+      "description": "pool152_2",
+      "fixed": true,
+      "groups": 4,
+      "kind": "tool",
+      "name": "pool152_2",
+      "ordering": "interleaved",
+      "output_tokens": [
+        64,
+        192
+      ],
+      "parent7": "long_tool",
+      "prompt_tokens": 512,
+      "samples_per_prompt": 2,
+      "shared_pair7": 480,
+      "tool_wait_ms": 250,
+      "waits8": "constant"
+    },
+    "pool152_3": {
+      "concurrency": 8,
+      "description": "pool152_3",
+      "fixed": true,
+      "groups": 4,
+      "kind": "tool",
+      "name": "pool152_3",
+      "ordering": "interleaved",
+      "output_tokens": [
+        64,
+        192
+      ],
+      "parent7": "long_tool",
+      "prompt_tokens": 512,
+      "samples_per_prompt": 2,
+      "shared_pair7": 480,
+      "tool_wait_ms": 250,
+      "waits8": "constant"
+    },
+    "rotate0": {
+      "concurrency": 8,
+      "description": "rotate0",
+      "fixed": true,
+      "groups": 4,
+      "kind": "tool",
+      "name": "rotate0",
+      "ordering": "interleaved",
+      "output_tokens": [
+        64,
+        192
+      ],
+      "parent7": "long_tool",
+      "prompt_tokens": 512,
+      "samples_per_prompt": 2,
+      "shared_pair7": 480,
+      "tool_wait_ms": 250,
+      "waits8": "rotating"
+    },
+    "rotate1": {
+      "concurrency": 8,
+      "description": "rotate1",
+      "fixed": true,
+      "groups": 4,
+      "kind": "tool",
+      "name": "rotate1",
+      "ordering": "interleaved",
+      "output_tokens": [
+        64,
+        192
+      ],
+      "parent7": "long_tool",
+      "prompt_tokens": 512,
+      "samples_per_prompt": 2,
+      "shared_pair7": 480,
+      "tool_wait_ms": 250,
+      "waits8": "rotating"
+    },
+    "rotate2": {
+      "concurrency": 8,
+      "description": "rotate2",
+      "fixed": true,
+      "groups": 4,
+      "kind": "tool",
+      "name": "rotate2",
+      "ordering": "interleaved",
+      "output_tokens": [
+        64,
+        192
+      ],
+      "parent7": "long_tool",
+      "prompt_tokens": 512,
+      "samples_per_prompt": 2,
+      "shared_pair7": 480,
+      "tool_wait_ms": 250,
+      "waits8": "rotating"
+    },
+    "rotate3": {
+      "concurrency": 8,
+      "description": "rotate3",
+      "fixed": true,
+      "groups": 4,
+      "kind": "tool",
+      "name": "rotate3",
+      "ordering": "interleaved",
+      "output_tokens": [
+        64,
+        192
+      ],
+      "parent7": "long_tool",
+      "prompt_tokens": 512,
+      "samples_per_prompt": 2,
+      "shared_pair7": 480,
+      "tool_wait_ms": 250,
+      "waits8": "rotating"
+    }
+  },
+  "created": "2026-12-29T18:31:47.306436+00:00",
+  "device": {
+    "driver": "621.47",
+    "gpu_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "initial_free_mib": "4521",
+    "memory_mib": "6144"
+  },
+  "engine": {
+    "block_pool.py": "088b285255d306d4f87a489d8c2a5a25f48763b3fe050ccb2aeffe8ecfe56daa",
+    "kv_cache_manager.py": "e9ab3a768facce7a539e5f96730d5fa39fb9fcf8bde765a12973c63e288ecc15",
+    "sched/scheduler.py": "bd91a6c35377bfa5ec0379ce71e21508f5463c005bb2dcb9c0e969146493bc28",
+    "single_type_kv_cache_manager.py": "2fcf89c752ff945ba65f878fd7e4e5902a95dd57bfa23dcebaba2da9fce0b49c"
+  },
+  "geometry": {
+    "b464_0": {
+      "cross": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "observation": [
+        33,
+        46,
+        33,
+        38,
+        33,
+        46,
+        33,
+        38
+      ],
+      "order": [
+        "g0000-s000",
+        "g0001-s001",
+        "g0002-s000",
+        "g0003-s001",
+        "g0000-s001",
+        "g0001-s000",
+        "g0002-s001",
+        "g0003-s000"
+      ],
+      "waits": [
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250
+      ],
+      "within": [
+        464,
+        464,
+        464,
+        464
+      ]
+    },
+    "b464_1": {
+      "cross": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "observation": [
+        46,
+        33,
+        38,
+        33,
+        46,
+        33,
+        38,
+        33
+      ],
+      "order": [
+        "g0001-s001",
+        "g0002-s000",
+        "g0003-s001",
+        "g0000-s000",
+        "g0001-s000",
+        "g0002-s001",
+        "g0003-s000",
+        "g0000-s001"
+      ],
+      "waits": [
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250
+      ],
+      "within": [
+        464,
+        464,
+        464,
+        464
+      ]
+    },
+    "b464_2": {
+      "cross": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "observation": [
+        33,
+        38,
+        33,
+        46,
+        33,
+        38,
+        33,
+        46
+      ],
+      "order": [
+        "g0002-s001",
+        "g0003-s000",
+        "g0000-s001",
+        "g0001-s000",
+        "g0002-s000",
+        "g0003-s001",
+        "g0000-s000",
+        "g0001-s001"
+      ],
+      "waits": [
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250
+      ],
+      "within": [
+        464,
+        464,
+        464,
+        464
+      ]
+    },
+    "b464_3": {
+      "cross": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "observation": [
+        38,
+        33,
+        46,
+        33,
+        38,
+        33,
+        46,
+        33
+      ],
+      "order": [
+        "g0003-s000",
+        "g0000-s001",
+        "g0001-s000",
+        "g0002-s001",
+        "g0003-s001",
+        "g0000-s000",
+        "g0001-s001",
+        "g0002-s000"
+      ],
+      "waits": [
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250
+      ],
+      "within": [
+        464,
+        464,
+        464,
+        464
+      ]
+    },
+    "b496_0": {
+      "cross": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "observation": [
+        33,
+        46,
+        33,
+        38,
+        33,
+        46,
+        33,
+        38
+      ],
+      "order": [
+        "g0000-s000",
+        "g0001-s001",
+        "g0002-s000",
+        "g0003-s001",
+        "g0000-s001",
+        "g0001-s000",
+        "g0002-s001",
+        "g0003-s000"
+      ],
+      "waits": [
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250
+      ],
+      "within": [
+        496,
+        496,
+        496,
+        496
+      ]
+    },
+    "b496_1": {
+      "cross": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "observation": [
+        46,
+        33,
+        38,
+        33,
+        46,
+        33,
+        38,
+        33
+      ],
+      "order": [
+        "g0001-s001",
+        "g0002-s000",
+        "g0003-s001",
+        "g0000-s000",
+        "g0001-s000",
+        "g0002-s001",
+        "g0003-s000",
+        "g0000-s001"
+      ],
+      "waits": [
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250
+      ],
+      "within": [
+        496,
+        496,
+        496,
+        496
+      ]
+    },
+    "b496_2": {
+      "cross": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "observation": [
+        33,
+        38,
+        33,
+        46,
+        33,
+        38,
+        33,
+        46
+      ],
+      "order": [
+        "g0002-s001",
+        "g0003-s000",
+        "g0000-s001",
+        "g0001-s000",
+        "g0002-s000",
+        "g0003-s001",
+        "g0000-s000",
+        "g0001-s001"
+      ],
+      "waits": [
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250
+      ],
+      "within": [
+        496,
+        496,
+        496,
+        496
+      ]
+    },
+    "b496_3": {
+      "cross": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "observation": [
+        38,
+        33,
+        46,
+        33,
+        38,
+        33,
+        46,
+        33
+      ],
+      "order": [
+        "g0003-s000",
+        "g0000-s001",
+        "g0001-s000",
+        "g0002-s001",
+        "g0003-s001",
+        "g0000-s000",
+        "g0001-s001",
+        "g0002-s000"
+      ],
+      "waits": [
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250
+      ],
+      "within": [
+        496,
+        496,
+        496,
+        496
+      ]
+    },
+    "c4_0": {
+      "cross": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "observation": [
+        33,
+        46,
+        33,
+        38,
+        33,
+        46,
+        33,
+        38
+      ],
+      "order": [
+        "g0000-s000",
+        "g0001-s001",
+        "g0002-s000",
+        "g0003-s001",
+        "g0000-s001",
+        "g0001-s000",
+        "g0002-s001",
+        "g0003-s000"
+      ],
+      "waits": [
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250
+      ],
+      "within": [
+        480,
+        480,
+        480,
+        480
+      ]
+    },
+    "c4_1": {
+      "cross": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "observation": [
+        46,
+        33,
+        38,
+        33,
+        46,
+        33,
+        38,
+        33
+      ],
+      "order": [
+        "g0001-s001",
+        "g0002-s000",
+        "g0003-s001",
+        "g0000-s000",
+        "g0001-s000",
+        "g0002-s001",
+        "g0003-s000",
+        "g0000-s001"
+      ],
+      "waits": [
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250
+      ],
+      "within": [
+        480,
+        480,
+        480,
+        480
+      ]
+    },
+    "c4_2": {
+      "cross": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "observation": [
+        33,
+        38,
+        33,
+        46,
+        33,
+        38,
+        33,
+        46
+      ],
+      "order": [
+        "g0002-s001",
+        "g0003-s000",
+        "g0000-s001",
+        "g0001-s000",
+        "g0002-s000",
+        "g0003-s001",
+        "g0000-s000",
+        "g0001-s001"
+      ],
+      "waits": [
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250
+      ],
+      "within": [
+        480,
+        480,
+        480,
+        480
+      ]
+    },
+    "c4_3": {
+      "cross": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "observation": [
+        38,
+        33,
+        46,
+        33,
+        38,
+        33,
+        46,
+        33
+      ],
+      "order": [
+        "g0003-s000",
+        "g0000-s001",
+        "g0001-s000",
+        "g0002-s001",
+        "g0003-s001",
+        "g0000-s000",
+        "g0001-s001",
+        "g0002-s000"
+      ],
+      "waits": [
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250
+      ],
+      "within": [
+        480,
+        480,
+        480,
+        480
+      ]
+    },
+    "fixed0": {
+      "cross": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "observation": [
+        33,
+        46,
+        33,
+        38,
+        33,
+        46,
+        33,
+        38
+      ],
+      "order": [
+        "g0000-s000",
+        "g0001-s001",
+        "g0002-s000",
+        "g0003-s001",
+        "g0000-s001",
+        "g0001-s000",
+        "g0002-s001",
+        "g0003-s000"
+      ],
+      "waits": [
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250
+      ],
+      "within": [
+        480,
+        480,
+        480,
+        480
+      ]
+    },
+    "fixed1": {
+      "cross": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "observation": [
+        46,
+        33,
+        38,
+        33,
+        46,
+        33,
+        38,
+        33
+      ],
+      "order": [
+        "g0001-s001",
+        "g0002-s000",
+        "g0003-s001",
+        "g0000-s000",
+        "g0001-s000",
+        "g0002-s001",
+        "g0003-s000",
+        "g0000-s001"
+      ],
+      "waits": [
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250
+      ],
+      "within": [
+        480,
+        480,
+        480,
+        480
+      ]
+    },
+    "fixed2": {
+      "cross": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "observation": [
+        33,
+        38,
+        33,
+        46,
+        33,
+        38,
+        33,
+        46
+      ],
+      "order": [
+        "g0002-s001",
+        "g0003-s000",
+        "g0000-s001",
+        "g0001-s000",
+        "g0002-s000",
+        "g0003-s001",
+        "g0000-s000",
+        "g0001-s001"
+      ],
+      "waits": [
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250
+      ],
+      "within": [
+        480,
+        480,
+        480,
+        480
+      ]
+    },
+    "fixed3": {
+      "cross": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "observation": [
+        38,
+        33,
+        46,
+        33,
+        38,
+        33,
+        46,
+        33
+      ],
+      "order": [
+        "g0003-s000",
+        "g0000-s001",
+        "g0001-s000",
+        "g0002-s001",
+        "g0003-s001",
+        "g0000-s000",
+        "g0001-s001",
+        "g0002-s000"
+      ],
+      "waits": [
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250
+      ],
+      "within": [
+        480,
+        480,
+        480,
+        480
+      ]
+    },
+    "hold00": {
+      "cross": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "observation": [
+        34,
+        35,
+        34,
+        36,
+        34,
+        35,
+        34,
+        36
+      ],
+      "order": [
+        "g0000-s000",
+        "g0001-s001",
+        "g0002-s000",
+        "g0003-s001",
+        "g0000-s001",
+        "g0001-s000",
+        "g0002-s001",
+        "g0003-s000"
+      ],
+      "waits": [
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250
+      ],
+      "within": [
+        480,
+        480,
+        480,
+        480
+      ]
+    },
+    "hold01": {
+      "cross": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "observation": [
+        36,
+        35,
+        34,
+        36,
+        36,
+        35,
+        34,
+        36
+      ],
+      "order": [
+        "g0001-s001",
+        "g0002-s000",
+        "g0003-s001",
+        "g0000-s000",
+        "g0001-s000",
+        "g0002-s001",
+        "g0003-s000",
+        "g0000-s001"
+      ],
+      "waits": [
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250
+      ],
+      "within": [
+        480,
+        480,
+        480,
+        480
+      ]
+    },
+    "hold02": {
+      "cross": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "observation": [
+        38,
+        34,
+        35,
+        34,
+        38,
+        34,
+        35,
+        34
+      ],
+      "order": [
+        "g0002-s001",
+        "g0003-s000",
+        "g0000-s001",
+        "g0001-s000",
+        "g0002-s000",
+        "g0003-s001",
+        "g0000-s000",
+        "g0001-s001"
+      ],
+      "waits": [
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250
+      ],
+      "within": [
+        480,
+        480,
+        480,
+        480
+      ]
+    },
+    "hold03": {
+      "cross": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "observation": [
+        35,
+        34,
+        35,
+        36,
+        35,
+        34,
+        35,
+        36
+      ],
+      "order": [
+        "g0003-s000",
+        "g0000-s001",
+        "g0001-s000",
+        "g0002-s001",
+        "g0003-s001",
+        "g0000-s000",
+        "g0001-s001",
+        "g0002-s000"
+      ],
+      "waits": [
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250
+      ],
+      "within": [
+        480,
+        480,
+        480,
+        480
+      ]
+    },
+    "hold04": {
+      "cross": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "observation": [
+        37,
+        36,
+        40,
+        35,
+        37,
+        36,
+        40,
+        35
+      ],
+      "order": [
+        "g0000-s000",
+        "g0001-s001",
+        "g0002-s000",
+        "g0003-s001",
+        "g0000-s001",
+        "g0001-s000",
+        "g0002-s001",
+        "g0003-s000"
+      ],
+      "waits": [
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250
+      ],
+      "within": [
+        480,
+        480,
+        480,
+        480
+      ]
+    },
+    "hold05": {
+      "cross": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "observation": [
+        36,
+        33,
+        41,
+        33,
+        36,
+        33,
+        41,
+        33
+      ],
+      "order": [
+        "g0001-s001",
+        "g0002-s000",
+        "g0003-s001",
+        "g0000-s000",
+        "g0001-s000",
+        "g0002-s001",
+        "g0003-s000",
+        "g0000-s001"
+      ],
+      "waits": [
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250
+      ],
+      "within": [
+        480,
+        480,
+        480,
+        480
+      ]
+    },
+    "hold06": {
+      "cross": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "observation": [
+        35,
+        34,
+        35,
+        33,
+        35,
+        34,
+        35,
+        33
+      ],
+      "order": [
+        "g0002-s001",
+        "g0003-s000",
+        "g0000-s001",
+        "g0001-s000",
+        "g0002-s000",
+        "g0003-s001",
+        "g0000-s000",
+        "g0001-s001"
+      ],
+      "waits": [
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250
+      ],
+      "within": [
+        480,
+        480,
+        480,
+        480
+      ]
+    },
+    "hold07": {
+      "cross": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "observation": [
+        35,
+        36,
+        35,
+        40,
+        35,
+        36,
+        35,
+        40
+      ],
+      "order": [
+        "g0003-s000",
+        "g0000-s001",
+        "g0001-s000",
+        "g0002-s001",
+        "g0003-s001",
+        "g0000-s000",
+        "g0001-s001",
+        "g0002-s000"
+      ],
+      "waits": [
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250
+      ],
+      "within": [
+        480,
+        480,
+        480,
+        480
+      ]
+    },
+    "hold08": {
+      "cross": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "observation": [
+        33,
+        37,
+        34,
+        35,
+        33,
+        37,
+        34,
+        35
+      ],
+      "order": [
+        "g0000-s000",
+        "g0001-s001",
+        "g0002-s000",
+        "g0003-s001",
+        "g0000-s001",
+        "g0001-s000",
+        "g0002-s001",
+        "g0003-s000"
+      ],
+      "waits": [
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250
+      ],
+      "within": [
+        480,
+        480,
+        480,
+        480
+      ]
+    },
+    "hold09": {
+      "cross": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "observation": [
+        35,
+        35,
+        36,
+        38,
+        35,
+        35,
+        36,
+        38
+      ],
+      "order": [
+        "g0001-s001",
+        "g0002-s000",
+        "g0003-s001",
+        "g0000-s000",
+        "g0001-s000",
+        "g0002-s001",
+        "g0003-s000",
+        "g0000-s001"
+      ],
+      "waits": [
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250
+      ],
+      "within": [
+        480,
+        480,
+        480,
+        480
+      ]
+    },
+    "hold10": {
+      "cross": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "observation": [
+        35,
+        37,
+        34,
+        38,
+        35,
+        37,
+        34,
+        38
+      ],
+      "order": [
+        "g0002-s001",
+        "g0003-s000",
+        "g0000-s001",
+        "g0001-s000",
+        "g0002-s000",
+        "g0003-s001",
+        "g0000-s000",
+        "g0001-s001"
+      ],
+      "waits": [
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250
+      ],
+      "within": [
+        480,
+        480,
+        480,
+        480
+      ]
+    },
+    "hold11": {
+      "cross": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "observation": [
+        36,
+        35,
+        36,
+        39,
+        36,
+        35,
+        36,
+        39
+      ],
+      "order": [
+        "g0003-s000",
+        "g0000-s001",
+        "g0001-s000",
+        "g0002-s001",
+        "g0003-s001",
+        "g0000-s000",
+        "g0001-s001",
+        "g0002-s000"
+      ],
+      "waits": [
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250
+      ],
+      "within": [
+        480,
+        480,
+        480,
+        480
+      ]
+    },
+    "partial7": {
+      "cross": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "observation": [
+        33,
+        46,
+        33,
+        38,
+        33,
+        46,
+        33,
+        38
+      ],
+      "order": [
+        "g0000-s000",
+        "g0001-s000",
+        "g0002-s000",
+        "g0003-s000",
+        "g0000-s001",
+        "g0001-s001",
+        "g0002-s001",
+        "g0003-s001"
+      ],
+      "waits": [
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250
+      ],
+      "within": [
+        480,
+        480,
+        480,
+        480
+      ]
+    },
+    "pool152_0": {
+      "cross": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "observation": [
+        33,
+        46,
+        33,
+        38,
+        33,
+        46,
+        33,
+        38
+      ],
+      "order": [
+        "g0000-s000",
+        "g0001-s001",
+        "g0002-s000",
+        "g0003-s001",
+        "g0000-s001",
+        "g0001-s000",
+        "g0002-s001",
+        "g0003-s000"
+      ],
+      "waits": [
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250
+      ],
+      "within": [
+        480,
+        480,
+        480,
+        480
+      ]
+    },
+    "pool152_1": {
+      "cross": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "observation": [
+        46,
+        33,
+        38,
+        33,
+        46,
+        33,
+        38,
+        33
+      ],
+      "order": [
+        "g0001-s001",
+        "g0002-s000",
+        "g0003-s001",
+        "g0000-s000",
+        "g0001-s000",
+        "g0002-s001",
+        "g0003-s000",
+        "g0000-s001"
+      ],
+      "waits": [
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250
+      ],
+      "within": [
+        480,
+        480,
+        480,
+        480
+      ]
+    },
+    "pool152_2": {
+      "cross": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "observation": [
+        33,
+        38,
+        33,
+        46,
+        33,
+        38,
+        33,
+        46
+      ],
+      "order": [
+        "g0002-s001",
+        "g0003-s000",
+        "g0000-s001",
+        "g0001-s000",
+        "g0002-s000",
+        "g0003-s001",
+        "g0000-s000",
+        "g0001-s001"
+      ],
+      "waits": [
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250
+      ],
+      "within": [
+        480,
+        480,
+        480,
+        480
+      ]
+    },
+    "pool152_3": {
+      "cross": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "observation": [
+        38,
+        33,
+        46,
+        33,
+        38,
+        33,
+        46,
+        33
+      ],
+      "order": [
+        "g0003-s000",
+        "g0000-s001",
+        "g0001-s000",
+        "g0002-s001",
+        "g0003-s001",
+        "g0000-s000",
+        "g0001-s001",
+        "g0002-s000"
+      ],
+      "waits": [
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250
+      ],
+      "within": [
+        480,
+        480,
+        480,
+        480
+      ]
+    },
+    "rotate0": {
+      "cross": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "observation": [
+        33,
+        46,
+        33,
+        38,
+        33,
+        46,
+        33,
+        38
+      ],
+      "order": [
+        "g0000-s000",
+        "g0001-s001",
+        "g0002-s000",
+        "g0003-s001",
+        "g0000-s001",
+        "g0001-s000",
+        "g0002-s001",
+        "g0003-s000"
+      ],
+      "waits": [
+        0,
+        500,
+        500,
+        0,
+        250,
+        250,
+        250,
+        250
+      ],
+      "within": [
+        480,
+        480,
+        480,
+        480
+      ]
+    },
+    "rotate1": {
+      "cross": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "observation": [
+        46,
+        33,
+        38,
+        33,
+        46,
+        33,
+        38,
+        33
+      ],
+      "order": [
+        "g0001-s001",
+        "g0002-s000",
+        "g0003-s001",
+        "g0000-s000",
+        "g0001-s000",
+        "g0002-s001",
+        "g0003-s000",
+        "g0000-s001"
+      ],
+      "waits": [
+        250,
+        250,
+        250,
+        250,
+        500,
+        0,
+        0,
+        500
+      ],
+      "within": [
+        480,
+        480,
+        480,
+        480
+      ]
+    },
+    "rotate2": {
+      "cross": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "observation": [
+        33,
+        38,
+        33,
+        46,
+        33,
+        38,
+        33,
+        46
+      ],
+      "order": [
+        "g0002-s001",
+        "g0003-s000",
+        "g0000-s001",
+        "g0001-s000",
+        "g0002-s000",
+        "g0003-s001",
+        "g0000-s000",
+        "g0001-s001"
+      ],
+      "waits": [
+        250,
+        250,
+        250,
+        250,
+        0,
+        500,
+        500,
+        0
+      ],
+      "within": [
+        480,
+        480,
+        480,
+        480
+      ]
+    },
+    "rotate3": {
+      "cross": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "observation": [
+        38,
+        33,
+        46,
+        33,
+        38,
+        33,
+        46,
+        33
+      ],
+      "order": [
+        "g0003-s000",
+        "g0000-s001",
+        "g0001-s000",
+        "g0002-s001",
+        "g0003-s001",
+        "g0000-s000",
+        "g0001-s001",
+        "g0002-s000"
+      ],
+      "waits": [
+        500,
+        0,
+        0,
+        500,
+        250,
+        250,
+        250,
+        250
+      ],
+      "within": [
+        480,
+        480,
+        480,
+        480
+      ]
+    }
+  },
+  "jobs": {
+    "aa-00": {
+      "groups": [
+        [
+          [
+            800,
+            "long_tool",
+            "blind_A",
+            "800-long_tool-blind_A",
+            "test"
+          ],
+          [
+            800,
+            "long_tool",
+            "blind_B",
+            "800-long_tool-blind_B",
+            "test"
+          ]
+        ],
+        [
+          [
+            800,
+            "partial7",
+            "blind_B",
+            "800-partial7-blind_B",
+            "test"
+          ],
+          [
+            800,
+            "partial7",
+            "blind_A",
+            "800-partial7-blind_A",
+            "test"
+          ]
+        ]
+      ],
+      "id": "aa-00",
+      "model": "qwen",
+      "pool": 148,
+      "series": "aa"
+    },
+    "aa-01": {
+      "groups": [
+        [
+          [
+            801,
+            "long_tool",
+            "blind_B",
+            "801-long_tool-blind_B",
+            "test"
+          ],
+          [
+            801,
+            "long_tool",
+            "blind_A",
+            "801-long_tool-blind_A",
+            "test"
+          ]
+        ],
+        [
+          [
+            801,
+            "partial7",
+            "blind_A",
+            "801-partial7-blind_A",
+            "test"
+          ],
+          [
+            801,
+            "partial7",
+            "blind_B",
+            "801-partial7-blind_B",
+            "test"
+          ]
+        ]
+      ],
+      "id": "aa-01",
+      "model": "qwen",
+      "pool": 148,
+      "series": "aa"
+    },
+    "aa-02": {
+      "groups": [
+        [
+          [
+            802,
+            "partial7",
+            "blind_B",
+            "802-partial7-blind_B",
+            "test"
+          ],
+          [
+            802,
+            "partial7",
+            "blind_A",
+            "802-partial7-blind_A",
+            "test"
+          ]
+        ],
+        [
+          [
+            802,
+            "long_tool",
+            "blind_A",
+            "802-long_tool-blind_A",
+            "test"
+          ],
+          [
+            802,
+            "long_tool",
+            "blind_B",
+            "802-long_tool-blind_B",
+            "test"
+          ]
+        ]
+      ],
+      "id": "aa-02",
+      "model": "qwen",
+      "pool": 148,
+      "series": "aa"
+    },
+    "aa-03": {
+      "groups": [
+        [
+          [
+            803,
+            "partial7",
+            "blind_A",
+            "803-partial7-blind_A",
+            "test"
+          ],
+          [
+            803,
+            "partial7",
+            "blind_B",
+            "803-partial7-blind_B",
+            "test"
+          ]
+        ],
+        [
+          [
+            803,
+            "long_tool",
+            "blind_B",
+            "803-long_tool-blind_B",
+            "test"
+          ],
+          [
+            803,
+            "long_tool",
+            "blind_A",
+            "803-long_tool-blind_A",
+            "test"
+          ]
+        ]
+      ],
+      "id": "aa-03",
+      "model": "qwen",
+      "pool": 148,
+      "series": "aa"
+    },
+    "bound-00": {
+      "block": 0,
+      "groups": [
+        [
+          [
+            840,
+            "b464_0",
+            "S16",
+            "840-b464_0-S16",
+            "test"
+          ],
+          [
+            840,
+            "b464_0",
+            "D16",
+            "840-b464_0-D16",
+            "test"
+          ],
+          [
+            840,
+            "b464_0",
+            "V",
+            "840-b464_0-V",
+            "test"
+          ],
+          [
+            840,
+            "b464_0",
+            "V18",
+            "840-b464_0-V18",
+            "test"
+          ]
+        ],
+        [
+          [
+            840,
+            "b496_0",
+            "D16",
+            "840-b496_0-D16",
+            "test"
+          ],
+          [
+            840,
+            "b496_0",
+            "V",
+            "840-b496_0-V",
+            "test"
+          ],
+          [
+            840,
+            "b496_0",
+            "V18",
+            "840-b496_0-V18",
+            "test"
+          ],
+          [
+            840,
+            "b496_0",
+            "S16",
+            "840-b496_0-S16",
+            "test"
+          ]
+        ],
+        [
+          [
+            840,
+            "c4_0",
+            "V",
+            "840-c4_0-V",
+            "test"
+          ],
+          [
+            840,
+            "c4_0",
+            "V18",
+            "840-c4_0-V18",
+            "test"
+          ],
+          [
+            840,
+            "c4_0",
+            "S16",
+            "840-c4_0-S16",
+            "test"
+          ],
+          [
+            840,
+            "c4_0",
+            "D16",
+            "840-c4_0-D16",
+            "test"
+          ]
+        ]
+      ],
+      "id": "bound-00",
+      "model": "qwen",
+      "pool": 148,
+      "series": "bound"
+    },
+    "bound-01": {
+      "block": 0,
+      "groups": [
+        [
+          [
+            840,
+            "pool152_0",
+            "V18",
+            "840-pool152_0-V18",
+            "test"
+          ],
+          [
+            840,
+            "pool152_0",
+            "S16",
+            "840-pool152_0-S16",
+            "test"
+          ],
+          [
+            840,
+            "pool152_0",
+            "D16",
+            "840-pool152_0-D16",
+            "test"
+          ],
+          [
+            840,
+            "pool152_0",
+            "V",
+            "840-pool152_0-V",
+            "test"
+          ]
+        ]
+      ],
+      "id": "bound-01",
+      "model": "qwen",
+      "pool": 152,
+      "series": "bound"
+    },
+    "bound-02": {
+      "block": 1,
+      "groups": [
+        [
+          [
+            841,
+            "b464_1",
+            "D16",
+            "841-b464_1-D16",
+            "test"
+          ],
+          [
+            841,
+            "b464_1",
+            "V",
+            "841-b464_1-V",
+            "test"
+          ],
+          [
+            841,
+            "b464_1",
+            "V18",
+            "841-b464_1-V18",
+            "test"
+          ],
+          [
+            841,
+            "b464_1",
+            "S16",
+            "841-b464_1-S16",
+            "test"
+          ]
+        ],
+        [
+          [
+            841,
+            "b496_1",
+            "V",
+            "841-b496_1-V",
+            "test"
+          ],
+          [
+            841,
+            "b496_1",
+            "V18",
+            "841-b496_1-V18",
+            "test"
+          ],
+          [
+            841,
+            "b496_1",
+            "S16",
+            "841-b496_1-S16",
+            "test"
+          ],
+          [
+            841,
+            "b496_1",
+            "D16",
+            "841-b496_1-D16",
+            "test"
+          ]
+        ],
+        [
+          [
+            841,
+            "c4_1",
+            "V18",
+            "841-c4_1-V18",
+            "test"
+          ],
+          [
+            841,
+            "c4_1",
+            "S16",
+            "841-c4_1-S16",
+            "test"
+          ],
+          [
+            841,
+            "c4_1",
+            "D16",
+            "841-c4_1-D16",
+            "test"
+          ],
+          [
+            841,
+            "c4_1",
+            "V",
+            "841-c4_1-V",
+            "test"
+          ]
+        ]
+      ],
+      "id": "bound-02",
+      "model": "qwen",
+      "pool": 148,
+      "series": "bound"
+    },
+    "bound-03": {
+      "block": 1,
+      "groups": [
+        [
+          [
+            841,
+            "pool152_1",
+            "S16",
+            "841-pool152_1-S16",
+            "test"
+          ],
+          [
+            841,
+            "pool152_1",
+            "D16",
+            "841-pool152_1-D16",
+            "test"
+          ],
+          [
+            841,
+            "pool152_1",
+            "V",
+            "841-pool152_1-V",
+            "test"
+          ],
+          [
+            841,
+            "pool152_1",
+            "V18",
+            "841-pool152_1-V18",
+            "test"
+          ]
+        ]
+      ],
+      "id": "bound-03",
+      "model": "qwen",
+      "pool": 152,
+      "series": "bound"
+    },
+    "bound-04": {
+      "block": 2,
+      "groups": [
+        [
+          [
+            842,
+            "c4_2",
+            "V",
+            "842-c4_2-V",
+            "test"
+          ],
+          [
+            842,
+            "c4_2",
+            "D16",
+            "842-c4_2-D16",
+            "test"
+          ],
+          [
+            842,
+            "c4_2",
+            "S16",
+            "842-c4_2-S16",
+            "test"
+          ],
+          [
+            842,
+            "c4_2",
+            "V18",
+            "842-c4_2-V18",
+            "test"
+          ]
+        ],
+        [
+          [
+            842,
+            "b496_2",
+            "D16",
+            "842-b496_2-D16",
+            "test"
+          ],
+          [
+            842,
+            "b496_2",
+            "S16",
+            "842-b496_2-S16",
+            "test"
+          ],
+          [
+            842,
+            "b496_2",
+            "V18",
+            "842-b496_2-V18",
+            "test"
+          ],
+          [
+            842,
+            "b496_2",
+            "V",
+            "842-b496_2-V",
+            "test"
+          ]
+        ],
+        [
+          [
+            842,
+            "b464_2",
+            "S16",
+            "842-b464_2-S16",
+            "test"
+          ],
+          [
+            842,
+            "b464_2",
+            "V18",
+            "842-b464_2-V18",
+            "test"
+          ],
+          [
+            842,
+            "b464_2",
+            "V",
+            "842-b464_2-V",
+            "test"
+          ],
+          [
+            842,
+            "b464_2",
+            "D16",
+            "842-b464_2-D16",
+            "test"
+          ]
+        ]
+      ],
+      "id": "bound-04",
+      "model": "qwen",
+      "pool": 148,
+      "series": "bound"
+    },
+    "bound-05": {
+      "block": 2,
+      "groups": [
+        [
+          [
+            842,
+            "pool152_2",
+            "V18",
+            "842-pool152_2-V18",
+            "test"
+          ],
+          [
+            842,
+            "pool152_2",
+            "V",
+            "842-pool152_2-V",
+            "test"
+          ],
+          [
+            842,
+            "pool152_2",
+            "D16",
+            "842-pool152_2-D16",
+            "test"
+          ],
+          [
+            842,
+            "pool152_2",
+            "S16",
+            "842-pool152_2-S16",
+            "test"
+          ]
+        ]
+      ],
+      "id": "bound-05",
+      "model": "qwen",
+      "pool": 152,
+      "series": "bound"
+    },
+    "bound-06": {
+      "block": 3,
+      "groups": [
+        [
+          [
+            843,
+            "pool152_3",
+            "V",
+            "843-pool152_3-V",
+            "test"
+          ],
+          [
+            843,
+            "pool152_3",
+            "D16",
+            "843-pool152_3-D16",
+            "test"
+          ],
+          [
+            843,
+            "pool152_3",
+            "S16",
+            "843-pool152_3-S16",
+            "test"
+          ],
+          [
+            843,
+            "pool152_3",
+            "V18",
+            "843-pool152_3-V18",
+            "test"
+          ]
+        ]
+      ],
+      "id": "bound-06",
+      "model": "qwen",
+      "pool": 152,
+      "series": "bound"
+    },
+    "bound-07": {
+      "block": 3,
+      "groups": [
+        [
+          [
+            843,
+            "c4_3",
+            "D16",
+            "843-c4_3-D16",
+            "test"
+          ],
+          [
+            843,
+            "c4_3",
+            "S16",
+            "843-c4_3-S16",
+            "test"
+          ],
+          [
+            843,
+            "c4_3",
+            "V18",
+            "843-c4_3-V18",
+            "test"
+          ],
+          [
+            843,
+            "c4_3",
+            "V",
+            "843-c4_3-V",
+            "test"
+          ]
+        ],
+        [
+          [
+            843,
+            "b496_3",
+            "S16",
+            "843-b496_3-S16",
+            "test"
+          ],
+          [
+            843,
+            "b496_3",
+            "V18",
+            "843-b496_3-V18",
+            "test"
+          ],
+          [
+            843,
+            "b496_3",
+            "V",
+            "843-b496_3-V",
+            "test"
+          ],
+          [
+            843,
+            "b496_3",
+            "D16",
+            "843-b496_3-D16",
+            "test"
+          ]
+        ],
+        [
+          [
+            843,
+            "b464_3",
+            "V18",
+            "843-b464_3-V18",
+            "test"
+          ],
+          [
+            843,
+            "b464_3",
+            "V",
+            "843-b464_3-V",
+            "test"
+          ],
+          [
+            843,
+            "b464_3",
+            "D16",
+            "843-b464_3-D16",
+            "test"
+          ],
+          [
+            843,
+            "b464_3",
+            "S16",
+            "843-b464_3-S16",
+            "test"
+          ]
+        ]
+      ],
+      "id": "bound-07",
+      "model": "qwen",
+      "pool": 148,
+      "series": "bound"
+    },
+    "cal-00": {
+      "groups": [],
+      "id": "cal-00",
+      "model": "qwen",
+      "pool": 148,
+      "series": "cal"
+    },
+    "cal-01": {
+      "groups": [],
+      "id": "cal-01",
+      "model": "qwen",
+      "pool": 148,
+      "series": "cal"
+    },
+    "cal-02": {
+      "groups": [],
+      "id": "cal-02",
+      "model": "qwen",
+      "pool": 148,
+      "series": "cal"
+    },
+    "confirm-00": {
+      "byte": 161,
+      "groups": [
+        [
+          [
+            820,
+            "hold00",
+            "D16",
+            "820-hold00-D16",
+            "test"
+          ],
+          [
+            820,
+            "hold00",
+            "affinity",
+            "820-hold00-affinity",
+            "test"
+          ],
+          [
+            820,
+            "hold00",
+            "hard",
+            "820-hold00-hard",
+            "test"
+          ],
+          [
+            820,
+            "hold00",
+            "D18",
+            "820-hold00-D18",
+            "test"
+          ],
+          [
+            820,
+            "hold00",
+            "V18",
+            "820-hold00-V18",
+            "test"
+          ],
+          [
+            820,
+            "hold00",
+            "S18",
+            "820-hold00-S18",
+            "test"
+          ],
+          [
+            820,
+            "hold00",
+            "V",
+            "820-hold00-V",
+            "test"
+          ],
+          [
+            820,
+            "hold00",
+            "S16",
+            "820-hold00-S16",
+            "test"
+          ]
+        ]
+      ],
+      "id": "confirm-00",
+      "model": "qwen",
+      "pool": 148,
+      "positions": [
+        0,
+        7
+      ],
+      "series": "confirm"
+    },
+    "confirm-01": {
+      "byte": 13,
+      "groups": [
+        [
+          [
+            821,
+            "hold01",
+            "affinity",
+            "821-hold01-affinity",
+            "test"
+          ],
+          [
+            821,
+            "hold01",
+            "D16",
+            "821-hold01-D16",
+            "test"
+          ],
+          [
+            821,
+            "hold01",
+            "S18",
+            "821-hold01-S18",
+            "test"
+          ],
+          [
+            821,
+            "hold01",
+            "V",
+            "821-hold01-V",
+            "test"
+          ],
+          [
+            821,
+            "hold01",
+            "D18",
+            "821-hold01-D18",
+            "test"
+          ],
+          [
+            821,
+            "hold01",
+            "V18",
+            "821-hold01-V18",
+            "test"
+          ],
+          [
+            821,
+            "hold01",
+            "S16",
+            "821-hold01-S16",
+            "test"
+          ],
+          [
+            821,
+            "hold01",
+            "hard",
+            "821-hold01-hard",
+            "test"
+          ]
+        ]
+      ],
+      "id": "confirm-01",
+      "model": "qwen",
+      "pool": 148,
+      "positions": [
+        1,
+        6
+      ],
+      "series": "confirm"
+    },
+    "confirm-02": {
+      "byte": 131,
+      "groups": [
+        [
+          [
+            822,
+            "hold02",
+            "affinity",
+            "822-hold02-affinity",
+            "test"
+          ],
+          [
+            822,
+            "hold02",
+            "S18",
+            "822-hold02-S18",
+            "test"
+          ],
+          [
+            822,
+            "hold02",
+            "D16",
+            "822-hold02-D16",
+            "test"
+          ],
+          [
+            822,
+            "hold02",
+            "D18",
+            "822-hold02-D18",
+            "test"
+          ],
+          [
+            822,
+            "hold02",
+            "V18",
+            "822-hold02-V18",
+            "test"
+          ],
+          [
+            822,
+            "hold02",
+            "S16",
+            "822-hold02-S16",
+            "test"
+          ],
+          [
+            822,
+            "hold02",
+            "hard",
+            "822-hold02-hard",
+            "test"
+          ],
+          [
+            822,
+            "hold02",
+            "V",
+            "822-hold02-V",
+            "test"
+          ]
+        ]
+      ],
+      "id": "confirm-02",
+      "model": "qwen",
+      "pool": 148,
+      "positions": [
+        2,
+        5
+      ],
+      "series": "confirm"
+    },
+    "confirm-03": {
+      "byte": 102,
+      "groups": [
+        [
+          [
+            823,
+            "hold03",
+            "D18",
+            "823-hold03-D18",
+            "test"
+          ],
+          [
+            823,
+            "hold03",
+            "V",
+            "823-hold03-V",
+            "test"
+          ],
+          [
+            823,
+            "hold03",
+            "V18",
+            "823-hold03-V18",
+            "test"
+          ],
+          [
+            823,
+            "hold03",
+            "S16",
+            "823-hold03-S16",
+            "test"
+          ],
+          [
+            823,
+            "hold03",
+            "D16",
+            "823-hold03-D16",
+            "test"
+          ],
+          [
+            823,
+            "hold03",
+            "hard",
+            "823-hold03-hard",
+            "test"
+          ],
+          [
+            823,
+            "hold03",
+            "S18",
+            "823-hold03-S18",
+            "test"
+          ],
+          [
+            823,
+            "hold03",
+            "affinity",
+            "823-hold03-affinity",
+            "test"
+          ]
+        ]
+      ],
+      "id": "confirm-03",
+      "model": "qwen",
+      "pool": 148,
+      "positions": [
+        3,
+        4
+      ],
+      "series": "confirm"
+    },
+    "confirm-04": {
+      "byte": 248,
+      "groups": [
+        [
+          [
+            824,
+            "hold04",
+            "S16",
+            "824-hold04-S16",
+            "test"
+          ],
+          [
+            824,
+            "hold04",
+            "V18",
+            "824-hold04-V18",
+            "test"
+          ],
+          [
+            824,
+            "hold04",
+            "hard",
+            "824-hold04-hard",
+            "test"
+          ],
+          [
+            824,
+            "hold04",
+            "V",
+            "824-hold04-V",
+            "test"
+          ],
+          [
+            824,
+            "hold04",
+            "S18",
+            "824-hold04-S18",
+            "test"
+          ],
+          [
+            824,
+            "hold04",
+            "D18",
+            "824-hold04-D18",
+            "test"
+          ],
+          [
+            824,
+            "hold04",
+            "affinity",
+            "824-hold04-affinity",
+            "test"
+          ],
+          [
+            824,
+            "hold04",
+            "D16",
+            "824-hold04-D16",
+            "test"
+          ]
+        ]
+      ],
+      "id": "confirm-04",
+      "model": "qwen",
+      "pool": 148,
+      "positions": [
+        0,
+        7
+      ],
+      "series": "confirm"
+    },
+    "confirm-05": {
+      "byte": 174,
+      "groups": [
+        [
+          [
+            825,
+            "hold05",
+            "V",
+            "825-hold05-V",
+            "test"
+          ],
+          [
+            825,
+            "hold05",
+            "S16",
+            "825-hold05-S16",
+            "test"
+          ],
+          [
+            825,
+            "hold05",
+            "D18",
+            "825-hold05-D18",
+            "test"
+          ],
+          [
+            825,
+            "hold05",
+            "affinity",
+            "825-hold05-affinity",
+            "test"
+          ],
+          [
+            825,
+            "hold05",
+            "S18",
+            "825-hold05-S18",
+            "test"
+          ],
+          [
+            825,
+            "hold05",
+            "hard",
+            "825-hold05-hard",
+            "test"
+          ],
+          [
+            825,
+            "hold05",
+            "D16",
+            "825-hold05-D16",
+            "test"
+          ],
+          [
+            825,
+            "hold05",
+            "V18",
+            "825-hold05-V18",
+            "test"
+          ]
+        ]
+      ],
+      "id": "confirm-05",
+      "model": "qwen",
+      "pool": 148,
+      "positions": [
+        1,
+        6
+      ],
+      "series": "confirm"
+    },
+    "confirm-06": {
+      "byte": 145,
+      "groups": [
+        [
+          [
+            826,
+            "hold06",
+            "V18",
+            "826-hold06-V18",
+            "test"
+          ],
+          [
+            826,
+            "hold06",
+            "affinity",
+            "826-hold06-affinity",
+            "test"
+          ],
+          [
+            826,
+            "hold06",
+            "D16",
+            "826-hold06-D16",
+            "test"
+          ],
+          [
+            826,
+            "hold06",
+            "V",
+            "826-hold06-V",
+            "test"
+          ],
+          [
+            826,
+            "hold06",
+            "S18",
+            "826-hold06-S18",
+            "test"
+          ],
+          [
+            826,
+            "hold06",
+            "S16",
+            "826-hold06-S16",
+            "test"
+          ],
+          [
+            826,
+            "hold06",
+            "hard",
+            "826-hold06-hard",
+            "test"
+          ],
+          [
+            826,
+            "hold06",
+            "D18",
+            "826-hold06-D18",
+            "test"
+          ]
+        ]
+      ],
+      "id": "confirm-06",
+      "model": "qwen",
+      "pool": 148,
+      "positions": [
+        2,
+        5
+      ],
+      "series": "confirm"
+    },
+    "confirm-07": {
+      "byte": 194,
+      "groups": [
+        [
+          [
+            827,
+            "hold07",
+            "S18",
+            "827-hold07-S18",
+            "test"
+          ],
+          [
+            827,
+            "hold07",
+            "D18",
+            "827-hold07-D18",
+            "test"
+          ],
+          [
+            827,
+            "hold07",
+            "hard",
+            "827-hold07-hard",
+            "test"
+          ],
+          [
+            827,
+            "hold07",
+            "S16",
+            "827-hold07-S16",
+            "test"
+          ],
+          [
+            827,
+            "hold07",
+            "D16",
+            "827-hold07-D16",
+            "test"
+          ],
+          [
+            827,
+            "hold07",
+            "V18",
+            "827-hold07-V18",
+            "test"
+          ],
+          [
+            827,
+            "hold07",
+            "affinity",
+            "827-hold07-affinity",
+            "test"
+          ],
+          [
+            827,
+            "hold07",
+            "V",
+            "827-hold07-V",
+            "test"
+          ]
+        ]
+      ],
+      "id": "confirm-07",
+      "model": "qwen",
+      "pool": 148,
+      "positions": [
+        3,
+        4
+      ],
+      "series": "confirm"
+    },
+    "confirm-08": {
+      "byte": 132,
+      "groups": [
+        [
+          [
+            828,
+            "hold08",
+            "S16",
+            "828-hold08-S16",
+            "test"
+          ],
+          [
+            828,
+            "hold08",
+            "affinity",
+            "828-hold08-affinity",
+            "test"
+          ],
+          [
+            828,
+            "hold08",
+            "S18",
+            "828-hold08-S18",
+            "test"
+          ],
+          [
+            828,
+            "hold08",
+            "hard",
+            "828-hold08-hard",
+            "test"
+          ],
+          [
+            828,
+            "hold08",
+            "D18",
+            "828-hold08-D18",
+            "test"
+          ],
+          [
+            828,
+            "hold08",
+            "V",
+            "828-hold08-V",
+            "test"
+          ],
+          [
+            828,
+            "hold08",
+            "V18",
+            "828-hold08-V18",
+            "test"
+          ],
+          [
+            828,
+            "hold08",
+            "D16",
+            "828-hold08-D16",
+            "test"
+          ]
+        ]
+      ],
+      "id": "confirm-08",
+      "model": "qwen",
+      "pool": 148,
+      "positions": [
+        0,
+        7
+      ],
+      "series": "confirm"
+    },
+    "confirm-09": {
+      "byte": 186,
+      "groups": [
+        [
+          [
+            829,
+            "hold09",
+            "V18",
+            "829-hold09-V18",
+            "test"
+          ],
+          [
+            829,
+            "hold09",
+            "S16",
+            "829-hold09-S16",
+            "test"
+          ],
+          [
+            829,
+            "hold09",
+            "S18",
+            "829-hold09-S18",
+            "test"
+          ],
+          [
+            829,
+            "hold09",
+            "D18",
+            "829-hold09-D18",
+            "test"
+          ],
+          [
+            829,
+            "hold09",
+            "affinity",
+            "829-hold09-affinity",
+            "test"
+          ],
+          [
+            829,
+            "hold09",
+            "V",
+            "829-hold09-V",
+            "test"
+          ],
+          [
+            829,
+            "hold09",
+            "D16",
+            "829-hold09-D16",
+            "test"
+          ],
+          [
+            829,
+            "hold09",
+            "hard",
+            "829-hold09-hard",
+            "test"
+          ]
+        ]
+      ],
+      "id": "confirm-09",
+      "model": "qwen",
+      "pool": 148,
+      "positions": [
+        1,
+        6
+      ],
+      "series": "confirm"
+    },
+    "confirm-10": {
+      "byte": 138,
+      "groups": [
+        [
+          [
+            830,
+            "hold10",
+            "hard",
+            "830-hold10-hard",
+            "test"
+          ],
+          [
+            830,
+            "hold10",
+            "affinity",
+            "830-hold10-affinity",
+            "test"
+          ],
+          [
+            830,
+            "hold10",
+            "S16",
+            "830-hold10-S16",
+            "test"
+          ],
+          [
+            830,
+            "hold10",
+            "D18",
+            "830-hold10-D18",
+            "test"
+          ],
+          [
+            830,
+            "hold10",
+            "S18",
+            "830-hold10-S18",
+            "test"
+          ],
+          [
+            830,
+            "hold10",
+            "D16",
+            "830-hold10-D16",
+            "test"
+          ],
+          [
+            830,
+            "hold10",
+            "V",
+            "830-hold10-V",
+            "test"
+          ],
+          [
+            830,
+            "hold10",
+            "V18",
+            "830-hold10-V18",
+            "test"
+          ]
+        ]
+      ],
+      "id": "confirm-10",
+      "model": "qwen",
+      "pool": 148,
+      "positions": [
+        2,
+        5
+      ],
+      "series": "confirm"
+    },
+    "confirm-11": {
+      "byte": 50,
+      "groups": [
+        [
+          [
+            831,
+            "hold11",
+            "V18",
+            "831-hold11-V18",
+            "test"
+          ],
+          [
+            831,
+            "hold11",
+            "S18",
+            "831-hold11-S18",
+            "test"
+          ],
+          [
+            831,
+            "hold11",
+            "affinity",
+            "831-hold11-affinity",
+            "test"
+          ],
+          [
+            831,
+            "hold11",
+            "S16",
+            "831-hold11-S16",
+            "test"
+          ],
+          [
+            831,
+            "hold11",
+            "D16",
+            "831-hold11-D16",
+            "test"
+          ],
+          [
+            831,
+            "hold11",
+            "V",
+            "831-hold11-V",
+            "test"
+          ],
+          [
+            831,
+            "hold11",
+            "D18",
+            "831-hold11-D18",
+            "test"
+          ],
+          [
+            831,
+            "hold11",
+            "hard",
+            "831-hold11-hard",
+            "test"
+          ]
+        ]
+      ],
+      "id": "confirm-11",
+      "model": "qwen",
+      "pool": 148,
+      "positions": [
+        3,
+        4
+      ],
+      "series": "confirm"
+    },
+    "dev-00": {
+      "groups": [
+        [
+          [
+            810,
+            "fixed0",
+            "S16",
+            "810-fixed0-S16",
+            "test"
+          ],
+          [
+            810,
+            "fixed0",
+            "D16",
+            "810-fixed0-D16",
+            "test"
+          ],
+          [
+            810,
+            "fixed0",
+            "S18",
+            "810-fixed0-S18",
+            "test"
+          ],
+          [
+            810,
+            "fixed0",
+            "D18",
+            "810-fixed0-D18",
+            "test"
+          ],
+          [
+            810,
+            "fixed0",
+            "V",
+            "810-fixed0-V",
+            "test"
+          ],
+          [
+            810,
+            "fixed0",
+            "V18",
+            "810-fixed0-V18",
+            "test"
+          ],
+          [
+            810,
+            "fixed0",
+            "hard",
+            "810-fixed0-hard",
+            "test"
+          ],
+          [
+            810,
+            "fixed0",
+            "affinity",
+            "810-fixed0-affinity",
+            "test"
+          ]
+        ],
+        [
+          [
+            810,
+            "rotate0",
+            "D16",
+            "810-rotate0-D16",
+            "test"
+          ],
+          [
+            810,
+            "rotate0",
+            "S18",
+            "810-rotate0-S18",
+            "test"
+          ],
+          [
+            810,
+            "rotate0",
+            "D18",
+            "810-rotate0-D18",
+            "test"
+          ],
+          [
+            810,
+            "rotate0",
+            "V",
+            "810-rotate0-V",
+            "test"
+          ],
+          [
+            810,
+            "rotate0",
+            "V18",
+            "810-rotate0-V18",
+            "test"
+          ],
+          [
+            810,
+            "rotate0",
+            "hard",
+            "810-rotate0-hard",
+            "test"
+          ],
+          [
+            810,
+            "rotate0",
+            "affinity",
+            "810-rotate0-affinity",
+            "test"
+          ],
+          [
+            810,
+            "rotate0",
+            "S16",
+            "810-rotate0-S16",
+            "test"
+          ]
+        ]
+      ],
+      "id": "dev-00",
+      "model": "qwen",
+      "pool": 148,
+      "series": "dev"
+    },
+    "dev-01": {
+      "groups": [
+        [
+          [
+            811,
+            "fixed1",
+            "D16",
+            "811-fixed1-D16",
+            "test"
+          ],
+          [
+            811,
+            "fixed1",
+            "S18",
+            "811-fixed1-S18",
+            "test"
+          ],
+          [
+            811,
+            "fixed1",
+            "D18",
+            "811-fixed1-D18",
+            "test"
+          ],
+          [
+            811,
+            "fixed1",
+            "V",
+            "811-fixed1-V",
+            "test"
+          ],
+          [
+            811,
+            "fixed1",
+            "V18",
+            "811-fixed1-V18",
+            "test"
+          ],
+          [
+            811,
+            "fixed1",
+            "hard",
+            "811-fixed1-hard",
+            "test"
+          ],
+          [
+            811,
+            "fixed1",
+            "affinity",
+            "811-fixed1-affinity",
+            "test"
+          ],
+          [
+            811,
+            "fixed1",
+            "S16",
+            "811-fixed1-S16",
+            "test"
+          ]
+        ],
+        [
+          [
+            811,
+            "rotate1",
+            "S18",
+            "811-rotate1-S18",
+            "test"
+          ],
+          [
+            811,
+            "rotate1",
+            "D18",
+            "811-rotate1-D18",
+            "test"
+          ],
+          [
+            811,
+            "rotate1",
+            "V",
+            "811-rotate1-V",
+            "test"
+          ],
+          [
+            811,
+            "rotate1",
+            "V18",
+            "811-rotate1-V18",
+            "test"
+          ],
+          [
+            811,
+            "rotate1",
+            "hard",
+            "811-rotate1-hard",
+            "test"
+          ],
+          [
+            811,
+            "rotate1",
+            "affinity",
+            "811-rotate1-affinity",
+            "test"
+          ],
+          [
+            811,
+            "rotate1",
+            "S16",
+            "811-rotate1-S16",
+            "test"
+          ],
+          [
+            811,
+            "rotate1",
+            "D16",
+            "811-rotate1-D16",
+            "test"
+          ]
+        ]
+      ],
+      "id": "dev-01",
+      "model": "qwen",
+      "pool": 148,
+      "series": "dev"
+    },
+    "dev-02": {
+      "groups": [
+        [
+          [
+            812,
+            "rotate2",
+            "D16",
+            "812-rotate2-D16",
+            "test"
+          ],
+          [
+            812,
+            "rotate2",
+            "S16",
+            "812-rotate2-S16",
+            "test"
+          ],
+          [
+            812,
+            "rotate2",
+            "affinity",
+            "812-rotate2-affinity",
+            "test"
+          ],
+          [
+            812,
+            "rotate2",
+            "hard",
+            "812-rotate2-hard",
+            "test"
+          ],
+          [
+            812,
+            "rotate2",
+            "V18",
+            "812-rotate2-V18",
+            "test"
+          ],
+          [
+            812,
+            "rotate2",
+            "V",
+            "812-rotate2-V",
+            "test"
+          ],
+          [
+            812,
+            "rotate2",
+            "D18",
+            "812-rotate2-D18",
+            "test"
+          ],
+          [
+            812,
+            "rotate2",
+            "S18",
+            "812-rotate2-S18",
+            "test"
+          ]
+        ],
+        [
+          [
+            812,
+            "fixed2",
+            "S16",
+            "812-fixed2-S16",
+            "test"
+          ],
+          [
+            812,
+            "fixed2",
+            "affinity",
+            "812-fixed2-affinity",
+            "test"
+          ],
+          [
+            812,
+            "fixed2",
+            "hard",
+            "812-fixed2-hard",
+            "test"
+          ],
+          [
+            812,
+            "fixed2",
+            "V18",
+            "812-fixed2-V18",
+            "test"
+          ],
+          [
+            812,
+            "fixed2",
+            "V",
+            "812-fixed2-V",
+            "test"
+          ],
+          [
+            812,
+            "fixed2",
+            "D18",
+            "812-fixed2-D18",
+            "test"
+          ],
+          [
+            812,
+            "fixed2",
+            "S18",
+            "812-fixed2-S18",
+            "test"
+          ],
+          [
+            812,
+            "fixed2",
+            "D16",
+            "812-fixed2-D16",
+            "test"
+          ]
+        ]
+      ],
+      "id": "dev-02",
+      "model": "qwen",
+      "pool": 148,
+      "series": "dev"
+    },
+    "dev-03": {
+      "groups": [
+        [
+          [
+            813,
+            "rotate3",
+            "S16",
+            "813-rotate3-S16",
+            "test"
+          ],
+          [
+            813,
+            "rotate3",
+            "affinity",
+            "813-rotate3-affinity",
+            "test"
+          ],
+          [
+            813,
+            "rotate3",
+            "hard",
+            "813-rotate3-hard",
+            "test"
+          ],
+          [
+            813,
+            "rotate3",
+            "V18",
+            "813-rotate3-V18",
+            "test"
+          ],
+          [
+            813,
+            "rotate3",
+            "V",
+            "813-rotate3-V",
+            "test"
+          ],
+          [
+            813,
+            "rotate3",
+            "D18",
+            "813-rotate3-D18",
+            "test"
+          ],
+          [
+            813,
+            "rotate3",
+            "S18",
+            "813-rotate3-S18",
+            "test"
+          ],
+          [
+            813,
+            "rotate3",
+            "D16",
+            "813-rotate3-D16",
+            "test"
+          ]
+        ],
+        [
+          [
+            813,
+            "fixed3",
+            "affinity",
+            "813-fixed3-affinity",
+            "test"
+          ],
+          [
+            813,
+            "fixed3",
+            "hard",
+            "813-fixed3-hard",
+            "test"
+          ],
+          [
+            813,
+            "fixed3",
+            "V18",
+            "813-fixed3-V18",
+            "test"
+          ],
+          [
+            813,
+            "fixed3",
+            "V",
+            "813-fixed3-V",
+            "test"
+          ],
+          [
+            813,
+            "fixed3",
+            "D18",
+            "813-fixed3-D18",
+            "test"
+          ],
+          [
+            813,
+            "fixed3",
+            "S18",
+            "813-fixed3-S18",
+            "test"
+          ],
+          [
+            813,
+            "fixed3",
+            "D16",
+            "813-fixed3-D16",
+            "test"
+          ],
+          [
+            813,
+            "fixed3",
+            "S16",
+            "813-fixed3-S16",
+            "test"
+          ]
+        ]
+      ],
+      "id": "dev-03",
+      "model": "qwen",
+      "pool": 148,
+      "series": "dev"
+    },
+    "p4-00": {
+      "groups": [
+        [
+          [
+            850,
+            "p8_o_0",
+            "affinity",
+            "850-p8_o_0-affinity",
+            "test"
+          ]
+        ],
+        [
+          [
+            850,
+            "p8_n1_1",
+            "affinity",
+            "850-p8_n1_1-affinity",
+            "test"
+          ]
+        ],
+        [
+          [
+            850,
+            "p8_n1_2",
+            "affinity",
+            "850-p8_n1_2-affinity",
+            "test"
+          ]
+        ],
+        [
+          [
+            850,
+            "p8_n1_3",
+            "affinity",
+            "850-p8_n1_3-affinity",
+            "test"
+          ]
+        ],
+        [
+          [
+            850,
+            "p8_n1_0",
+            "affinity",
+            "850-p8_n1_0-affinity",
+            "test"
+          ]
+        ]
+      ],
+      "id": "p4-00",
+      "model": "qwen",
+      "pool": 148,
+      "series": "p4"
+    },
+    "p4-01": {
+      "groups": [
+        [
+          [
+            851,
+            "p8_n2_1",
+            "affinity",
+            "851-p8_n2_1-affinity",
+            "test"
+          ]
+        ],
+        [
+          [
+            851,
+            "p8_n2_0",
+            "affinity",
+            "851-p8_n2_0-affinity",
+            "test"
+          ]
+        ],
+        [
+          [
+            851,
+            "p8_n2_3",
+            "affinity",
+            "851-p8_n2_3-affinity",
+            "test"
+          ]
+        ],
+        [
+          [
+            851,
+            "p8_o_1",
+            "affinity",
+            "851-p8_o_1-affinity",
+            "test"
+          ]
+        ],
+        [
+          [
+            851,
+            "p8_n2_2",
+            "affinity",
+            "851-p8_n2_2-affinity",
+            "test"
+          ]
+        ]
+      ],
+      "id": "p4-01",
+      "model": "qwen",
+      "pool": 148,
+      "series": "p4"
+    },
+    "p4-02": {
+      "groups": [
+        [
+          [
+            852,
+            "p8_n3_3",
+            "affinity",
+            "852-p8_n3_3-affinity",
+            "test"
+          ]
+        ],
+        [
+          [
+            852,
+            "p8_o_2",
+            "affinity",
+            "852-p8_o_2-affinity",
+            "test"
+          ]
+        ],
+        [
+          [
+            852,
+            "p8_n3_0",
+            "affinity",
+            "852-p8_n3_0-affinity",
+            "test"
+          ]
+        ],
+        [
+          [
+            852,
+            "p8_n3_2",
+            "affinity",
+            "852-p8_n3_2-affinity",
+            "test"
+          ]
+        ],
+        [
+          [
+            852,
+            "p8_n3_1",
+            "affinity",
+            "852-p8_n3_1-affinity",
+            "test"
+          ]
+        ]
+      ],
+      "id": "p4-02",
+      "model": "qwen",
+      "pool": 148,
+      "series": "p4"
+    },
+    "p4-03": {
+      "groups": [
+        [
+          [
+            853,
+            "p8_n4_2",
+            "affinity",
+            "853-p8_n4_2-affinity",
+            "test"
+          ]
+        ],
+        [
+          [
+            853,
+            "p8_n4_3",
+            "affinity",
+            "853-p8_n4_3-affinity",
+            "test"
+          ]
+        ],
+        [
+          [
+            853,
+            "p8_n4_1",
+            "affinity",
+            "853-p8_n4_1-affinity",
+            "test"
+          ]
+        ],
+        [
+          [
+            853,
+            "p8_n4_0",
+            "affinity",
+            "853-p8_n4_0-affinity",
+            "test"
+          ]
+        ],
+        [
+          [
+            853,
+            "p8_o_3",
+            "affinity",
+            "853-p8_o_3-affinity",
+            "test"
+          ]
+        ]
+      ],
+      "id": "p4-03",
+      "model": "qwen",
+      "pool": 148,
+      "series": "p4"
+    }
+  },
+  "loads": {
+    "b464_0": {
+      "budget": 2048,
+      "calls": 16,
+      "input": 4096
+    },
+    "b464_1": {
+      "budget": 2048,
+      "calls": 16,
+      "input": 4096
+    },
+    "b464_2": {
+      "budget": 2048,
+      "calls": 16,
+      "input": 4096
+    },
+    "b464_3": {
+      "budget": 2048,
+      "calls": 16,
+      "input": 4096
+    },
+    "b496_0": {
+      "budget": 2048,
+      "calls": 16,
+      "input": 4096
+    },
+    "b496_1": {
+      "budget": 2048,
+      "calls": 16,
+      "input": 4096
+    },
+    "b496_2": {
+      "budget": 2048,
+      "calls": 16,
+      "input": 4096
+    },
+    "b496_3": {
+      "budget": 2048,
+      "calls": 16,
+      "input": 4096
+    },
+    "c4_0": {
+      "budget": 2048,
+      "calls": 16,
+      "input": 4096
+    },
+    "c4_1": {
+      "budget": 2048,
+      "calls": 16,
+      "input": 4096
+    },
+    "c4_2": {
+      "budget": 2048,
+      "calls": 16,
+      "input": 4096
+    },
+    "c4_3": {
+      "budget": 2048,
+      "calls": 16,
+      "input": 4096
+    },
+    "fixed0": {
+      "budget": 2048,
+      "calls": 16,
+      "input": 4096
+    },
+    "fixed1": {
+      "budget": 2048,
+      "calls": 16,
+      "input": 4096
+    },
+    "fixed2": {
+      "budget": 2048,
+      "calls": 16,
+      "input": 4096
+    },
+    "fixed3": {
+      "budget": 2048,
+      "calls": 16,
+      "input": 4096
+    },
+    "four": {
+      "budget": 2048,
+      "calls": 16,
+      "input": 16384
+    },
+    "hold00": {
+      "budget": 2048,
+      "calls": 16,
+      "input": 4096
+    },
+    "hold01": {
+      "budget": 2048,
+      "calls": 16,
+      "input": 4096
+    },
+    "hold02": {
+      "budget": 2048,
+      "calls": 16,
+      "input": 4096
+    },
+    "hold03": {
+      "budget": 2048,
+      "calls": 16,
+      "input": 4096
+    },
+    "hold04": {
+      "budget": 2048,
+      "calls": 16,
+      "input": 4096
+    },
+    "hold05": {
+      "budget": 2048,
+      "calls": 16,
+      "input": 4096
+    },
+    "hold06": {
+      "budget": 2048,
+      "calls": 16,
+      "input": 4096
+    },
+    "hold07": {
+      "budget": 2048,
+      "calls": 16,
+      "input": 4096
+    },
+    "hold08": {
+      "budget": 2048,
+      "calls": 16,
+      "input": 4096
+    },
+    "hold09": {
+      "budget": 2048,
+      "calls": 16,
+      "input": 4096
+    },
+    "hold10": {
+      "budget": 2048,
+      "calls": 16,
+      "input": 4096
+    },
+    "hold11": {
+      "budget": 2048,
+      "calls": 16,
+      "input": 4096
+    },
+    "long_tool": {
+      "budget": 2048,
+      "calls": 16,
+      "input": 4096
+    },
+    "p8_n1_0": {
+      "budget": 3072,
+      "calls": 16,
+      "input": 4096
+    },
+    "p8_n1_1": {
+      "budget": 3072,
+      "calls": 16,
+      "input": 4096
+    },
+    "p8_n1_2": {
+      "budget": 3072,
+      "calls": 16,
+      "input": 4096
+    },
+    "p8_n1_3": {
+      "budget": 3072,
+      "calls": 16,
+      "input": 4096
+    },
+    "p8_n2_0": {
+      "budget": 3072,
+      "calls": 16,
+      "input": 4096
+    },
+    "p8_n2_1": {
+      "budget": 3072,
+      "calls": 16,
+      "input": 4096
+    },
+    "p8_n2_2": {
+      "budget": 3072,
+      "calls": 16,
+      "input": 4096
+    },
+    "p8_n2_3": {
+      "budget": 3072,
+      "calls": 16,
+      "input": 4096
+    },
+    "p8_n3_0": {
+      "budget": 3072,
+      "calls": 16,
+      "input": 4096
+    },
+    "p8_n3_1": {
+      "budget": 3072,
+      "calls": 16,
+      "input": 4096
+    },
+    "p8_n3_2": {
+      "budget": 3072,
+      "calls": 16,
+      "input": 4096
+    },
+    "p8_n3_3": {
+      "budget": 3072,
+      "calls": 16,
+      "input": 4096
+    },
+    "p8_n4_0": {
+      "budget": 3072,
+      "calls": 16,
+      "input": 4096
+    },
+    "p8_n4_1": {
+      "budget": 3072,
+      "calls": 16,
+      "input": 4096
+    },
+    "p8_n4_2": {
+      "budget": 3072,
+      "calls": 16,
+      "input": 4096
+    },
+    "p8_n4_3": {
+      "budget": 3072,
+      "calls": 16,
+      "input": 4096
+    },
+    "p8_o_0": {
+      "budget": 3072,
+      "calls": 16,
+      "input": 4096
+    },
+    "p8_o_1": {
+      "budget": 3072,
+      "calls": 16,
+      "input": 4096
+    },
+    "p8_o_2": {
+      "budget": 3072,
+      "calls": 16,
+      "input": 4096
+    },
+    "p8_o_3": {
+      "budget": 3072,
+      "calls": 16,
+      "input": 4096
+    },
+    "partial7": {
+      "budget": 2048,
+      "calls": 16,
+      "input": 4096
+    },
+    "pool152_0": {
+      "budget": 2048,
+      "calls": 16,
+      "input": 4096
+    },
+    "pool152_1": {
+      "budget": 2048,
+      "calls": 16,
+      "input": 4096
+    },
+    "pool152_2": {
+      "budget": 2048,
+      "calls": 16,
+      "input": 4096
+    },
+    "pool152_3": {
+      "budget": 2048,
+      "calls": 16,
+      "input": 4096
+    },
+    "rotate0": {
+      "budget": 2048,
+      "calls": 16,
+      "input": 4096
+    },
+    "rotate1": {
+      "budget": 2048,
+      "calls": 16,
+      "input": 4096
+    },
+    "rotate2": {
+      "budget": 2048,
+      "calls": 16,
+      "input": 4096
+    },
+    "rotate3": {
+      "budget": 2048,
+      "calls": 16,
+      "input": 4096
+    }
+  },
+  "lottery": {
+    "at": "2026-12-29T18:31:47.247675+00:00",
+    "bytes": [
+      161,
+      13,
+      131,
+      102,
+      248,
+      174,
+      145,
+      194,
+      132,
+      186,
+      138,
+      50
+    ],
+    "even": "SD",
+    "generator": "os.urandom(12)",
+    "odd": "DS",
+    "other_seed": 830010
+  },
+  "models": {
+    "qwen": {
+      "files": {
+        "config.json": "18e18afcaccafade98daf13a54092927904649e1dd4eba8299ab717d5d94ff45",
+        "model.safetensors": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe",
+        "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+        "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583"
+      },
+      "name": "Qwen2.5-0.5B-Instruct",
+      "pool": 148,
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "shape": [
+        2048,
+        16,
+        2048
+      ]
+    }
+  },
+  "old": "ce84f81a0e5cdd3daf14e50af8b63b766aa4c1688bbbf9e7e50401145bbcf0e5",
+  "packages": {
+    "nvidia-cuda-runtime-cu12": "12.8.90",
+    "torch": "2.9.0",
+    "transformers": "4.57.3",
+    "vllm": "0.12.0"
+  },
+  "plans": {
+    "qwen": {
+      "b464_0": "62f87c3e771c0d1292d5ed153312764fc96a56aaa79dcb70a159f29b4cd445e8",
+      "b464_1": "ed1c6c96d5ea82415b81be6ea0ed0ba391cd6aea038de1e72ed79c79c56294a4",
+      "b464_2": "4631500c05960644583d89d134588ab6390c507701dc59d00820eafd6615fa6c",
+      "b464_3": "53cdd3b642b8f482356a335598ea81a2864afcb422e175152b3102ac159888ac",
+      "b496_0": "4415e5c143b9c817bca10984de8e81e513552dbadd8b4c8a1ad05151885c5e4b",
+      "b496_1": "e199439d1fd39eb902c093ef80dcd9d16423e019d9f9ec18f72d261761aae4ec",
+      "b496_2": "0ba2e77bfb3db6d31c9e71de9d654c44ff01ab9ad4ba0d710d77b43b1e8586c7",
+      "b496_3": "151d36f1edf14ecf09b15e358fafc7029feb2b95b9ea484d0a1436679183c525",
+      "c4_0": "baddf66ca3a75936a074115e8aff9b9872f46b0fee1eb3f698e065f3c3e7ab7d",
+      "c4_1": "e594e4d719ac45a5dcc8fe46e1b353de51744ea18bfb53304e854fe17aae0e55",
+      "c4_2": "cc07dc31f8af7c6dde5f20c18dd9be833dfef9a140a21fb25da286f21b596ef0",
+      "c4_3": "a3266256619a98ce80bda614a65d07584175892b588b997c8be7f73dded74fbf",
+      "fixed0": "baddf66ca3a75936a074115e8aff9b9872f46b0fee1eb3f698e065f3c3e7ab7d",
+      "fixed1": "e594e4d719ac45a5dcc8fe46e1b353de51744ea18bfb53304e854fe17aae0e55",
+      "fixed2": "cc07dc31f8af7c6dde5f20c18dd9be833dfef9a140a21fb25da286f21b596ef0",
+      "fixed3": "a3266256619a98ce80bda614a65d07584175892b588b997c8be7f73dded74fbf",
+      "four": "6bc7e7db6143896cac822b705bf69214725a6a06d18eaeddd6aeda1c105e970e",
+      "hold00": "101c55c3c1338889dbf1a47b47437aae9668fc093dd7a6f4b87bcd6909a7bfc3",
+      "hold01": "0cd1a018d758a3ef40ff0a0cdf6402a0758afd8cd7e21c0c3e66242a1acd955a",
+      "hold02": "29e6131aa8d9e20b477e2687055ddd45b7d608672137e05424ea9e1a435395ef",
+      "hold03": "850a84b80840964e09e48b22da22d97b85f8e4f4f6f44b031a7506cd6bb75672",
+      "hold04": "c39bff2c47d32b9995f4326d3560f4e792cf71038148026c5b60cd99d822900c",
+      "hold05": "5d1c4143f140e779e36225503f6597b3931040333ecf8cbad8b6582ed10368f6",
+      "hold06": "691d035dc5062ca2115f9ecf905961f8de242593eb4304ca7360400dba01d24e",
+      "hold07": "2ddb6b419f444886d077f4e31fab1a26c92b0d7201ed880e8d9f25469c905ee3",
+      "hold08": "a8d11514633aaeac30987b1948f03ff5d8e46675eeac5a6ca33494be780a7ea8",
+      "hold09": "c35f76066c04a0ecb13d1fe8d30cecdf32ae1bcb005802bf982921b8f8a1b060",
+      "hold10": "e811872372cdc371e33ed388c2f2b6e70df3237c35b52dedeb1c401215de28e0",
+      "hold11": "7de736e26e2552393da0347539bb1e1008e32d4cca619bc5988bad9f2024c4fe",
+      "long_tool": "d5b43b975b6ae02c22f27d49692d0c21104b55066273727f6fef54fdd59e6a40",
+      "p8_n1_0": "d08c11261a9dee29dcfa4a05601f5152c5cdfb7e2eb43a5833a3f58ee2dbc5da",
+      "p8_n1_1": "e2a04409cb9d77ed983ca987cbfa5827c1d4f0b58494e8f1c692f7761a8d623d",
+      "p8_n1_2": "68a2a3047909d36e0986f3d1347b1fb17808556057925c284499e831d4e0e904",
+      "p8_n1_3": "ce5717c2317f74f54ef73ecf568afbe2b4a0ed55f4354e7ef1d96b83ba019442",
+      "p8_n2_0": "77d3a6d846828d688f7143acce784f6dd80905159f82e0577332da472e9e1698",
+      "p8_n2_1": "db728fcdb02fb79fda0c5891f7c157754472986e267db98071cf8474dfcda5f9",
+      "p8_n2_2": "61577bfe130c5caea6f8dcf109db59cd282974f8787cd23d8e0c13d4f2ad1e56",
+      "p8_n2_3": "b0646c13e3bc9dc1d94c10f9a3bcc1259362cfa7f2205fe0e0a7e36de6c6def1",
+      "p8_n3_0": "71891a2e1d09705a9edc4967147ecb51a2fbfc8d143f7ac59994d5beb418ee9e",
+      "p8_n3_1": "3669e0cb24871bc187107c2ee3f717b259ec8e5d54d7308ee2a051270463e335",
+      "p8_n3_2": "783dc771daf18fc451fedea35d490081bc7460c9f0a35336afaf42ff9edb6797",
+      "p8_n3_3": "cec1462814b1c421cf4c5e088fb7ce3eec2bc12b6ce2fb9581e40c0884516370",
+      "p8_n4_0": "ff3dc3f47b144d7f570fda01e4439481ea8f9d14638ecd18a4c7121234a91745",
+      "p8_n4_1": "8ce751e6477c047d94d418f70671f016fa0e081233b84f0d0d1b60bf9f295646",
+      "p8_n4_2": "8cd5a5ca8b9686693321ada14e74874c911654ecb1654bdd537375f53044b068",
+      "p8_n4_3": "058000c22bd00aa674cd7e31e40d0d16c810f1e28a1a2a089be2129e56a312a1",
+      "p8_o_0": "4439e1e9c1055299a51153f7038bd096a430e2c0d9d9ee97419801d34214257f",
+      "p8_o_1": "95861ea77945224983c57d8473d15c4eab00fd43dc114a4228a7ea28444a2dcd",
+      "p8_o_2": "6380fd92e49f17f113ceeed36191f6fe513c69bf36d66d09b3f1ecd7e91cf8cd",
+      "p8_o_3": "3c7c053e5ef9feb64b0960ef0a9fe9ca020ab6364a7de81e77e7ba26aea959f6",
+      "partial7": "a6aa6f234adfb928c6470942de915aa4de2ebf3f2462883f9bdf9788375b3b52",
+      "pool152_0": "baddf66ca3a75936a074115e8aff9b9872f46b0fee1eb3f698e065f3c3e7ab7d",
+      "pool152_1": "e594e4d719ac45a5dcc8fe46e1b353de51744ea18bfb53304e854fe17aae0e55",
+      "pool152_2": "cc07dc31f8af7c6dde5f20c18dd9be833dfef9a140a21fb25da286f21b596ef0",
+      "pool152_3": "a3266256619a98ce80bda614a65d07584175892b588b997c8be7f73dded74fbf",
+      "rotate0": "c5060b83fcccaa834ec3348f47d8ba0f38c6fc21cbc1a039a3efde4a55f1899e",
+      "rotate1": "aa179c09b595dc6707dbdbb6240a9862117b529ebc5ff50949cd81cff8b60153",
+      "rotate2": "566d6eedf078e96695af5e70a313ff2a8c65c15b5677fa5bf813d51790fe441d",
+      "rotate3": "be8a0ef60b15d624e0820666a5ef76c11d3c3a88cfbffdb057189a89db7f286b"
+    }
+  },
+  "python": "3.12.3",
+  "sampling": {
+    "seed": 42,
+    "temperature": 0.8,
+    "top_p": 0.95
+  },
+  "sources": {
+    "configs/round8_questions.json": "2812f069d7bb819afd2db10d1ed544b9b60a1f7b8504482d50b8937a8a8f6ef4",
+    "data/round3/test.jsonl": "5263130a4a50242e929fb77e5e49f49fd52d5f6ee77ef44ddf2966d42c2d2dfd",
+    "data/round3/train.jsonl": "a8480866bf871ed292eb77ad21f8ea9e55f3b718ddc1e59143a2420a2910f5e3",
+    "data/round8/test.jsonl": "8f6e3792b04f920c20078ad50257d2e78b4142c0a5d59d8c84eb25bc7de9c2f8",
+    "docs/round8-feedback-method.md": "50b724ad2ef8152983bb2b1353d4274a45e5b3707190a7df14020a83d1165a32",
+    "docs/round8-protocol.md": "ac6d0e1b35db48b45063f37f47bfc5394c4b98ed6cce172d28820c4d765e8dd6",
+    "experiments/round5/formal/qwen-main/manifest.json": "2a37a6e964ba6475212e2e0d9f19368fa0037f2086911171a2098d9ee878712b",
+    "experiments/round7/frozen/lock.json": "e6d864795e0c83f5715a6c451348b99bae6ee5e1efc7dd7d00fbfa55eae930ec",
+    "experiments/round7/frozen/qwen.json.gz": "ae7fbdf61aa6a4f1e4499eadaf76d1459fd637e8e68a5f09ca180a79211a6fd9",
+    "experiments/round8/errata/correction.svg": "21bf2fa9290a47e55d36b9015fbcee355446471b6f074b29d5179b884bb59e34",
+    "experiments/round8/errata/decisions.csv.gz": "d864925649c1a97a499d2b674a08af8377f9834094e23ed41329c2dbbf6e81a6",
+    "experiments/round8/errata/eligibility.csv": "a388dd86a2b863730d78174ae1bf70ead624c95fac818fea87f70cc927aae821",
+    "experiments/round8/errata/feedback.csv": "68837b14640bcd629a21390ba3d33c1c80fc2f1c20e18a0107ece36036fbc7f8",
+    "experiments/round8/errata/feedback_pairs.csv": "a52113e38419b5147cf1d5ee2191a38fdaff12c747a4c0a7efe93223d07b8833",
+    "experiments/round8/errata/gates.csv": "baa57d5d7c710fca64ec3f1351d7ed81453292b9cc45673786fd47b350c837cb",
+    "experiments/round8/errata/interventions.csv": "90512711cf9265640e438157170cc66a6608c67ef4c21e3da2859feb64acf814",
+    "experiments/round8/errata/joint.csv": "ab4dced18144f145441d750ef0e22faa84e01fb5e38b537fd640bdf7fa4993b7",
+    "experiments/round8/errata/labels.csv": "5103e21d92f9ef6eafd783d85ccfddddd6420c42580e8e3e589e3fc36d6e87d8",
+    "experiments/round8/errata/legacy_L.csv": "25f804025599a7078d37dfe7fe1a385f8cc0d532d2f7ac85adbd4e94678d5dd3",
+    "experiments/round8/errata/panels.csv": "01e03381b162c74753af45463756ba5e48d07e14e26ce7b1007fdf128057f3b4",
+    "experiments/round8/errata/predictions.csv": "bb03e2272195340148b9cda1facdba522b7401d91308ec4e7188c4ae5a6e20d4",
+    "experiments/round8/errata/sha256.txt": "f4a71065bc278dbdbeb3d7c14406faf46a5c3cb9201c3f02bd9c47f92ec2a0c7",
+    "experiments/round8/errata/sources.csv": "bb5cf8200ae98c73ae2d9df1488e378f93f2eb7c0d187178c51b3d1256b0fb89",
+    "experiments/round8/errata/summary.json": "700323808494b55790e757c40197b2adebb3a4a8375ae7181042bf648499ca09",
+    "experiments/round8/errata/time.csv": "ac42283e62a51212cb7025b20c462fe471679b2b3b8451d1264bdeedf15460a3",
+    "experiments/round8/errata/undefined.csv": "2220f53fbfc72f8054fe34943ad0a471920d8e3dc571f787ccecf05c1bb7ae28",
+    "experiments/round8/errata/windows.csv": "c8eb741fcae0f653616c0b6e08d3758c379f5c80a3c4f4961e8c8ca55b7daa8e",
+    "experiments/round8/errata/zero_wait.csv": "a0c65c05ada4ccc3840bcaea91919c4e629086fe0ecfd614f97a93ed4f7573ca",
+    "experiments/round8/offline/constructed.json": "468694630eaf735c6a940482b605910bb39512c48dec10cd71eb141a80c18717",
+    "experiments/round8/offline/fourth.csv": "3224cb3a5859ed28a6761aa5d1ad6ae12dda760af94c02af16271dcb651061da",
+    "experiments/round8/offline/original.json": "c355216a1c844b605c9503332b914db6cb80b311867c4a8e856859633303e615",
+    "experiments/round8/secondary/examples.csv": "37155fef9c436a494c34b6b628f526750b4e9e61792a0b573bd1c9a4776a7827",
+    "experiments/round8/secondary/p2_edges.csv": "8ec616144f68d2a9adf6b82f5ceff29fdb2d8a90a0d1d242eb022feea3f79cf8",
+    "experiments/round8/secondary/p2_open.csv": "3091fc1824f6a4be1f828c46581c6e19a245ea7f1a17f7b20c6bf6c34532a9a2",
+    "experiments/round8/secondary/p2_pairs.csv": "dba0e7ec2be666a67dfb08bb9a156b9b2ce0b7200868931ff4761572348bfd00",
+    "experiments/round8/secondary/p2_scan.csv": "e8049ff5cff7c34c456fdd73eb6e7d5fc2ab1c756a328f2bf51bd907c4ea75bc",
+    "experiments/round8/secondary/p3_calls.csv": "9de4cf452f8de432b18d4cc8149fb6186dfffe40bc30ec1e641b43e58d5e9e42",
+    "experiments/round8/secondary/p3_commitments.csv": "890a507c366a9502ee0754d25ce86a5df55417ea3d1d8dc90159ae0dab00b23d",
+    "experiments/round8/secondary/p3_controls.csv": "0c5ecc594d5673c4a747025bb60209c6a4663579ec6218da1b0dfb7dc954fc3f",
+    "experiments/round8/secondary/p3_decisions.csv": "a217a979cb6e78728f34c3a68198de6296cbae2b41ebfa39bc5cf6b0cbb548ec",
+    "experiments/round8/secondary/p3_first.csv": "51663e51826097453751395963b891ca35912bd6303de15b2739edf569ee0f45",
+    "experiments/round8/secondary/p3_opportunities.csv": "c7657af2d8a8a8830f2b0070d4ec99d2b8e9b892ffc74ce46743a491c1b0b70e",
+    "experiments/round8/secondary/p3_pairs.csv": "504c7c993f30f96c3b70524f4723700e70af529d6b91c4435fec1a7f35ad8469",
+    "experiments/round8/secondary/p3_plans.csv": "0ac94b4182e469941dd904333b45895b705102448912581d3368ade02cdc12bb",
+    "experiments/round8/secondary/p3_prefix.csv": "a580d620025eee0eedc95165b4457324b7c31127fe93e0c18ea886c8a0894dde",
+    "experiments/round8/secondary/p3_targets.csv": "587602eb0ece79357d0b2ff3a6cae8fd0cf5ae02f03050278fe9029f0a0e17c7",
+    "experiments/round8/secondary/sha256.txt": "13aa034e47a1d37566886695d6537475461e01fad485937e369a6279ff571c33",
+    "experiments/round8/secondary/summary.json": "5bd418cb671d9114728448d3f96377150248d2b4750d4b92597b368377bcaef3",
+    "experiments/round8/secondary/windows.csv": "9043794c966ac08a0ed555093b975dadb51cd4f3f4f2cce63811cb02282e2a73",
+    "rollout_bench/adaptive.py": "e3d0d009e644980305c50264cbb4aad33ebd4b04aeae0879c4f624a88840ac50",
+    "rollout_bench/admission.py": "289f6d00c081cc47e1cc93c7358ddb469ad4c2486b531d669a0e53547ac747d1",
+    "rollout_bench/affinity.py": "5ebfd1773a1b3ab413c7120569245908458275c7cf78eefe74e181fe35b4aff6",
+    "rollout_bench/archive5.py": "3058621e7b64907894f84f2db6737610d8e6c3f295283d6c511819a3958be824",
+    "rollout_bench/arrival5.py": "4fcf87e60a96d62d1e362a6cd710f74ecfc20bd1535ff1d9bebba97f03845967",
+    "rollout_bench/audit5.py": "ec7b0ef0c3c164fb8ae15632bb43e7b932895eba88b599ee465585ffc3d4ac54",
+    "rollout_bench/audit7.py": "9257947f9f33d59bb97c0abc33a3b6e975c0cf53338c63e9f80d25c36637d1aa",
+    "rollout_bench/audit8.py": "c692fec97cb4cf054d854ac50e132f664f1eef9d0b4c02ca5fe988fddbf48bac",
+    "rollout_bench/balanced.py": "e6cfba59b541a07b5d0196206c341eb64f23e6594a09b91f9db3e924043ea498",
+    "rollout_bench/bench.py": "6e8ecc344e05784903bff920260d00a000f6469450ecf4f579c74d152073d770",
+    "rollout_bench/branches7.py": "46f6b0b8e1d59068d41e0389372414830afbdc2f359d9a8af566fbfd8b244f87",
+    "rollout_bench/campaign7.py": "36ec19e0b831c4b4a26b72d238f4f505146d64340592b9216e914fe08cdef2dc",
+    "rollout_bench/choice8.py": "dc10493e430d8789605459222fd05696050a422dcb64f5c60f9f57753c59ad6d",
+    "rollout_bench/client.py": "2c1d8e2531e0d9c4801a10c7bf6a10ac9033a25b7c4bff95b8c0450619b4f4e7",
+    "rollout_bench/cohort.py": "1447a6e45ce17e737bd835fb503af4f9326c4b40337aa1ecd1f0fae36a899efe",
+    "rollout_bench/dispatch5.py": "2a4048e88a1185f79145b7db3678a49e0ebeead6b75b1ed7042eb8a78ab9b3e7",
+    "rollout_bench/dispatch8.py": "c8810439b05f2b3e9cdb08344b72b960a74cde6e8640cfce28899f8592612759",
+    "rollout_bench/engine6.py": "b0ead56689a7a1e3ebf8c50d428af44fda350b6f78a0c5ffb4931fb41a8ee402",
+    "rollout_bench/errata8.py": "3e598f9b544edf2f536058cebf5279b0c403340b1784cb7be29fed6186f2aef5",
+    "rollout_bench/feedback.py": "df6f0bc291a484100fbcab10e25becd9faca50e71529515349ffc9e1221e8af3",
+    "rollout_bench/feedback8.py": "c2c8e12dd8f2b6e31b94f325f780394e66b1cd1d35abe2a848ec96ed9ed9ef5b",
+    "rollout_bench/guard.py": "2f35d86378b0fc8fdf403d8bfdca4c1d260ddb74250578add7544179d54d34b7",
+    "rollout_bench/live_audit5.py": "908de25bb987998afe9bf9843f0bc5b05d1e82794e8afee72612322db1805e10",
+    "rollout_bench/loads6.py": "3ab51b598e82979b932e5556bc5fc09bd748238337bf592a14fd8f854816ed3d",
+    "rollout_bench/loads7.py": "cf67d7bbb8148915b5e90adf7464707c4a9e4bb16df3d01a4f71132084176f08",
+    "rollout_bench/local.py": "a2ae20817f8856aa6e3a7b316cd59e90c6073f3fb9aebfffb6af0351f2bb0ec1",
+    "rollout_bench/matrix8.py": "f96eb553038e45d61262c5a2336e89cfd11c0192d01ba7fd62c42e244552c8fc",
+    "rollout_bench/metrics7.py": "2a736c043dd3f766d64ccc39f203949486f85c501176429a14a9200cc3161d54",
+    "rollout_bench/metrics8.py": "9268f08b0a3083b1c735ab6d16b3568ffbd388312c3b5f0548c193db8c2d08c0",
+    "rollout_bench/offline7.py": "368e875d4632332e879927aa7768ca1c6acc077bca946405c2aa1e370a38d752",
+    "rollout_bench/offline8.py": "1468f787bb152bafd034442d6eacf133ecbdb1616ca332756dd38f4eaac9cd83",
+    "rollout_bench/pilot6.py": "d3c24a31d947a4de168d5b64369edbb4aaaee7946ea38d3ac4d0654e22af45a3",
+    "rollout_bench/plans5.py": "1ca65747c31e53106bdfdc5fcb60b3e716799cd1e456bdd934fcbe00a224f697",
+    "rollout_bench/probe5.py": "edd283fb6a0f82c829f359f405b14bec89df6d26f960427093d18841a1f564f5",
+    "rollout_bench/protect6.py": "5e18653f301ecb1302acbe06ee6e47acce1d036c0ae1cd0f192fdb12b9e7831d",
+    "rollout_bench/protection6.py": "4abc081f78b82de11432c684fd6268d89f0b7f4d3732152bef0c9ccdc0adba2f",
+    "rollout_bench/replay6.py": "02cf9deebe11256a5d3c295d968ff83723ec245bce166aff8af972bb7d4c99be",
+    "rollout_bench/roots6.py": "4eb6e0b3702a6558804bf339a0aa02778257945b5ec4dcfb4753db5763f9f9ca",
+    "rollout_bench/round3_audit.py": "7ebf08f87fe57992aaa1e0ce6c38f5423087f47f5b9e6587ab221924f62883c9",
+    "rollout_bench/round3_data.py": "0d0a2d7f3e44807336f7078bf5c3ccd6a2b6f5a16c7a80633b15b0eefb403320",
+    "rollout_bench/round3_probe.py": "91eb66081686ff73c50e289baf4d9e1e5eb73ab0256c4146f988275259b81fe5",
+    "rollout_bench/round3_stats.py": "5cc5bc38f0f7ca4d059231dc53fce67c050f574d5ff368d5768bafcbb2003b22",
+    "rollout_bench/round4_data.py": "3ec28aa579ebc91fbb27d9b7e9b0b839c2651656ea671760d3df3172ddde11cc",
+    "rollout_bench/round4_probe.py": "47c49a1c7282eacad5b49ed5fa749eaaed4af46f642197f32f50b174557a0a4a",
+    "rollout_bench/runner.py": "7033746fb2a59b343c329116705cf1d17cf8e5bf42d06ce9714ba18dfc20e691",
+    "rollout_bench/scheduler.py": "f86cd25257a707dd5abe7e5aa8a9e6b15ca6b944afb61209ad9e94c483b6f979",
+    "rollout_bench/secondary7.py": "dce841e01e7c3c903eb9fae1451f5e068e8e9d3843faf260823db89fdf1455c0",
+    "rollout_bench/secondary8.py": "1a314dd246e293e052682845c7c44774cc8bc5245b3bec388fe7d6d13423d113",
+    "rollout_bench/server8.py": "d45adacad4d69feed4bb6ee2705bb7b179533e7607b69bec2c94e6abf1098fec",
+    "rollout_bench/study3.py": "a910ed80a060c9b3eea58fcf0104ca5d4bb88e4e341e3e60fc5093dce355a287",
+    "rollout_bench/study4.py": "7d28a60cff34be9e8ea46867e90724a01b844be23bc9e077fb4332e287e10832",
+    "rollout_bench/study5.py": "f15cb4d1ac026dbf358dce8e3747daa7f0358eb6e7874290fc480c7b1e6b2997",
+    "rollout_bench/study6.py": "d32c00e76e731330707f00bf1f8717315fd7bff83aa241873bdf5586a3b4ba29",
+    "rollout_bench/study7.py": "56a72118e24e7a7a87d18a698291cdb1599fa7c6cbe3f797cc29c6278d061377",
+    "rollout_bench/study8.py": "39fe10b7101c402aee82ba45d2669e9f3ceaecccbf82d148401821e75d782e8e",
+    "rollout_bench/telemetry.py": "699511ac85837a5b3b307deccf75f7e717b721a0306f40574e418009667f4b48",
+    "rollout_bench/tide.py": "604e6a281c5a5d5ea3c718f09a3a4e62c2c1bca403e44e4a391a2413885ccd31",
+    "rollout_bench/unseen8.py": "6a554ce11e46b9af2ebe4d05934d81c4a5af7e03393a444c76d1ddc98444aacf",
+    "rollout_bench/wave.py": "ef51b98f1bafad7f888ac65c0915af329c6ad2302ee9428986b3fbf843f8ac2a",
+    "rollout_bench/workloads.py": "d17088c51c250931101cc9bd963b6585ba1e29f7360599a38fc71aa139bdd6b7",
+    "tests/test_choice8.py": "1a82ff8ad93a94ec73a5cb4910ca2f40da2d7d02ad30d8a8e190b0dd816f10c6",
+    "tests/test_feedback8.py": "368ae27f71515efb8f2df7e6a2d0e1392b8f6437a3629244ae5fd325a12d33ba"
+  }
+}

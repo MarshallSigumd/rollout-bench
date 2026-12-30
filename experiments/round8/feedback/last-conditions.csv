@@ -1,0 +1,9 @@
+﻿old,cell,format,step,trajectories,questions,unique_pairs,unique_id_pairs,numeric_cues,below_cap_cues,semantic_errors,semantic_errors_cued,eligible_questions,eligible,selected,gain,loss,format_gain,number_gain,ambiguous_gain,ambiguous,semantic_gain,semantic_loss,corrected_after_cue,first_reward,first_tokens,first_at_cap,first_stop_at_cap,first_disagreement,first_ambiguous,first_length,first_stop,first_unique_texts,last_reward,last_tokens,last_at_cap,last_stop_at_cap,last_disagreement,last_ambiguous,last_length,last_stop,last_unique_texts,first_informative,last_informative
+False,0,True,False,32,16,32,32,0,0,3,0,0,0,0,0,0,0,0,0,26,0,0,0,0,6091,31,0,0,26,31,1,32,0,6085,30,0,0,21,30,2,32,0,0
+False,1,True,True,32,16,32,32,0,0,0,0,0,0,0,0,0,0,0,0,30,0,0,0,0,6144,32,0,0,29,32,0,32,0,5875,27,1,0,25,26,6,32,0,0
+False,2,False,False,32,16,32,32,0,0,1,0,0,0,0,0,0,0,0,0,28,0,0,0,0,6097,30,0,0,28,30,2,32,0,5863,29,0,0,24,29,3,32,0,0
+False,3,False,True,32,16,32,32,0,0,2,0,0,0,0,0,0,0,0,0,30,0,0,0,0,6144,32,0,0,28,32,0,32,0,6049,30,2,0,24,28,4,32,0,0
+True,0,True,False,8,4,8,8,0,0,2,0,0,0,0,0,0,0,0,0,6,0,0,0,0,1536,8,0,0,5,8,0,8,0,1158,5,0,0,5,5,3,8,0,0
+True,1,True,True,8,4,8,8,0,0,2,0,0,0,0,0,0,0,0,0,6,0,0,0,0,1536,8,0,0,4,8,0,8,0,1190,5,0,0,5,5,3,8,0,0
+True,2,False,False,8,4,8,8,0,0,1,0,0,0,0,0,0,0,0,0,6,0,0,0,0,1534,7,0,0,4,7,1,8,0,1352,6,0,0,4,6,2,8,0,0
+True,3,False,True,8,4,8,8,0,0,2,0,0,0,0,0,0,0,0,0,6,0,0,0,0,1536,8,0,0,6,8,0,8,0,1371,7,0,0,5,7,1,8,0,0
