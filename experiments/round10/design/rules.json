@@ -1,0 +1,466 @@
+{
+  "entered": {
+    "aa": false,
+    "cal": false,
+    "confirm": false,
+    "dev": false,
+    "p4": false
+  },
+  "measured": {
+    "aa": {
+      "counts": {
+        "failure": 0,
+        "missing": 0,
+        "not_run": 4,
+        "success": 0
+      },
+      "rate": null,
+      "started": 0,
+      "total": 4
+    },
+    "cal": {
+      "counts": {
+        "failure": 0,
+        "missing": 0,
+        "not_run": 3,
+        "success": 0
+      },
+      "rate": null,
+      "started": 0,
+      "total": 3
+    },
+    "confirm": {
+      "counts": {
+        "failure": 0,
+        "missing": 0,
+        "not_run": 16,
+        "success": 0
+      },
+      "rate": null,
+      "started": 0,
+      "total": 16
+    },
+    "dev": {
+      "counts": {
+        "failure": 0,
+        "missing": 0,
+        "not_run": 4,
+        "success": 0
+      },
+      "rate": null,
+      "started": 0,
+      "total": 4
+    },
+    "p4": {
+      "counts": {
+        "failure": 0,
+        "missing": 0,
+        "not_run": 4,
+        "success": 0
+      },
+      "rate": null,
+      "started": 0,
+      "total": 4
+    }
+  },
+  "scope": "conditional_design",
+  "statistics": {
+    "confirmation_replicates": 20000,
+    "confirmation_resampling_performed": false,
+    "half_probability_tails": [
+      0.3125,
+      0.0384063720703125
+    ],
+    "implementation": "CPython random.Random.choices, launch tuples",
+    "seed": 903019,
+    "shared_coin_counterexample": 0.5
+  },
+  "synthetic": {
+    "dependency_failure": {
+      "aa_complete": {
+        "aa": true,
+        "cal": true,
+        "confirm": false,
+        "dev": false,
+        "p4": true
+      },
+      "aa_confirm": {
+        "aa": true,
+        "cal": true,
+        "confirm": false,
+        "dev": true,
+        "p4": true
+      },
+      "approved": {
+        "aa": false,
+        "cal": false,
+        "confirm": false,
+        "dev": false,
+        "p4": false
+      },
+      "cal": {
+        "aa": false,
+        "cal": true,
+        "confirm": false,
+        "dev": false,
+        "p4": false
+      },
+      "capability": {
+        "aa": false,
+        "cal": false,
+        "confirm": false,
+        "dev": false,
+        "p4": false
+      },
+      "dev_pass": {
+        "aa": true,
+        "cal": true,
+        "confirm": false,
+        "dev": true,
+        "p4": true
+      },
+      "mechanism": {
+        "aa": false,
+        "cal": true,
+        "confirm": false,
+        "dev": false,
+        "p4": true
+      },
+      "p4_ready": {
+        "aa": true,
+        "cal": true,
+        "confirm": true,
+        "dev": true,
+        "p4": false
+      },
+      "process_mib": {
+        "aa": true,
+        "cal": true,
+        "confirm": false,
+        "dev": true,
+        "p4": true
+      },
+      "questions_frozen": {
+        "aa": true,
+        "cal": true,
+        "confirm": false,
+        "dev": true,
+        "p4": true
+      },
+      "shared_failure": {
+        "aa": false,
+        "cal": false,
+        "confirm": false,
+        "dev": false,
+        "p4": false
+      }
+    },
+    "gates": {
+      "confirmation_threshold": {
+        "counts": {
+          "failure": 4,
+          "missing": 0,
+          "not_run": 0,
+          "success": 12
+        },
+        "directions": {
+          "A0": 256,
+          "A1": 256
+        },
+        "median_saved": 256,
+        "passed": true,
+        "protections": [
+          {
+            "maximum": {
+              "extra": 2,
+              "extra_last": 2
+            },
+            "median": {
+              "extra": 2,
+              "extra_last": 2,
+              "first_ratio": 1.05,
+              "reduction": 0.8,
+              "second_ratio": 1.05
+            },
+            "passed": true
+          },
+          {
+            "maximum": {
+              "extra": 2,
+              "extra_last": 2
+            },
+            "median": {
+              "extra": 2,
+              "extra_last": 2,
+              "first_ratio": 1.05,
+              "reduction": 0.8,
+              "second_ratio": 1.05
+            },
+            "passed": true
+          }
+        ],
+        "rate": 0.75,
+        "started": 16,
+        "total": 16
+      },
+      "development_threshold": {
+        "counts": {
+          "failure": 1,
+          "missing": 0,
+          "not_run": 0,
+          "success": 3
+        },
+        "directions": {
+          "A0": 256,
+          "A1": 256
+        },
+        "median_saved": 256,
+        "passed": true,
+        "protections": [
+          {
+            "maximum": {
+              "extra": 2,
+              "extra_last": 2
+            },
+            "median": {
+              "extra": 2,
+              "extra_last": 2,
+              "first_ratio": 1.05,
+              "reduction": 0.8,
+              "second_ratio": 1.05
+            },
+            "passed": true
+          },
+          {
+            "maximum": {
+              "extra": 2,
+              "extra_last": 2
+            },
+            "median": {
+              "extra": 2,
+              "extra_last": 2,
+              "first_ratio": 1.05,
+              "reduction": 0.8,
+              "second_ratio": 1.05
+            },
+            "passed": true
+          }
+        ],
+        "rate": 0.75,
+        "started": 4,
+        "total": 4
+      },
+      "equal_noise": {
+        "counts": {
+          "failure": 1,
+          "missing": 0,
+          "not_run": 0,
+          "success": 3
+        },
+        "directions": {
+          "A0": 256,
+          "A1": 256
+        },
+        "median_saved": 256,
+        "passed": false,
+        "protections": [
+          {
+            "maximum": {
+              "extra": 2,
+              "extra_last": 2
+            },
+            "median": {
+              "extra": 2,
+              "extra_last": 2,
+              "first_ratio": 1.05,
+              "reduction": 0.8,
+              "second_ratio": 1.05
+            },
+            "passed": true
+          },
+          {
+            "maximum": {
+              "extra": 2,
+              "extra_last": 2
+            },
+            "median": {
+              "extra": 2,
+              "extra_last": 2,
+              "first_ratio": 1.05,
+              "reduction": 0.8,
+              "second_ratio": 1.05
+            },
+            "passed": true
+          }
+        ],
+        "rate": 0.75,
+        "started": 4,
+        "total": 4
+      },
+      "interrupted": {
+        "counts": {
+          "failure": 0,
+          "missing": 1,
+          "not_run": 1,
+          "success": 2
+        },
+        "median_saved": null,
+        "passed": false,
+        "protections": null,
+        "rate": 0.5,
+        "started": 3,
+        "total": 4
+      },
+      "one_direction": {
+        "counts": {
+          "failure": 0,
+          "missing": 0,
+          "not_run": 0,
+          "success": 16
+        },
+        "directions": {
+          "A0": 256,
+          "A1": null
+        },
+        "median_saved": 256,
+        "passed": false,
+        "protections": [
+          {
+            "maximum": {
+              "extra": 2,
+              "extra_last": 2
+            },
+            "median": {
+              "extra": 2,
+              "extra_last": 2,
+              "first_ratio": 1.05,
+              "reduction": 0.8,
+              "second_ratio": 1.05
+            },
+            "passed": true
+          },
+          {
+            "maximum": {
+              "extra": 2,
+              "extra_last": 2
+            },
+            "median": {
+              "extra": 2,
+              "extra_last": 2,
+              "first_ratio": 1.05,
+              "reduction": 0.8,
+              "second_ratio": 1.05
+            },
+            "passed": true
+          }
+        ],
+        "rate": 1,
+        "started": 16,
+        "total": 16
+      }
+    },
+    "placebo": {
+      "clean": 3,
+      "confirmation": true,
+      "development": true,
+      "noise": 24,
+      "ratios": {
+        "long_tool": 1.02,
+        "partial7": 0.98
+      }
+    },
+    "reference": {
+      "flagged": true,
+      "middle": -0.13170731707317074,
+      "stable": true,
+      "tail": 0.1
+    },
+    "sensitivity": {
+      "clean": 1.5,
+      "direction": [
+        1,
+        2
+      ],
+      "interval": [
+        0,
+        3
+      ],
+      "leave_one": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "median": 1.5,
+      "points": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "repetitions": 256,
+      "worst_indices": [
+        0
+      ]
+    },
+    "separate_estimands": {
+      "condition": "fixed",
+      "direct_and_positive": true,
+      "earlier": "A1",
+      "extra": 2,
+      "extra_last": 2,
+      "first_ratio": 1.05,
+      "job": 0,
+      "last_ids": [
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "measured": {
+        "C": 0,
+        "C_over_G": 0,
+        "G": 256,
+        "d": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "harmed": [],
+        "max_extra": 0,
+        "net": 256
+      },
+      "reduction": 0.8,
+      "saved": 256,
+      "second_ratio": 1.05,
+      "shadow": {
+        "C": 0,
+        "C_over_G": 0,
+        "G": 16,
+        "d": [
+          16,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "harmed": [],
+        "max_extra": 0,
+        "net": 16
+      },
+      "success": true
+    }
+  }
+}

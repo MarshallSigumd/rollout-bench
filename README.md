@@ -4,6 +4,14 @@
 
 本地使用 **vLLM 0.12.0 V1、Qwen2.5-0.5B-Instruct、SmolLM2-135M-Instruct 和 Qwen2.5-3B-Instruct-AWQ**。单卡同步调度，KV 使用 FP16。所有场景都可固定输入、输出预算和随机种子。服务只监听回环地址，测试结束后自动释放。
 
+## 第十轮 · 谁少补，谁多补
+
+[研究报告](docs/round10.md) · [离线交互页](experiments/round10/index.html) · [四格消融](docs/round10-factor.md) · [采集器验收](docs/round10-observer.md) · [设备边界](docs/round10-capability.md) · [复算指南](docs/round10-reproduction.md) · [阶段收据](experiments/round10/status.md) · [后续建议](docs/round11-plan.md)
+
+在 72 个部分共享的旧窗上，按覆盖条数加权没有进一步减少整窗补算，其中 17 窗各有一条回访少补 80 个词元、另一条多补 80 个。逐版本复核显示，第一条回访重建的五块可被同题下一条直接复用。第十轮仅执行 CPU 回放、故障验收和无模型负载的只读能力检查。设备归属未获证，实际开关效应仍未知，默认策略未改。
+
+在项目根目录执行 `python -B -m rollout_bench.reproduce10 --full` 可离线复算，不调用设备、不重新注入故障、不创建模型服务。下载后用浏览器打开离线交互页，切换 72 个来源窗和 14 组比较。旧任务建议仅记录当时计划，以[本轮协议](docs/round10-protocol.md)和[设计核验](docs/round10-design.md)为准。
+
 ## 第九轮 · 空闲块回收的收益与代价
 
 [研究报告](docs/round9.md) · [逐窗交互页](experiments/round9/index.html) · [静态图](experiments/round9/analysis/savings.svg) · [原始收据](experiments/round9/status.md) · [冻结协议](docs/round9-protocol.md) · [离线复核](docs/round9-reproduction.md) · [第八轮勘误](docs/round8-errata.md) · [第十轮建议](docs/round10-plan.md)

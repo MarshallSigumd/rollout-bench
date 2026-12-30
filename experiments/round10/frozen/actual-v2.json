@@ -1,0 +1,16 @@
+{
+  "base": "1ee021389b9ff29281b7606dd1d2de730f8a8e8b8fe385aa7674ac72ac722523",
+  "change": "Missing return statistics only for R9 four, assert single-turn and no history. V1 is retained. No window changes.",
+  "failure": "ValueError max() iterable argument is empty at first R9 single-turn reference after R8, no output published",
+  "failure_wall_s": 11.58,
+  "files": {
+    "experiments/round10/frozen/actual.json": "439918227478d2cd16543c767c06c9ffbeab69ef02486b091173ac9f69190b92",
+    "rollout_bench/actual10_refs.py": "8d6b096ea3ea0d6ecf32aa2d32d064f5236626f6c4fe5bf0e9317d6fb90bab2a",
+    "rollout_bench/amend10.py": "b0f249724932f9c0d6aa0e3dc568fc3e83ac25eb2718975f475b84e9333b8314",
+    "tests/test_actual_refs10.py": "51881febaee902d11728fcf5ebcbf009eec3b9ece096277b0e8ef5cec466d1b5"
+  },
+  "part": "actual-v2",
+  "previous": "actual",
+  "scope": "cpu-only",
+  "utc": "2026-12-30T03:32:25.357948+00:00"
+}

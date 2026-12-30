@@ -1,0 +1,48 @@
+{
+  "fixed": {
+    "decisions": 210,
+    "different_ah": 0,
+    "windows": 8
+  },
+  "r8": {
+    "calls": 1280,
+    "decisions": 2312,
+    "engine_receive_known": 0,
+    "output": 163840,
+    "rescheduled_tokens": 0,
+    "scheduler_preemptions": 0,
+    "steps": 61406,
+    "windows": 80
+  },
+  "r9": {
+    "adjacent": 9,
+    "cal01_first_query": "unknown",
+    "calls": 48,
+    "chain_rebuilt": true,
+    "decisions": 76,
+    "engine_receive_known": 48,
+    "exclusion_proven": false,
+    "first_to_last": -0.050066343828890525,
+    "in_range": 8,
+    "known_process_memory": 0,
+    "max_span_ms": 4143.834636,
+    "middle": -0.10001331533239444,
+    "output": 6144,
+    "over_limit": 3,
+    "owner_checks": 10,
+    "reference_rates": [
+      267.557090637191,
+      234.8073568436646,
+      254.16148534349176
+    ],
+    "rescheduled_tokens": 0,
+    "scheduler_preemptions": 0,
+    "steps": 1546,
+    "windows": 3
+  },
+  "rotate": {
+    "decisions": 226,
+    "different_ah": 9,
+    "windows": 8
+  }
+}

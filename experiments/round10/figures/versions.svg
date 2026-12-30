@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="1020" viewBox="0 0 1220 1020" role="img" aria-labelledby="title desc">
+<title id="title">整窗都补算 1,408 个词元，六条回访的代价变了</title><desc id="desc">813-fixed3-hard     原保护为历史实测，稳定分区为同轨迹影子。时间按相对步 / 步内位置标注，事件间距不按比例。</desc>
+<style>text{font-family:"Microsoft YaHei","Noto Sans CJK SC","PingFang SC",sans-serif;font-variant-numeric:tabular-nums}.n{font-family:Consolas,monospace}</style>
+<rect x="0" y="0" width="1220" height="1020" fill="#fff" rx="0"/>
+<rect x="0" y="0" width="1220" height="7" fill="#00796b" rx="0"/>
+<text x="44" y="47" font-size="16" fill="#00796b" font-weight="700" text-anchor="start" class="n">ROLLOUT BENCH     /     10       +       CPU REPLAY</text>
+<text x="44" y="98" font-size="34" fill="#132c44" font-weight="700" text-anchor="start">整窗都补算 1,408 个词元，六条回访的代价变了</text>
+<text x="44" y="134" font-size="18" fill="#4b6475" font-weight="400" text-anchor="start">813-fixed3-hard     原保护为历史实测，稳定分区为同轨迹影子。时间按相对步 / 步内位置标注，事件间距不按比例。</text>
+<text x="1176" y="47" font-size="16" fill="#4b6475" font-weight="700" text-anchor="end" class="n">02    /    02</text>
+<rect x="44" y="160" width="1132" height="115" fill="#132c44" rx="10"/>
+<text x="68" y="194" font-size="17" fill="#c2d7e2" font-weight="600" text-anchor="start">首次队列分叉</text>
+<text x="68" y="239" font-size="28" fill="#ffffff" font-weight="700" text-anchor="start" class="n">64 / 5</text>
+<text x="279" y="234" font-size="24" fill="#74d8c7" font-weight="400" text-anchor="start">→</text>
+<text x="342" y="194" font-size="17" fill="#c2d7e2" font-weight="600" text-anchor="start">首次牺牲集合不同</text>
+<text x="342" y="239" font-size="28" fill="#ffffff" font-weight="700" text-anchor="start" class="n">65 / 0</text>
+<text x="553" y="234" font-size="24" fill="#74d8c7" font-weight="400" text-anchor="start">→</text>
+<text x="650" y="194" font-size="17" fill="#c2d7e2" font-weight="600" text-anchor="start">首个可追溯覆盖</text>
+<text x="650" y="239" font-size="28" fill="#ffffff" font-weight="700" text-anchor="start" class="n">67 / 0</text>
+<text x="861" y="234" font-size="24" fill="#74d8c7" font-weight="400" text-anchor="start">→</text>
+<text x="940" y="194" font-size="17" fill="#c2d7e2" font-weight="600" text-anchor="start">首次命中改变</text>
+<text x="940" y="239" font-size="28" fill="#ffffff" font-weight="700" text-anchor="start" class="n">83 / 1</text>
+<text x="46" y="310" font-size="17" fill="#4b6475" font-weight="400" text-anchor="start">最早被换走的版本分别是原保护的 113.1 和稳定分区的 112.1。下图追踪另外两个有后效的共同版本。</text>
+<rect x="44" y="335" width="1132" height="188" fill="#edf7f4" rx="10"/>
+<text x="68" y="372" font-size="22" fill="#132c44" font-weight="700" text-anchor="start" class="n">g0001-s001</text>
+<text x="1149" y="373" font-size="23" fill="#00796b" font-weight="700" text-anchor="end">少补 80 个词元</text>
+<path d="M 80 411 L 1130 411" stroke="#b5cbc9" stroke-width="2"/>
+<circle cx="80" cy="411" r="7" fill="#00796b"/>
+<text x="72" y="448" font-size="19" fill="#132c44" font-weight="700" text-anchor="start">1 / 5   完整发布</text>
+<text x="72" y="486" font-size="17" fill="#4b6475" font-weight="400" text-anchor="start">槽 99  ·  代次 1  ·  深度 30</text>
+<circle cx="423" cy="411" r="7" fill="#00796b"/>
+<text x="415" y="448" font-size="19" fill="#132c44" font-weight="700" text-anchor="start">114 / 0   覆盖</text>
+<text x="415" y="486" font-size="17" fill="#4b6475" font-weight="400" text-anchor="start">原保护取走，稳定分区保留</text>
+<circle cx="818" cy="411" r="7" fill="#00796b"/>
+<text x="810" y="448" font-size="19" fill="#132c44" font-weight="700" text-anchor="start">131 / 2   回访</text>
+<text x="810" y="486" font-size="17" fill="#4b6475" font-weight="400" text-anchor="start">连续命中 30 → 35 块</text>
+<rect x="44" y="545" width="1132" height="188" fill="#fdf2ec" rx="10"/>
+<text x="68" y="582" font-size="22" fill="#132c44" font-weight="700" text-anchor="start" class="n">g0003-s001</text>
+<text x="1149" y="583" font-size="23" fill="#bd492d" font-weight="700" text-anchor="end">多补 112 个词元</text>
+<path d="M 80 621 L 1130 621" stroke="#e3c3b8" stroke-width="2"/>
+<circle cx="80" cy="621" r="7" fill="#bd492d"/>
+<text x="72" y="658" font-size="19" fill="#132c44" font-weight="700" text-anchor="start">1 / 2   完整发布</text>
+<text x="72" y="696" font-size="17" fill="#4b6475" font-weight="400" text-anchor="start">槽 35  ·  代次 1  ·  深度 1</text>
+<circle cx="423" cy="621" r="7" fill="#bd492d"/>
+<text x="415" y="658" font-size="19" fill="#132c44" font-weight="700" text-anchor="start">164 / 0   覆盖</text>
+<text x="415" y="696" font-size="17" fill="#4b6475" font-weight="400" text-anchor="start">稳定分区取走，原保护保留</text>
+<circle cx="818" cy="621" r="7" fill="#bd492d"/>
+<text x="810" y="658" font-size="19" fill="#132c44" font-weight="700" text-anchor="start">277 / 0   回访</text>
+<text x="810" y="696" font-size="17" fill="#4b6475" font-weight="400" text-anchor="start">连续命中 8 → 1 块</text>
+<text x="46" y="791" font-size="18" fill="#132c44" font-weight="700" text-anchor="start">全部八条回访</text>
+<text x="1148" y="791" font-size="16" fill="#4b6475" font-weight="400" text-anchor="end">正数为少补，负数为多补</text>
+<rect x="46" y="808" width="127" height="66" fill="#f3f7f8" rx="5"/>
+<text x="109" y="832" font-size="15" fill="#4b6475" font-weight="400" text-anchor="middle" class="n">g0000-s000</text>
+<text x="109" y="861" font-size="21" fill="#bd492d" font-weight="700" text-anchor="middle" class="n">-32</text>
+<rect x="189" y="808" width="127" height="66" fill="#f3f7f8" rx="5"/>
+<text x="252" y="832" font-size="15" fill="#4b6475" font-weight="400" text-anchor="middle" class="n">g0000-s001</text>
+<text x="252" y="861" font-size="21" fill="#bd492d" font-weight="700" text-anchor="middle" class="n">-64</text>
+<rect x="332" y="808" width="127" height="66" fill="#f3f7f8" rx="5"/>
+<text x="395" y="832" font-size="15" fill="#4b6475" font-weight="400" text-anchor="middle" class="n">g0001-s000</text>
+<text x="395" y="861" font-size="21" fill="#00796b" font-weight="700" text-anchor="middle" class="n">+16</text>
+<rect x="475" y="808" width="127" height="66" fill="#f3f7f8" rx="5"/>
+<text x="538" y="832" font-size="15" fill="#4b6475" font-weight="400" text-anchor="middle" class="n">g0001-s001</text>
+<text x="538" y="861" font-size="21" fill="#00796b" font-weight="700" text-anchor="middle" class="n">+80</text>
+<rect x="618" y="808" width="127" height="66" fill="#f3f7f8" rx="5"/>
+<text x="681" y="832" font-size="15" fill="#4b6475" font-weight="400" text-anchor="middle" class="n">g0002-s000</text>
+<text x="681" y="861" font-size="21" fill="#00796b" font-weight="700" text-anchor="middle" class="n">+112</text>
+<rect x="761" y="808" width="127" height="66" fill="#f3f7f8" rx="5"/>
+<text x="824" y="832" font-size="15" fill="#4b6475" font-weight="400" text-anchor="middle" class="n">g0002-s001</text>
+<text x="824" y="861" font-size="21" fill="#4b6475" font-weight="700" text-anchor="middle" class="n">0</text>
+<rect x="904" y="808" width="127" height="66" fill="#f3f7f8" rx="5"/>
+<text x="967" y="832" font-size="15" fill="#4b6475" font-weight="400" text-anchor="middle" class="n">g0003-s000</text>
+<text x="967" y="861" font-size="21" fill="#4b6475" font-weight="700" text-anchor="middle" class="n">0</text>
+<rect x="1047" y="808" width="127" height="66" fill="#f3f7f8" rx="5"/>
+<text x="1110" y="832" font-size="15" fill="#4b6475" font-weight="400" text-anchor="middle" class="n">g0003-s001</text>
+<text x="1110" y="861" font-size="21" fill="#bd492d" font-weight="700" text-anchor="middle" class="n">-112</text>
+<text x="46" y="907" font-size="17" fill="#132c44" font-weight="600" text-anchor="start">总节省 208，转移 208，净省 0。逐人最大增量 112。共同代次严格证据覆盖少补 96 和多补 208。</text>
+<text x="46" y="933" font-size="16" fill="#4b6475" font-weight="400" text-anchor="start">g0002-s000 少补的 112 涉及分叉后形成的版本，不能计入严格证据。图中两条的缺口在回访时都无替代副本。</text>
+<path d="M 44 945 L 1176 945" stroke="#d6e0e7" stroke-width="1"/>
+<text x="44" y="973" font-size="15" fill="#4b6475" font-weight="400" text-anchor="start" class="n">experiments/round8/dev-03/attempt-000/raw/813-fixed3-hard.json.gz   /   R10  factor/timeline.json</text>
+<text x="44" y="999" font-size="15" fill="#4b6475" font-weight="400" text-anchor="start" class="n">python -B -m rollout_bench.reproduce10 --full</text>
+</svg>

@@ -1,0 +1,11 @@
+{
+  "base": "1ee021389b9ff29281b7606dd1d2de730f8a8e8b8fe385aa7674ac72ac722523",
+  "files": {
+    "rollout_bench/idle10.py": "fbf7d33f9d67fec77aabe6c52ae80b545b57093c03461a242adad6c46f53422b",
+    "rollout_bench/observe10.py": "06203b1f43e3d9112f0a2b3ca86e92cb92d280682f35df8eb8885a3bf7242745",
+    "tests/test_idle10.py": "859dd90e6b15c454956aa7857726b202f2fe0c4386dbed81fee6ec319b802d58"
+  },
+  "part": "capability",
+  "scope": "cpu-only",
+  "utc": "2026-12-30T03:33:56.214949+00:00"
+}

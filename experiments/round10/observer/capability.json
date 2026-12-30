@@ -1,0 +1,129 @@
+{
+  "bridge_verified": false,
+  "calls": [
+    {
+      "diagnostic": false,
+      "driver": "621.47",
+      "driver_mode": "WDDM",
+      "end_ns": 216982400,
+      "error": null,
+      "kind": "device",
+      "lines": 1,
+      "mib": 6144,
+      "model": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "number": 1,
+      "raw_digest": "79e56f842d4d510209c187230ac1535577b6c14a13884ffa4563456f7a742ac1",
+      "rc": 0,
+      "side": "host",
+      "start_ns": 8110500,
+      "valid": true
+    },
+    {
+      "count": 29,
+      "diagnostic": false,
+      "duplicate_count": 0,
+      "end_ns": 1207587700,
+      "error": null,
+      "kind": "owners",
+      "lines": 29,
+      "memory_fields": 0,
+      "missing": {
+        "not_requested": 29
+      },
+      "number": 2,
+      "parse_error": null,
+      "raw_digest": "3a597387b9376eb59a05a5f584a40461d7c1ca8c022159e9d41af23e6ccf477f",
+      "rc": 0,
+      "side": "host",
+      "start_ns": 252152600
+    },
+    {
+      "count": 29,
+      "diagnostic": false,
+      "duplicate_count": 0,
+      "end_ns": 2164945300,
+      "error": null,
+      "kind": "memory",
+      "lines": 29,
+      "memory_fields": 0,
+      "missing": {
+        "unsupported": 29
+      },
+      "number": 3,
+      "parse_error": null,
+      "raw_digest": "a2893c69d6a70f7e1b5d86adfb3fb52472bdbdad7136026572136a494cfd1a41",
+      "rc": 0,
+      "side": "host",
+      "start_ns": 1240165000
+    },
+    {
+      "diagnostic": false,
+      "end_ns": 2370639000,
+      "error": null,
+      "kind": "running",
+      "lines": 3,
+      "number": 4,
+      "raw_digest": "b10fae96ba22ea7796e68449ff9fcc8a30c45016550aeec11cf7a3bdd766a4a0",
+      "rc": 0,
+      "running": true,
+      "side": "guest",
+      "start_ns": 2191243200
+    },
+    {
+      "diagnostic": true,
+      "end_ns": 2744659600,
+      "error": null,
+      "kind": "device",
+      "lines": 1,
+      "number": 5,
+      "raw_digest": "e7c60fc681b37f794fa034a161d1e0a8fe2d6f180218717ea820f07bca503e3a",
+      "rc": 0,
+      "side": "guest",
+      "start_ns": 2390169800,
+      "valid": false
+    },
+    {
+      "diagnostic": false,
+      "end_ns": 2887837900,
+      "error": null,
+      "kind": "running",
+      "lines": 3,
+      "number": 6,
+      "raw_digest": "58987555e2813d7e9f7223bc3647add20fe3e1d48e2c89975cc1542e933af559",
+      "rc": 0,
+      "running": true,
+      "side": "guest",
+      "start_ns": 2762946200
+    }
+  ],
+  "capture": "idle-00",
+  "continuous_coverage": false,
+  "cost_before_close": {
+    "controller_cpu_ns": 140625000,
+    "elapsed_ns": 2899040100,
+    "io_cpu_ns": 78125000,
+    "io_ns": 147869300
+  },
+  "device_equal": null,
+  "exclusive": null,
+  "extra_context_control": "not admitted",
+  "journal": {
+    "calls": 6,
+    "digest": "e78cf7a76da3429db4e7449812c21240902c9f43e81e6e516ffc9e4f8e9244b0",
+    "errors": [],
+    "events": 25,
+    "passed": false,
+    "reason": "coverage-and-cross-domain-identity-unproven",
+    "returned": 6,
+    "unknown": [],
+    "valid": true
+  },
+  "new_services": 0,
+  "same_lists_within_domain": {
+    "guest": null,
+    "host": true
+  },
+  "source_seal": "14d3e47ea8f81d1e9e6fe09236771ff54f588b1e6535cee7deacde694cdf570f",
+  "status": "not admitted",
+  "supported_enumeration": false
+}

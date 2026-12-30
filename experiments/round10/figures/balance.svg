@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="1056" viewBox="0 0 1220 1056" role="img" aria-labelledby="title desc">
+<title id="title">同样开启保护，轮换等待时更多收益被抵销</title><desc id="desc">固定第八轮已执行轨迹，只替换空闲块回收顺序。每行对应一次启动的一个来源窗，单位为历史词元。</desc>
+<style>text{font-family:"Microsoft YaHei","Noto Sans CJK SC","PingFang SC",sans-serif;font-variant-numeric:tabular-nums}.n{font-family:Consolas,monospace}</style>
+<rect x="0" y="0" width="1220" height="1056" fill="#fff" rx="0"/>
+<rect x="0" y="0" width="1220" height="7" fill="#00796b" rx="0"/>
+<text x="44" y="47" font-size="16" fill="#00796b" font-weight="700" text-anchor="start" class="n">ROLLOUT BENCH     /     10       +       CPU REPLAY</text>
+<text x="44" y="98" font-size="34" fill="#132c44" font-weight="700" text-anchor="start">同样开启保护，轮换等待时更多收益被抵销</text>
+<text x="44" y="134" font-size="18" fill="#4b6475" font-weight="400" text-anchor="start">固定第八轮已执行轨迹，只替换空闲块回收顺序。每行对应一次启动的一个来源窗，单位为历史词元。</text>
+<text x="1176" y="47" font-size="16" fill="#4b6475" font-weight="700" text-anchor="end" class="n">01    /    02</text>
+<rect x="44" y="155" width="1132" height="53" fill="#f3f7f8" rx="8"/>
+<rect x="65" y="174" width="32" height="15" fill="#00796b" rx="3"/>
+<text x="107" y="188" font-size="17" fill="#132c44" font-weight="600" text-anchor="start">净省 G−C</text>
+<rect x="243" y="174" width="32" height="15" fill="#bd492d" rx="3"/>
+<text x="285" y="188" font-size="17" fill="#132c44" font-weight="600" text-anchor="start">转移 C</text>
+<text x="410" y="188" font-size="17" fill="#132c44" font-weight="400" text-anchor="start">条长为总节省 G，橙段是其他身份多补的部分。最差列取单条回访的最大增量。</text>
+<text x="46" y="243" font-size="17" fill="#4b6475" font-weight="600" text-anchor="start">来源 / 等待</text>
+<text x="248" y="243" font-size="17" fill="#4b6475" font-weight="600" text-anchor="end">启动</text>
+<text x="790" y="243" font-size="17" fill="#4b6475" font-weight="600" text-anchor="end">总节省</text>
+<text x="907" y="243" font-size="17" fill="#4b6475" font-weight="600" text-anchor="end">转移</text>
+<text x="1025" y="243" font-size="17" fill="#4b6475" font-weight="600" text-anchor="end">净省</text>
+<text x="1160" y="243" font-size="17" fill="#4b6475" font-weight="600" text-anchor="end">最差</text>
+<text x="288.0" y="243" font-size="15" fill="#4b6475" font-weight="400" text-anchor="middle" class="n">0</text>
+<text x="421.0" y="243" font-size="15" fill="#4b6475" font-weight="400" text-anchor="middle" class="n">200</text>
+<text x="554.0" y="243" font-size="15" fill="#4b6475" font-weight="400" text-anchor="middle" class="n">400</text>
+<text x="687.0" y="243" font-size="15" fill="#4b6475" font-weight="400" text-anchor="middle" class="n">600</text>
+<path d="M 44 259 L 1176 259" stroke="#d6e0e7" stroke-width="1"/>
+<text x="46" y="298" font-size="20" fill="#132c44" font-weight="700" text-anchor="start">A  /  固定</text>
+<text x="46" y="338" font-size="17" fill="#bd492d" font-weight="600" text-anchor="start">抵销 5.4%</text>
+<text x="46" y="371" font-size="16" fill="#4b6475" font-weight="400" text-anchor="start">净省中位 488</text>
+<path d="M 288.0 265 L 288.0 413" stroke="#d6e0e7" stroke-width="1"/>
+<path d="M 421.0 265 L 421.0 413" stroke="#d6e0e7" stroke-width="1"/>
+<path d="M 554.0 265 L 554.0 413" stroke="#d6e0e7" stroke-width="1"/>
+<path d="M 687.0 265 L 687.0 413" stroke="#d6e0e7" stroke-width="1"/>
+<text x="248" y="289" font-size="18" fill="#4b6475" font-weight="400" text-anchor="end" class="n">810</text>
+<rect x="288" y="275" width="106.4" height="16" fill="#00796b" rx="0"/>
+<rect x="394.4" y="275" width="63.84" height="16" fill="#bd492d" rx="0"/>
+<text x="790" y="289" font-size="20" fill="#132c44" font-weight="400" text-anchor="end" class="n">256</text>
+<text x="907" y="289" font-size="20" fill="#bd492d" font-weight="400" text-anchor="end" class="n">96</text>
+<text x="1025" y="289" font-size="20" fill="#00796b" font-weight="700" text-anchor="end" class="n">160</text>
+<text x="1160" y="289" font-size="20" fill="#132c44" font-weight="400" text-anchor="end" class="n">80</text>
+<text x="248" y="327" font-size="18" fill="#4b6475" font-weight="400" text-anchor="end" class="n">811</text>
+<rect x="288" y="313" width="297.92" height="16" fill="#00796b" rx="0"/>
+<rect x="585.9200000000001" y="313" width="0.0" height="16" fill="#bd492d" rx="0"/>
+<text x="790" y="327" font-size="20" fill="#132c44" font-weight="400" text-anchor="end" class="n">448</text>
+<text x="907" y="327" font-size="20" fill="#bd492d" font-weight="400" text-anchor="end" class="n">0</text>
+<text x="1025" y="327" font-size="20" fill="#00796b" font-weight="700" text-anchor="end" class="n">448</text>
+<text x="1160" y="327" font-size="20" fill="#132c44" font-weight="400" text-anchor="end" class="n">0</text>
+<text x="248" y="365" font-size="18" fill="#4b6475" font-weight="400" text-anchor="end" class="n">812</text>
+<rect x="288" y="351" width="372.40000000000003" height="16" fill="#00796b" rx="0"/>
+<rect x="660.4000000000001" y="351" width="0.0" height="16" fill="#bd492d" rx="0"/>
+<text x="790" y="365" font-size="20" fill="#132c44" font-weight="400" text-anchor="end" class="n">560</text>
+<text x="907" y="365" font-size="20" fill="#bd492d" font-weight="400" text-anchor="end" class="n">0</text>
+<text x="1025" y="365" font-size="20" fill="#00796b" font-weight="700" text-anchor="end" class="n">560</text>
+<text x="1160" y="365" font-size="20" fill="#132c44" font-weight="400" text-anchor="end" class="n">0</text>
+<text x="248" y="403" font-size="18" fill="#4b6475" font-weight="400" text-anchor="end" class="n">813</text>
+<rect x="288" y="389" width="351.12" height="16" fill="#00796b" rx="0"/>
+<rect x="639.12" y="389" width="0.0" height="16" fill="#bd492d" rx="0"/>
+<text x="790" y="403" font-size="20" fill="#132c44" font-weight="400" text-anchor="end" class="n">528</text>
+<text x="907" y="403" font-size="20" fill="#bd492d" font-weight="400" text-anchor="end" class="n">0</text>
+<text x="1025" y="403" font-size="20" fill="#00796b" font-weight="700" text-anchor="end" class="n">528</text>
+<text x="1160" y="403" font-size="20" fill="#132c44" font-weight="400" text-anchor="end" class="n">0</text>
+<rect x="32" y="420" width="1156" height="161" fill="#f6f9fa" rx="6"/>
+<path d="M 44 420 L 1176 420" stroke="#d6e0e7" stroke-width="1"/>
+<text x="46" y="459" font-size="20" fill="#132c44" font-weight="700" text-anchor="start">A  /  轮换</text>
+<text x="46" y="499" font-size="17" fill="#bd492d" font-weight="600" text-anchor="start">抵销 29.6%</text>
+<text x="46" y="532" font-size="16" fill="#4b6475" font-weight="400" text-anchor="start">净省中位 176</text>
+<path d="M 288.0 426 L 288.0 574" stroke="#d6e0e7" stroke-width="1"/>
+<path d="M 421.0 426 L 421.0 574" stroke="#d6e0e7" stroke-width="1"/>
+<path d="M 554.0 426 L 554.0 574" stroke="#d6e0e7" stroke-width="1"/>
+<path d="M 687.0 426 L 687.0 574" stroke="#d6e0e7" stroke-width="1"/>
+<text x="248" y="450" font-size="18" fill="#4b6475" font-weight="400" text-anchor="end" class="n">810</text>
+<rect x="288" y="436" width="351.12" height="16" fill="#00796b" rx="0"/>
+<rect x="639.12" y="436" width="0.0" height="16" fill="#bd492d" rx="0"/>
+<text x="790" y="450" font-size="20" fill="#132c44" font-weight="400" text-anchor="end" class="n">528</text>
+<text x="907" y="450" font-size="20" fill="#bd492d" font-weight="400" text-anchor="end" class="n">0</text>
+<text x="1025" y="450" font-size="20" fill="#00796b" font-weight="700" text-anchor="end" class="n">528</text>
+<text x="1160" y="450" font-size="20" fill="#132c44" font-weight="400" text-anchor="end" class="n">0</text>
+<text x="248" y="488" font-size="18" fill="#4b6475" font-weight="400" text-anchor="end" class="n">811</text>
+<rect x="288" y="474" width="21.28" height="16" fill="#00796b" rx="0"/>
+<rect x="309.28" y="474" width="138.32" height="16" fill="#bd492d" rx="0"/>
+<text x="790" y="488" font-size="20" fill="#132c44" font-weight="400" text-anchor="end" class="n">240</text>
+<text x="907" y="488" font-size="20" fill="#bd492d" font-weight="400" text-anchor="end" class="n">208</text>
+<text x="1025" y="488" font-size="20" fill="#00796b" font-weight="700" text-anchor="end" class="n">32</text>
+<text x="1160" y="488" font-size="20" fill="#132c44" font-weight="400" text-anchor="end" class="n">80</text>
+<text x="248" y="526" font-size="18" fill="#4b6475" font-weight="400" text-anchor="end" class="n">812</text>
+<rect x="288" y="512" width="191.52" height="16" fill="#00796b" rx="0"/>
+<rect x="479.52" y="512" width="0.0" height="16" fill="#bd492d" rx="0"/>
+<text x="790" y="526" font-size="20" fill="#132c44" font-weight="400" text-anchor="end" class="n">288</text>
+<text x="907" y="526" font-size="20" fill="#bd492d" font-weight="400" text-anchor="end" class="n">0</text>
+<text x="1025" y="526" font-size="20" fill="#00796b" font-weight="700" text-anchor="end" class="n">288</text>
+<text x="1160" y="526" font-size="20" fill="#132c44" font-weight="400" text-anchor="end" class="n">0</text>
+<text x="248" y="564" font-size="18" fill="#4b6475" font-weight="400" text-anchor="end" class="n">813</text>
+<rect x="288" y="550" width="42.56" height="16" fill="#00796b" rx="0"/>
+<rect x="330.56" y="550" width="117.04" height="16" fill="#bd492d" rx="0"/>
+<text x="790" y="564" font-size="20" fill="#132c44" font-weight="400" text-anchor="end" class="n">240</text>
+<text x="907" y="564" font-size="20" fill="#bd492d" font-weight="400" text-anchor="end" class="n">176</text>
+<text x="1025" y="564" font-size="20" fill="#00796b" font-weight="700" text-anchor="end" class="n">64</text>
+<text x="1160" y="564" font-size="20" fill="#132c44" font-weight="400" text-anchor="end" class="n">80</text>
+<path d="M 44 581 L 1176 581" stroke="#d6e0e7" stroke-width="1"/>
+<text x="46" y="620" font-size="20" fill="#132c44" font-weight="700" text-anchor="start">H  /  固定</text>
+<text x="46" y="660" font-size="17" fill="#bd492d" font-weight="600" text-anchor="start">抵销 5.4%</text>
+<text x="46" y="693" font-size="16" fill="#4b6475" font-weight="400" text-anchor="start">净省中位 464</text>
+<path d="M 288.0 587 L 288.0 735" stroke="#d6e0e7" stroke-width="1"/>
+<path d="M 421.0 587 L 421.0 735" stroke="#d6e0e7" stroke-width="1"/>
+<path d="M 554.0 587 L 554.0 735" stroke="#d6e0e7" stroke-width="1"/>
+<path d="M 687.0 587 L 687.0 735" stroke="#d6e0e7" stroke-width="1"/>
+<text x="248" y="611" font-size="18" fill="#4b6475" font-weight="400" text-anchor="end" class="n">810</text>
+<rect x="288" y="597" width="361.76" height="16" fill="#00796b" rx="0"/>
+<rect x="649.76" y="597" width="0.0" height="16" fill="#bd492d" rx="0"/>
+<text x="790" y="611" font-size="20" fill="#132c44" font-weight="400" text-anchor="end" class="n">544</text>
+<text x="907" y="611" font-size="20" fill="#bd492d" font-weight="400" text-anchor="end" class="n">0</text>
+<text x="1025" y="611" font-size="20" fill="#00796b" font-weight="700" text-anchor="end" class="n">544</text>
+<text x="1160" y="611" font-size="20" fill="#132c44" font-weight="400" text-anchor="end" class="n">0</text>
+<text x="248" y="649" font-size="18" fill="#4b6475" font-weight="400" text-anchor="end" class="n">811</text>
+<rect x="288" y="635" width="361.76" height="16" fill="#00796b" rx="0"/>
+<rect x="649.76" y="635" width="0.0" height="16" fill="#bd492d" rx="0"/>
+<text x="790" y="649" font-size="20" fill="#132c44" font-weight="400" text-anchor="end" class="n">544</text>
+<text x="907" y="649" font-size="20" fill="#bd492d" font-weight="400" text-anchor="end" class="n">0</text>
+<text x="1025" y="649" font-size="20" fill="#00796b" font-weight="700" text-anchor="end" class="n">544</text>
+<text x="1160" y="649" font-size="20" fill="#132c44" font-weight="400" text-anchor="end" class="n">0</text>
+<text x="248" y="687" font-size="18" fill="#4b6475" font-weight="400" text-anchor="end" class="n">812</text>
+<rect x="288" y="673" width="255.36" height="16" fill="#00796b" rx="0"/>
+<rect x="543.36" y="673" width="0.0" height="16" fill="#bd492d" rx="0"/>
+<text x="790" y="687" font-size="20" fill="#132c44" font-weight="400" text-anchor="end" class="n">384</text>
+<text x="907" y="687" font-size="20" fill="#bd492d" font-weight="400" text-anchor="end" class="n">0</text>
+<text x="1025" y="687" font-size="20" fill="#00796b" font-weight="700" text-anchor="end" class="n">384</text>
+<text x="1160" y="687" font-size="20" fill="#132c44" font-weight="400" text-anchor="end" class="n">0</text>
+<text x="248" y="725" font-size="18" fill="#4b6475" font-weight="400" text-anchor="end" class="n">813</text>
+<rect x="288" y="711" width="148.96" height="16" fill="#00796b" rx="0"/>
+<rect x="436.96000000000004" y="711" width="63.84" height="16" fill="#bd492d" rx="0"/>
+<text x="790" y="725" font-size="20" fill="#132c44" font-weight="400" text-anchor="end" class="n">320</text>
+<text x="907" y="725" font-size="20" fill="#bd492d" font-weight="400" text-anchor="end" class="n">96</text>
+<text x="1025" y="725" font-size="20" fill="#00796b" font-weight="700" text-anchor="end" class="n">224</text>
+<text x="1160" y="725" font-size="20" fill="#132c44" font-weight="400" text-anchor="end" class="n">80</text>
+<rect x="32" y="742" width="1156" height="161" fill="#f6f9fa" rx="6"/>
+<path d="M 44 742 L 1176 742" stroke="#d6e0e7" stroke-width="1"/>
+<text x="46" y="781" font-size="20" fill="#132c44" font-weight="700" text-anchor="start">H  /  轮换</text>
+<text x="46" y="821" font-size="17" fill="#bd492d" font-weight="600" text-anchor="start">抵销 70.3%</text>
+<text x="46" y="854" font-size="16" fill="#4b6475" font-weight="400" text-anchor="start">净省中位 48</text>
+<path d="M 288.0 748 L 288.0 896" stroke="#d6e0e7" stroke-width="1"/>
+<path d="M 421.0 748 L 421.0 896" stroke="#d6e0e7" stroke-width="1"/>
+<path d="M 554.0 748 L 554.0 896" stroke="#d6e0e7" stroke-width="1"/>
+<path d="M 687.0 748 L 687.0 896" stroke="#d6e0e7" stroke-width="1"/>
+<text x="248" y="772" font-size="18" fill="#4b6475" font-weight="400" text-anchor="end" class="n">810</text>
+<rect x="288" y="758" width="31.92" height="16" fill="#00796b" rx="0"/>
+<rect x="319.92" y="758" width="85.12" height="16" fill="#bd492d" rx="0"/>
+<text x="790" y="772" font-size="20" fill="#132c44" font-weight="400" text-anchor="end" class="n">176</text>
+<text x="907" y="772" font-size="20" fill="#bd492d" font-weight="400" text-anchor="end" class="n">128</text>
+<text x="1025" y="772" font-size="20" fill="#00796b" font-weight="700" text-anchor="end" class="n">48</text>
+<text x="1160" y="772" font-size="20" fill="#132c44" font-weight="400" text-anchor="end" class="n">80</text>
+<text x="248" y="810" font-size="18" fill="#4b6475" font-weight="400" text-anchor="end" class="n">811</text>
+<rect x="288" y="796" width="31.92" height="16" fill="#00796b" rx="0"/>
+<rect x="319.92" y="796" width="127.68" height="16" fill="#bd492d" rx="0"/>
+<text x="790" y="810" font-size="20" fill="#132c44" font-weight="400" text-anchor="end" class="n">240</text>
+<text x="907" y="810" font-size="20" fill="#bd492d" font-weight="400" text-anchor="end" class="n">192</text>
+<text x="1025" y="810" font-size="20" fill="#00796b" font-weight="700" text-anchor="end" class="n">48</text>
+<text x="1160" y="810" font-size="20" fill="#132c44" font-weight="400" text-anchor="end" class="n">80</text>
+<text x="248" y="848" font-size="18" fill="#4b6475" font-weight="400" text-anchor="end" class="n">812</text>
+<rect x="288" y="834" width="117.04" height="16" fill="#00796b" rx="0"/>
+<rect x="405.04" y="834" width="127.68" height="16" fill="#bd492d" rx="0"/>
+<text x="790" y="848" font-size="20" fill="#132c44" font-weight="400" text-anchor="end" class="n">368</text>
+<text x="907" y="848" font-size="20" fill="#bd492d" font-weight="400" text-anchor="end" class="n">192</text>
+<text x="1025" y="848" font-size="20" fill="#00796b" font-weight="700" text-anchor="end" class="n">176</text>
+<text x="1160" y="848" font-size="20" fill="#132c44" font-weight="400" text-anchor="end" class="n">112</text>
+<text x="248" y="886" font-size="18" fill="#4b6475" font-weight="400" text-anchor="end" class="n">813</text>
+<rect x="288" y="872" width="21.28" height="16" fill="#00796b" rx="0"/>
+<rect x="309.28" y="872" width="138.32" height="16" fill="#bd492d" rx="0"/>
+<text x="790" y="886" font-size="20" fill="#132c44" font-weight="400" text-anchor="end" class="n">240</text>
+<text x="907" y="886" font-size="20" fill="#bd492d" font-weight="400" text-anchor="end" class="n">208</text>
+<text x="1025" y="886" font-size="20" fill="#00796b" font-weight="700" text-anchor="end" class="n">32</text>
+<text x="1160" y="886" font-size="20" fill="#132c44" font-weight="400" text-anchor="end" class="n">80</text>
+<path d="M 44 903 L 1176 903" stroke="#d6e0e7" stroke-width="1"/>
+<text x="44" y="932" font-size="17" fill="#132c44" font-weight="600" text-anchor="start">A 源自 Affinity 关闭保护的实测窗，H 源自 hard 开启原保护的实测窗。各自仅有另一侧是影子。</text>
+<text x="44" y="960" font-size="16" fill="#4b6475" font-weight="400" text-anchor="start">抵销比例按同来源、同等待条件的 ΣC / ΣG 计算。组间共享启动，不能按 16 次独立实验解释。</text>
+<path d="M 44 981 L 1176 981" stroke="#d6e0e7" stroke-width="1"/>
+<text x="44" y="1009" font-size="15" fill="#4b6475" font-weight="400" text-anchor="start" class="n">R8  dev-00..03   /   R10  factor/shadow.csv   +   factor/by_identity.csv</text>
+<text x="44" y="1035" font-size="15" fill="#4b6475" font-weight="400" text-anchor="start" class="n">python -B -m rollout_bench.reproduce10 --full</text>
+</svg>

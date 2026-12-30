@@ -1,0 +1,12 @@
+{
+  "base": "1ee021389b9ff29281b7606dd1d2de730f8a8e8b8fe385aa7674ac72ac722523",
+  "files": {
+    "rollout_bench/factor10.py": "ea5f3b7df3d7ae99e0856e4a587280a97127274484d716a86d3adc11af3c736f",
+    "rollout_bench/factor10_evidence.py": "24ea1cc5008be1d9885b9daee1563eb2cf53e9a663d9cb21a52f14c52136e9a9",
+    "rollout_bench/factor10_pool.py": "6b6c068faded5790c46e8419bf2cae83e2baeb64e3b91628d7b28de23ba2e3fc",
+    "tests/test_factor10.py": "ef554d29a24bba033071a3c9197e766740533b890810c6361f970c23c9ae0462"
+  },
+  "part": "factor",
+  "scope": "cpu-only",
+  "utc": "2026-12-30T03:32:33.125160+00:00"
+}

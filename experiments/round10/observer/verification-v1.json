@@ -1,0 +1,36 @@
+{
+  "scope": "CPU receipts only",
+  "source_lock": "c6b6611670a81987585d10427bbaf8442534829646a2a3ecb2a4e523d3284bcc",
+  "command": "python -B -m rollout_bench.fault10 run",
+  "wall_ns_including_fresh_reader": 132628281800,
+  "exit": 1,
+  "stage": "portable verify after the original 191 attempts, fresh-process replay and publication",
+  "entry": "rollout_bench/fault10.py:736",
+  "raised": "Rejected: time",
+  "record": "u118",
+  "case": "write_intent",
+  "frozen_verdict": "stop",
+  "observed_verdict": "stop",
+  "first_error": "storage/ready/intent",
+  "receipt_error": "call_gap",
+  "raw_chain": "1ed2b6d373c2e3f3e0e0f83af5d4fcc36505a5431072f3c27ab23515394e0c15",
+  "fields": {
+    "calls": 5,
+    "returned": 5,
+    "unknown": [],
+    "raw_count": 9,
+    "sent": []
+  },
+  "prefix_calls": [1, 2, 3, 4, 5],
+  "absent_intent": 6,
+  "diagnostic_tail": [
+    [7, "exit", "reap"],
+    [8, "post", "before"],
+    [9, "post", "owner"],
+    [10, "post", "after"]
+  ],
+  "cause": "The old portable assertion required the verified contiguous return count to equal all raw returns even when the first missing intent leaves valid shutdown diagnostics after the gap.",
+  "preserved": "Original locks, fixtures, observations, private receipts and derived exports unchanged.",
+  "reruns": 0,
+  "device_admission": false
+}

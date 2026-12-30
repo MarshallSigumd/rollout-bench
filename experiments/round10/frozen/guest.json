@@ -1,0 +1,16 @@
+{
+  "base": "1ee021389b9ff29281b7606dd1d2de730f8a8e8b8fe385aa7674ac72ac722523",
+  "change": "Use prior stdout matching host adapter as selector only for the two missing diagnostic calls. Never repeat the metadata query, clear a veto, issue work or authorize devices.",
+  "failure": "Guest command returned separate diagnostic text. Device predicate rejected it, skipping the two process reads.",
+  "failure_wall_s": 2.8990401,
+  "files": {
+    "experiments/round10/frozen/capability.json": "14d3e47ea8f81d1e9e6fe09236771ff54f588b1e6535cee7deacde694cdf570f",
+    "experiments/round10/observer/capability.json": "9271b6a95a5b1163f68cc9c58c5b0ee27a0e79e270dd459ea107bc6c752d8edf",
+    "rollout_bench/amend10.py": "b0f249724932f9c0d6aa0e3dc568fc3e83ac25eb2718975f475b84e9333b8314",
+    "rollout_bench/idle10_guest.py": "77e4fe6a71347d91e1667c738087c2548f2834a6a908c958ed62267212cb780f"
+  },
+  "part": "guest",
+  "previous": "capability",
+  "scope": "cpu-only",
+  "utc": "2026-12-30T03:34:45.169304+00:00"
+}

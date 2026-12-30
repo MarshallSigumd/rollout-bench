@@ -1,0 +1,34 @@
+{
+  "code": "71be15b65a1df4ed89f1643e10412ddf3012fd3c3ee8d4df2a2412b73b7c509b",
+  "inputs": {
+    "actual": "439918227478d2cd16543c767c06c9ffbeab69ef02486b091173ac9f69190b92",
+    "actual-v2": "bd63b4ef133aaaa947e4871b1a3a1966564495a8b00e3a89950374394a37e4ff",
+    "base": "1ee021389b9ff29281b7606dd1d2de730f8a8e8b8fe385aa7674ac72ac722523",
+    "capability": "14d3e47ea8f81d1e9e6fe09236771ff54f588b1e6535cee7deacde694cdf570f",
+    "design": "99cb6d7fe8c5b688fa4c9c3e2ec62519b9d76b58c9ba1f8f5d60595239006ceb",
+    "factor": "608612622a266714b2eb5cdafa63f1088fbad49d333e1df0bc3a8222ddf46069",
+    "guest": "267dc3a713096ef6e64adb1cfb4508747f2c943d2fd354183b1e94d0a982a542",
+    "observer": "c6b6611670a81987585d10427bbaf8442534829646a2a3ecb2a4e523d3284bcc"
+  },
+  "new_gpu_samples": 0,
+  "observed": {
+    "actual_windows": 80,
+    "references": 3,
+    "returns": 640
+  },
+  "offline": true,
+  "paired": {
+    "changed_identity_rows": 3457,
+    "checked_groups": 252,
+    "factorial": 72,
+    "time_main": {
+      "negative": 1,
+      "positive": 7,
+      "zero": 8
+    },
+    "transfers_on_ties": 119,
+    "valid_comparisons": 1008,
+    "zero_g": 214,
+    "zero_g_positive_c": 45
+  }
+}

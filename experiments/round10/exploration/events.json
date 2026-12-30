@@ -1,0 +1,9318 @@
+[
+  {
+    "C": 80,
+    "G": 80,
+    "baseline": "depth",
+    "condition": "fixed",
+    "coverage_one_lost": [
+      {
+        "coverage": 1,
+        "depth": 20,
+        "generation": 1,
+        "key": 21,
+        "lost_at": [
+          838,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 20,
+        "writer": 8095705
+      },
+      {
+        "coverage": 1,
+        "depth": 21,
+        "generation": 1,
+        "key": 22,
+        "lost_at": [
+          834,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 21,
+        "writer": 8095705
+      },
+      {
+        "coverage": 1,
+        "depth": 22,
+        "generation": 1,
+        "key": 23,
+        "lost_at": [
+          822,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 22,
+        "writer": 8095705
+      },
+      {
+        "coverage": 1,
+        "depth": 23,
+        "generation": 1,
+        "key": 24,
+        "lost_at": [
+          818,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 23,
+        "writer": 8095705
+      },
+      {
+        "coverage": 1,
+        "depth": 24,
+        "generation": 1,
+        "key": 25,
+        "lost_at": [
+          806,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 24,
+        "writer": 8095705
+      }
+    ],
+    "coverage_two_kept": [
+      {
+        "coverage": 2,
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "lost_at": [
+          834,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 118,
+        "writer": 8095712
+      },
+      {
+        "coverage": 2,
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "lost_at": [
+          818,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 119,
+        "writer": 8095712
+      },
+      {
+        "coverage": 2,
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "lost_at": [
+          802,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 120,
+        "writer": 8095712
+      },
+      {
+        "coverage": 2,
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "lost_at": [
+          786,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 121,
+        "writer": 8095712
+      },
+      {
+        "coverage": 2,
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "lost_at": [
+          770,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 122,
+        "writer": 8095712
+      }
+    ],
+    "first_queue": [
+      273,
+      1
+    ],
+    "first_victims": [
+      770,
+      0
+    ],
+    "gain_at": [
+      852,
+      0
+    ],
+    "gain_hits": [
+      25,
+      30
+    ],
+    "gain_id": "g0003-s001",
+    "group": 0,
+    "harmed_at": [
+      851,
+      0
+    ],
+    "harmed_hits": [
+      25,
+      20
+    ],
+    "harmed_id": "g0000-s001",
+    "index": 4,
+    "lag_steps": 0,
+    "mate_at": [
+      852,
+      1
+    ],
+    "mate_hits": [
+      30,
+      30
+    ],
+    "mate_id": "g0003-s000",
+    "net": 0,
+    "ranked_at": [
+      657,
+      1
+    ],
+    "salt_sha256": "a18e259b62b88afd65920d33e7f37fd6233fb1968430f588af30391331ee0fda",
+    "source": "V",
+    "variant": "coverage",
+    "window": "810-fixed0-V",
+    "without_coverage_mate_touched": [
+      {
+        "depth": 25,
+        "generation": 7,
+        "key": 173,
+        "published": [
+          852,
+          1
+        ],
+        "slot": 113,
+        "writer": 9095715
+      },
+      {
+        "depth": 26,
+        "generation": 3,
+        "key": 174,
+        "published": [
+          852,
+          1
+        ],
+        "slot": 62,
+        "writer": 9095715
+      },
+      {
+        "depth": 27,
+        "generation": 5,
+        "key": 175,
+        "published": [
+          852,
+          1
+        ],
+        "slot": 67,
+        "writer": 9095715
+      },
+      {
+        "depth": 28,
+        "generation": 6,
+        "key": 176,
+        "published": [
+          852,
+          1
+        ],
+        "slot": 116,
+        "writer": 9095715
+      },
+      {
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "published": [
+          852,
+          1
+        ],
+        "slot": 100,
+        "writer": 9095715
+      }
+    ]
+  },
+  {
+    "C": 80,
+    "G": 80,
+    "baseline": "depth_time",
+    "condition": "fixed",
+    "coverage_one_lost": [
+      {
+        "coverage": 1,
+        "depth": 20,
+        "generation": 1,
+        "key": 21,
+        "lost_at": [
+          838,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 20,
+        "writer": 8095705
+      },
+      {
+        "coverage": 1,
+        "depth": 21,
+        "generation": 1,
+        "key": 22,
+        "lost_at": [
+          834,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 21,
+        "writer": 8095705
+      },
+      {
+        "coverage": 1,
+        "depth": 22,
+        "generation": 1,
+        "key": 23,
+        "lost_at": [
+          822,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 22,
+        "writer": 8095705
+      },
+      {
+        "coverage": 1,
+        "depth": 23,
+        "generation": 1,
+        "key": 24,
+        "lost_at": [
+          818,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 23,
+        "writer": 8095705
+      },
+      {
+        "coverage": 1,
+        "depth": 24,
+        "generation": 1,
+        "key": 25,
+        "lost_at": [
+          806,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 24,
+        "writer": 8095705
+      }
+    ],
+    "coverage_two_kept": [
+      {
+        "coverage": 2,
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "lost_at": [
+          834,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 118,
+        "writer": 8095712
+      },
+      {
+        "coverage": 2,
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "lost_at": [
+          818,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 119,
+        "writer": 8095712
+      },
+      {
+        "coverage": 2,
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "lost_at": [
+          802,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 120,
+        "writer": 8095712
+      },
+      {
+        "coverage": 2,
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "lost_at": [
+          786,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 121,
+        "writer": 8095712
+      },
+      {
+        "coverage": 2,
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "lost_at": [
+          770,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 122,
+        "writer": 8095712
+      }
+    ],
+    "first_queue": [
+      273,
+      1
+    ],
+    "first_victims": [
+      770,
+      0
+    ],
+    "gain_at": [
+      852,
+      0
+    ],
+    "gain_hits": [
+      25,
+      30
+    ],
+    "gain_id": "g0003-s001",
+    "group": 0,
+    "harmed_at": [
+      851,
+      0
+    ],
+    "harmed_hits": [
+      25,
+      20
+    ],
+    "harmed_id": "g0000-s001",
+    "index": 4,
+    "lag_steps": 0,
+    "mate_at": [
+      852,
+      1
+    ],
+    "mate_hits": [
+      30,
+      30
+    ],
+    "mate_id": "g0003-s000",
+    "net": 0,
+    "ranked_at": [
+      657,
+      1
+    ],
+    "salt_sha256": "a18e259b62b88afd65920d33e7f37fd6233fb1968430f588af30391331ee0fda",
+    "source": "V",
+    "variant": "original",
+    "window": "810-fixed0-V",
+    "without_coverage_mate_touched": [
+      {
+        "depth": 25,
+        "generation": 7,
+        "key": 173,
+        "published": [
+          852,
+          1
+        ],
+        "slot": 117,
+        "writer": 9095715
+      },
+      {
+        "depth": 26,
+        "generation": 3,
+        "key": 174,
+        "published": [
+          852,
+          1
+        ],
+        "slot": 62,
+        "writer": 9095715
+      },
+      {
+        "depth": 27,
+        "generation": 6,
+        "key": 175,
+        "published": [
+          852,
+          1
+        ],
+        "slot": 116,
+        "writer": 9095715
+      },
+      {
+        "depth": 28,
+        "generation": 6,
+        "key": 176,
+        "published": [
+          852,
+          1
+        ],
+        "slot": 114,
+        "writer": 9095715
+      },
+      {
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "published": [
+          852,
+          1
+        ],
+        "slot": 100,
+        "writer": 9095715
+      }
+    ]
+  },
+  {
+    "C": 80,
+    "G": 80,
+    "baseline": "depth",
+    "condition": "rotating",
+    "coverage_one_lost": [
+      {
+        "coverage": 1,
+        "depth": 21,
+        "generation": 1,
+        "key": 71,
+        "lost_at": [
+          627,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 21,
+        "writer": 8095708
+      },
+      {
+        "coverage": 1,
+        "depth": 22,
+        "generation": 1,
+        "key": 72,
+        "lost_at": [
+          626,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 22,
+        "writer": 8095708
+      },
+      {
+        "coverage": 1,
+        "depth": 23,
+        "generation": 1,
+        "key": 73,
+        "lost_at": [
+          611,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 23,
+        "writer": 8095708
+      },
+      {
+        "coverage": 1,
+        "depth": 24,
+        "generation": 1,
+        "key": 74,
+        "lost_at": [
+          610,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 24,
+        "writer": 8095708
+      },
+      {
+        "coverage": 1,
+        "depth": 25,
+        "generation": 1,
+        "key": 75,
+        "lost_at": [
+          595,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 25,
+        "writer": 8095708
+      }
+    ],
+    "coverage_two_kept": [
+      {
+        "coverage": 2,
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "lost_at": [
+          627,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 118,
+        "writer": 8095712
+      },
+      {
+        "coverage": 2,
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "lost_at": [
+          611,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 119,
+        "writer": 8095712
+      },
+      {
+        "coverage": 2,
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "lost_at": [
+          595,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 120,
+        "writer": 8095712
+      },
+      {
+        "coverage": 2,
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "lost_at": [
+          579,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 121,
+        "writer": 8095712
+      },
+      {
+        "coverage": 2,
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "lost_at": [
+          563,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 122,
+        "writer": 8095712
+      }
+    ],
+    "first_queue": [
+      257,
+      1
+    ],
+    "first_victims": [
+      563,
+      0
+    ],
+    "gain_at": [
+      836,
+      0
+    ],
+    "gain_hits": [
+      25,
+      30
+    ],
+    "gain_id": "g0003-s001",
+    "group": 0,
+    "harmed_at": [
+      643,
+      0
+    ],
+    "harmed_hits": [
+      26,
+      21
+    ],
+    "harmed_id": "g0001-s001",
+    "index": 12,
+    "lag_steps": 0,
+    "mate_at": [
+      836,
+      1
+    ],
+    "mate_hits": [
+      30,
+      30
+    ],
+    "mate_id": "g0003-s000",
+    "net": 0,
+    "ranked_at": [
+      449,
+      1
+    ],
+    "salt_sha256": "c39089a74332cbcc15176523943ea52cf97e160bf1b6ed5104893b688f8b6a7d",
+    "source": "V18",
+    "variant": "coverage",
+    "window": "810-rotate0-V18",
+    "without_coverage_mate_touched": [
+      {
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "published": [
+          836,
+          0
+        ],
+        "slot": 58,
+        "writer": 9095715
+      },
+      {
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "published": [
+          836,
+          0
+        ],
+        "slot": 57,
+        "writer": 9095715
+      },
+      {
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "published": [
+          836,
+          0
+        ],
+        "slot": 56,
+        "writer": 9095715
+      },
+      {
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "published": [
+          836,
+          0
+        ],
+        "slot": 55,
+        "writer": 9095715
+      },
+      {
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "published": [
+          836,
+          0
+        ],
+        "slot": 54,
+        "writer": 9095715
+      }
+    ]
+  },
+  {
+    "C": 80,
+    "G": 80,
+    "baseline": "depth_time",
+    "condition": "rotating",
+    "coverage_one_lost": [
+      {
+        "coverage": 1,
+        "depth": 21,
+        "generation": 1,
+        "key": 71,
+        "lost_at": [
+          627,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 21,
+        "writer": 8095708
+      },
+      {
+        "coverage": 1,
+        "depth": 22,
+        "generation": 1,
+        "key": 72,
+        "lost_at": [
+          626,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 22,
+        "writer": 8095708
+      },
+      {
+        "coverage": 1,
+        "depth": 23,
+        "generation": 1,
+        "key": 73,
+        "lost_at": [
+          611,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 23,
+        "writer": 8095708
+      },
+      {
+        "coverage": 1,
+        "depth": 24,
+        "generation": 1,
+        "key": 74,
+        "lost_at": [
+          610,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 24,
+        "writer": 8095708
+      },
+      {
+        "coverage": 1,
+        "depth": 25,
+        "generation": 1,
+        "key": 75,
+        "lost_at": [
+          595,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 25,
+        "writer": 8095708
+      }
+    ],
+    "coverage_two_kept": [
+      {
+        "coverage": 2,
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "lost_at": [
+          627,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 118,
+        "writer": 8095712
+      },
+      {
+        "coverage": 2,
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "lost_at": [
+          611,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 119,
+        "writer": 8095712
+      },
+      {
+        "coverage": 2,
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "lost_at": [
+          595,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 120,
+        "writer": 8095712
+      },
+      {
+        "coverage": 2,
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "lost_at": [
+          579,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 121,
+        "writer": 8095712
+      },
+      {
+        "coverage": 2,
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "lost_at": [
+          563,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 122,
+        "writer": 8095712
+      }
+    ],
+    "first_queue": [
+      257,
+      1
+    ],
+    "first_victims": [
+      563,
+      0
+    ],
+    "gain_at": [
+      836,
+      0
+    ],
+    "gain_hits": [
+      25,
+      30
+    ],
+    "gain_id": "g0003-s001",
+    "group": 0,
+    "harmed_at": [
+      643,
+      0
+    ],
+    "harmed_hits": [
+      26,
+      21
+    ],
+    "harmed_id": "g0001-s001",
+    "index": 12,
+    "lag_steps": 0,
+    "mate_at": [
+      836,
+      1
+    ],
+    "mate_hits": [
+      30,
+      30
+    ],
+    "mate_id": "g0003-s000",
+    "net": 0,
+    "ranked_at": [
+      449,
+      1
+    ],
+    "salt_sha256": "c39089a74332cbcc15176523943ea52cf97e160bf1b6ed5104893b688f8b6a7d",
+    "source": "V18",
+    "variant": "original",
+    "window": "810-rotate0-V18",
+    "without_coverage_mate_touched": [
+      {
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "published": [
+          836,
+          0
+        ],
+        "slot": 58,
+        "writer": 9095715
+      },
+      {
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "published": [
+          836,
+          0
+        ],
+        "slot": 57,
+        "writer": 9095715
+      },
+      {
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "published": [
+          836,
+          0
+        ],
+        "slot": 56,
+        "writer": 9095715
+      },
+      {
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "published": [
+          836,
+          0
+        ],
+        "slot": 55,
+        "writer": 9095715
+      },
+      {
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "published": [
+          836,
+          0
+        ],
+        "slot": 54,
+        "writer": 9095715
+      }
+    ]
+  },
+  {
+    "C": 80,
+    "G": 80,
+    "baseline": "depth",
+    "condition": "fixed",
+    "coverage_one_lost": [
+      {
+        "coverage": 1,
+        "depth": 20,
+        "generation": 1,
+        "key": 21,
+        "lost_at": [
+          654,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 20,
+        "writer": 8105715
+      },
+      {
+        "coverage": 1,
+        "depth": 21,
+        "generation": 1,
+        "key": 22,
+        "lost_at": [
+          644,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 21,
+        "writer": 8105715
+      },
+      {
+        "coverage": 1,
+        "depth": 22,
+        "generation": 1,
+        "key": 23,
+        "lost_at": [
+          638,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 22,
+        "writer": 8105715
+      },
+      {
+        "coverage": 1,
+        "depth": 23,
+        "generation": 1,
+        "key": 24,
+        "lost_at": [
+          628,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 23,
+        "writer": 8105715
+      },
+      {
+        "coverage": 1,
+        "depth": 24,
+        "generation": 1,
+        "key": 25,
+        "lost_at": [
+          622,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 24,
+        "writer": 8105715
+      }
+    ],
+    "coverage_two_kept": [
+      {
+        "coverage": 2,
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "lost_at": [
+          644,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 118,
+        "writer": 8105712
+      },
+      {
+        "coverage": 2,
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "lost_at": [
+          628,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 119,
+        "writer": 8105712
+      },
+      {
+        "coverage": 2,
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "lost_at": [
+          612,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 120,
+        "writer": 8105712
+      },
+      {
+        "coverage": 2,
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "lost_at": [
+          596,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 121,
+        "writer": 8105712
+      },
+      {
+        "coverage": 2,
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "lost_at": [
+          580,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 122,
+        "writer": 8105712
+      }
+    ],
+    "first_queue": [
+      274,
+      1
+    ],
+    "first_victims": [
+      580,
+      0
+    ],
+    "gain_at": [
+      853,
+      0
+    ],
+    "gain_hits": [
+      25,
+      30
+    ],
+    "gain_id": "g0000-s000",
+    "group": 0,
+    "harmed_at": [
+      660,
+      0
+    ],
+    "harmed_hits": [
+      25,
+      20
+    ],
+    "harmed_id": "g0001-s000",
+    "index": 20,
+    "lag_steps": 0,
+    "mate_at": [
+      853,
+      1
+    ],
+    "mate_hits": [
+      30,
+      30
+    ],
+    "mate_id": "g0000-s001",
+    "net": 0,
+    "ranked_at": [
+      466,
+      1
+    ],
+    "salt_sha256": "530f340047ca24b924a469ef1de86008c2c0811670c0229f176da5782e570ddd",
+    "source": "V18",
+    "variant": "coverage",
+    "window": "811-fixed1-V18",
+    "without_coverage_mate_touched": [
+      {
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "published": [
+          853,
+          1
+        ],
+        "slot": 55,
+        "writer": 9105715
+      },
+      {
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "published": [
+          853,
+          1
+        ],
+        "slot": 54,
+        "writer": 9105715
+      },
+      {
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "published": [
+          853,
+          1
+        ],
+        "slot": 53,
+        "writer": 9105715
+      },
+      {
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "published": [
+          853,
+          1
+        ],
+        "slot": 52,
+        "writer": 9105715
+      },
+      {
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "published": [
+          853,
+          1
+        ],
+        "slot": 51,
+        "writer": 9105715
+      }
+    ]
+  },
+  {
+    "C": 80,
+    "G": 80,
+    "baseline": "depth_time",
+    "condition": "fixed",
+    "coverage_one_lost": [
+      {
+        "coverage": 1,
+        "depth": 20,
+        "generation": 1,
+        "key": 21,
+        "lost_at": [
+          654,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 20,
+        "writer": 8105715
+      },
+      {
+        "coverage": 1,
+        "depth": 21,
+        "generation": 1,
+        "key": 22,
+        "lost_at": [
+          644,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 21,
+        "writer": 8105715
+      },
+      {
+        "coverage": 1,
+        "depth": 22,
+        "generation": 1,
+        "key": 23,
+        "lost_at": [
+          638,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 22,
+        "writer": 8105715
+      },
+      {
+        "coverage": 1,
+        "depth": 23,
+        "generation": 1,
+        "key": 24,
+        "lost_at": [
+          628,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 23,
+        "writer": 8105715
+      },
+      {
+        "coverage": 1,
+        "depth": 24,
+        "generation": 1,
+        "key": 25,
+        "lost_at": [
+          622,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 24,
+        "writer": 8105715
+      }
+    ],
+    "coverage_two_kept": [
+      {
+        "coverage": 2,
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "lost_at": [
+          644,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 118,
+        "writer": 8105712
+      },
+      {
+        "coverage": 2,
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "lost_at": [
+          628,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 119,
+        "writer": 8105712
+      },
+      {
+        "coverage": 2,
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "lost_at": [
+          612,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 120,
+        "writer": 8105712
+      },
+      {
+        "coverage": 2,
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "lost_at": [
+          596,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 121,
+        "writer": 8105712
+      },
+      {
+        "coverage": 2,
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "lost_at": [
+          580,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 122,
+        "writer": 8105712
+      }
+    ],
+    "first_queue": [
+      274,
+      1
+    ],
+    "first_victims": [
+      580,
+      0
+    ],
+    "gain_at": [
+      853,
+      0
+    ],
+    "gain_hits": [
+      25,
+      30
+    ],
+    "gain_id": "g0000-s000",
+    "group": 0,
+    "harmed_at": [
+      660,
+      0
+    ],
+    "harmed_hits": [
+      25,
+      20
+    ],
+    "harmed_id": "g0001-s000",
+    "index": 20,
+    "lag_steps": 0,
+    "mate_at": [
+      853,
+      1
+    ],
+    "mate_hits": [
+      30,
+      30
+    ],
+    "mate_id": "g0000-s001",
+    "net": 0,
+    "ranked_at": [
+      466,
+      1
+    ],
+    "salt_sha256": "530f340047ca24b924a469ef1de86008c2c0811670c0229f176da5782e570ddd",
+    "source": "V18",
+    "variant": "original",
+    "window": "811-fixed1-V18",
+    "without_coverage_mate_touched": [
+      {
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "published": [
+          853,
+          1
+        ],
+        "slot": 55,
+        "writer": 9105715
+      },
+      {
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "published": [
+          853,
+          1
+        ],
+        "slot": 54,
+        "writer": 9105715
+      },
+      {
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "published": [
+          853,
+          1
+        ],
+        "slot": 53,
+        "writer": 9105715
+      },
+      {
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "published": [
+          853,
+          1
+        ],
+        "slot": 52,
+        "writer": 9105715
+      },
+      {
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "published": [
+          853,
+          1
+        ],
+        "slot": 51,
+        "writer": 9105715
+      }
+    ]
+  },
+  {
+    "C": 80,
+    "G": 80,
+    "baseline": "depth",
+    "condition": "rotating",
+    "coverage_one_lost": [
+      {
+        "coverage": 1,
+        "depth": 20,
+        "generation": 1,
+        "key": 21,
+        "lost_at": [
+          830,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 20,
+        "writer": 8105715
+      },
+      {
+        "coverage": 1,
+        "depth": 21,
+        "generation": 1,
+        "key": 22,
+        "lost_at": [
+          818,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 21,
+        "writer": 8105715
+      },
+      {
+        "coverage": 1,
+        "depth": 22,
+        "generation": 1,
+        "key": 23,
+        "lost_at": [
+          814,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 22,
+        "writer": 8105715
+      },
+      {
+        "coverage": 1,
+        "depth": 23,
+        "generation": 1,
+        "key": 24,
+        "lost_at": [
+          802,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 23,
+        "writer": 8105715
+      },
+      {
+        "coverage": 1,
+        "depth": 24,
+        "generation": 1,
+        "key": 25,
+        "lost_at": [
+          798,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 24,
+        "writer": 8105715
+      }
+    ],
+    "coverage_two_kept": [
+      {
+        "coverage": 2,
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "lost_at": [
+          818,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 118,
+        "writer": 8105713
+      },
+      {
+        "coverage": 2,
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "lost_at": [
+          802,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 119,
+        "writer": 8105713
+      },
+      {
+        "coverage": 2,
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "lost_at": [
+          786,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 120,
+        "writer": 8105713
+      },
+      {
+        "coverage": 2,
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "lost_at": [
+          770,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 121,
+        "writer": 8105713
+      },
+      {
+        "coverage": 2,
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "lost_at": [
+          754,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 122,
+        "writer": 8105713
+      }
+    ],
+    "first_queue": [
+      257,
+      1
+    ],
+    "first_victims": [
+      754,
+      0
+    ],
+    "gain_at": [
+      836,
+      0
+    ],
+    "gain_hits": [
+      25,
+      30
+    ],
+    "gain_id": "g0000-s000",
+    "group": 0,
+    "harmed_at": [
+      835,
+      0
+    ],
+    "harmed_hits": [
+      25,
+      20
+    ],
+    "harmed_id": "g0001-s000",
+    "index": 24,
+    "lag_steps": 0,
+    "mate_at": [
+      836,
+      1
+    ],
+    "mate_hits": [
+      30,
+      30
+    ],
+    "mate_id": "g0000-s001",
+    "net": 0,
+    "ranked_at": [
+      641,
+      1
+    ],
+    "salt_sha256": "db41005f322edbdaa7b27679d243d7e7947a6fb049442e67bd4f89189346a04c",
+    "source": "S18",
+    "variant": "coverage",
+    "window": "811-rotate1-S18",
+    "without_coverage_mate_touched": [
+      {
+        "depth": 25,
+        "generation": 7,
+        "key": 173,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 32,
+        "writer": 9105715
+      },
+      {
+        "depth": 26,
+        "generation": 7,
+        "key": 174,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 101,
+        "writer": 9105715
+      },
+      {
+        "depth": 27,
+        "generation": 7,
+        "key": 175,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 113,
+        "writer": 9105715
+      },
+      {
+        "depth": 28,
+        "generation": 3,
+        "key": 176,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 66,
+        "writer": 9105715
+      },
+      {
+        "depth": 29,
+        "generation": 6,
+        "key": 177,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 109,
+        "writer": 9105715
+      }
+    ]
+  },
+  {
+    "C": 80,
+    "G": 80,
+    "baseline": "depth_time",
+    "condition": "rotating",
+    "coverage_one_lost": [
+      {
+        "coverage": 1,
+        "depth": 20,
+        "generation": 1,
+        "key": 21,
+        "lost_at": [
+          830,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 20,
+        "writer": 8105715
+      },
+      {
+        "coverage": 1,
+        "depth": 21,
+        "generation": 1,
+        "key": 22,
+        "lost_at": [
+          818,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 21,
+        "writer": 8105715
+      },
+      {
+        "coverage": 1,
+        "depth": 22,
+        "generation": 1,
+        "key": 23,
+        "lost_at": [
+          814,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 22,
+        "writer": 8105715
+      },
+      {
+        "coverage": 1,
+        "depth": 23,
+        "generation": 1,
+        "key": 24,
+        "lost_at": [
+          802,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 23,
+        "writer": 8105715
+      },
+      {
+        "coverage": 1,
+        "depth": 24,
+        "generation": 1,
+        "key": 25,
+        "lost_at": [
+          798,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 24,
+        "writer": 8105715
+      }
+    ],
+    "coverage_two_kept": [
+      {
+        "coverage": 2,
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "lost_at": [
+          818,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 118,
+        "writer": 8105713
+      },
+      {
+        "coverage": 2,
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "lost_at": [
+          802,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 119,
+        "writer": 8105713
+      },
+      {
+        "coverage": 2,
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "lost_at": [
+          786,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 120,
+        "writer": 8105713
+      },
+      {
+        "coverage": 2,
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "lost_at": [
+          770,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 121,
+        "writer": 8105713
+      },
+      {
+        "coverage": 2,
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "lost_at": [
+          754,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 122,
+        "writer": 8105713
+      }
+    ],
+    "first_queue": [
+      257,
+      1
+    ],
+    "first_victims": [
+      754,
+      0
+    ],
+    "gain_at": [
+      836,
+      0
+    ],
+    "gain_hits": [
+      25,
+      30
+    ],
+    "gain_id": "g0000-s000",
+    "group": 0,
+    "harmed_at": [
+      835,
+      0
+    ],
+    "harmed_hits": [
+      25,
+      20
+    ],
+    "harmed_id": "g0001-s000",
+    "index": 24,
+    "lag_steps": 0,
+    "mate_at": [
+      836,
+      1
+    ],
+    "mate_hits": [
+      30,
+      30
+    ],
+    "mate_id": "g0000-s001",
+    "net": 0,
+    "ranked_at": [
+      641,
+      1
+    ],
+    "salt_sha256": "db41005f322edbdaa7b27679d243d7e7947a6fb049442e67bd4f89189346a04c",
+    "source": "S18",
+    "variant": "original",
+    "window": "811-rotate1-S18",
+    "without_coverage_mate_touched": [
+      {
+        "depth": 25,
+        "generation": 7,
+        "key": 173,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 102,
+        "writer": 9105715
+      },
+      {
+        "depth": 26,
+        "generation": 7,
+        "key": 174,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 101,
+        "writer": 9105715
+      },
+      {
+        "depth": 27,
+        "generation": 3,
+        "key": 175,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 66,
+        "writer": 9105715
+      },
+      {
+        "depth": 28,
+        "generation": 6,
+        "key": 176,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 114,
+        "writer": 9105715
+      },
+      {
+        "depth": 29,
+        "generation": 6,
+        "key": 177,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 110,
+        "writer": 9105715
+      }
+    ]
+  },
+  {
+    "C": 80,
+    "G": 80,
+    "baseline": "depth",
+    "condition": "rotating",
+    "coverage_one_lost": [
+      {
+        "coverage": 1,
+        "depth": 20,
+        "generation": 1,
+        "key": 119,
+        "lost_at": [
+          629,
+          0
+        ],
+        "published": [
+          1,
+          4
+        ],
+        "slot": 87,
+        "writer": 8105719
+      },
+      {
+        "coverage": 1,
+        "depth": 21,
+        "generation": 1,
+        "key": 120,
+        "lost_at": [
+          627,
+          0
+        ],
+        "published": [
+          1,
+          4
+        ],
+        "slot": 88,
+        "writer": 8105719
+      },
+      {
+        "coverage": 1,
+        "depth": 22,
+        "generation": 1,
+        "key": 121,
+        "lost_at": [
+          613,
+          0
+        ],
+        "published": [
+          1,
+          4
+        ],
+        "slot": 89,
+        "writer": 8105719
+      },
+      {
+        "coverage": 1,
+        "depth": 23,
+        "generation": 1,
+        "key": 122,
+        "lost_at": [
+          611,
+          0
+        ],
+        "published": [
+          1,
+          4
+        ],
+        "slot": 90,
+        "writer": 8105719
+      },
+      {
+        "coverage": 1,
+        "depth": 24,
+        "generation": 1,
+        "key": 123,
+        "lost_at": [
+          597,
+          0
+        ],
+        "published": [
+          1,
+          4
+        ],
+        "slot": 91,
+        "writer": 8105719
+      }
+    ],
+    "coverage_two_kept": [
+      {
+        "coverage": 2,
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "lost_at": [
+          627,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 118,
+        "writer": 8105712
+      },
+      {
+        "coverage": 2,
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "lost_at": [
+          611,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 119,
+        "writer": 8105712
+      },
+      {
+        "coverage": 2,
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "lost_at": [
+          595,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 120,
+        "writer": 8105712
+      },
+      {
+        "coverage": 2,
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "lost_at": [
+          579,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 121,
+        "writer": 8105712
+      },
+      {
+        "coverage": 2,
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "lost_at": [
+          563,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 122,
+        "writer": 8105712
+      }
+    ],
+    "first_queue": [
+      257,
+      1
+    ],
+    "first_victims": [
+      563,
+      0
+    ],
+    "gain_at": [
+      836,
+      0
+    ],
+    "gain_hits": [
+      25,
+      30
+    ],
+    "gain_id": "g0000-s001",
+    "group": 0,
+    "harmed_at": [
+      643,
+      0
+    ],
+    "harmed_hits": [
+      25,
+      20
+    ],
+    "harmed_id": "g0003-s001",
+    "index": 25,
+    "lag_steps": 0,
+    "mate_at": [
+      836,
+      1
+    ],
+    "mate_hits": [
+      30,
+      30
+    ],
+    "mate_id": "g0000-s000",
+    "net": 0,
+    "ranked_at": [
+      449,
+      1
+    ],
+    "salt_sha256": "3e27be959e1cf7e54d5572c274a65ce7bf4aadf182e98a35f4f7baad3669f000",
+    "source": "D18",
+    "variant": "coverage",
+    "window": "811-rotate1-D18",
+    "without_coverage_mate_touched": [
+      {
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "published": [
+          836,
+          0
+        ],
+        "slot": 57,
+        "writer": 9105716
+      },
+      {
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "published": [
+          836,
+          0
+        ],
+        "slot": 56,
+        "writer": 9105716
+      },
+      {
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "published": [
+          836,
+          0
+        ],
+        "slot": 55,
+        "writer": 9105716
+      },
+      {
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "published": [
+          836,
+          0
+        ],
+        "slot": 54,
+        "writer": 9105716
+      },
+      {
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "published": [
+          836,
+          0
+        ],
+        "slot": 53,
+        "writer": 9105716
+      }
+    ]
+  },
+  {
+    "C": 80,
+    "G": 80,
+    "baseline": "depth_time",
+    "condition": "rotating",
+    "coverage_one_lost": [
+      {
+        "coverage": 1,
+        "depth": 20,
+        "generation": 1,
+        "key": 119,
+        "lost_at": [
+          629,
+          0
+        ],
+        "published": [
+          1,
+          4
+        ],
+        "slot": 87,
+        "writer": 8105719
+      },
+      {
+        "coverage": 1,
+        "depth": 21,
+        "generation": 1,
+        "key": 120,
+        "lost_at": [
+          627,
+          0
+        ],
+        "published": [
+          1,
+          4
+        ],
+        "slot": 88,
+        "writer": 8105719
+      },
+      {
+        "coverage": 1,
+        "depth": 22,
+        "generation": 1,
+        "key": 121,
+        "lost_at": [
+          613,
+          0
+        ],
+        "published": [
+          1,
+          4
+        ],
+        "slot": 89,
+        "writer": 8105719
+      },
+      {
+        "coverage": 1,
+        "depth": 23,
+        "generation": 1,
+        "key": 122,
+        "lost_at": [
+          611,
+          0
+        ],
+        "published": [
+          1,
+          4
+        ],
+        "slot": 90,
+        "writer": 8105719
+      },
+      {
+        "coverage": 1,
+        "depth": 24,
+        "generation": 1,
+        "key": 123,
+        "lost_at": [
+          597,
+          0
+        ],
+        "published": [
+          1,
+          4
+        ],
+        "slot": 91,
+        "writer": 8105719
+      }
+    ],
+    "coverage_two_kept": [
+      {
+        "coverage": 2,
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "lost_at": [
+          627,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 118,
+        "writer": 8105712
+      },
+      {
+        "coverage": 2,
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "lost_at": [
+          611,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 119,
+        "writer": 8105712
+      },
+      {
+        "coverage": 2,
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "lost_at": [
+          595,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 120,
+        "writer": 8105712
+      },
+      {
+        "coverage": 2,
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "lost_at": [
+          579,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 121,
+        "writer": 8105712
+      },
+      {
+        "coverage": 2,
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "lost_at": [
+          563,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 122,
+        "writer": 8105712
+      }
+    ],
+    "first_queue": [
+      257,
+      1
+    ],
+    "first_victims": [
+      563,
+      0
+    ],
+    "gain_at": [
+      836,
+      0
+    ],
+    "gain_hits": [
+      25,
+      30
+    ],
+    "gain_id": "g0000-s001",
+    "group": 0,
+    "harmed_at": [
+      643,
+      0
+    ],
+    "harmed_hits": [
+      25,
+      20
+    ],
+    "harmed_id": "g0003-s001",
+    "index": 25,
+    "lag_steps": 0,
+    "mate_at": [
+      836,
+      1
+    ],
+    "mate_hits": [
+      30,
+      30
+    ],
+    "mate_id": "g0000-s000",
+    "net": 0,
+    "ranked_at": [
+      449,
+      1
+    ],
+    "salt_sha256": "3e27be959e1cf7e54d5572c274a65ce7bf4aadf182e98a35f4f7baad3669f000",
+    "source": "D18",
+    "variant": "original",
+    "window": "811-rotate1-D18",
+    "without_coverage_mate_touched": [
+      {
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "published": [
+          836,
+          0
+        ],
+        "slot": 57,
+        "writer": 9105716
+      },
+      {
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "published": [
+          836,
+          0
+        ],
+        "slot": 56,
+        "writer": 9105716
+      },
+      {
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "published": [
+          836,
+          0
+        ],
+        "slot": 55,
+        "writer": 9105716
+      },
+      {
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "published": [
+          836,
+          0
+        ],
+        "slot": 54,
+        "writer": 9105716
+      },
+      {
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "published": [
+          836,
+          0
+        ],
+        "slot": 53,
+        "writer": 9105716
+      }
+    ]
+  },
+  {
+    "C": 80,
+    "G": 80,
+    "baseline": "depth",
+    "condition": "rotating",
+    "coverage_one_lost": [
+      {
+        "coverage": 1,
+        "depth": 20,
+        "generation": 1,
+        "key": 21,
+        "lost_at": [
+          829,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 20,
+        "writer": 8105715
+      },
+      {
+        "coverage": 1,
+        "depth": 21,
+        "generation": 1,
+        "key": 22,
+        "lost_at": [
+          819,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 21,
+        "writer": 8105715
+      },
+      {
+        "coverage": 1,
+        "depth": 22,
+        "generation": 1,
+        "key": 23,
+        "lost_at": [
+          813,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 22,
+        "writer": 8105715
+      },
+      {
+        "coverage": 1,
+        "depth": 23,
+        "generation": 1,
+        "key": 24,
+        "lost_at": [
+          803,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 23,
+        "writer": 8105715
+      },
+      {
+        "coverage": 1,
+        "depth": 24,
+        "generation": 1,
+        "key": 25,
+        "lost_at": [
+          797,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 24,
+        "writer": 8105715
+      }
+    ],
+    "coverage_two_kept": [
+      {
+        "coverage": 2,
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "lost_at": [
+          819,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 118,
+        "writer": 8105712
+      },
+      {
+        "coverage": 2,
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "lost_at": [
+          803,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 119,
+        "writer": 8105712
+      },
+      {
+        "coverage": 2,
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "lost_at": [
+          787,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 120,
+        "writer": 8105712
+      },
+      {
+        "coverage": 2,
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "lost_at": [
+          771,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 121,
+        "writer": 8105712
+      },
+      {
+        "coverage": 2,
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "lost_at": [
+          755,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 122,
+        "writer": 8105712
+      }
+    ],
+    "first_queue": [
+      257,
+      1
+    ],
+    "first_victims": [
+      755,
+      0
+    ],
+    "gain_at": [
+      836,
+      0
+    ],
+    "gain_hits": [
+      25,
+      30
+    ],
+    "gain_id": "g0000-s000",
+    "group": 0,
+    "harmed_at": [
+      835,
+      0
+    ],
+    "harmed_hits": [
+      25,
+      20
+    ],
+    "harmed_id": "g0001-s000",
+    "index": 26,
+    "lag_steps": 0,
+    "mate_at": [
+      836,
+      1
+    ],
+    "mate_hits": [
+      30,
+      30
+    ],
+    "mate_id": "g0000-s001",
+    "net": 0,
+    "ranked_at": [
+      641,
+      1
+    ],
+    "salt_sha256": "57ea98ab2546cb361d50a24f6c92e99c4b59efa4ef5065f5656b0aa2a6cc66f8",
+    "source": "V",
+    "variant": "coverage",
+    "window": "811-rotate1-V",
+    "without_coverage_mate_touched": [
+      {
+        "depth": 25,
+        "generation": 7,
+        "key": 173,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 101,
+        "writer": 9105715
+      },
+      {
+        "depth": 26,
+        "generation": 7,
+        "key": 174,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 113,
+        "writer": 9105715
+      },
+      {
+        "depth": 27,
+        "generation": 7,
+        "key": 175,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 110,
+        "writer": 9105715
+      },
+      {
+        "depth": 28,
+        "generation": 3,
+        "key": 176,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 99,
+        "writer": 9105715
+      },
+      {
+        "depth": 29,
+        "generation": 3,
+        "key": 177,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 100,
+        "writer": 9105715
+      }
+    ]
+  },
+  {
+    "C": 80,
+    "G": 80,
+    "baseline": "depth_time",
+    "condition": "rotating",
+    "coverage_one_lost": [
+      {
+        "coverage": 1,
+        "depth": 20,
+        "generation": 1,
+        "key": 21,
+        "lost_at": [
+          829,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 20,
+        "writer": 8105715
+      },
+      {
+        "coverage": 1,
+        "depth": 21,
+        "generation": 1,
+        "key": 22,
+        "lost_at": [
+          819,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 21,
+        "writer": 8105715
+      },
+      {
+        "coverage": 1,
+        "depth": 22,
+        "generation": 1,
+        "key": 23,
+        "lost_at": [
+          813,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 22,
+        "writer": 8105715
+      },
+      {
+        "coverage": 1,
+        "depth": 23,
+        "generation": 1,
+        "key": 24,
+        "lost_at": [
+          803,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 23,
+        "writer": 8105715
+      },
+      {
+        "coverage": 1,
+        "depth": 24,
+        "generation": 1,
+        "key": 25,
+        "lost_at": [
+          797,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 24,
+        "writer": 8105715
+      }
+    ],
+    "coverage_two_kept": [
+      {
+        "coverage": 2,
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "lost_at": [
+          819,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 118,
+        "writer": 8105712
+      },
+      {
+        "coverage": 2,
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "lost_at": [
+          803,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 119,
+        "writer": 8105712
+      },
+      {
+        "coverage": 2,
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "lost_at": [
+          787,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 120,
+        "writer": 8105712
+      },
+      {
+        "coverage": 2,
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "lost_at": [
+          771,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 121,
+        "writer": 8105712
+      },
+      {
+        "coverage": 2,
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "lost_at": [
+          755,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 122,
+        "writer": 8105712
+      }
+    ],
+    "first_queue": [
+      257,
+      1
+    ],
+    "first_victims": [
+      755,
+      0
+    ],
+    "gain_at": [
+      836,
+      0
+    ],
+    "gain_hits": [
+      25,
+      30
+    ],
+    "gain_id": "g0000-s000",
+    "group": 0,
+    "harmed_at": [
+      835,
+      0
+    ],
+    "harmed_hits": [
+      25,
+      20
+    ],
+    "harmed_id": "g0001-s000",
+    "index": 26,
+    "lag_steps": 0,
+    "mate_at": [
+      836,
+      1
+    ],
+    "mate_hits": [
+      30,
+      30
+    ],
+    "mate_id": "g0000-s001",
+    "net": 0,
+    "ranked_at": [
+      641,
+      1
+    ],
+    "salt_sha256": "57ea98ab2546cb361d50a24f6c92e99c4b59efa4ef5065f5656b0aa2a6cc66f8",
+    "source": "V",
+    "variant": "original",
+    "window": "811-rotate1-V",
+    "without_coverage_mate_touched": [
+      {
+        "depth": 25,
+        "generation": 7,
+        "key": 173,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 102,
+        "writer": 9105715
+      },
+      {
+        "depth": 26,
+        "generation": 7,
+        "key": 174,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 106,
+        "writer": 9105715
+      },
+      {
+        "depth": 27,
+        "generation": 7,
+        "key": 175,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 111,
+        "writer": 9105715
+      },
+      {
+        "depth": 28,
+        "generation": 3,
+        "key": 176,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 99,
+        "writer": 9105715
+      },
+      {
+        "depth": 29,
+        "generation": 3,
+        "key": 177,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 100,
+        "writer": 9105715
+      }
+    ]
+  },
+  {
+    "C": 80,
+    "G": 80,
+    "baseline": "depth",
+    "condition": "rotating",
+    "coverage_one_lost": [
+      {
+        "coverage": 1,
+        "depth": 20,
+        "generation": 1,
+        "key": 119,
+        "lost_at": [
+          630,
+          0
+        ],
+        "published": [
+          1,
+          4
+        ],
+        "slot": 87,
+        "writer": 8105718
+      },
+      {
+        "coverage": 1,
+        "depth": 21,
+        "generation": 1,
+        "key": 120,
+        "lost_at": [
+          626,
+          0
+        ],
+        "published": [
+          1,
+          4
+        ],
+        "slot": 88,
+        "writer": 8105718
+      },
+      {
+        "coverage": 1,
+        "depth": 22,
+        "generation": 1,
+        "key": 121,
+        "lost_at": [
+          614,
+          0
+        ],
+        "published": [
+          1,
+          4
+        ],
+        "slot": 89,
+        "writer": 8105718
+      },
+      {
+        "coverage": 1,
+        "depth": 23,
+        "generation": 1,
+        "key": 122,
+        "lost_at": [
+          610,
+          0
+        ],
+        "published": [
+          1,
+          4
+        ],
+        "slot": 90,
+        "writer": 8105718
+      },
+      {
+        "coverage": 1,
+        "depth": 24,
+        "generation": 1,
+        "key": 123,
+        "lost_at": [
+          598,
+          0
+        ],
+        "published": [
+          1,
+          4
+        ],
+        "slot": 91,
+        "writer": 8105718
+      }
+    ],
+    "coverage_two_kept": [
+      {
+        "coverage": 2,
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "lost_at": [
+          626,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 118,
+        "writer": 8105713
+      },
+      {
+        "coverage": 2,
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "lost_at": [
+          610,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 119,
+        "writer": 8105713
+      },
+      {
+        "coverage": 2,
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "lost_at": [
+          594,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 120,
+        "writer": 8105713
+      },
+      {
+        "coverage": 2,
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "lost_at": [
+          578,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 121,
+        "writer": 8105713
+      },
+      {
+        "coverage": 2,
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "lost_at": [
+          562,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 122,
+        "writer": 8105713
+      }
+    ],
+    "first_queue": [
+      257,
+      1
+    ],
+    "first_victims": [
+      562,
+      0
+    ],
+    "gain_at": [
+      835,
+      0
+    ],
+    "gain_hits": [
+      25,
+      30
+    ],
+    "gain_id": "g0000-s001",
+    "group": 0,
+    "harmed_at": [
+      643,
+      1
+    ],
+    "harmed_hits": [
+      25,
+      20
+    ],
+    "harmed_id": "g0003-s001",
+    "index": 27,
+    "lag_steps": 1,
+    "mate_at": [
+      836,
+      0
+    ],
+    "mate_hits": [
+      30,
+      30
+    ],
+    "mate_id": "g0000-s000",
+    "net": 0,
+    "ranked_at": [
+      449,
+      1
+    ],
+    "salt_sha256": "3feed155b887c652f91468dfcd763457f5a41d7c34ffb0ec3c05602698a4d8b9",
+    "source": "V18",
+    "variant": "coverage",
+    "window": "811-rotate1-V18",
+    "without_coverage_mate_touched": [
+      {
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "published": [
+          835,
+          0
+        ],
+        "slot": 34,
+        "writer": 9105716
+      },
+      {
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "published": [
+          835,
+          0
+        ],
+        "slot": 33,
+        "writer": 9105716
+      },
+      {
+        "depth": 27,
+        "generation": 3,
+        "key": 175,
+        "published": [
+          835,
+          0
+        ],
+        "slot": 92,
+        "writer": 9105716
+      },
+      {
+        "depth": 28,
+        "generation": 3,
+        "key": 176,
+        "published": [
+          835,
+          0
+        ],
+        "slot": 93,
+        "writer": 9105716
+      },
+      {
+        "depth": 29,
+        "generation": 3,
+        "key": 177,
+        "published": [
+          835,
+          0
+        ],
+        "slot": 94,
+        "writer": 9105716
+      }
+    ]
+  },
+  {
+    "C": 80,
+    "G": 80,
+    "baseline": "depth_time",
+    "condition": "rotating",
+    "coverage_one_lost": [
+      {
+        "coverage": 1,
+        "depth": 20,
+        "generation": 1,
+        "key": 119,
+        "lost_at": [
+          630,
+          0
+        ],
+        "published": [
+          1,
+          4
+        ],
+        "slot": 87,
+        "writer": 8105718
+      },
+      {
+        "coverage": 1,
+        "depth": 21,
+        "generation": 1,
+        "key": 120,
+        "lost_at": [
+          626,
+          0
+        ],
+        "published": [
+          1,
+          4
+        ],
+        "slot": 88,
+        "writer": 8105718
+      },
+      {
+        "coverage": 1,
+        "depth": 22,
+        "generation": 1,
+        "key": 121,
+        "lost_at": [
+          614,
+          0
+        ],
+        "published": [
+          1,
+          4
+        ],
+        "slot": 89,
+        "writer": 8105718
+      },
+      {
+        "coverage": 1,
+        "depth": 23,
+        "generation": 1,
+        "key": 122,
+        "lost_at": [
+          610,
+          0
+        ],
+        "published": [
+          1,
+          4
+        ],
+        "slot": 90,
+        "writer": 8105718
+      },
+      {
+        "coverage": 1,
+        "depth": 24,
+        "generation": 1,
+        "key": 123,
+        "lost_at": [
+          598,
+          0
+        ],
+        "published": [
+          1,
+          4
+        ],
+        "slot": 91,
+        "writer": 8105718
+      }
+    ],
+    "coverage_two_kept": [
+      {
+        "coverage": 2,
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "lost_at": [
+          626,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 118,
+        "writer": 8105713
+      },
+      {
+        "coverage": 2,
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "lost_at": [
+          610,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 119,
+        "writer": 8105713
+      },
+      {
+        "coverage": 2,
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "lost_at": [
+          594,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 120,
+        "writer": 8105713
+      },
+      {
+        "coverage": 2,
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "lost_at": [
+          578,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 121,
+        "writer": 8105713
+      },
+      {
+        "coverage": 2,
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "lost_at": [
+          562,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 122,
+        "writer": 8105713
+      }
+    ],
+    "first_queue": [
+      257,
+      1
+    ],
+    "first_victims": [
+      562,
+      0
+    ],
+    "gain_at": [
+      835,
+      0
+    ],
+    "gain_hits": [
+      25,
+      30
+    ],
+    "gain_id": "g0000-s001",
+    "group": 0,
+    "harmed_at": [
+      643,
+      1
+    ],
+    "harmed_hits": [
+      25,
+      20
+    ],
+    "harmed_id": "g0003-s001",
+    "index": 27,
+    "lag_steps": 1,
+    "mate_at": [
+      836,
+      0
+    ],
+    "mate_hits": [
+      30,
+      30
+    ],
+    "mate_id": "g0000-s000",
+    "net": 0,
+    "ranked_at": [
+      449,
+      1
+    ],
+    "salt_sha256": "3feed155b887c652f91468dfcd763457f5a41d7c34ffb0ec3c05602698a4d8b9",
+    "source": "V18",
+    "variant": "original",
+    "window": "811-rotate1-V18",
+    "without_coverage_mate_touched": [
+      {
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "published": [
+          835,
+          0
+        ],
+        "slot": 34,
+        "writer": 9105716
+      },
+      {
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "published": [
+          835,
+          0
+        ],
+        "slot": 33,
+        "writer": 9105716
+      },
+      {
+        "depth": 27,
+        "generation": 3,
+        "key": 175,
+        "published": [
+          835,
+          0
+        ],
+        "slot": 92,
+        "writer": 9105716
+      },
+      {
+        "depth": 28,
+        "generation": 3,
+        "key": 176,
+        "published": [
+          835,
+          0
+        ],
+        "slot": 93,
+        "writer": 9105716
+      },
+      {
+        "depth": 29,
+        "generation": 3,
+        "key": 177,
+        "published": [
+          835,
+          0
+        ],
+        "slot": 94,
+        "writer": 9105716
+      }
+    ]
+  },
+  {
+    "C": 80,
+    "G": 80,
+    "baseline": "depth",
+    "condition": "rotating",
+    "coverage_one_lost": [
+      {
+        "coverage": 1,
+        "depth": 20,
+        "generation": 1,
+        "key": 21,
+        "lost_at": [
+          829,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 20,
+        "writer": 8105715
+      },
+      {
+        "coverage": 1,
+        "depth": 21,
+        "generation": 1,
+        "key": 22,
+        "lost_at": [
+          818,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 21,
+        "writer": 8105715
+      },
+      {
+        "coverage": 1,
+        "depth": 22,
+        "generation": 1,
+        "key": 23,
+        "lost_at": [
+          813,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 22,
+        "writer": 8105715
+      },
+      {
+        "coverage": 1,
+        "depth": 23,
+        "generation": 1,
+        "key": 24,
+        "lost_at": [
+          802,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 23,
+        "writer": 8105715
+      },
+      {
+        "coverage": 1,
+        "depth": 24,
+        "generation": 1,
+        "key": 25,
+        "lost_at": [
+          797,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 24,
+        "writer": 8105715
+      }
+    ],
+    "coverage_two_kept": [
+      {
+        "coverage": 2,
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "lost_at": [
+          818,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 118,
+        "writer": 8105712
+      },
+      {
+        "coverage": 2,
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "lost_at": [
+          802,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 119,
+        "writer": 8105712
+      },
+      {
+        "coverage": 2,
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "lost_at": [
+          786,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 120,
+        "writer": 8105712
+      },
+      {
+        "coverage": 2,
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "lost_at": [
+          770,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 121,
+        "writer": 8105712
+      },
+      {
+        "coverage": 2,
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "lost_at": [
+          754,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 122,
+        "writer": 8105712
+      }
+    ],
+    "first_queue": [
+      257,
+      1
+    ],
+    "first_victims": [
+      754,
+      0
+    ],
+    "gain_at": [
+      834,
+      0
+    ],
+    "gain_hits": [
+      25,
+      30
+    ],
+    "gain_id": "g0000-s000",
+    "group": 0,
+    "harmed_at": [
+      835,
+      1
+    ],
+    "harmed_hits": [
+      25,
+      20
+    ],
+    "harmed_id": "g0001-s000",
+    "index": 30,
+    "lag_steps": 1,
+    "mate_at": [
+      835,
+      0
+    ],
+    "mate_hits": [
+      30,
+      30
+    ],
+    "mate_id": "g0000-s001",
+    "net": 0,
+    "ranked_at": [
+      641,
+      1
+    ],
+    "salt_sha256": "7e7defdee4e889278569e16a742211c2271c5c21ed0732cf292a45ca7ecd1460",
+    "source": "S16",
+    "variant": "coverage",
+    "window": "811-rotate1-S16",
+    "without_coverage_mate_touched": [
+      {
+        "depth": 25,
+        "generation": 4,
+        "key": 173,
+        "published": [
+          834,
+          0
+        ],
+        "slot": 118,
+        "writer": 9105715
+      },
+      {
+        "depth": 26,
+        "generation": 4,
+        "key": 174,
+        "published": [
+          834,
+          0
+        ],
+        "slot": 119,
+        "writer": 9105715
+      },
+      {
+        "depth": 27,
+        "generation": 4,
+        "key": 175,
+        "published": [
+          834,
+          0
+        ],
+        "slot": 120,
+        "writer": 9105715
+      },
+      {
+        "depth": 28,
+        "generation": 4,
+        "key": 176,
+        "published": [
+          834,
+          0
+        ],
+        "slot": 121,
+        "writer": 9105715
+      },
+      {
+        "depth": 29,
+        "generation": 4,
+        "key": 177,
+        "published": [
+          834,
+          0
+        ],
+        "slot": 122,
+        "writer": 9105715
+      }
+    ]
+  },
+  {
+    "C": 80,
+    "G": 80,
+    "baseline": "depth_time",
+    "condition": "rotating",
+    "coverage_one_lost": [
+      {
+        "coverage": 1,
+        "depth": 20,
+        "generation": 1,
+        "key": 21,
+        "lost_at": [
+          829,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 20,
+        "writer": 8105715
+      },
+      {
+        "coverage": 1,
+        "depth": 21,
+        "generation": 1,
+        "key": 22,
+        "lost_at": [
+          818,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 21,
+        "writer": 8105715
+      },
+      {
+        "coverage": 1,
+        "depth": 22,
+        "generation": 1,
+        "key": 23,
+        "lost_at": [
+          813,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 22,
+        "writer": 8105715
+      },
+      {
+        "coverage": 1,
+        "depth": 23,
+        "generation": 1,
+        "key": 24,
+        "lost_at": [
+          802,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 23,
+        "writer": 8105715
+      },
+      {
+        "coverage": 1,
+        "depth": 24,
+        "generation": 1,
+        "key": 25,
+        "lost_at": [
+          797,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 24,
+        "writer": 8105715
+      }
+    ],
+    "coverage_two_kept": [
+      {
+        "coverage": 2,
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "lost_at": [
+          818,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 118,
+        "writer": 8105712
+      },
+      {
+        "coverage": 2,
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "lost_at": [
+          802,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 119,
+        "writer": 8105712
+      },
+      {
+        "coverage": 2,
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "lost_at": [
+          786,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 120,
+        "writer": 8105712
+      },
+      {
+        "coverage": 2,
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "lost_at": [
+          770,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 121,
+        "writer": 8105712
+      },
+      {
+        "coverage": 2,
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "lost_at": [
+          754,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 122,
+        "writer": 8105712
+      }
+    ],
+    "first_queue": [
+      257,
+      1
+    ],
+    "first_victims": [
+      754,
+      0
+    ],
+    "gain_at": [
+      834,
+      0
+    ],
+    "gain_hits": [
+      25,
+      30
+    ],
+    "gain_id": "g0000-s000",
+    "group": 0,
+    "harmed_at": [
+      835,
+      1
+    ],
+    "harmed_hits": [
+      25,
+      20
+    ],
+    "harmed_id": "g0001-s000",
+    "index": 30,
+    "lag_steps": 1,
+    "mate_at": [
+      835,
+      0
+    ],
+    "mate_hits": [
+      30,
+      30
+    ],
+    "mate_id": "g0000-s001",
+    "net": 0,
+    "ranked_at": [
+      641,
+      1
+    ],
+    "salt_sha256": "7e7defdee4e889278569e16a742211c2271c5c21ed0732cf292a45ca7ecd1460",
+    "source": "S16",
+    "variant": "original",
+    "window": "811-rotate1-S16",
+    "without_coverage_mate_touched": [
+      {
+        "depth": 25,
+        "generation": 4,
+        "key": 173,
+        "published": [
+          834,
+          0
+        ],
+        "slot": 118,
+        "writer": 9105715
+      },
+      {
+        "depth": 26,
+        "generation": 4,
+        "key": 174,
+        "published": [
+          834,
+          0
+        ],
+        "slot": 119,
+        "writer": 9105715
+      },
+      {
+        "depth": 27,
+        "generation": 4,
+        "key": 175,
+        "published": [
+          834,
+          0
+        ],
+        "slot": 120,
+        "writer": 9105715
+      },
+      {
+        "depth": 28,
+        "generation": 4,
+        "key": 176,
+        "published": [
+          834,
+          0
+        ],
+        "slot": 121,
+        "writer": 9105715
+      },
+      {
+        "depth": 29,
+        "generation": 4,
+        "key": 177,
+        "published": [
+          834,
+          0
+        ],
+        "slot": 122,
+        "writer": 9105715
+      }
+    ]
+  },
+  {
+    "C": 80,
+    "G": 80,
+    "baseline": "depth",
+    "condition": "rotating",
+    "coverage_one_lost": [
+      {
+        "coverage": 1,
+        "depth": 20,
+        "generation": 1,
+        "key": 21,
+        "lost_at": [
+          829,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 20,
+        "writer": 8105715
+      },
+      {
+        "coverage": 1,
+        "depth": 21,
+        "generation": 1,
+        "key": 22,
+        "lost_at": [
+          819,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 21,
+        "writer": 8105715
+      },
+      {
+        "coverage": 1,
+        "depth": 22,
+        "generation": 1,
+        "key": 23,
+        "lost_at": [
+          813,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 22,
+        "writer": 8105715
+      },
+      {
+        "coverage": 1,
+        "depth": 23,
+        "generation": 1,
+        "key": 24,
+        "lost_at": [
+          803,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 23,
+        "writer": 8105715
+      },
+      {
+        "coverage": 1,
+        "depth": 24,
+        "generation": 1,
+        "key": 25,
+        "lost_at": [
+          797,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 24,
+        "writer": 8105715
+      }
+    ],
+    "coverage_two_kept": [
+      {
+        "coverage": 2,
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "lost_at": [
+          819,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 118,
+        "writer": 8105712
+      },
+      {
+        "coverage": 2,
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "lost_at": [
+          803,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 119,
+        "writer": 8105712
+      },
+      {
+        "coverage": 2,
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "lost_at": [
+          787,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 120,
+        "writer": 8105712
+      },
+      {
+        "coverage": 2,
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "lost_at": [
+          771,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 121,
+        "writer": 8105712
+      },
+      {
+        "coverage": 2,
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "lost_at": [
+          755,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 122,
+        "writer": 8105712
+      }
+    ],
+    "first_queue": [
+      257,
+      1
+    ],
+    "first_victims": [
+      755,
+      0
+    ],
+    "gain_at": [
+      836,
+      0
+    ],
+    "gain_hits": [
+      25,
+      30
+    ],
+    "gain_id": "g0000-s000",
+    "group": 0,
+    "harmed_at": [
+      835,
+      0
+    ],
+    "harmed_hits": [
+      25,
+      20
+    ],
+    "harmed_id": "g0001-s000",
+    "index": 31,
+    "lag_steps": 0,
+    "mate_at": [
+      836,
+      1
+    ],
+    "mate_hits": [
+      30,
+      30
+    ],
+    "mate_id": "g0000-s001",
+    "net": 0,
+    "ranked_at": [
+      641,
+      1
+    ],
+    "salt_sha256": "2999b5a17063adac1f7c3de3c96aa385449d790523269715bdbf9462c0b7ae0a",
+    "source": "D16",
+    "variant": "coverage",
+    "window": "811-rotate1-D16",
+    "without_coverage_mate_touched": [
+      {
+        "depth": 25,
+        "generation": 7,
+        "key": 173,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 34,
+        "writer": 9105715
+      },
+      {
+        "depth": 26,
+        "generation": 7,
+        "key": 174,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 35,
+        "writer": 9105715
+      },
+      {
+        "depth": 27,
+        "generation": 7,
+        "key": 175,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 115,
+        "writer": 9105715
+      },
+      {
+        "depth": 28,
+        "generation": 3,
+        "key": 176,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 67,
+        "writer": 9105715
+      },
+      {
+        "depth": 29,
+        "generation": 6,
+        "key": 177,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 116,
+        "writer": 9105715
+      }
+    ]
+  },
+  {
+    "C": 80,
+    "G": 80,
+    "baseline": "depth_time",
+    "condition": "rotating",
+    "coverage_one_lost": [
+      {
+        "coverage": 1,
+        "depth": 20,
+        "generation": 1,
+        "key": 21,
+        "lost_at": [
+          829,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 20,
+        "writer": 8105715
+      },
+      {
+        "coverage": 1,
+        "depth": 21,
+        "generation": 1,
+        "key": 22,
+        "lost_at": [
+          819,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 21,
+        "writer": 8105715
+      },
+      {
+        "coverage": 1,
+        "depth": 22,
+        "generation": 1,
+        "key": 23,
+        "lost_at": [
+          813,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 22,
+        "writer": 8105715
+      },
+      {
+        "coverage": 1,
+        "depth": 23,
+        "generation": 1,
+        "key": 24,
+        "lost_at": [
+          803,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 23,
+        "writer": 8105715
+      },
+      {
+        "coverage": 1,
+        "depth": 24,
+        "generation": 1,
+        "key": 25,
+        "lost_at": [
+          797,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 24,
+        "writer": 8105715
+      }
+    ],
+    "coverage_two_kept": [
+      {
+        "coverage": 2,
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "lost_at": [
+          819,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 118,
+        "writer": 8105712
+      },
+      {
+        "coverage": 2,
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "lost_at": [
+          803,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 119,
+        "writer": 8105712
+      },
+      {
+        "coverage": 2,
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "lost_at": [
+          787,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 120,
+        "writer": 8105712
+      },
+      {
+        "coverage": 2,
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "lost_at": [
+          771,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 121,
+        "writer": 8105712
+      },
+      {
+        "coverage": 2,
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "lost_at": [
+          755,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 122,
+        "writer": 8105712
+      }
+    ],
+    "first_queue": [
+      257,
+      1
+    ],
+    "first_victims": [
+      755,
+      0
+    ],
+    "gain_at": [
+      836,
+      0
+    ],
+    "gain_hits": [
+      25,
+      30
+    ],
+    "gain_id": "g0000-s000",
+    "group": 0,
+    "harmed_at": [
+      835,
+      0
+    ],
+    "harmed_hits": [
+      25,
+      20
+    ],
+    "harmed_id": "g0001-s000",
+    "index": 31,
+    "lag_steps": 0,
+    "mate_at": [
+      836,
+      1
+    ],
+    "mate_hits": [
+      30,
+      30
+    ],
+    "mate_id": "g0000-s001",
+    "net": 0,
+    "ranked_at": [
+      641,
+      1
+    ],
+    "salt_sha256": "2999b5a17063adac1f7c3de3c96aa385449d790523269715bdbf9462c0b7ae0a",
+    "source": "D16",
+    "variant": "original",
+    "window": "811-rotate1-D16",
+    "without_coverage_mate_touched": [
+      {
+        "depth": 25,
+        "generation": 7,
+        "key": 173,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 35,
+        "writer": 9105715
+      },
+      {
+        "depth": 26,
+        "generation": 7,
+        "key": 174,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 102,
+        "writer": 9105715
+      },
+      {
+        "depth": 27,
+        "generation": 7,
+        "key": 175,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 103,
+        "writer": 9105715
+      },
+      {
+        "depth": 28,
+        "generation": 7,
+        "key": 176,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 117,
+        "writer": 9105715
+      },
+      {
+        "depth": 29,
+        "generation": 3,
+        "key": 177,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 67,
+        "writer": 9105715
+      }
+    ]
+  },
+  {
+    "C": 80,
+    "G": 80,
+    "baseline": "depth",
+    "condition": "fixed",
+    "coverage_one_lost": [
+      {
+        "coverage": 1,
+        "depth": 20,
+        "generation": 1,
+        "key": 21,
+        "lost_at": [
+          655,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 20,
+        "writer": 8115724
+      },
+      {
+        "coverage": 1,
+        "depth": 21,
+        "generation": 1,
+        "key": 22,
+        "lost_at": [
+          643,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 21,
+        "writer": 8115724
+      },
+      {
+        "coverage": 1,
+        "depth": 22,
+        "generation": 1,
+        "key": 23,
+        "lost_at": [
+          639,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 22,
+        "writer": 8115724
+      },
+      {
+        "coverage": 1,
+        "depth": 23,
+        "generation": 1,
+        "key": 24,
+        "lost_at": [
+          627,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 23,
+        "writer": 8115724
+      },
+      {
+        "coverage": 1,
+        "depth": 24,
+        "generation": 1,
+        "key": 25,
+        "lost_at": [
+          623,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 24,
+        "writer": 8115724
+      }
+    ],
+    "coverage_two_kept": [
+      {
+        "coverage": 2,
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "lost_at": [
+          643,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 118,
+        "writer": 8115721
+      },
+      {
+        "coverage": 2,
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "lost_at": [
+          627,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 119,
+        "writer": 8115721
+      },
+      {
+        "coverage": 2,
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "lost_at": [
+          611,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 120,
+        "writer": 8115721
+      },
+      {
+        "coverage": 2,
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "lost_at": [
+          595,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 121,
+        "writer": 8115721
+      },
+      {
+        "coverage": 2,
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "lost_at": [
+          579,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 122,
+        "writer": 8115721
+      }
+    ],
+    "first_queue": [
+      274,
+      1
+    ],
+    "first_victims": [
+      579,
+      0
+    ],
+    "gain_at": [
+      853,
+      0
+    ],
+    "gain_hits": [
+      25,
+      30
+    ],
+    "gain_id": "g0001-s001",
+    "group": 0,
+    "harmed_at": [
+      660,
+      0
+    ],
+    "harmed_hits": [
+      25,
+      20
+    ],
+    "harmed_id": "g0002-s000",
+    "index": 43,
+    "lag_steps": 0,
+    "mate_at": [
+      853,
+      1
+    ],
+    "mate_hits": [
+      30,
+      30
+    ],
+    "mate_id": "g0001-s000",
+    "net": 0,
+    "ranked_at": [
+      466,
+      1
+    ],
+    "salt_sha256": "b0fa6d38f3bebfb1ba357b24546e35fa9e0f09e0e9ad683a838782b12a725a60",
+    "source": "V18",
+    "variant": "coverage",
+    "window": "812-fixed2-V18",
+    "without_coverage_mate_touched": [
+      {
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "published": [
+          853,
+          0
+        ],
+        "slot": 56,
+        "writer": 9115725
+      },
+      {
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "published": [
+          853,
+          0
+        ],
+        "slot": 55,
+        "writer": 9115725
+      },
+      {
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "published": [
+          853,
+          0
+        ],
+        "slot": 54,
+        "writer": 9115725
+      },
+      {
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "published": [
+          853,
+          0
+        ],
+        "slot": 53,
+        "writer": 9115725
+      },
+      {
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "published": [
+          853,
+          0
+        ],
+        "slot": 52,
+        "writer": 9115725
+      }
+    ]
+  },
+  {
+    "C": 80,
+    "G": 80,
+    "baseline": "depth_time",
+    "condition": "fixed",
+    "coverage_one_lost": [
+      {
+        "coverage": 1,
+        "depth": 20,
+        "generation": 1,
+        "key": 21,
+        "lost_at": [
+          655,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 20,
+        "writer": 8115724
+      },
+      {
+        "coverage": 1,
+        "depth": 21,
+        "generation": 1,
+        "key": 22,
+        "lost_at": [
+          643,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 21,
+        "writer": 8115724
+      },
+      {
+        "coverage": 1,
+        "depth": 22,
+        "generation": 1,
+        "key": 23,
+        "lost_at": [
+          639,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 22,
+        "writer": 8115724
+      },
+      {
+        "coverage": 1,
+        "depth": 23,
+        "generation": 1,
+        "key": 24,
+        "lost_at": [
+          627,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 23,
+        "writer": 8115724
+      },
+      {
+        "coverage": 1,
+        "depth": 24,
+        "generation": 1,
+        "key": 25,
+        "lost_at": [
+          623,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 24,
+        "writer": 8115724
+      }
+    ],
+    "coverage_two_kept": [
+      {
+        "coverage": 2,
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "lost_at": [
+          643,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 118,
+        "writer": 8115721
+      },
+      {
+        "coverage": 2,
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "lost_at": [
+          627,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 119,
+        "writer": 8115721
+      },
+      {
+        "coverage": 2,
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "lost_at": [
+          611,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 120,
+        "writer": 8115721
+      },
+      {
+        "coverage": 2,
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "lost_at": [
+          595,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 121,
+        "writer": 8115721
+      },
+      {
+        "coverage": 2,
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "lost_at": [
+          579,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 122,
+        "writer": 8115721
+      }
+    ],
+    "first_queue": [
+      274,
+      1
+    ],
+    "first_victims": [
+      579,
+      0
+    ],
+    "gain_at": [
+      853,
+      0
+    ],
+    "gain_hits": [
+      25,
+      30
+    ],
+    "gain_id": "g0001-s001",
+    "group": 0,
+    "harmed_at": [
+      660,
+      0
+    ],
+    "harmed_hits": [
+      25,
+      20
+    ],
+    "harmed_id": "g0002-s000",
+    "index": 43,
+    "lag_steps": 0,
+    "mate_at": [
+      853,
+      1
+    ],
+    "mate_hits": [
+      30,
+      30
+    ],
+    "mate_id": "g0001-s000",
+    "net": 0,
+    "ranked_at": [
+      466,
+      1
+    ],
+    "salt_sha256": "b0fa6d38f3bebfb1ba357b24546e35fa9e0f09e0e9ad683a838782b12a725a60",
+    "source": "V18",
+    "variant": "original",
+    "window": "812-fixed2-V18",
+    "without_coverage_mate_touched": [
+      {
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "published": [
+          853,
+          0
+        ],
+        "slot": 56,
+        "writer": 9115725
+      },
+      {
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "published": [
+          853,
+          0
+        ],
+        "slot": 55,
+        "writer": 9115725
+      },
+      {
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "published": [
+          853,
+          0
+        ],
+        "slot": 54,
+        "writer": 9115725
+      },
+      {
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "published": [
+          853,
+          0
+        ],
+        "slot": 53,
+        "writer": 9115725
+      },
+      {
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "published": [
+          853,
+          0
+        ],
+        "slot": 52,
+        "writer": 9115725
+      }
+    ]
+  },
+  {
+    "C": 80,
+    "G": 80,
+    "baseline": "depth",
+    "condition": "fixed",
+    "coverage_one_lost": [
+      {
+        "coverage": 1,
+        "depth": 21,
+        "generation": 1,
+        "key": 71,
+        "lost_at": [
+          642,
+          0
+        ],
+        "published": [
+          0,
+          2
+        ],
+        "slot": 54,
+        "writer": 8115725
+      },
+      {
+        "coverage": 1,
+        "depth": 22,
+        "generation": 1,
+        "key": 72,
+        "lost_at": [
+          641,
+          0
+        ],
+        "published": [
+          0,
+          2
+        ],
+        "slot": 55,
+        "writer": 8115725
+      },
+      {
+        "coverage": 1,
+        "depth": 23,
+        "generation": 1,
+        "key": 73,
+        "lost_at": [
+          626,
+          0
+        ],
+        "published": [
+          0,
+          2
+        ],
+        "slot": 56,
+        "writer": 8115725
+      },
+      {
+        "coverage": 1,
+        "depth": 24,
+        "generation": 1,
+        "key": 74,
+        "lost_at": [
+          625,
+          0
+        ],
+        "published": [
+          0,
+          2
+        ],
+        "slot": 57,
+        "writer": 8115725
+      },
+      {
+        "coverage": 1,
+        "depth": 25,
+        "generation": 1,
+        "key": 75,
+        "lost_at": [
+          610,
+          0
+        ],
+        "published": [
+          0,
+          2
+        ],
+        "slot": 58,
+        "writer": 8115725
+      }
+    ],
+    "coverage_two_kept": [
+      {
+        "coverage": 2,
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "lost_at": [
+          642,
+          0
+        ],
+        "published": [
+          64,
+          0
+        ],
+        "slot": 118,
+        "writer": 8115721
+      },
+      {
+        "coverage": 2,
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "lost_at": [
+          626,
+          0
+        ],
+        "published": [
+          64,
+          0
+        ],
+        "slot": 119,
+        "writer": 8115721
+      },
+      {
+        "coverage": 2,
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "lost_at": [
+          610,
+          0
+        ],
+        "published": [
+          64,
+          0
+        ],
+        "slot": 120,
+        "writer": 8115721
+      },
+      {
+        "coverage": 2,
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "lost_at": [
+          594,
+          0
+        ],
+        "published": [
+          64,
+          0
+        ],
+        "slot": 121,
+        "writer": 8115721
+      },
+      {
+        "coverage": 2,
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "lost_at": [
+          578,
+          0
+        ],
+        "published": [
+          64,
+          0
+        ],
+        "slot": 122,
+        "writer": 8115721
+      }
+    ],
+    "first_queue": [
+      272,
+      1
+    ],
+    "first_victims": [
+      578,
+      0
+    ],
+    "gain_at": [
+      851,
+      0
+    ],
+    "gain_hits": [
+      25,
+      30
+    ],
+    "gain_id": "g0001-s000",
+    "group": 0,
+    "harmed_at": [
+      659,
+      0
+    ],
+    "harmed_hits": [
+      26,
+      21
+    ],
+    "harmed_id": "g0003-s001",
+    "index": 45,
+    "lag_steps": 0,
+    "mate_at": [
+      851,
+      1
+    ],
+    "mate_hits": [
+      30,
+      30
+    ],
+    "mate_id": "g0001-s001",
+    "net": 0,
+    "ranked_at": [
+      464,
+      1
+    ],
+    "salt_sha256": "9564f56fce515512319653f684a9986268572cc386e3771a329265a2e081deb2",
+    "source": "D18",
+    "variant": "coverage",
+    "window": "812-fixed2-D18",
+    "without_coverage_mate_touched": [
+      {
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "published": [
+          851,
+          0
+        ],
+        "slot": 24,
+        "writer": 9115724
+      },
+      {
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "published": [
+          851,
+          0
+        ],
+        "slot": 23,
+        "writer": 9115724
+      },
+      {
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "published": [
+          851,
+          0
+        ],
+        "slot": 22,
+        "writer": 9115724
+      },
+      {
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "published": [
+          851,
+          0
+        ],
+        "slot": 21,
+        "writer": 9115724
+      },
+      {
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "published": [
+          851,
+          0
+        ],
+        "slot": 20,
+        "writer": 9115724
+      }
+    ]
+  },
+  {
+    "C": 80,
+    "G": 80,
+    "baseline": "depth_time",
+    "condition": "fixed",
+    "coverage_one_lost": [
+      {
+        "coverage": 1,
+        "depth": 21,
+        "generation": 1,
+        "key": 71,
+        "lost_at": [
+          642,
+          0
+        ],
+        "published": [
+          0,
+          2
+        ],
+        "slot": 54,
+        "writer": 8115725
+      },
+      {
+        "coverage": 1,
+        "depth": 22,
+        "generation": 1,
+        "key": 72,
+        "lost_at": [
+          641,
+          0
+        ],
+        "published": [
+          0,
+          2
+        ],
+        "slot": 55,
+        "writer": 8115725
+      },
+      {
+        "coverage": 1,
+        "depth": 23,
+        "generation": 1,
+        "key": 73,
+        "lost_at": [
+          626,
+          0
+        ],
+        "published": [
+          0,
+          2
+        ],
+        "slot": 56,
+        "writer": 8115725
+      },
+      {
+        "coverage": 1,
+        "depth": 24,
+        "generation": 1,
+        "key": 74,
+        "lost_at": [
+          625,
+          0
+        ],
+        "published": [
+          0,
+          2
+        ],
+        "slot": 57,
+        "writer": 8115725
+      },
+      {
+        "coverage": 1,
+        "depth": 25,
+        "generation": 1,
+        "key": 75,
+        "lost_at": [
+          610,
+          0
+        ],
+        "published": [
+          0,
+          2
+        ],
+        "slot": 58,
+        "writer": 8115725
+      }
+    ],
+    "coverage_two_kept": [
+      {
+        "coverage": 2,
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "lost_at": [
+          642,
+          0
+        ],
+        "published": [
+          64,
+          0
+        ],
+        "slot": 118,
+        "writer": 8115721
+      },
+      {
+        "coverage": 2,
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "lost_at": [
+          626,
+          0
+        ],
+        "published": [
+          64,
+          0
+        ],
+        "slot": 119,
+        "writer": 8115721
+      },
+      {
+        "coverage": 2,
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "lost_at": [
+          610,
+          0
+        ],
+        "published": [
+          64,
+          0
+        ],
+        "slot": 120,
+        "writer": 8115721
+      },
+      {
+        "coverage": 2,
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "lost_at": [
+          594,
+          0
+        ],
+        "published": [
+          64,
+          0
+        ],
+        "slot": 121,
+        "writer": 8115721
+      },
+      {
+        "coverage": 2,
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "lost_at": [
+          578,
+          0
+        ],
+        "published": [
+          64,
+          0
+        ],
+        "slot": 122,
+        "writer": 8115721
+      }
+    ],
+    "first_queue": [
+      272,
+      1
+    ],
+    "first_victims": [
+      578,
+      0
+    ],
+    "gain_at": [
+      851,
+      0
+    ],
+    "gain_hits": [
+      25,
+      30
+    ],
+    "gain_id": "g0001-s000",
+    "group": 0,
+    "harmed_at": [
+      659,
+      0
+    ],
+    "harmed_hits": [
+      26,
+      21
+    ],
+    "harmed_id": "g0003-s001",
+    "index": 45,
+    "lag_steps": 0,
+    "mate_at": [
+      851,
+      1
+    ],
+    "mate_hits": [
+      30,
+      30
+    ],
+    "mate_id": "g0001-s001",
+    "net": 0,
+    "ranked_at": [
+      464,
+      1
+    ],
+    "salt_sha256": "9564f56fce515512319653f684a9986268572cc386e3771a329265a2e081deb2",
+    "source": "D18",
+    "variant": "original",
+    "window": "812-fixed2-D18",
+    "without_coverage_mate_touched": [
+      {
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "published": [
+          851,
+          0
+        ],
+        "slot": 24,
+        "writer": 9115724
+      },
+      {
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "published": [
+          851,
+          0
+        ],
+        "slot": 23,
+        "writer": 9115724
+      },
+      {
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "published": [
+          851,
+          0
+        ],
+        "slot": 22,
+        "writer": 9115724
+      },
+      {
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "published": [
+          851,
+          0
+        ],
+        "slot": 21,
+        "writer": 9115724
+      },
+      {
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "published": [
+          851,
+          0
+        ],
+        "slot": 20,
+        "writer": 9115724
+      }
+    ]
+  },
+  {
+    "C": 80,
+    "G": 80,
+    "baseline": "depth",
+    "condition": "rotating",
+    "coverage_one_lost": [
+      {
+        "coverage": 1,
+        "depth": 20,
+        "generation": 1,
+        "key": 119,
+        "lost_at": [
+          636,
+          0
+        ],
+        "published": [
+          1,
+          3
+        ],
+        "slot": 85,
+        "writer": 8125728
+      },
+      {
+        "coverage": 1,
+        "depth": 21,
+        "generation": 1,
+        "key": 120,
+        "lost_at": [
+          626,
+          0
+        ],
+        "published": [
+          1,
+          3
+        ],
+        "slot": 86,
+        "writer": 8125728
+      },
+      {
+        "coverage": 1,
+        "depth": 22,
+        "generation": 1,
+        "key": 121,
+        "lost_at": [
+          620,
+          0
+        ],
+        "published": [
+          1,
+          3
+        ],
+        "slot": 87,
+        "writer": 8125728
+      },
+      {
+        "coverage": 1,
+        "depth": 23,
+        "generation": 1,
+        "key": 122,
+        "lost_at": [
+          610,
+          0
+        ],
+        "published": [
+          1,
+          3
+        ],
+        "slot": 88,
+        "writer": 8125728
+      },
+      {
+        "coverage": 1,
+        "depth": 24,
+        "generation": 1,
+        "key": 123,
+        "lost_at": [
+          604,
+          0
+        ],
+        "published": [
+          1,
+          3
+        ],
+        "slot": 89,
+        "writer": 8125728
+      }
+    ],
+    "coverage_two_kept": [
+      {
+        "coverage": 2,
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "lost_at": [
+          626,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 118,
+        "writer": 8125731
+      },
+      {
+        "coverage": 2,
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "lost_at": [
+          610,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 119,
+        "writer": 8125731
+      },
+      {
+        "coverage": 2,
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "lost_at": [
+          594,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 120,
+        "writer": 8125731
+      },
+      {
+        "coverage": 2,
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "lost_at": [
+          578,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 121,
+        "writer": 8125731
+      },
+      {
+        "coverage": 2,
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "lost_at": [
+          562,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 122,
+        "writer": 8125731
+      }
+    ],
+    "first_queue": [
+      256,
+      1
+    ],
+    "first_victims": [
+      562,
+      0
+    ],
+    "gain_at": [
+      835,
+      0
+    ],
+    "gain_hits": [
+      25,
+      30
+    ],
+    "gain_id": "g0002-s000",
+    "group": 0,
+    "harmed_at": [
+      642,
+      0
+    ],
+    "harmed_hits": [
+      25,
+      20
+    ],
+    "harmed_id": "g0001-s001",
+    "index": 51,
+    "lag_steps": 0,
+    "mate_at": [
+      835,
+      1
+    ],
+    "mate_hits": [
+      30,
+      30
+    ],
+    "mate_id": "g0002-s001",
+    "net": 0,
+    "ranked_at": [
+      448,
+      1
+    ],
+    "salt_sha256": "842e427ab896c7824655fa08d39f05a254481c8d8f7200e91a6c7de5bfca8819",
+    "source": "V18",
+    "variant": "coverage",
+    "window": "813-rotate3-V18",
+    "without_coverage_mate_touched": [
+      {
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "published": [
+          835,
+          0
+        ],
+        "slot": 57,
+        "writer": 9125733
+      },
+      {
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "published": [
+          835,
+          0
+        ],
+        "slot": 56,
+        "writer": 9125733
+      },
+      {
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "published": [
+          835,
+          0
+        ],
+        "slot": 55,
+        "writer": 9125733
+      },
+      {
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "published": [
+          835,
+          0
+        ],
+        "slot": 54,
+        "writer": 9125733
+      },
+      {
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "published": [
+          835,
+          0
+        ],
+        "slot": 53,
+        "writer": 9125733
+      }
+    ]
+  },
+  {
+    "C": 80,
+    "G": 80,
+    "baseline": "depth_time",
+    "condition": "rotating",
+    "coverage_one_lost": [
+      {
+        "coverage": 1,
+        "depth": 20,
+        "generation": 1,
+        "key": 119,
+        "lost_at": [
+          636,
+          0
+        ],
+        "published": [
+          1,
+          3
+        ],
+        "slot": 85,
+        "writer": 8125728
+      },
+      {
+        "coverage": 1,
+        "depth": 21,
+        "generation": 1,
+        "key": 120,
+        "lost_at": [
+          626,
+          0
+        ],
+        "published": [
+          1,
+          3
+        ],
+        "slot": 86,
+        "writer": 8125728
+      },
+      {
+        "coverage": 1,
+        "depth": 22,
+        "generation": 1,
+        "key": 121,
+        "lost_at": [
+          620,
+          0
+        ],
+        "published": [
+          1,
+          3
+        ],
+        "slot": 87,
+        "writer": 8125728
+      },
+      {
+        "coverage": 1,
+        "depth": 23,
+        "generation": 1,
+        "key": 122,
+        "lost_at": [
+          610,
+          0
+        ],
+        "published": [
+          1,
+          3
+        ],
+        "slot": 88,
+        "writer": 8125728
+      },
+      {
+        "coverage": 1,
+        "depth": 24,
+        "generation": 1,
+        "key": 123,
+        "lost_at": [
+          604,
+          0
+        ],
+        "published": [
+          1,
+          3
+        ],
+        "slot": 89,
+        "writer": 8125728
+      }
+    ],
+    "coverage_two_kept": [
+      {
+        "coverage": 2,
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "lost_at": [
+          626,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 118,
+        "writer": 8125731
+      },
+      {
+        "coverage": 2,
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "lost_at": [
+          610,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 119,
+        "writer": 8125731
+      },
+      {
+        "coverage": 2,
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "lost_at": [
+          594,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 120,
+        "writer": 8125731
+      },
+      {
+        "coverage": 2,
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "lost_at": [
+          578,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 121,
+        "writer": 8125731
+      },
+      {
+        "coverage": 2,
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "lost_at": [
+          562,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 122,
+        "writer": 8125731
+      }
+    ],
+    "first_queue": [
+      256,
+      1
+    ],
+    "first_victims": [
+      562,
+      0
+    ],
+    "gain_at": [
+      835,
+      0
+    ],
+    "gain_hits": [
+      25,
+      30
+    ],
+    "gain_id": "g0002-s000",
+    "group": 0,
+    "harmed_at": [
+      642,
+      0
+    ],
+    "harmed_hits": [
+      25,
+      20
+    ],
+    "harmed_id": "g0001-s001",
+    "index": 51,
+    "lag_steps": 0,
+    "mate_at": [
+      835,
+      1
+    ],
+    "mate_hits": [
+      30,
+      30
+    ],
+    "mate_id": "g0002-s001",
+    "net": 0,
+    "ranked_at": [
+      448,
+      1
+    ],
+    "salt_sha256": "842e427ab896c7824655fa08d39f05a254481c8d8f7200e91a6c7de5bfca8819",
+    "source": "V18",
+    "variant": "original",
+    "window": "813-rotate3-V18",
+    "without_coverage_mate_touched": [
+      {
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "published": [
+          835,
+          0
+        ],
+        "slot": 57,
+        "writer": 9125733
+      },
+      {
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "published": [
+          835,
+          0
+        ],
+        "slot": 56,
+        "writer": 9125733
+      },
+      {
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "published": [
+          835,
+          0
+        ],
+        "slot": 55,
+        "writer": 9125733
+      },
+      {
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "published": [
+          835,
+          0
+        ],
+        "slot": 54,
+        "writer": 9125733
+      },
+      {
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "published": [
+          835,
+          0
+        ],
+        "slot": 53,
+        "writer": 9125733
+      }
+    ]
+  },
+  {
+    "C": 80,
+    "G": 80,
+    "baseline": "depth",
+    "condition": "rotating",
+    "coverage_one_lost": [
+      {
+        "coverage": 1,
+        "depth": 20,
+        "generation": 1,
+        "key": 21,
+        "lost_at": [
+          822,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 20,
+        "writer": 8125733
+      },
+      {
+        "coverage": 1,
+        "depth": 21,
+        "generation": 1,
+        "key": 22,
+        "lost_at": [
+          818,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 21,
+        "writer": 8125733
+      },
+      {
+        "coverage": 1,
+        "depth": 22,
+        "generation": 1,
+        "key": 23,
+        "lost_at": [
+          806,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 22,
+        "writer": 8125733
+      },
+      {
+        "coverage": 1,
+        "depth": 23,
+        "generation": 1,
+        "key": 24,
+        "lost_at": [
+          802,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 23,
+        "writer": 8125733
+      },
+      {
+        "coverage": 1,
+        "depth": 24,
+        "generation": 1,
+        "key": 25,
+        "lost_at": [
+          790,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 24,
+        "writer": 8125733
+      }
+    ],
+    "coverage_two_kept": [
+      {
+        "coverage": 2,
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "lost_at": [
+          818,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 118,
+        "writer": 8125731
+      },
+      {
+        "coverage": 2,
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "lost_at": [
+          802,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 119,
+        "writer": 8125731
+      },
+      {
+        "coverage": 2,
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "lost_at": [
+          786,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 120,
+        "writer": 8125731
+      },
+      {
+        "coverage": 2,
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "lost_at": [
+          770,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 121,
+        "writer": 8125731
+      },
+      {
+        "coverage": 2,
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "lost_at": [
+          754,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 122,
+        "writer": 8125731
+      }
+    ],
+    "first_queue": [
+      257,
+      1
+    ],
+    "first_victims": [
+      754,
+      0
+    ],
+    "gain_at": [
+      836,
+      0
+    ],
+    "gain_hits": [
+      25,
+      30
+    ],
+    "gain_id": "g0002-s000",
+    "group": 0,
+    "harmed_at": [
+      835,
+      0
+    ],
+    "harmed_hits": [
+      25,
+      20
+    ],
+    "harmed_id": "g0003-s000",
+    "index": 52,
+    "lag_steps": 0,
+    "mate_at": [
+      836,
+      1
+    ],
+    "mate_hits": [
+      30,
+      30
+    ],
+    "mate_id": "g0002-s001",
+    "net": 0,
+    "ranked_at": [
+      641,
+      1
+    ],
+    "salt_sha256": "89ff623ad27ba4eafb93de9b342c03e13a62d10d7c2ca3a04ad32d61b44f38ab",
+    "source": "V",
+    "variant": "coverage",
+    "window": "813-rotate3-V",
+    "without_coverage_mate_touched": [
+      {
+        "depth": 25,
+        "generation": 7,
+        "key": 173,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 32,
+        "writer": 9125733
+      },
+      {
+        "depth": 26,
+        "generation": 7,
+        "key": 174,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 101,
+        "writer": 9125733
+      },
+      {
+        "depth": 27,
+        "generation": 7,
+        "key": 175,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 113,
+        "writer": 9125733
+      },
+      {
+        "depth": 28,
+        "generation": 3,
+        "key": 176,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 66,
+        "writer": 9125733
+      },
+      {
+        "depth": 29,
+        "generation": 6,
+        "key": 177,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 109,
+        "writer": 9125733
+      }
+    ]
+  },
+  {
+    "C": 80,
+    "G": 80,
+    "baseline": "depth_time",
+    "condition": "rotating",
+    "coverage_one_lost": [
+      {
+        "coverage": 1,
+        "depth": 20,
+        "generation": 1,
+        "key": 21,
+        "lost_at": [
+          822,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 20,
+        "writer": 8125733
+      },
+      {
+        "coverage": 1,
+        "depth": 21,
+        "generation": 1,
+        "key": 22,
+        "lost_at": [
+          818,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 21,
+        "writer": 8125733
+      },
+      {
+        "coverage": 1,
+        "depth": 22,
+        "generation": 1,
+        "key": 23,
+        "lost_at": [
+          806,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 22,
+        "writer": 8125733
+      },
+      {
+        "coverage": 1,
+        "depth": 23,
+        "generation": 1,
+        "key": 24,
+        "lost_at": [
+          802,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 23,
+        "writer": 8125733
+      },
+      {
+        "coverage": 1,
+        "depth": 24,
+        "generation": 1,
+        "key": 25,
+        "lost_at": [
+          790,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 24,
+        "writer": 8125733
+      }
+    ],
+    "coverage_two_kept": [
+      {
+        "coverage": 2,
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "lost_at": [
+          818,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 118,
+        "writer": 8125731
+      },
+      {
+        "coverage": 2,
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "lost_at": [
+          802,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 119,
+        "writer": 8125731
+      },
+      {
+        "coverage": 2,
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "lost_at": [
+          786,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 120,
+        "writer": 8125731
+      },
+      {
+        "coverage": 2,
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "lost_at": [
+          770,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 121,
+        "writer": 8125731
+      },
+      {
+        "coverage": 2,
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "lost_at": [
+          754,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 122,
+        "writer": 8125731
+      }
+    ],
+    "first_queue": [
+      257,
+      1
+    ],
+    "first_victims": [
+      754,
+      0
+    ],
+    "gain_at": [
+      836,
+      0
+    ],
+    "gain_hits": [
+      25,
+      30
+    ],
+    "gain_id": "g0002-s000",
+    "group": 0,
+    "harmed_at": [
+      835,
+      0
+    ],
+    "harmed_hits": [
+      25,
+      20
+    ],
+    "harmed_id": "g0003-s000",
+    "index": 52,
+    "lag_steps": 0,
+    "mate_at": [
+      836,
+      1
+    ],
+    "mate_hits": [
+      30,
+      30
+    ],
+    "mate_id": "g0002-s001",
+    "net": 0,
+    "ranked_at": [
+      641,
+      1
+    ],
+    "salt_sha256": "89ff623ad27ba4eafb93de9b342c03e13a62d10d7c2ca3a04ad32d61b44f38ab",
+    "source": "V",
+    "variant": "original",
+    "window": "813-rotate3-V",
+    "without_coverage_mate_touched": [
+      {
+        "depth": 25,
+        "generation": 7,
+        "key": 173,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 102,
+        "writer": 9125733
+      },
+      {
+        "depth": 26,
+        "generation": 7,
+        "key": 174,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 101,
+        "writer": 9125733
+      },
+      {
+        "depth": 27,
+        "generation": 3,
+        "key": 175,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 66,
+        "writer": 9125733
+      },
+      {
+        "depth": 28,
+        "generation": 6,
+        "key": 176,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 114,
+        "writer": 9125733
+      },
+      {
+        "depth": 29,
+        "generation": 6,
+        "key": 177,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 110,
+        "writer": 9125733
+      }
+    ]
+  },
+  {
+    "C": 80,
+    "G": 80,
+    "baseline": "depth",
+    "condition": "rotating",
+    "coverage_one_lost": [
+      {
+        "coverage": 1,
+        "depth": 20,
+        "generation": 1,
+        "key": 21,
+        "lost_at": [
+          822,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 20,
+        "writer": 8125733
+      },
+      {
+        "coverage": 1,
+        "depth": 21,
+        "generation": 1,
+        "key": 22,
+        "lost_at": [
+          818,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 21,
+        "writer": 8125733
+      },
+      {
+        "coverage": 1,
+        "depth": 22,
+        "generation": 1,
+        "key": 23,
+        "lost_at": [
+          806,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 22,
+        "writer": 8125733
+      },
+      {
+        "coverage": 1,
+        "depth": 23,
+        "generation": 1,
+        "key": 24,
+        "lost_at": [
+          802,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 23,
+        "writer": 8125733
+      },
+      {
+        "coverage": 1,
+        "depth": 24,
+        "generation": 1,
+        "key": 25,
+        "lost_at": [
+          790,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 24,
+        "writer": 8125733
+      }
+    ],
+    "coverage_two_kept": [
+      {
+        "coverage": 2,
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "lost_at": [
+          818,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 118,
+        "writer": 8125731
+      },
+      {
+        "coverage": 2,
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "lost_at": [
+          802,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 119,
+        "writer": 8125731
+      },
+      {
+        "coverage": 2,
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "lost_at": [
+          786,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 120,
+        "writer": 8125731
+      },
+      {
+        "coverage": 2,
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "lost_at": [
+          770,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 121,
+        "writer": 8125731
+      },
+      {
+        "coverage": 2,
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "lost_at": [
+          754,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 122,
+        "writer": 8125731
+      }
+    ],
+    "first_queue": [
+      257,
+      1
+    ],
+    "first_victims": [
+      754,
+      0
+    ],
+    "gain_at": [
+      836,
+      0
+    ],
+    "gain_hits": [
+      25,
+      30
+    ],
+    "gain_id": "g0002-s000",
+    "group": 0,
+    "harmed_at": [
+      835,
+      0
+    ],
+    "harmed_hits": [
+      25,
+      20
+    ],
+    "harmed_id": "g0003-s000",
+    "index": 53,
+    "lag_steps": 0,
+    "mate_at": [
+      836,
+      1
+    ],
+    "mate_hits": [
+      30,
+      30
+    ],
+    "mate_id": "g0002-s001",
+    "net": 0,
+    "ranked_at": [
+      641,
+      1
+    ],
+    "salt_sha256": "da0d6c0c99b7686624ef3da4671606c6fc89d02735bc5168a1add48ce8b9bfb9",
+    "source": "D18",
+    "variant": "coverage",
+    "window": "813-rotate3-D18",
+    "without_coverage_mate_touched": [
+      {
+        "depth": 25,
+        "generation": 7,
+        "key": 173,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 32,
+        "writer": 9125733
+      },
+      {
+        "depth": 26,
+        "generation": 7,
+        "key": 174,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 115,
+        "writer": 9125733
+      },
+      {
+        "depth": 27,
+        "generation": 7,
+        "key": 175,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 116,
+        "writer": 9125733
+      },
+      {
+        "depth": 28,
+        "generation": 3,
+        "key": 176,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 97,
+        "writer": 9125733
+      },
+      {
+        "depth": 29,
+        "generation": 3,
+        "key": 177,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 98,
+        "writer": 9125733
+      }
+    ]
+  },
+  {
+    "C": 80,
+    "G": 80,
+    "baseline": "depth_time",
+    "condition": "rotating",
+    "coverage_one_lost": [
+      {
+        "coverage": 1,
+        "depth": 20,
+        "generation": 1,
+        "key": 21,
+        "lost_at": [
+          822,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 20,
+        "writer": 8125733
+      },
+      {
+        "coverage": 1,
+        "depth": 21,
+        "generation": 1,
+        "key": 22,
+        "lost_at": [
+          818,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 21,
+        "writer": 8125733
+      },
+      {
+        "coverage": 1,
+        "depth": 22,
+        "generation": 1,
+        "key": 23,
+        "lost_at": [
+          806,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 22,
+        "writer": 8125733
+      },
+      {
+        "coverage": 1,
+        "depth": 23,
+        "generation": 1,
+        "key": 24,
+        "lost_at": [
+          802,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 23,
+        "writer": 8125733
+      },
+      {
+        "coverage": 1,
+        "depth": 24,
+        "generation": 1,
+        "key": 25,
+        "lost_at": [
+          790,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 24,
+        "writer": 8125733
+      }
+    ],
+    "coverage_two_kept": [
+      {
+        "coverage": 2,
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "lost_at": [
+          818,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 118,
+        "writer": 8125731
+      },
+      {
+        "coverage": 2,
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "lost_at": [
+          802,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 119,
+        "writer": 8125731
+      },
+      {
+        "coverage": 2,
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "lost_at": [
+          786,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 120,
+        "writer": 8125731
+      },
+      {
+        "coverage": 2,
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "lost_at": [
+          770,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 121,
+        "writer": 8125731
+      },
+      {
+        "coverage": 2,
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "lost_at": [
+          754,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 122,
+        "writer": 8125731
+      }
+    ],
+    "first_queue": [
+      257,
+      1
+    ],
+    "first_victims": [
+      754,
+      0
+    ],
+    "gain_at": [
+      836,
+      0
+    ],
+    "gain_hits": [
+      25,
+      30
+    ],
+    "gain_id": "g0002-s000",
+    "group": 0,
+    "harmed_at": [
+      835,
+      0
+    ],
+    "harmed_hits": [
+      25,
+      20
+    ],
+    "harmed_id": "g0003-s000",
+    "index": 53,
+    "lag_steps": 0,
+    "mate_at": [
+      836,
+      1
+    ],
+    "mate_hits": [
+      30,
+      30
+    ],
+    "mate_id": "g0002-s001",
+    "net": 0,
+    "ranked_at": [
+      641,
+      1
+    ],
+    "salt_sha256": "da0d6c0c99b7686624ef3da4671606c6fc89d02735bc5168a1add48ce8b9bfb9",
+    "source": "D18",
+    "variant": "original",
+    "window": "813-rotate3-D18",
+    "without_coverage_mate_touched": [
+      {
+        "depth": 25,
+        "generation": 7,
+        "key": 173,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 106,
+        "writer": 9125733
+      },
+      {
+        "depth": 26,
+        "generation": 7,
+        "key": 174,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 102,
+        "writer": 9125733
+      },
+      {
+        "depth": 27,
+        "generation": 7,
+        "key": 175,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 116,
+        "writer": 9125733
+      },
+      {
+        "depth": 28,
+        "generation": 3,
+        "key": 176,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 97,
+        "writer": 9125733
+      },
+      {
+        "depth": 29,
+        "generation": 6,
+        "key": 177,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 117,
+        "writer": 9125733
+      }
+    ]
+  },
+  {
+    "C": 80,
+    "G": 80,
+    "baseline": "depth",
+    "condition": "rotating",
+    "coverage_one_lost": [
+      {
+        "coverage": 1,
+        "depth": 20,
+        "generation": 1,
+        "key": 21,
+        "lost_at": [
+          821,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 20,
+        "writer": 8125732
+      },
+      {
+        "coverage": 1,
+        "depth": 21,
+        "generation": 1,
+        "key": 22,
+        "lost_at": [
+          819,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 21,
+        "writer": 8125732
+      },
+      {
+        "coverage": 1,
+        "depth": 22,
+        "generation": 1,
+        "key": 23,
+        "lost_at": [
+          805,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 22,
+        "writer": 8125732
+      },
+      {
+        "coverage": 1,
+        "depth": 23,
+        "generation": 1,
+        "key": 24,
+        "lost_at": [
+          803,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 23,
+        "writer": 8125732
+      },
+      {
+        "coverage": 1,
+        "depth": 24,
+        "generation": 1,
+        "key": 25,
+        "lost_at": [
+          789,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 24,
+        "writer": 8125732
+      }
+    ],
+    "coverage_two_kept": [
+      {
+        "coverage": 2,
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "lost_at": [
+          819,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 118,
+        "writer": 8125731
+      },
+      {
+        "coverage": 2,
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "lost_at": [
+          803,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 119,
+        "writer": 8125731
+      },
+      {
+        "coverage": 2,
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "lost_at": [
+          787,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 120,
+        "writer": 8125731
+      },
+      {
+        "coverage": 2,
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "lost_at": [
+          771,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 121,
+        "writer": 8125731
+      },
+      {
+        "coverage": 2,
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "lost_at": [
+          755,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 122,
+        "writer": 8125731
+      }
+    ],
+    "first_queue": [
+      257,
+      1
+    ],
+    "first_victims": [
+      755,
+      0
+    ],
+    "gain_at": [
+      836,
+      0
+    ],
+    "gain_hits": [
+      25,
+      30
+    ],
+    "gain_id": "g0002-s000",
+    "group": 0,
+    "harmed_at": [
+      835,
+      0
+    ],
+    "harmed_hits": [
+      25,
+      20
+    ],
+    "harmed_id": "g0003-s000",
+    "index": 54,
+    "lag_steps": 0,
+    "mate_at": [
+      836,
+      1
+    ],
+    "mate_hits": [
+      30,
+      30
+    ],
+    "mate_id": "g0002-s001",
+    "net": 0,
+    "ranked_at": [
+      641,
+      1
+    ],
+    "salt_sha256": "a600168d5aa4108aab4cde62d072438fb2dd74a0b52951822c50bf8deee6d615",
+    "source": "S18",
+    "variant": "coverage",
+    "window": "813-rotate3-S18",
+    "without_coverage_mate_touched": [
+      {
+        "depth": 25,
+        "generation": 7,
+        "key": 173,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 111,
+        "writer": 9125733
+      },
+      {
+        "depth": 26,
+        "generation": 7,
+        "key": 174,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 101,
+        "writer": 9125733
+      },
+      {
+        "depth": 27,
+        "generation": 7,
+        "key": 175,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 113,
+        "writer": 9125733
+      },
+      {
+        "depth": 28,
+        "generation": 7,
+        "key": 176,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 110,
+        "writer": 9125733
+      },
+      {
+        "depth": 29,
+        "generation": 3,
+        "key": 177,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 95,
+        "writer": 9125733
+      }
+    ]
+  },
+  {
+    "C": 80,
+    "G": 80,
+    "baseline": "depth_time",
+    "condition": "rotating",
+    "coverage_one_lost": [
+      {
+        "coverage": 1,
+        "depth": 20,
+        "generation": 1,
+        "key": 21,
+        "lost_at": [
+          821,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 20,
+        "writer": 8125732
+      },
+      {
+        "coverage": 1,
+        "depth": 21,
+        "generation": 1,
+        "key": 22,
+        "lost_at": [
+          819,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 21,
+        "writer": 8125732
+      },
+      {
+        "coverage": 1,
+        "depth": 22,
+        "generation": 1,
+        "key": 23,
+        "lost_at": [
+          805,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 22,
+        "writer": 8125732
+      },
+      {
+        "coverage": 1,
+        "depth": 23,
+        "generation": 1,
+        "key": 24,
+        "lost_at": [
+          803,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 23,
+        "writer": 8125732
+      },
+      {
+        "coverage": 1,
+        "depth": 24,
+        "generation": 1,
+        "key": 25,
+        "lost_at": [
+          789,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 24,
+        "writer": 8125732
+      }
+    ],
+    "coverage_two_kept": [
+      {
+        "coverage": 2,
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "lost_at": [
+          819,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 118,
+        "writer": 8125731
+      },
+      {
+        "coverage": 2,
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "lost_at": [
+          803,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 119,
+        "writer": 8125731
+      },
+      {
+        "coverage": 2,
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "lost_at": [
+          787,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 120,
+        "writer": 8125731
+      },
+      {
+        "coverage": 2,
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "lost_at": [
+          771,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 121,
+        "writer": 8125731
+      },
+      {
+        "coverage": 2,
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "lost_at": [
+          755,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 122,
+        "writer": 8125731
+      }
+    ],
+    "first_queue": [
+      257,
+      1
+    ],
+    "first_victims": [
+      755,
+      0
+    ],
+    "gain_at": [
+      836,
+      0
+    ],
+    "gain_hits": [
+      25,
+      30
+    ],
+    "gain_id": "g0002-s000",
+    "group": 0,
+    "harmed_at": [
+      835,
+      0
+    ],
+    "harmed_hits": [
+      25,
+      20
+    ],
+    "harmed_id": "g0003-s000",
+    "index": 54,
+    "lag_steps": 0,
+    "mate_at": [
+      836,
+      1
+    ],
+    "mate_hits": [
+      30,
+      30
+    ],
+    "mate_id": "g0002-s001",
+    "net": 0,
+    "ranked_at": [
+      641,
+      1
+    ],
+    "salt_sha256": "a600168d5aa4108aab4cde62d072438fb2dd74a0b52951822c50bf8deee6d615",
+    "source": "S18",
+    "variant": "original",
+    "window": "813-rotate3-S18",
+    "without_coverage_mate_touched": [
+      {
+        "depth": 25,
+        "generation": 7,
+        "key": 173,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 104,
+        "writer": 9125733
+      },
+      {
+        "depth": 26,
+        "generation": 7,
+        "key": 174,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 103,
+        "writer": 9125733
+      },
+      {
+        "depth": 27,
+        "generation": 7,
+        "key": 175,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 106,
+        "writer": 9125733
+      },
+      {
+        "depth": 28,
+        "generation": 7,
+        "key": 176,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 111,
+        "writer": 9125733
+      },
+      {
+        "depth": 29,
+        "generation": 7,
+        "key": 177,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 114,
+        "writer": 9125733
+      }
+    ]
+  },
+  {
+    "C": 80,
+    "G": 80,
+    "baseline": "depth",
+    "condition": "rotating",
+    "coverage_one_lost": [
+      {
+        "coverage": 1,
+        "depth": 20,
+        "generation": 1,
+        "key": 21,
+        "lost_at": [
+          822,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 20,
+        "writer": 8125732
+      },
+      {
+        "coverage": 1,
+        "depth": 21,
+        "generation": 1,
+        "key": 22,
+        "lost_at": [
+          818,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 21,
+        "writer": 8125732
+      },
+      {
+        "coverage": 1,
+        "depth": 22,
+        "generation": 1,
+        "key": 23,
+        "lost_at": [
+          806,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 22,
+        "writer": 8125732
+      },
+      {
+        "coverage": 1,
+        "depth": 23,
+        "generation": 1,
+        "key": 24,
+        "lost_at": [
+          802,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 23,
+        "writer": 8125732
+      },
+      {
+        "coverage": 1,
+        "depth": 24,
+        "generation": 1,
+        "key": 25,
+        "lost_at": [
+          790,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 24,
+        "writer": 8125732
+      }
+    ],
+    "coverage_two_kept": [
+      {
+        "coverage": 2,
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "lost_at": [
+          818,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 118,
+        "writer": 8125731
+      },
+      {
+        "coverage": 2,
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "lost_at": [
+          802,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 119,
+        "writer": 8125731
+      },
+      {
+        "coverage": 2,
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "lost_at": [
+          786,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 120,
+        "writer": 8125731
+      },
+      {
+        "coverage": 2,
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "lost_at": [
+          770,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 121,
+        "writer": 8125731
+      },
+      {
+        "coverage": 2,
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "lost_at": [
+          754,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 122,
+        "writer": 8125731
+      }
+    ],
+    "first_queue": [
+      257,
+      1
+    ],
+    "first_victims": [
+      754,
+      0
+    ],
+    "gain_at": [
+      836,
+      0
+    ],
+    "gain_hits": [
+      25,
+      30
+    ],
+    "gain_id": "g0002-s000",
+    "group": 0,
+    "harmed_at": [
+      835,
+      0
+    ],
+    "harmed_hits": [
+      25,
+      20
+    ],
+    "harmed_id": "g0003-s000",
+    "index": 55,
+    "lag_steps": 0,
+    "mate_at": [
+      836,
+      1
+    ],
+    "mate_hits": [
+      30,
+      30
+    ],
+    "mate_id": "g0002-s001",
+    "net": 0,
+    "ranked_at": [
+      641,
+      1
+    ],
+    "salt_sha256": "6ac2b9e45e8e01aa645edc0eb097709cd9b9f108de6d4240f928a9a902731cf8",
+    "source": "D16",
+    "variant": "coverage",
+    "window": "813-rotate3-D16",
+    "without_coverage_mate_touched": [
+      {
+        "depth": 25,
+        "generation": 7,
+        "key": 173,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 101,
+        "writer": 9125733
+      },
+      {
+        "depth": 26,
+        "generation": 7,
+        "key": 174,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 113,
+        "writer": 9125733
+      },
+      {
+        "depth": 27,
+        "generation": 7,
+        "key": 175,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 110,
+        "writer": 9125733
+      },
+      {
+        "depth": 28,
+        "generation": 3,
+        "key": 176,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 95,
+        "writer": 9125733
+      },
+      {
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 100,
+        "writer": 9125733
+      }
+    ]
+  },
+  {
+    "C": 80,
+    "G": 80,
+    "baseline": "depth_time",
+    "condition": "rotating",
+    "coverage_one_lost": [
+      {
+        "coverage": 1,
+        "depth": 20,
+        "generation": 1,
+        "key": 21,
+        "lost_at": [
+          822,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 20,
+        "writer": 8125732
+      },
+      {
+        "coverage": 1,
+        "depth": 21,
+        "generation": 1,
+        "key": 22,
+        "lost_at": [
+          818,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 21,
+        "writer": 8125732
+      },
+      {
+        "coverage": 1,
+        "depth": 22,
+        "generation": 1,
+        "key": 23,
+        "lost_at": [
+          806,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 22,
+        "writer": 8125732
+      },
+      {
+        "coverage": 1,
+        "depth": 23,
+        "generation": 1,
+        "key": 24,
+        "lost_at": [
+          802,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 23,
+        "writer": 8125732
+      },
+      {
+        "coverage": 1,
+        "depth": 24,
+        "generation": 1,
+        "key": 25,
+        "lost_at": [
+          790,
+          0
+        ],
+        "published": [
+          0,
+          0
+        ],
+        "slot": 24,
+        "writer": 8125732
+      }
+    ],
+    "coverage_two_kept": [
+      {
+        "coverage": 2,
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "lost_at": [
+          818,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 118,
+        "writer": 8125731
+      },
+      {
+        "coverage": 2,
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "lost_at": [
+          802,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 119,
+        "writer": 8125731
+      },
+      {
+        "coverage": 2,
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "lost_at": [
+          786,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 120,
+        "writer": 8125731
+      },
+      {
+        "coverage": 2,
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "lost_at": [
+          770,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 121,
+        "writer": 8125731
+      },
+      {
+        "coverage": 2,
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "lost_at": [
+          754,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 122,
+        "writer": 8125731
+      }
+    ],
+    "first_queue": [
+      257,
+      1
+    ],
+    "first_victims": [
+      754,
+      0
+    ],
+    "gain_at": [
+      836,
+      0
+    ],
+    "gain_hits": [
+      25,
+      30
+    ],
+    "gain_id": "g0002-s000",
+    "group": 0,
+    "harmed_at": [
+      835,
+      0
+    ],
+    "harmed_hits": [
+      25,
+      20
+    ],
+    "harmed_id": "g0003-s000",
+    "index": 55,
+    "lag_steps": 0,
+    "mate_at": [
+      836,
+      1
+    ],
+    "mate_hits": [
+      30,
+      30
+    ],
+    "mate_id": "g0002-s001",
+    "net": 0,
+    "ranked_at": [
+      641,
+      1
+    ],
+    "salt_sha256": "6ac2b9e45e8e01aa645edc0eb097709cd9b9f108de6d4240f928a9a902731cf8",
+    "source": "D16",
+    "variant": "original",
+    "window": "813-rotate3-D16",
+    "without_coverage_mate_touched": [
+      {
+        "depth": 25,
+        "generation": 7,
+        "key": 173,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 106,
+        "writer": 9125733
+      },
+      {
+        "depth": 26,
+        "generation": 7,
+        "key": 174,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 111,
+        "writer": 9125733
+      },
+      {
+        "depth": 27,
+        "generation": 7,
+        "key": 175,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 114,
+        "writer": 9125733
+      },
+      {
+        "depth": 28,
+        "generation": 3,
+        "key": 176,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 95,
+        "writer": 9125733
+      },
+      {
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "published": [
+          836,
+          1
+        ],
+        "slot": 100,
+        "writer": 9125733
+      }
+    ]
+  },
+  {
+    "C": 80,
+    "G": 80,
+    "baseline": "depth",
+    "condition": "fixed",
+    "coverage_one_lost": [
+      {
+        "coverage": 1,
+        "depth": 20,
+        "generation": 1,
+        "key": 119,
+        "lost_at": [
+          652,
+          0
+        ],
+        "published": [
+          1,
+          4
+        ],
+        "slot": 87,
+        "writer": 8125728
+      },
+      {
+        "coverage": 1,
+        "depth": 21,
+        "generation": 1,
+        "key": 120,
+        "lost_at": [
+          642,
+          0
+        ],
+        "published": [
+          1,
+          4
+        ],
+        "slot": 88,
+        "writer": 8125728
+      },
+      {
+        "coverage": 1,
+        "depth": 22,
+        "generation": 1,
+        "key": 121,
+        "lost_at": [
+          636,
+          0
+        ],
+        "published": [
+          1,
+          4
+        ],
+        "slot": 89,
+        "writer": 8125728
+      },
+      {
+        "coverage": 1,
+        "depth": 23,
+        "generation": 1,
+        "key": 122,
+        "lost_at": [
+          626,
+          0
+        ],
+        "published": [
+          1,
+          4
+        ],
+        "slot": 90,
+        "writer": 8125728
+      },
+      {
+        "coverage": 1,
+        "depth": 24,
+        "generation": 1,
+        "key": 123,
+        "lost_at": [
+          620,
+          0
+        ],
+        "published": [
+          1,
+          4
+        ],
+        "slot": 91,
+        "writer": 8125728
+      }
+    ],
+    "coverage_two_kept": [
+      {
+        "coverage": 2,
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "lost_at": [
+          642,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 118,
+        "writer": 8125730
+      },
+      {
+        "coverage": 2,
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "lost_at": [
+          626,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 119,
+        "writer": 8125730
+      },
+      {
+        "coverage": 2,
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "lost_at": [
+          610,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 120,
+        "writer": 8125730
+      },
+      {
+        "coverage": 2,
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "lost_at": [
+          594,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 121,
+        "writer": 8125730
+      },
+      {
+        "coverage": 2,
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "lost_at": [
+          578,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 122,
+        "writer": 8125730
+      }
+    ],
+    "first_queue": [
+      272,
+      1
+    ],
+    "first_victims": [
+      578,
+      0
+    ],
+    "gain_at": [
+      850,
+      0
+    ],
+    "gain_hits": [
+      25,
+      30
+    ],
+    "gain_id": "g0002-s001",
+    "group": 0,
+    "harmed_at": [
+      658,
+      1
+    ],
+    "harmed_hits": [
+      25,
+      20
+    ],
+    "harmed_id": "g0001-s000",
+    "index": 60,
+    "lag_steps": 1,
+    "mate_at": [
+      851,
+      0
+    ],
+    "mate_hits": [
+      30,
+      30
+    ],
+    "mate_id": "g0002-s000",
+    "net": 0,
+    "ranked_at": [
+      464,
+      1
+    ],
+    "salt_sha256": "e6da241bdc9d5cc48234f675c33c197da1fcca31ec1d83b7f3111ef48b52ce52",
+    "source": "D18",
+    "variant": "coverage",
+    "window": "813-fixed3-D18",
+    "without_coverage_mate_touched": [
+      {
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "published": [
+          850,
+          0
+        ],
+        "slot": 4,
+        "writer": 9125734
+      },
+      {
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "published": [
+          850,
+          0
+        ],
+        "slot": 3,
+        "writer": 9125734
+      },
+      {
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "published": [
+          850,
+          0
+        ],
+        "slot": 2,
+        "writer": 9125734
+      },
+      {
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "published": [
+          850,
+          0
+        ],
+        "slot": 1,
+        "writer": 9125734
+      },
+      {
+        "depth": 29,
+        "generation": 4,
+        "key": 177,
+        "published": [
+          850,
+          0
+        ],
+        "slot": 118,
+        "writer": 9125734
+      }
+    ]
+  },
+  {
+    "C": 80,
+    "G": 80,
+    "baseline": "depth_time",
+    "condition": "fixed",
+    "coverage_one_lost": [
+      {
+        "coverage": 1,
+        "depth": 20,
+        "generation": 1,
+        "key": 119,
+        "lost_at": [
+          652,
+          0
+        ],
+        "published": [
+          1,
+          4
+        ],
+        "slot": 87,
+        "writer": 8125728
+      },
+      {
+        "coverage": 1,
+        "depth": 21,
+        "generation": 1,
+        "key": 120,
+        "lost_at": [
+          642,
+          0
+        ],
+        "published": [
+          1,
+          4
+        ],
+        "slot": 88,
+        "writer": 8125728
+      },
+      {
+        "coverage": 1,
+        "depth": 22,
+        "generation": 1,
+        "key": 121,
+        "lost_at": [
+          636,
+          0
+        ],
+        "published": [
+          1,
+          4
+        ],
+        "slot": 89,
+        "writer": 8125728
+      },
+      {
+        "coverage": 1,
+        "depth": 23,
+        "generation": 1,
+        "key": 122,
+        "lost_at": [
+          626,
+          0
+        ],
+        "published": [
+          1,
+          4
+        ],
+        "slot": 90,
+        "writer": 8125728
+      },
+      {
+        "coverage": 1,
+        "depth": 24,
+        "generation": 1,
+        "key": 123,
+        "lost_at": [
+          620,
+          0
+        ],
+        "published": [
+          1,
+          4
+        ],
+        "slot": 91,
+        "writer": 8125728
+      }
+    ],
+    "coverage_two_kept": [
+      {
+        "coverage": 2,
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "lost_at": [
+          642,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 118,
+        "writer": 8125730
+      },
+      {
+        "coverage": 2,
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "lost_at": [
+          626,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 119,
+        "writer": 8125730
+      },
+      {
+        "coverage": 2,
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "lost_at": [
+          610,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 120,
+        "writer": 8125730
+      },
+      {
+        "coverage": 2,
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "lost_at": [
+          594,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 121,
+        "writer": 8125730
+      },
+      {
+        "coverage": 2,
+        "depth": 29,
+        "generation": 2,
+        "key": 177,
+        "lost_at": [
+          578,
+          0
+        ],
+        "published": [
+          65,
+          0
+        ],
+        "slot": 122,
+        "writer": 8125730
+      }
+    ],
+    "first_queue": [
+      272,
+      1
+    ],
+    "first_victims": [
+      578,
+      0
+    ],
+    "gain_at": [
+      850,
+      0
+    ],
+    "gain_hits": [
+      25,
+      30
+    ],
+    "gain_id": "g0002-s001",
+    "group": 0,
+    "harmed_at": [
+      658,
+      1
+    ],
+    "harmed_hits": [
+      25,
+      20
+    ],
+    "harmed_id": "g0001-s000",
+    "index": 60,
+    "lag_steps": 1,
+    "mate_at": [
+      851,
+      0
+    ],
+    "mate_hits": [
+      30,
+      30
+    ],
+    "mate_id": "g0002-s000",
+    "net": 0,
+    "ranked_at": [
+      464,
+      1
+    ],
+    "salt_sha256": "e6da241bdc9d5cc48234f675c33c197da1fcca31ec1d83b7f3111ef48b52ce52",
+    "source": "D18",
+    "variant": "original",
+    "window": "813-fixed3-D18",
+    "without_coverage_mate_touched": [
+      {
+        "depth": 25,
+        "generation": 2,
+        "key": 173,
+        "published": [
+          850,
+          0
+        ],
+        "slot": 4,
+        "writer": 9125734
+      },
+      {
+        "depth": 26,
+        "generation": 2,
+        "key": 174,
+        "published": [
+          850,
+          0
+        ],
+        "slot": 3,
+        "writer": 9125734
+      },
+      {
+        "depth": 27,
+        "generation": 2,
+        "key": 175,
+        "published": [
+          850,
+          0
+        ],
+        "slot": 2,
+        "writer": 9125734
+      },
+      {
+        "depth": 28,
+        "generation": 2,
+        "key": 176,
+        "published": [
+          850,
+          0
+        ],
+        "slot": 1,
+        "writer": 9125734
+      },
+      {
+        "depth": 29,
+        "generation": 4,
+        "key": 177,
+        "published": [
+          850,
+          0
+        ],
+        "slot": 118,
+        "writer": 9125734
+      }
+    ]
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "base": "1ee021389b9ff29281b7606dd1d2de730f8a8e8b8fe385aa7674ac72ac722523",
+  "files": {
+    "rollout_bench/design10.py": "5dbeaf5201061d2be86a67f79dab1a0244f2fd5ef41155f501b9506595548749",
+    "rollout_bench/design10_matrix.py": "72feb20d656246b41c22bc0edc0faf00bf7b1731899a8d5615018a554bb8cabb",
+    "rollout_bench/design10_rules.py": "a4b83dc53fef76f723c04cf01b4756bf2569241db0e043214dcf81ef05129d14",
+    "rollout_bench/design10_work.py": "5ef316cf55058f50e567aacbbe33c2d56eb9af5d0659e9d28f44353046c76d4f",
+    "tests/test_design10.py": "1986ea3bccc49a629621be69712d50451db372a13f7a6405ac84c845cfed1cd2"
+  },
+  "part": "design",
+  "scope": "cpu-only",
+  "utc": "2026-12-30T03:32:33.450156+00:00"
+}

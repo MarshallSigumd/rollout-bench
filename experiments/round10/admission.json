@@ -1,0 +1,158 @@
+{
+  "cpu_fixture": {
+    "cases": 191,
+    "false_sends": 0,
+    "outcomes": {
+      "allow": 12,
+      "mark": 11,
+      "stop": 168
+    },
+    "raw_returns": 5026,
+    "restarts_disagree": 0,
+    "retained_verification_failure": "observer/verification-v1.json",
+    "unknown": 5
+  },
+  "device": {
+    "attempts": [
+      "e78cf7a76da3429db4e7449812c21240902c9f43e81e6e516ffc9e4f8e9244b0",
+      "b25ef988ec4f0d0045404b6ca19d52d29838d4f670750982006c6387055fefdf"
+    ],
+    "bridge_verified": false,
+    "continuous_proof": false,
+    "exclusive": null,
+    "qualified": false,
+    "supported_complete_enumeration": false
+  },
+  "evidence": {
+    "actual_windows": 80,
+    "references": 3,
+    "returns": 640
+  },
+  "mechanism_only": {
+    "min_per_source": 2,
+    "qualified": {
+      "affinity": 4,
+      "hard": 4
+    },
+    "retained": true
+  },
+  "recommendation": "no live claims or deployment; review new evidence separately",
+  "scope": "offline and idle telemetry only",
+  "stages": {
+    "aa": {
+      "actual": {
+        "references": 0,
+        "services": 0,
+        "tests": 0,
+        "warmups": 0
+      },
+      "conditional_ceiling": {
+        "references": 12,
+        "services": 4,
+        "tests": 16,
+        "warmups": 16
+      },
+      "effect": null,
+      "missing": [
+        "cal"
+      ],
+      "rate": null,
+      "status": "not_admitted"
+    },
+    "cal": {
+      "actual": {
+        "references": 0,
+        "services": 0,
+        "tests": 0,
+        "warmups": 0
+      },
+      "conditional_ceiling": {
+        "references": 9,
+        "services": 3,
+        "tests": 0,
+        "warmups": 12
+      },
+      "effect": null,
+      "missing": [
+        "device",
+        "authority"
+      ],
+      "rate": null,
+      "status": "not_admitted"
+    },
+    "confirm": {
+      "actual": {
+        "references": 0,
+        "services": 0,
+        "tests": 0,
+        "warmups": 0
+      },
+      "conditional_ceiling": {
+        "references": 48,
+        "services": 16,
+        "tests": 64,
+        "warmups": 64
+      },
+      "effect": null,
+      "missing": [
+        "clean_aa",
+        "dev",
+        "new_questions",
+        "process_memory",
+        "device"
+      ],
+      "rate": null,
+      "status": "not_admitted"
+    },
+    "dev": {
+      "actual": {
+        "references": 0,
+        "services": 0,
+        "tests": 0,
+        "warmups": 0
+      },
+      "conditional_ceiling": {
+        "references": 12,
+        "services": 4,
+        "tests": 48,
+        "warmups": 16
+      },
+      "effect": null,
+      "missing": [
+        "aa",
+        "cal"
+      ],
+      "rate": null,
+      "status": "not_admitted"
+    },
+    "p4": {
+      "actual": {
+        "references": 0,
+        "services": 0,
+        "tests": 0,
+        "warmups": 0
+      },
+      "conditional_ceiling": {
+        "references": 12,
+        "services": 4,
+        "tests": 16,
+        "warmups": 16
+      },
+      "effect": null,
+      "missing": [
+        "cal",
+        "real_template_check"
+      ],
+      "rate": null,
+      "status": "not_admitted"
+    }
+  },
+  "workflow": {
+    "defaults_changed": false,
+    "extra_runs": 0,
+    "gpu_load_control": "not_admitted",
+    "model_calls": 0,
+    "official_draws": 0,
+    "selected_confirmation_questions": 0
+  }
+}

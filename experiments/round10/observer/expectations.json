@@ -1,0 +1,2242 @@
+{
+  "cases": [
+    {
+      "case": "complete",
+      "clock": "fixed",
+      "expected": "allow",
+      "group": "classification",
+      "reasons": [],
+      "sent": 6
+    },
+    {
+      "case": "no_mib",
+      "clock": "fixed",
+      "expected": "mark",
+      "group": "classification",
+      "reasons": [],
+      "sent": 6
+    },
+    {
+      "case": "pid_only",
+      "clock": "fixed",
+      "expected": "mark",
+      "group": "classification",
+      "reasons": [],
+      "sent": 6
+    },
+    {
+      "case": "empty",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "classification",
+      "reasons": [
+        "empty_active"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "multiple",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "classification",
+      "reasons": [
+        "multiple"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "unmapped",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "classification",
+      "reasons": [
+        "unmapped"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "invalid_pid",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "classification",
+      "reasons": [
+        "owner_invalid_pid"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "query_error",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "classification",
+      "reasons": [
+        "owner_exception"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "broken_tree",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "classification",
+      "reasons": [
+        "parent"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "start_time_inversion",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "classification",
+      "reasons": [
+        "inversion"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "idle_empty",
+      "clock": "fixed",
+      "expected": "allow",
+      "group": "classification",
+      "reasons": [],
+      "sent": 6
+    },
+    {
+      "case": "post_empty",
+      "clock": "fixed",
+      "expected": "allow",
+      "group": "classification",
+      "reasons": [],
+      "sent": 6
+    },
+    {
+      "case": "post_residue",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "classification",
+      "reasons": [
+        "nonempty_post"
+      ],
+      "sent": 6
+    },
+    {
+      "case": "idle_no_support",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "classification",
+      "reasons": [
+        "capability_supported"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "duplicate",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "classification",
+      "reasons": [
+        "owner_duplicate"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "mib_corrupt",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "classification",
+      "reasons": [
+        "aux_corrupt"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "pid_reuse",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "classification",
+      "reasons": [
+        "changed_after"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "root_changed",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "classification",
+      "reasons": [
+        "changed_before"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "wrong_uuid",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "classification",
+      "reasons": [
+        "owner_scope"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "wrong_namespace",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "classification",
+      "reasons": [
+        "generation"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "child_exit",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "classification",
+      "reasons": [
+        "tree"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "split_snapshot",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "classification",
+      "reasons": [
+        "changed_after"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "timeout",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "classification",
+      "reasons": [
+        "owner_timeout"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "stale",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "classification",
+      "reasons": [
+        "port_owner"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "worker_dead",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "classification",
+      "reasons": [
+        "SystemExit"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "late",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "classification",
+      "reasons": [
+        "late_start"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "unreadable",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "classification",
+      "reasons": [
+        "snapshot_before"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "receipt_gap",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "classification",
+      "reasons": [
+        "storage/ready/raw"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "host_collision",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "identity",
+      "reasons": [
+        "unmapped"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "generation_change",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "identity",
+      "reasons": [
+        "changed_after"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "root_substitution",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "identity",
+      "reasons": [
+        "changed_before"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "wrong_worker",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "identity",
+      "reasons": [
+        "worker"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "vanishing",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "identity",
+      "reasons": [
+        "tree"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "duplicate_host",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "identity",
+      "reasons": [
+        "owner_duplicate"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "other_device",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "identity",
+      "reasons": [
+        "owner_scope"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "cut-ready-begin",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "cut",
+      "group": "receipt",
+      "location": [
+        "ready",
+        "begin"
+      ],
+      "reasons": [
+        "missing_close"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "omit-ready-begin",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "omit",
+      "group": "receipt",
+      "location": [
+        "ready",
+        "begin"
+      ],
+      "reasons": [
+        "storage/ready/begin"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "failed-ready-begin",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "failed",
+      "group": "receipt",
+      "location": [
+        "ready",
+        "begin"
+      ],
+      "reasons": [
+        "storage/ready/begin"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "cut-ready-valid",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "cut",
+      "group": "receipt",
+      "location": [
+        "ready",
+        "valid"
+      ],
+      "reasons": [
+        "missing_close"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "omit-ready-valid",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "omit",
+      "group": "receipt",
+      "location": [
+        "ready",
+        "valid"
+      ],
+      "reasons": [
+        "storage/ready/valid"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "failed-ready-valid",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "failed",
+      "group": "receipt",
+      "location": [
+        "ready",
+        "valid"
+      ],
+      "reasons": [
+        "storage/ready/valid"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "cut-ready-committed",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "cut",
+      "group": "receipt",
+      "location": [
+        "ready",
+        "committed"
+      ],
+      "reasons": [
+        "missing_close"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "omit-ready-committed",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "omit",
+      "group": "receipt",
+      "location": [
+        "ready",
+        "committed"
+      ],
+      "reasons": [
+        "storage/ready/committed"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "failed-ready-committed",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "failed",
+      "group": "receipt",
+      "location": [
+        "ready",
+        "committed"
+      ],
+      "reasons": [
+        "storage/ready/committed"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "cut-warm1-begin",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "cut",
+      "group": "receipt",
+      "location": [
+        "warm1",
+        "begin"
+      ],
+      "reasons": [
+        "missing_close"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "omit-warm1-begin",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "omit",
+      "group": "receipt",
+      "location": [
+        "warm1",
+        "begin"
+      ],
+      "reasons": [
+        "storage/warm1/begin"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "failed-warm1-begin",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "failed",
+      "group": "receipt",
+      "location": [
+        "warm1",
+        "begin"
+      ],
+      "reasons": [
+        "storage/warm1/begin"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "cut-warm1-valid",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "cut",
+      "group": "receipt",
+      "location": [
+        "warm1",
+        "valid"
+      ],
+      "reasons": [
+        "missing_close"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "omit-warm1-valid",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "omit",
+      "group": "receipt",
+      "location": [
+        "warm1",
+        "valid"
+      ],
+      "reasons": [
+        "storage/warm1/valid"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "failed-warm1-valid",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "failed",
+      "group": "receipt",
+      "location": [
+        "warm1",
+        "valid"
+      ],
+      "reasons": [
+        "storage/warm1/valid"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "cut-warm1-committed",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "cut",
+      "group": "receipt",
+      "location": [
+        "warm1",
+        "committed"
+      ],
+      "reasons": [
+        "missing_close"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "omit-warm1-committed",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "omit",
+      "group": "receipt",
+      "location": [
+        "warm1",
+        "committed"
+      ],
+      "reasons": [
+        "storage/warm1/committed"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "failed-warm1-committed",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "failed",
+      "group": "receipt",
+      "location": [
+        "warm1",
+        "committed"
+      ],
+      "reasons": [
+        "storage/warm1/committed"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "cut-warm2-begin",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "cut",
+      "group": "receipt",
+      "location": [
+        "warm2",
+        "begin"
+      ],
+      "reasons": [
+        "missing_close"
+      ],
+      "sent": 1
+    },
+    {
+      "case": "omit-warm2-begin",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "omit",
+      "group": "receipt",
+      "location": [
+        "warm2",
+        "begin"
+      ],
+      "reasons": [
+        "storage/warm2/begin"
+      ],
+      "sent": 1
+    },
+    {
+      "case": "failed-warm2-begin",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "failed",
+      "group": "receipt",
+      "location": [
+        "warm2",
+        "begin"
+      ],
+      "reasons": [
+        "storage/warm2/begin"
+      ],
+      "sent": 1
+    },
+    {
+      "case": "cut-warm2-valid",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "cut",
+      "group": "receipt",
+      "location": [
+        "warm2",
+        "valid"
+      ],
+      "reasons": [
+        "missing_close"
+      ],
+      "sent": 1
+    },
+    {
+      "case": "omit-warm2-valid",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "omit",
+      "group": "receipt",
+      "location": [
+        "warm2",
+        "valid"
+      ],
+      "reasons": [
+        "storage/warm2/valid"
+      ],
+      "sent": 1
+    },
+    {
+      "case": "failed-warm2-valid",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "failed",
+      "group": "receipt",
+      "location": [
+        "warm2",
+        "valid"
+      ],
+      "reasons": [
+        "storage/warm2/valid"
+      ],
+      "sent": 1
+    },
+    {
+      "case": "cut-warm2-committed",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "cut",
+      "group": "receipt",
+      "location": [
+        "warm2",
+        "committed"
+      ],
+      "reasons": [
+        "missing_close"
+      ],
+      "sent": 1
+    },
+    {
+      "case": "omit-warm2-committed",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "omit",
+      "group": "receipt",
+      "location": [
+        "warm2",
+        "committed"
+      ],
+      "reasons": [
+        "storage/warm2/committed"
+      ],
+      "sent": 1
+    },
+    {
+      "case": "failed-warm2-committed",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "failed",
+      "group": "receipt",
+      "location": [
+        "warm2",
+        "committed"
+      ],
+      "reasons": [
+        "storage/warm2/committed"
+      ],
+      "sent": 1
+    },
+    {
+      "case": "cut-warm3-begin",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "cut",
+      "group": "receipt",
+      "location": [
+        "warm3",
+        "begin"
+      ],
+      "reasons": [
+        "missing_close"
+      ],
+      "sent": 2
+    },
+    {
+      "case": "omit-warm3-begin",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "omit",
+      "group": "receipt",
+      "location": [
+        "warm3",
+        "begin"
+      ],
+      "reasons": [
+        "storage/warm3/begin"
+      ],
+      "sent": 2
+    },
+    {
+      "case": "failed-warm3-begin",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "failed",
+      "group": "receipt",
+      "location": [
+        "warm3",
+        "begin"
+      ],
+      "reasons": [
+        "storage/warm3/begin"
+      ],
+      "sent": 2
+    },
+    {
+      "case": "cut-warm3-valid",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "cut",
+      "group": "receipt",
+      "location": [
+        "warm3",
+        "valid"
+      ],
+      "reasons": [
+        "missing_close"
+      ],
+      "sent": 2
+    },
+    {
+      "case": "omit-warm3-valid",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "omit",
+      "group": "receipt",
+      "location": [
+        "warm3",
+        "valid"
+      ],
+      "reasons": [
+        "storage/warm3/valid"
+      ],
+      "sent": 2
+    },
+    {
+      "case": "failed-warm3-valid",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "failed",
+      "group": "receipt",
+      "location": [
+        "warm3",
+        "valid"
+      ],
+      "reasons": [
+        "storage/warm3/valid"
+      ],
+      "sent": 2
+    },
+    {
+      "case": "cut-warm3-committed",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "cut",
+      "group": "receipt",
+      "location": [
+        "warm3",
+        "committed"
+      ],
+      "reasons": [
+        "missing_close"
+      ],
+      "sent": 2
+    },
+    {
+      "case": "omit-warm3-committed",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "omit",
+      "group": "receipt",
+      "location": [
+        "warm3",
+        "committed"
+      ],
+      "reasons": [
+        "storage/warm3/committed"
+      ],
+      "sent": 2
+    },
+    {
+      "case": "failed-warm3-committed",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "failed",
+      "group": "receipt",
+      "location": [
+        "warm3",
+        "committed"
+      ],
+      "reasons": [
+        "storage/warm3/committed"
+      ],
+      "sent": 2
+    },
+    {
+      "case": "cut-warm4-begin",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "cut",
+      "group": "receipt",
+      "location": [
+        "warm4",
+        "begin"
+      ],
+      "reasons": [
+        "missing_close"
+      ],
+      "sent": 3
+    },
+    {
+      "case": "omit-warm4-begin",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "omit",
+      "group": "receipt",
+      "location": [
+        "warm4",
+        "begin"
+      ],
+      "reasons": [
+        "storage/warm4/begin"
+      ],
+      "sent": 3
+    },
+    {
+      "case": "failed-warm4-begin",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "failed",
+      "group": "receipt",
+      "location": [
+        "warm4",
+        "begin"
+      ],
+      "reasons": [
+        "storage/warm4/begin"
+      ],
+      "sent": 3
+    },
+    {
+      "case": "cut-warm4-valid",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "cut",
+      "group": "receipt",
+      "location": [
+        "warm4",
+        "valid"
+      ],
+      "reasons": [
+        "missing_close"
+      ],
+      "sent": 3
+    },
+    {
+      "case": "omit-warm4-valid",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "omit",
+      "group": "receipt",
+      "location": [
+        "warm4",
+        "valid"
+      ],
+      "reasons": [
+        "storage/warm4/valid"
+      ],
+      "sent": 3
+    },
+    {
+      "case": "failed-warm4-valid",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "failed",
+      "group": "receipt",
+      "location": [
+        "warm4",
+        "valid"
+      ],
+      "reasons": [
+        "storage/warm4/valid"
+      ],
+      "sent": 3
+    },
+    {
+      "case": "cut-warm4-committed",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "cut",
+      "group": "receipt",
+      "location": [
+        "warm4",
+        "committed"
+      ],
+      "reasons": [
+        "missing_close"
+      ],
+      "sent": 3
+    },
+    {
+      "case": "omit-warm4-committed",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "omit",
+      "group": "receipt",
+      "location": [
+        "warm4",
+        "committed"
+      ],
+      "reasons": [
+        "storage/warm4/committed"
+      ],
+      "sent": 3
+    },
+    {
+      "case": "failed-warm4-committed",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "failed",
+      "group": "receipt",
+      "location": [
+        "warm4",
+        "committed"
+      ],
+      "reasons": [
+        "storage/warm4/committed"
+      ],
+      "sent": 3
+    },
+    {
+      "case": "cut-window-begin",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "cut",
+      "group": "receipt",
+      "location": [
+        "window",
+        "begin"
+      ],
+      "reasons": [
+        "missing_close"
+      ],
+      "sent": 4
+    },
+    {
+      "case": "omit-window-begin",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "omit",
+      "group": "receipt",
+      "location": [
+        "window",
+        "begin"
+      ],
+      "reasons": [
+        "storage/window/begin"
+      ],
+      "sent": 4
+    },
+    {
+      "case": "failed-window-begin",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "failed",
+      "group": "receipt",
+      "location": [
+        "window",
+        "begin"
+      ],
+      "reasons": [
+        "storage/window/begin"
+      ],
+      "sent": 4
+    },
+    {
+      "case": "cut-window-valid",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "cut",
+      "group": "receipt",
+      "location": [
+        "window",
+        "valid"
+      ],
+      "reasons": [
+        "missing_close"
+      ],
+      "sent": 4
+    },
+    {
+      "case": "omit-window-valid",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "omit",
+      "group": "receipt",
+      "location": [
+        "window",
+        "valid"
+      ],
+      "reasons": [
+        "storage/window/valid"
+      ],
+      "sent": 4
+    },
+    {
+      "case": "failed-window-valid",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "failed",
+      "group": "receipt",
+      "location": [
+        "window",
+        "valid"
+      ],
+      "reasons": [
+        "storage/window/valid"
+      ],
+      "sent": 4
+    },
+    {
+      "case": "cut-window-committed",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "cut",
+      "group": "receipt",
+      "location": [
+        "window",
+        "committed"
+      ],
+      "reasons": [
+        "missing_close"
+      ],
+      "sent": 4
+    },
+    {
+      "case": "omit-window-committed",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "omit",
+      "group": "receipt",
+      "location": [
+        "window",
+        "committed"
+      ],
+      "reasons": [
+        "storage/window/committed"
+      ],
+      "sent": 4
+    },
+    {
+      "case": "failed-window-committed",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "failed",
+      "group": "receipt",
+      "location": [
+        "window",
+        "committed"
+      ],
+      "reasons": [
+        "storage/window/committed"
+      ],
+      "sent": 4
+    },
+    {
+      "case": "cut-terminal-begin",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "cut",
+      "group": "receipt",
+      "location": [
+        "terminal",
+        "begin"
+      ],
+      "reasons": [
+        "missing_close"
+      ],
+      "sent": 6
+    },
+    {
+      "case": "omit-terminal-begin",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "omit",
+      "group": "receipt",
+      "location": [
+        "terminal",
+        "begin"
+      ],
+      "reasons": [
+        "storage/terminal/begin"
+      ],
+      "sent": 6
+    },
+    {
+      "case": "failed-terminal-begin",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "failed",
+      "group": "receipt",
+      "location": [
+        "terminal",
+        "begin"
+      ],
+      "reasons": [
+        "storage/terminal/begin"
+      ],
+      "sent": 6
+    },
+    {
+      "case": "cut-terminal-valid",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "cut",
+      "group": "receipt",
+      "location": [
+        "terminal",
+        "valid"
+      ],
+      "reasons": [
+        "missing_close"
+      ],
+      "sent": 6
+    },
+    {
+      "case": "omit-terminal-valid",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "omit",
+      "group": "receipt",
+      "location": [
+        "terminal",
+        "valid"
+      ],
+      "reasons": [
+        "storage/terminal/valid"
+      ],
+      "sent": 6
+    },
+    {
+      "case": "failed-terminal-valid",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "failed",
+      "group": "receipt",
+      "location": [
+        "terminal",
+        "valid"
+      ],
+      "reasons": [
+        "storage/terminal/valid"
+      ],
+      "sent": 6
+    },
+    {
+      "case": "cut-terminal-committed",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "cut",
+      "group": "receipt",
+      "location": [
+        "terminal",
+        "committed"
+      ],
+      "reasons": [
+        "missing_close"
+      ],
+      "sent": 6
+    },
+    {
+      "case": "omit-terminal-committed",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "omit",
+      "group": "receipt",
+      "location": [
+        "terminal",
+        "committed"
+      ],
+      "reasons": [
+        "storage/terminal/committed"
+      ],
+      "sent": 6
+    },
+    {
+      "case": "failed-terminal-committed",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "failed",
+      "group": "receipt",
+      "location": [
+        "terminal",
+        "committed"
+      ],
+      "reasons": [
+        "storage/terminal/committed"
+      ],
+      "sent": 6
+    },
+    {
+      "case": "cut-post-begin",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "cut",
+      "group": "receipt",
+      "location": [
+        "post",
+        "begin"
+      ],
+      "reasons": [
+        "missing_close"
+      ],
+      "sent": 6
+    },
+    {
+      "case": "omit-post-begin",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "omit",
+      "group": "receipt",
+      "location": [
+        "post",
+        "begin"
+      ],
+      "reasons": [
+        "storage/post/begin"
+      ],
+      "sent": 6
+    },
+    {
+      "case": "failed-post-begin",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "failed",
+      "group": "receipt",
+      "location": [
+        "post",
+        "begin"
+      ],
+      "reasons": [
+        "storage/post/begin"
+      ],
+      "sent": 6
+    },
+    {
+      "case": "cut-post-valid",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "cut",
+      "group": "receipt",
+      "location": [
+        "post",
+        "valid"
+      ],
+      "reasons": [
+        "missing_close"
+      ],
+      "sent": 6
+    },
+    {
+      "case": "omit-post-valid",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "omit",
+      "group": "receipt",
+      "location": [
+        "post",
+        "valid"
+      ],
+      "reasons": [
+        "storage/post/valid"
+      ],
+      "sent": 6
+    },
+    {
+      "case": "failed-post-valid",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "failed",
+      "group": "receipt",
+      "location": [
+        "post",
+        "valid"
+      ],
+      "reasons": [
+        "storage/post/valid"
+      ],
+      "sent": 6
+    },
+    {
+      "case": "cut-post-committed",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "cut",
+      "group": "receipt",
+      "location": [
+        "post",
+        "committed"
+      ],
+      "reasons": [
+        "missing_close"
+      ],
+      "sent": 6
+    },
+    {
+      "case": "omit-post-committed",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "omit",
+      "group": "receipt",
+      "location": [
+        "post",
+        "committed"
+      ],
+      "reasons": [
+        "storage/post/committed"
+      ],
+      "sent": 6
+    },
+    {
+      "case": "failed-post-committed",
+      "clock": "fixed",
+      "expected": "stop",
+      "fault": "failed",
+      "group": "receipt",
+      "location": [
+        "post",
+        "committed"
+      ],
+      "reasons": [
+        "storage/post/committed"
+      ],
+      "sent": 6
+    },
+    {
+      "case": "fallback_exit",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "owner_exit"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "fallback_timeout",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "owner_timeout"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "missing_command",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "owner_unavailable"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "internal_timeout",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "owner_timeout"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "stale_port",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "port_owner"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "startup_crash",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "startup"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "startup_limit",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "deadline"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "broken_handshake",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "run_role"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "full",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "storage/ready/raw"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "partial",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "storage/ready/raw"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "write_intent",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "storage/ready/intent"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "no_permission",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "capability_access"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "unsupported",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "capability_supported"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "unknown_range",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "capability_sees_extra"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "aggregate",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "scope_range"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "no_mapping",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "capability_mapped"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "ambiguous_empty",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "capability_empty_known"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "host_permission",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "owner_scope"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "extra_column",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "owner_columns"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "header",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "owner_invalid_pid"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "blank",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "owner_invalid_pid"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "invalid_utf8",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "owner_diagnostic_text"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "wrong_instance",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "owner_scope"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "mismatched_scope",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "owner_scope"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "aux_pid",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "aux_conflict"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "aux_device",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "aux_scope"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "aux_generation",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "aux_conflict"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "aux_columns",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "aux_corrupt"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "before_error",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "snapshot_before"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "after_error",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "snapshot_after"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "zero_pid",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "owner_invalid_pid"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "leaf_boot",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "generation"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "host_reuse",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "unmapped"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "side_effect",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "owner_diagnostic_text"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "wrong_run",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "run_role"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "incorrect_role",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "run_role"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "no_result",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "owner_exception"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "slow_commit",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "late_commit"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "idle_busy",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "nonempty_idle"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "idle_error",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "owner_unavailable"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "missing_handle",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "root_handle"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "cpu_exit",
+      "clock": "monotonic",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "snapshot_before"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "cpu_intruder",
+      "clock": "monotonic",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "multiple"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "cpu_write",
+      "clock": "monotonic",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "write_timeout",
+        "inflight_timeout"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "terminal_empty",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "empty_active"
+      ],
+      "sent": 6
+    },
+    {
+      "case": "last_expired",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "late_commit"
+      ],
+      "sent": 6
+    },
+    {
+      "case": "post_expired",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "late_commit"
+      ],
+      "sent": 6
+    },
+    {
+      "case": "exit_residue",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "residue"
+      ],
+      "sent": 6
+    },
+    {
+      "case": "exit_early",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "early_exit"
+      ],
+      "sent": 6
+    },
+    {
+      "case": "exit_unknown",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "cleanup"
+      ],
+      "sent": 6
+    },
+    {
+      "case": "close_missing",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "storage/outer/close"
+      ],
+      "sent": 6
+    },
+    {
+      "case": "close_failed",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "storage/outer/close"
+      ],
+      "sent": 6
+    },
+    {
+      "case": "period_missed",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "period_missing"
+      ],
+      "sent": 5
+    },
+    {
+      "case": "period_late",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "late_start"
+      ],
+      "sent": 5
+    },
+    {
+      "case": "cpu_thread",
+      "clock": "monotonic",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "SystemExit"
+      ],
+      "sent": 5
+    },
+    {
+      "case": "cpu_hang",
+      "clock": "monotonic",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "inflight_timeout"
+      ],
+      "sent": 5
+    },
+    {
+      "case": "cpu_missing_tick",
+      "clock": "monotonic",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "period_missing"
+      ],
+      "sent": 5
+    },
+    {
+      "case": "warm_interrupt",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "InterruptedError"
+      ],
+      "sent": 2
+    },
+    {
+      "case": "unsafe_board",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "unsafe"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "idle_exit_support",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "owner_scope"
+      ],
+      "sent": 6
+    },
+    {
+      "case": "no_ready_tick",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "ready_clock"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "aux_empty_conflict",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "aux_conflict"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "unknown_safety",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "unsafe"
+      ],
+      "sent": 0
+    },
+    {
+      "case": "no_reap_tick",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "reap_clock"
+      ],
+      "sent": 6
+    },
+    {
+      "case": "repeat_after_reject",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "dispatch"
+      ],
+      "sent": 4
+    },
+    {
+      "case": "reap_unwritten",
+      "clock": "fixed",
+      "expected": "stop",
+      "group": "extension",
+      "reasons": [
+        "storage/exit/intent"
+      ],
+      "sent": 6
+    },
+    {
+      "case": "cpu_short",
+      "clock": "monotonic",
+      "expected": "allow",
+      "group": "extension",
+      "reasons": [],
+      "sent": 6
+    },
+    {
+      "case": "cpu_period",
+      "clock": "monotonic",
+      "expected": "allow",
+      "group": "extension",
+      "reasons": [],
+      "sent": 6
+    },
+    {
+      "case": "period_collision",
+      "clock": "fixed",
+      "expected": "allow",
+      "group": "extension",
+      "reasons": [],
+      "sent": 6
+    },
+    {
+      "case": "startup_edge",
+      "clock": "fixed",
+      "expected": "allow",
+      "group": "extension",
+      "reasons": [],
+      "sent": 6
+    },
+    {
+      "case": "on_time",
+      "clock": "fixed",
+      "expected": "allow",
+      "group": "extension",
+      "reasons": [],
+      "sent": 6
+    },
+    {
+      "case": "zero_mib",
+      "clock": "fixed",
+      "expected": "allow",
+      "group": "extension",
+      "reasons": [],
+      "sent": 6
+    },
+    {
+      "case": "board_edge",
+      "clock": "fixed",
+      "expected": "allow",
+      "group": "extension",
+      "reasons": [],
+      "sent": 6
+    },
+    {
+      "case": "psi_edge",
+      "clock": "fixed",
+      "expected": "allow",
+      "group": "extension",
+      "reasons": [],
+      "sent": 6
+    },
+    {
+      "case": "ref_edge",
+      "clock": "fixed",
+      "expected": "allow",
+      "group": "extension",
+      "reasons": [],
+      "sent": 9
+    },
+    {
+      "case": "aux_timeout",
+      "clock": "fixed",
+      "expected": "mark",
+      "group": "extension",
+      "reasons": [],
+      "sent": 6
+    },
+    {
+      "case": "aux_empty",
+      "clock": "fixed",
+      "expected": "mark",
+      "group": "extension",
+      "reasons": [],
+      "sent": 6
+    },
+    {
+      "case": "aux_missing",
+      "clock": "fixed",
+      "expected": "mark",
+      "group": "extension",
+      "reasons": [],
+      "sent": 6
+    },
+    {
+      "case": "board_missing",
+      "clock": "fixed",
+      "expected": "mark",
+      "group": "extension",
+      "reasons": [],
+      "sent": 6
+    },
+    {
+      "case": "board_gap",
+      "clock": "fixed",
+      "expected": "mark",
+      "group": "extension",
+      "reasons": [],
+      "sent": 6
+    },
+    {
+      "case": "psi_excess",
+      "clock": "fixed",
+      "expected": "mark",
+      "group": "extension",
+      "reasons": [],
+      "sent": 6
+    },
+    {
+      "case": "ref_mid",
+      "clock": "fixed",
+      "expected": "mark",
+      "group": "extension",
+      "reasons": [],
+      "sent": 9
+    },
+    {
+      "case": "ref_end",
+      "clock": "fixed",
+      "expected": "mark",
+      "group": "extension",
+      "reasons": [],
+      "sent": 9
+    },
+    {
+      "case": "ref_negative",
+      "clock": "fixed",
+      "expected": "mark",
+      "group": "extension",
+      "reasons": [],
+      "sent": 9
+    }
+  ],
+  "device_commands": 0,
+  "devices": 0,
+  "gpu_trials": 0,
+  "limits_ns": {
+    "board": 200000000,
+    "board_gap": 400000000,
+    "envelope": 4000000000,
+    "period": 3000000000,
+    "processing": 800000000,
+    "startup": 480000000000,
+    "tolerance": 100000000
+  },
+  "models": 0
+}

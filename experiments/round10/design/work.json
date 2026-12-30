@@ -1,0 +1,2514 @@
+{
+  "denominators": {
+    "examples": [
+      {
+        "capped": false,
+        "final_line": false,
+        "reward": 0,
+        "single_line": false,
+        "usable": false,
+        "verdict": "format"
+      },
+      {
+        "capped": false,
+        "final_line": true,
+        "reward": 1,
+        "single_line": true,
+        "usable": true,
+        "verdict": "correct"
+      },
+      {
+        "capped": false,
+        "final_line": true,
+        "reward": 0,
+        "single_line": true,
+        "usable": true,
+        "verdict": "incorrect"
+      },
+      {
+        "capped": false,
+        "final_line": true,
+        "reward": 1,
+        "single_line": false,
+        "usable": true,
+        "verdict": "correct"
+      },
+      {
+        "capped": false,
+        "final_line": false,
+        "reward": 0,
+        "single_line": false,
+        "usable": false,
+        "verdict": "format"
+      },
+      {
+        "capped": true,
+        "final_line": true,
+        "reward": 1,
+        "single_line": true,
+        "usable": false,
+        "verdict": "correct"
+      },
+      null
+    ],
+    "synthetic": true,
+    "ternary_truth_table": {
+      "False/False": {
+        "at_least_one": {
+          "known": 16,
+          "missing": 0,
+          "no": 16,
+          "range": [
+            0,
+            0
+          ],
+          "total": 16,
+          "yes": 0
+        },
+        "both": {
+          "known": 16,
+          "missing": 0,
+          "no": 16,
+          "range": [
+            0,
+            0
+          ],
+          "total": 16,
+          "yes": 0
+        },
+        "identities": {
+          "known": 32,
+          "missing": 0,
+          "no": 32,
+          "range": [
+            0,
+            0
+          ],
+          "total": 32,
+          "yes": 0
+        }
+      },
+      "False/None": {
+        "at_least_one": {
+          "known": 0,
+          "missing": 16,
+          "no": 0,
+          "range": [
+            0,
+            16
+          ],
+          "total": 16,
+          "yes": 0
+        },
+        "both": {
+          "known": 16,
+          "missing": 0,
+          "no": 16,
+          "range": [
+            0,
+            0
+          ],
+          "total": 16,
+          "yes": 0
+        },
+        "identities": {
+          "known": 16,
+          "missing": 16,
+          "no": 16,
+          "range": [
+            0,
+            16
+          ],
+          "total": 32,
+          "yes": 0
+        }
+      },
+      "False/True": {
+        "at_least_one": {
+          "known": 16,
+          "missing": 0,
+          "no": 0,
+          "range": [
+            16,
+            16
+          ],
+          "total": 16,
+          "yes": 16
+        },
+        "both": {
+          "known": 16,
+          "missing": 0,
+          "no": 16,
+          "range": [
+            0,
+            0
+          ],
+          "total": 16,
+          "yes": 0
+        },
+        "identities": {
+          "known": 32,
+          "missing": 0,
+          "no": 16,
+          "range": [
+            16,
+            16
+          ],
+          "total": 32,
+          "yes": 16
+        }
+      },
+      "None/False": {
+        "at_least_one": {
+          "known": 0,
+          "missing": 16,
+          "no": 0,
+          "range": [
+            0,
+            16
+          ],
+          "total": 16,
+          "yes": 0
+        },
+        "both": {
+          "known": 16,
+          "missing": 0,
+          "no": 16,
+          "range": [
+            0,
+            0
+          ],
+          "total": 16,
+          "yes": 0
+        },
+        "identities": {
+          "known": 16,
+          "missing": 16,
+          "no": 16,
+          "range": [
+            0,
+            16
+          ],
+          "total": 32,
+          "yes": 0
+        }
+      },
+      "None/None": {
+        "at_least_one": {
+          "known": 0,
+          "missing": 16,
+          "no": 0,
+          "range": [
+            0,
+            16
+          ],
+          "total": 16,
+          "yes": 0
+        },
+        "both": {
+          "known": 0,
+          "missing": 16,
+          "no": 0,
+          "range": [
+            0,
+            16
+          ],
+          "total": 16,
+          "yes": 0
+        },
+        "identities": {
+          "known": 0,
+          "missing": 32,
+          "no": 0,
+          "range": [
+            0,
+            32
+          ],
+          "total": 32,
+          "yes": 0
+        }
+      },
+      "None/True": {
+        "at_least_one": {
+          "known": 16,
+          "missing": 0,
+          "no": 0,
+          "range": [
+            16,
+            16
+          ],
+          "total": 16,
+          "yes": 16
+        },
+        "both": {
+          "known": 0,
+          "missing": 16,
+          "no": 0,
+          "range": [
+            0,
+            16
+          ],
+          "total": 16,
+          "yes": 0
+        },
+        "identities": {
+          "known": 16,
+          "missing": 16,
+          "no": 0,
+          "range": [
+            16,
+            32
+          ],
+          "total": 32,
+          "yes": 16
+        }
+      },
+      "True/False": {
+        "at_least_one": {
+          "known": 16,
+          "missing": 0,
+          "no": 0,
+          "range": [
+            16,
+            16
+          ],
+          "total": 16,
+          "yes": 16
+        },
+        "both": {
+          "known": 16,
+          "missing": 0,
+          "no": 16,
+          "range": [
+            0,
+            0
+          ],
+          "total": 16,
+          "yes": 0
+        },
+        "identities": {
+          "known": 32,
+          "missing": 0,
+          "no": 16,
+          "range": [
+            16,
+            16
+          ],
+          "total": 32,
+          "yes": 16
+        }
+      },
+      "True/None": {
+        "at_least_one": {
+          "known": 16,
+          "missing": 0,
+          "no": 0,
+          "range": [
+            16,
+            16
+          ],
+          "total": 16,
+          "yes": 16
+        },
+        "both": {
+          "known": 0,
+          "missing": 16,
+          "no": 0,
+          "range": [
+            0,
+            16
+          ],
+          "total": 16,
+          "yes": 0
+        },
+        "identities": {
+          "known": 16,
+          "missing": 16,
+          "no": 0,
+          "range": [
+            16,
+            32
+          ],
+          "total": 32,
+          "yes": 16
+        }
+      },
+      "True/True": {
+        "at_least_one": {
+          "known": 16,
+          "missing": 0,
+          "no": 0,
+          "range": [
+            16,
+            16
+          ],
+          "total": 16,
+          "yes": 16
+        },
+        "both": {
+          "known": 16,
+          "missing": 0,
+          "no": 0,
+          "range": [
+            16,
+            16
+          ],
+          "total": 16,
+          "yes": 16
+        },
+        "identities": {
+          "known": 32,
+          "missing": 0,
+          "no": 0,
+          "range": [
+            32,
+            32
+          ],
+          "total": 32,
+          "yes": 32
+        }
+      }
+    },
+    "transitions": {
+      "both": 8,
+      "complete": 24,
+      "first_only": 8,
+      "missing": 8,
+      "second_only": 8,
+      "total": 32,
+      "uncertain_any": 16
+    }
+  },
+  "eligibility": {
+    "needed_groups": 16,
+    "per_group": 4,
+    "real_questions_screened": 0,
+    "real_source_opened": false,
+    "revision": "3101c7d5072418e28b9008a6636bde82a006892c",
+    "selected": null,
+    "sha256": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14",
+    "split": "test",
+    "start_line_one_based": 488,
+    "synthetic_reasons": [
+      "reserved",
+      "duplicate",
+      "eligible",
+      "geometry",
+      "duplicate",
+      "eligible",
+      "reference",
+      "calculator",
+      "reserved",
+      "eligible",
+      "eligible"
+    ]
+  },
+  "fixed": {
+    "base_seed": 42,
+    "block": 16,
+    "caps": [
+      64,
+      192
+    ],
+    "client": 8,
+    "context": 2048,
+    "engine": "vLLM 0.12.0 V1 synchronous",
+    "engine_limit": 16,
+    "eos": [
+      {
+        "L": 17,
+        "charge": 49,
+        "duplicate": 0,
+        "raw": 17
+      },
+      {
+        "L": 16,
+        "charge": 49,
+        "duplicate": 1,
+        "raw": 17
+      },
+      {
+        "L": 18,
+        "charge": 50,
+        "duplicate": 0,
+        "raw": 18
+      },
+      {
+        "L": 17,
+        "charge": 49,
+        "duplicate": 1,
+        "raw": 18
+      },
+      {
+        "L": 33,
+        "charge": 50,
+        "duplicate": 0,
+        "raw": 33
+      },
+      {
+        "L": 32,
+        "charge": 50,
+        "duplicate": 1,
+        "raw": 33
+      },
+      {
+        "L": 34,
+        "charge": 51,
+        "duplicate": 0,
+        "raw": 34
+      },
+      {
+        "L": 33,
+        "charge": 50,
+        "duplicate": 1,
+        "raw": 34
+      },
+      {
+        "L": 49,
+        "charge": 51,
+        "duplicate": 0,
+        "raw": 49
+      },
+      {
+        "L": 48,
+        "charge": 51,
+        "duplicate": 1,
+        "raw": 49
+      },
+      {
+        "L": 50,
+        "charge": 52,
+        "duplicate": 0,
+        "raw": 50
+      },
+      {
+        "L": 49,
+        "charge": 51,
+        "duplicate": 1,
+        "raw": 50
+      }
+    ],
+    "first_price": 36,
+    "long_tool": {
+      "actual": [
+        {
+          "appended": 34,
+          "blocks": 51,
+          "identity": [
+            0,
+            0
+          ],
+          "raw": 34
+        },
+        {
+          "appended": 34,
+          "blocks": 51,
+          "identity": [
+            1,
+            0
+          ],
+          "raw": 34
+        },
+        {
+          "appended": 34,
+          "blocks": 51,
+          "identity": [
+            2,
+            0
+          ],
+          "raw": 34
+        },
+        {
+          "appended": 34,
+          "blocks": 51,
+          "identity": [
+            3,
+            0
+          ],
+          "raw": 34
+        },
+        {
+          "appended": 33,
+          "blocks": 50,
+          "identity": [
+            0,
+            1
+          ],
+          "raw": 34
+        },
+        {
+          "appended": 33,
+          "blocks": 50,
+          "identity": [
+            1,
+            1
+          ],
+          "raw": 34
+        },
+        {
+          "appended": 33,
+          "blocks": 50,
+          "identity": [
+            2,
+            1
+          ],
+          "raw": 34
+        },
+        {
+          "appended": 33,
+          "blocks": 50,
+          "identity": [
+            3,
+            1
+          ],
+          "raw": 34
+        }
+      ],
+      "calls": 16,
+      "generated_sha256": "77e60c6a63125f720a171b6a2fba1a4a488573c4c76b8c043df7b6f444628102",
+      "geometry": {
+        "cross": [
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26
+        ],
+        "within": [
+          512,
+          512,
+          512,
+          512
+        ]
+      },
+      "output": 2048
+    },
+    "model": "Qwen2.5-0.5B-Instruct",
+    "repeat_start": {
+      "aa": 900,
+      "confirm": 920,
+      "dev": 910,
+      "p4": 950,
+      "reference": 199
+    },
+    "rotations": [
+      {
+        "fixed": [
+          [
+            0,
+            0,
+            250
+          ],
+          [
+            1,
+            1,
+            250
+          ],
+          [
+            2,
+            0,
+            250
+          ],
+          [
+            3,
+            1,
+            250
+          ],
+          [
+            0,
+            1,
+            250
+          ],
+          [
+            1,
+            0,
+            250
+          ],
+          [
+            2,
+            1,
+            250
+          ],
+          [
+            3,
+            0,
+            250
+          ]
+        ],
+        "k": 0,
+        "mock": {
+          "actual": [
+            {
+              "appended": 34,
+              "blocks": 51,
+              "identity": [
+                0,
+                0
+              ],
+              "raw": 34
+            },
+            {
+              "appended": 33,
+              "blocks": 50,
+              "identity": [
+                1,
+                1
+              ],
+              "raw": 34
+            },
+            {
+              "appended": 34,
+              "blocks": 51,
+              "identity": [
+                2,
+                0
+              ],
+              "raw": 34
+            },
+            {
+              "appended": 33,
+              "blocks": 50,
+              "identity": [
+                3,
+                1
+              ],
+              "raw": 34
+            },
+            {
+              "appended": 33,
+              "blocks": 50,
+              "identity": [
+                0,
+                1
+              ],
+              "raw": 34
+            },
+            {
+              "appended": 34,
+              "blocks": 51,
+              "identity": [
+                1,
+                0
+              ],
+              "raw": 34
+            },
+            {
+              "appended": 33,
+              "blocks": 50,
+              "identity": [
+                2,
+                1
+              ],
+              "raw": 34
+            },
+            {
+              "appended": 34,
+              "blocks": 51,
+              "identity": [
+                3,
+                0
+              ],
+              "raw": 34
+            }
+          ],
+          "calls": 16,
+          "generated_sha256": "8e82aa2a639bb6482cab7b3b280fc52f5141cb4056648a62c44590d1c87dd2e1",
+          "geometry": {
+            "cross": [
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26
+            ],
+            "within": [
+              480,
+              480,
+              480,
+              480
+            ]
+          },
+          "output": 2048
+        },
+        "rotated": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            500
+          ],
+          [
+            2,
+            0,
+            500
+          ],
+          [
+            3,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            250
+          ],
+          [
+            1,
+            0,
+            250
+          ],
+          [
+            2,
+            1,
+            250
+          ],
+          [
+            3,
+            0,
+            250
+          ]
+        ]
+      },
+      {
+        "fixed": [
+          [
+            1,
+            1,
+            250
+          ],
+          [
+            2,
+            0,
+            250
+          ],
+          [
+            3,
+            1,
+            250
+          ],
+          [
+            0,
+            0,
+            250
+          ],
+          [
+            1,
+            0,
+            250
+          ],
+          [
+            2,
+            1,
+            250
+          ],
+          [
+            3,
+            0,
+            250
+          ],
+          [
+            0,
+            1,
+            250
+          ]
+        ],
+        "k": 1,
+        "mock": {
+          "actual": [
+            {
+              "appended": 33,
+              "blocks": 50,
+              "identity": [
+                1,
+                1
+              ],
+              "raw": 34
+            },
+            {
+              "appended": 34,
+              "blocks": 51,
+              "identity": [
+                2,
+                0
+              ],
+              "raw": 34
+            },
+            {
+              "appended": 33,
+              "blocks": 50,
+              "identity": [
+                3,
+                1
+              ],
+              "raw": 34
+            },
+            {
+              "appended": 34,
+              "blocks": 51,
+              "identity": [
+                0,
+                0
+              ],
+              "raw": 34
+            },
+            {
+              "appended": 34,
+              "blocks": 51,
+              "identity": [
+                1,
+                0
+              ],
+              "raw": 34
+            },
+            {
+              "appended": 33,
+              "blocks": 50,
+              "identity": [
+                2,
+                1
+              ],
+              "raw": 34
+            },
+            {
+              "appended": 34,
+              "blocks": 51,
+              "identity": [
+                3,
+                0
+              ],
+              "raw": 34
+            },
+            {
+              "appended": 33,
+              "blocks": 50,
+              "identity": [
+                0,
+                1
+              ],
+              "raw": 34
+            }
+          ],
+          "calls": 16,
+          "generated_sha256": "a4176eb78b81e4cac8cb639c851504c0ffc1f07ab6299c5b0fd3607284424618",
+          "geometry": {
+            "cross": [
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26
+            ],
+            "within": [
+              480,
+              480,
+              480,
+              480
+            ]
+          },
+          "output": 2048
+        },
+        "rotated": [
+          [
+            1,
+            1,
+            250
+          ],
+          [
+            2,
+            0,
+            250
+          ],
+          [
+            3,
+            1,
+            250
+          ],
+          [
+            0,
+            0,
+            250
+          ],
+          [
+            1,
+            0,
+            500
+          ],
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            500
+          ]
+        ]
+      },
+      {
+        "fixed": [
+          [
+            2,
+            1,
+            250
+          ],
+          [
+            3,
+            0,
+            250
+          ],
+          [
+            0,
+            1,
+            250
+          ],
+          [
+            1,
+            0,
+            250
+          ],
+          [
+            2,
+            0,
+            250
+          ],
+          [
+            3,
+            1,
+            250
+          ],
+          [
+            0,
+            0,
+            250
+          ],
+          [
+            1,
+            1,
+            250
+          ]
+        ],
+        "k": 2,
+        "mock": {
+          "actual": [
+            {
+              "appended": 33,
+              "blocks": 50,
+              "identity": [
+                2,
+                1
+              ],
+              "raw": 34
+            },
+            {
+              "appended": 34,
+              "blocks": 51,
+              "identity": [
+                3,
+                0
+              ],
+              "raw": 34
+            },
+            {
+              "appended": 33,
+              "blocks": 50,
+              "identity": [
+                0,
+                1
+              ],
+              "raw": 34
+            },
+            {
+              "appended": 34,
+              "blocks": 51,
+              "identity": [
+                1,
+                0
+              ],
+              "raw": 34
+            },
+            {
+              "appended": 34,
+              "blocks": 51,
+              "identity": [
+                2,
+                0
+              ],
+              "raw": 34
+            },
+            {
+              "appended": 33,
+              "blocks": 50,
+              "identity": [
+                3,
+                1
+              ],
+              "raw": 34
+            },
+            {
+              "appended": 34,
+              "blocks": 51,
+              "identity": [
+                0,
+                0
+              ],
+              "raw": 34
+            },
+            {
+              "appended": 33,
+              "blocks": 50,
+              "identity": [
+                1,
+                1
+              ],
+              "raw": 34
+            }
+          ],
+          "calls": 16,
+          "generated_sha256": "a4176eb78b81e4cac8cb639c851504c0ffc1f07ab6299c5b0fd3607284424618",
+          "geometry": {
+            "cross": [
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26
+            ],
+            "within": [
+              480,
+              480,
+              480,
+              480
+            ]
+          },
+          "output": 2048
+        },
+        "rotated": [
+          [
+            2,
+            1,
+            250
+          ],
+          [
+            3,
+            0,
+            250
+          ],
+          [
+            0,
+            1,
+            250
+          ],
+          [
+            1,
+            0,
+            250
+          ],
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            3,
+            1,
+            500
+          ],
+          [
+            0,
+            0,
+            500
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "fixed": [
+          [
+            3,
+            0,
+            250
+          ],
+          [
+            0,
+            1,
+            250
+          ],
+          [
+            1,
+            0,
+            250
+          ],
+          [
+            2,
+            1,
+            250
+          ],
+          [
+            3,
+            1,
+            250
+          ],
+          [
+            0,
+            0,
+            250
+          ],
+          [
+            1,
+            1,
+            250
+          ],
+          [
+            2,
+            0,
+            250
+          ]
+        ],
+        "k": 3,
+        "mock": {
+          "actual": [
+            {
+              "appended": 34,
+              "blocks": 51,
+              "identity": [
+                3,
+                0
+              ],
+              "raw": 34
+            },
+            {
+              "appended": 33,
+              "blocks": 50,
+              "identity": [
+                0,
+                1
+              ],
+              "raw": 34
+            },
+            {
+              "appended": 34,
+              "blocks": 51,
+              "identity": [
+                1,
+                0
+              ],
+              "raw": 34
+            },
+            {
+              "appended": 33,
+              "blocks": 50,
+              "identity": [
+                2,
+                1
+              ],
+              "raw": 34
+            },
+            {
+              "appended": 33,
+              "blocks": 50,
+              "identity": [
+                3,
+                1
+              ],
+              "raw": 34
+            },
+            {
+              "appended": 34,
+              "blocks": 51,
+              "identity": [
+                0,
+                0
+              ],
+              "raw": 34
+            },
+            {
+              "appended": 33,
+              "blocks": 50,
+              "identity": [
+                1,
+                1
+              ],
+              "raw": 34
+            },
+            {
+              "appended": 34,
+              "blocks": 51,
+              "identity": [
+                2,
+                0
+              ],
+              "raw": 34
+            }
+          ],
+          "calls": 16,
+          "generated_sha256": "8e82aa2a639bb6482cab7b3b280fc52f5141cb4056648a62c44590d1c87dd2e1",
+          "geometry": {
+            "cross": [
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26,
+              26
+            ],
+            "within": [
+              480,
+              480,
+              480,
+              480
+            ]
+          },
+          "output": 2048
+        },
+        "rotated": [
+          [
+            3,
+            0,
+            500
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            500
+          ],
+          [
+            3,
+            1,
+            250
+          ],
+          [
+            0,
+            0,
+            250
+          ],
+          [
+            1,
+            1,
+            250
+          ],
+          [
+            2,
+            0,
+            250
+          ]
+        ]
+      }
+    ],
+    "step_tokens": 2048,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "usable_blocks": 148
+  },
+  "p4": {
+    "calls_planned": 256,
+    "caps": [
+      192,
+      192
+    ],
+    "first_answers_planned": 128,
+    "native_tokenizer_verified": false,
+    "order": [
+      "0132",
+      "1203",
+      "2310",
+      "3021"
+    ],
+    "real_calls": 0,
+    "source": "old instruction strings, simulated segmentation and tasks",
+    "synthetic_lengths": [
+      {
+        "cells": [
+          {
+            "alignment": 102,
+            "input": 512,
+            "pieces": [
+              2,
+              6,
+              371,
+              8,
+              7,
+              14,
+              2
+            ]
+          },
+          {
+            "alignment": 103,
+            "input": 512,
+            "pieces": [
+              2,
+              6,
+              371,
+              8,
+              7,
+              13,
+              2
+            ]
+          },
+          {
+            "alignment": 0,
+            "input": 31,
+            "pieces": [
+              2,
+              0,
+              0,
+              6,
+              7,
+              14,
+              2
+            ]
+          },
+          {
+            "alignment": 0,
+            "input": 30,
+            "pieces": [
+              2,
+              0,
+              0,
+              6,
+              7,
+              13,
+              2
+            ]
+          }
+        ],
+        "fixture": 0,
+        "paired_seeds": [
+          [
+            9496685,
+            10496688
+          ],
+          [
+            9496686,
+            10496689
+          ]
+        ]
+      },
+      {
+        "cells": [
+          {
+            "alignment": 95,
+            "input": 512,
+            "pieces": [
+              2,
+              6,
+              378,
+              8,
+              7,
+              14,
+              2
+            ]
+          },
+          {
+            "alignment": 96,
+            "input": 512,
+            "pieces": [
+              2,
+              6,
+              378,
+              8,
+              7,
+              13,
+              2
+            ]
+          },
+          {
+            "alignment": 0,
+            "input": 31,
+            "pieces": [
+              2,
+              0,
+              0,
+              6,
+              7,
+              14,
+              2
+            ]
+          },
+          {
+            "alignment": 0,
+            "input": 30,
+            "pieces": [
+              2,
+              0,
+              0,
+              6,
+              7,
+              13,
+              2
+            ]
+          }
+        ],
+        "fixture": 1,
+        "paired_seeds": [
+          [
+            9496687,
+            10496690
+          ],
+          [
+            9496688,
+            10496691
+          ]
+        ]
+      },
+      {
+        "cells": [
+          {
+            "alignment": 90,
+            "input": 512,
+            "pieces": [
+              2,
+              6,
+              383,
+              8,
+              7,
+              14,
+              2
+            ]
+          },
+          {
+            "alignment": 91,
+            "input": 512,
+            "pieces": [
+              2,
+              6,
+              383,
+              8,
+              7,
+              13,
+              2
+            ]
+          },
+          {
+            "alignment": 0,
+            "input": 31,
+            "pieces": [
+              2,
+              0,
+              0,
+              6,
+              7,
+              14,
+              2
+            ]
+          },
+          {
+            "alignment": 0,
+            "input": 30,
+            "pieces": [
+              2,
+              0,
+              0,
+              6,
+              7,
+              13,
+              2
+            ]
+          }
+        ],
+        "fixture": 2,
+        "paired_seeds": [
+          [
+            9496689,
+            10496692
+          ],
+          [
+            9496690,
+            10496693
+          ]
+        ]
+      },
+      {
+        "cells": [
+          {
+            "alignment": 84,
+            "input": 512,
+            "pieces": [
+              2,
+              6,
+              389,
+              8,
+              7,
+              14,
+              2
+            ]
+          },
+          {
+            "alignment": 85,
+            "input": 512,
+            "pieces": [
+              2,
+              6,
+              389,
+              8,
+              7,
+              13,
+              2
+            ]
+          },
+          {
+            "alignment": 0,
+            "input": 31,
+            "pieces": [
+              2,
+              0,
+              0,
+              6,
+              7,
+              14,
+              2
+            ]
+          },
+          {
+            "alignment": 0,
+            "input": 30,
+            "pieces": [
+              2,
+              0,
+              0,
+              6,
+              7,
+              13,
+              2
+            ]
+          }
+        ],
+        "fixture": 3,
+        "paired_seeds": [
+          [
+            9496691,
+            10496694
+          ],
+          [
+            9496692,
+            10496695
+          ]
+        ]
+      },
+      {
+        "cells": [
+          {
+            "alignment": 114,
+            "input": 512,
+            "pieces": [
+              2,
+              6,
+              359,
+              8,
+              7,
+              14,
+              2
+            ]
+          },
+          {
+            "alignment": 115,
+            "input": 512,
+            "pieces": [
+              2,
+              6,
+              359,
+              8,
+              7,
+              13,
+              2
+            ]
+          },
+          {
+            "alignment": 0,
+            "input": 31,
+            "pieces": [
+              2,
+              0,
+              0,
+              6,
+              7,
+              14,
+              2
+            ]
+          },
+          {
+            "alignment": 0,
+            "input": 30,
+            "pieces": [
+              2,
+              0,
+              0,
+              6,
+              7,
+              13,
+              2
+            ]
+          }
+        ],
+        "fixture": 4,
+        "paired_seeds": [
+          [
+            9506692,
+            10506695
+          ],
+          [
+            9506693,
+            10506696
+          ]
+        ]
+      },
+      {
+        "cells": [
+          {
+            "alignment": 109,
+            "input": 512,
+            "pieces": [
+              2,
+              6,
+              364,
+              8,
+              7,
+              14,
+              2
+            ]
+          },
+          {
+            "alignment": 110,
+            "input": 512,
+            "pieces": [
+              2,
+              6,
+              364,
+              8,
+              7,
+              13,
+              2
+            ]
+          },
+          {
+            "alignment": 0,
+            "input": 31,
+            "pieces": [
+              2,
+              0,
+              0,
+              6,
+              7,
+              14,
+              2
+            ]
+          },
+          {
+            "alignment": 0,
+            "input": 30,
+            "pieces": [
+              2,
+              0,
+              0,
+              6,
+              7,
+              13,
+              2
+            ]
+          }
+        ],
+        "fixture": 5,
+        "paired_seeds": [
+          [
+            9506694,
+            10506697
+          ],
+          [
+            9506695,
+            10506698
+          ]
+        ]
+      },
+      {
+        "cells": [
+          {
+            "alignment": 98,
+            "input": 512,
+            "pieces": [
+              2,
+              6,
+              375,
+              8,
+              7,
+              14,
+              2
+            ]
+          },
+          {
+            "alignment": 99,
+            "input": 512,
+            "pieces": [
+              2,
+              6,
+              375,
+              8,
+              7,
+              13,
+              2
+            ]
+          },
+          {
+            "alignment": 0,
+            "input": 31,
+            "pieces": [
+              2,
+              0,
+              0,
+              6,
+              7,
+              14,
+              2
+            ]
+          },
+          {
+            "alignment": 0,
+            "input": 30,
+            "pieces": [
+              2,
+              0,
+              0,
+              6,
+              7,
+              13,
+              2
+            ]
+          }
+        ],
+        "fixture": 6,
+        "paired_seeds": [
+          [
+            9506696,
+            10506699
+          ],
+          [
+            9506697,
+            10506700
+          ]
+        ]
+      },
+      {
+        "cells": [
+          {
+            "alignment": 87,
+            "input": 512,
+            "pieces": [
+              2,
+              6,
+              386,
+              8,
+              7,
+              14,
+              2
+            ]
+          },
+          {
+            "alignment": 88,
+            "input": 512,
+            "pieces": [
+              2,
+              6,
+              386,
+              8,
+              7,
+              13,
+              2
+            ]
+          },
+          {
+            "alignment": 0,
+            "input": 31,
+            "pieces": [
+              2,
+              0,
+              0,
+              6,
+              7,
+              14,
+              2
+            ]
+          },
+          {
+            "alignment": 0,
+            "input": 30,
+            "pieces": [
+              2,
+              0,
+              0,
+              6,
+              7,
+              13,
+              2
+            ]
+          }
+        ],
+        "fixture": 7,
+        "paired_seeds": [
+          [
+            9506698,
+            10506701
+          ],
+          [
+            9506699,
+            10506702
+          ]
+        ]
+      },
+      {
+        "cells": [
+          {
+            "alignment": 126,
+            "input": 512,
+            "pieces": [
+              2,
+              6,
+              347,
+              8,
+              7,
+              14,
+              2
+            ]
+          },
+          {
+            "alignment": 127,
+            "input": 512,
+            "pieces": [
+              2,
+              6,
+              347,
+              8,
+              7,
+              13,
+              2
+            ]
+          },
+          {
+            "alignment": 0,
+            "input": 31,
+            "pieces": [
+              2,
+              0,
+              0,
+              6,
+              7,
+              14,
+              2
+            ]
+          },
+          {
+            "alignment": 0,
+            "input": 30,
+            "pieces": [
+              2,
+              0,
+              0,
+              6,
+              7,
+              13,
+              2
+            ]
+          }
+        ],
+        "fixture": 8,
+        "paired_seeds": [
+          [
+            9516699,
+            10516702
+          ],
+          [
+            9516700,
+            10516703
+          ]
+        ]
+      },
+      {
+        "cells": [
+          {
+            "alignment": 114,
+            "input": 512,
+            "pieces": [
+              2,
+              6,
+              359,
+              8,
+              7,
+              14,
+              2
+            ]
+          },
+          {
+            "alignment": 115,
+            "input": 512,
+            "pieces": [
+              2,
+              6,
+              359,
+              8,
+              7,
+              13,
+              2
+            ]
+          },
+          {
+            "alignment": 0,
+            "input": 31,
+            "pieces": [
+              2,
+              0,
+              0,
+              6,
+              7,
+              14,
+              2
+            ]
+          },
+          {
+            "alignment": 0,
+            "input": 30,
+            "pieces": [
+              2,
+              0,
+              0,
+              6,
+              7,
+              13,
+              2
+            ]
+          }
+        ],
+        "fixture": 9,
+        "paired_seeds": [
+          [
+            9516701,
+            10516704
+          ],
+          [
+            9516702,
+            10516705
+          ]
+        ]
+      },
+      {
+        "cells": [
+          {
+            "alignment": 98,
+            "input": 512,
+            "pieces": [
+              2,
+              6,
+              375,
+              8,
+              7,
+              14,
+              2
+            ]
+          },
+          {
+            "alignment": 99,
+            "input": 512,
+            "pieces": [
+              2,
+              6,
+              375,
+              8,
+              7,
+              13,
+              2
+            ]
+          },
+          {
+            "alignment": 0,
+            "input": 31,
+            "pieces": [
+              2,
+              0,
+              0,
+              6,
+              7,
+              14,
+              2
+            ]
+          },
+          {
+            "alignment": 0,
+            "input": 30,
+            "pieces": [
+              2,
+              0,
+              0,
+              6,
+              7,
+              13,
+              2
+            ]
+          }
+        ],
+        "fixture": 10,
+        "paired_seeds": [
+          [
+            9516703,
+            10516706
+          ],
+          [
+            9516704,
+            10516707
+          ]
+        ]
+      },
+      {
+        "cells": [
+          {
+            "alignment": 84,
+            "input": 512,
+            "pieces": [
+              2,
+              6,
+              389,
+              8,
+              7,
+              14,
+              2
+            ]
+          },
+          {
+            "alignment": 85,
+            "input": 512,
+            "pieces": [
+              2,
+              6,
+              389,
+              8,
+              7,
+              13,
+              2
+            ]
+          },
+          {
+            "alignment": 0,
+            "input": 31,
+            "pieces": [
+              2,
+              0,
+              0,
+              6,
+              7,
+              14,
+              2
+            ]
+          },
+          {
+            "alignment": 0,
+            "input": 30,
+            "pieces": [
+              2,
+              0,
+              0,
+              6,
+              7,
+              13,
+              2
+            ]
+          }
+        ],
+        "fixture": 11,
+        "paired_seeds": [
+          [
+            9516705,
+            10516708
+          ],
+          [
+            9516706,
+            10516709
+          ]
+        ]
+      },
+      {
+        "cells": [
+          {
+            "alignment": 123,
+            "input": 512,
+            "pieces": [
+              2,
+              6,
+              350,
+              8,
+              7,
+              14,
+              2
+            ]
+          },
+          {
+            "alignment": 124,
+            "input": 512,
+            "pieces": [
+              2,
+              6,
+              350,
+              8,
+              7,
+              13,
+              2
+            ]
+          },
+          {
+            "alignment": 0,
+            "input": 31,
+            "pieces": [
+              2,
+              0,
+              0,
+              6,
+              7,
+              14,
+              2
+            ]
+          },
+          {
+            "alignment": 0,
+            "input": 30,
+            "pieces": [
+              2,
+              0,
+              0,
+              6,
+              7,
+              13,
+              2
+            ]
+          }
+        ],
+        "fixture": 12,
+        "paired_seeds": [
+          [
+            9526706,
+            10526709
+          ],
+          [
+            9526707,
+            10526710
+          ]
+        ]
+      },
+      {
+        "cells": [
+          {
+            "alignment": 108,
+            "input": 512,
+            "pieces": [
+              2,
+              6,
+              365,
+              8,
+              7,
+              14,
+              2
+            ]
+          },
+          {
+            "alignment": 109,
+            "input": 512,
+            "pieces": [
+              2,
+              6,
+              365,
+              8,
+              7,
+              13,
+              2
+            ]
+          },
+          {
+            "alignment": 0,
+            "input": 31,
+            "pieces": [
+              2,
+              0,
+              0,
+              6,
+              7,
+              14,
+              2
+            ]
+          },
+          {
+            "alignment": 0,
+            "input": 30,
+            "pieces": [
+              2,
+              0,
+              0,
+              6,
+              7,
+              13,
+              2
+            ]
+          }
+        ],
+        "fixture": 13,
+        "paired_seeds": [
+          [
+            9526708,
+            10526711
+          ],
+          [
+            9526709,
+            10526712
+          ]
+        ]
+      },
+      {
+        "cells": [
+          {
+            "alignment": 94,
+            "input": 512,
+            "pieces": [
+              2,
+              6,
+              379,
+              8,
+              7,
+              14,
+              2
+            ]
+          },
+          {
+            "alignment": 95,
+            "input": 512,
+            "pieces": [
+              2,
+              6,
+              379,
+              8,
+              7,
+              13,
+              2
+            ]
+          },
+          {
+            "alignment": 0,
+            "input": 31,
+            "pieces": [
+              2,
+              0,
+              0,
+              6,
+              7,
+              14,
+              2
+            ]
+          },
+          {
+            "alignment": 0,
+            "input": 30,
+            "pieces": [
+              2,
+              0,
+              0,
+              6,
+              7,
+              13,
+              2
+            ]
+          }
+        ],
+        "fixture": 14,
+        "paired_seeds": [
+          [
+            9526710,
+            10526713
+          ],
+          [
+            9526711,
+            10526714
+          ]
+        ]
+      },
+      {
+        "cells": [
+          {
+            "alignment": 81,
+            "input": 512,
+            "pieces": [
+              2,
+              6,
+              392,
+              8,
+              7,
+              14,
+              2
+            ]
+          },
+          {
+            "alignment": 82,
+            "input": 512,
+            "pieces": [
+              2,
+              6,
+              392,
+              8,
+              7,
+              13,
+              2
+            ]
+          },
+          {
+            "alignment": 0,
+            "input": 31,
+            "pieces": [
+              2,
+              0,
+              0,
+              6,
+              7,
+              14,
+              2
+            ]
+          },
+          {
+            "alignment": 0,
+            "input": 30,
+            "pieces": [
+              2,
+              0,
+              0,
+              6,
+              7,
+              13,
+              2
+            ]
+          }
+        ],
+        "fixture": 15,
+        "paired_seeds": [
+          [
+            9526712,
+            10526715
+          ],
+          [
+            9526713,
+            10526716
+          ]
+        ]
+      }
+    ],
+    "wait_ms": 80,
+    "wording_sha256": "90350dcca3e981412bdf698e2c9b6a805c79b046f9ab403b61315a26ac5d98e2"
+  },
+  "scope": "design_and_synthetic_fixtures"
+}

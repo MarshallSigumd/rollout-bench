@@ -1,0 +1,1255 @@
+{
+  "C": 208,
+  "G": 208,
+  "after": 1408,
+  "aliases": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      7,
+      8
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      9,
+      10
+    ],
+    [
+      10,
+      11
+    ],
+    [
+      11,
+      12
+    ],
+    [
+      12,
+      13
+    ],
+    [
+      13,
+      14
+    ],
+    [
+      14,
+      15
+    ],
+    [
+      15,
+      16
+    ],
+    [
+      16,
+      17
+    ],
+    [
+      17,
+      18
+    ],
+    [
+      18,
+      19
+    ],
+    [
+      19,
+      20
+    ],
+    [
+      20,
+      21
+    ],
+    [
+      21,
+      22
+    ],
+    [
+      22,
+      23
+    ],
+    [
+      23,
+      24
+    ],
+    [
+      24,
+      25
+    ],
+    [
+      25,
+      26
+    ],
+    [
+      26,
+      27
+    ],
+    [
+      27,
+      29
+    ],
+    [
+      28,
+      30
+    ],
+    [
+      29,
+      31
+    ],
+    [
+      30,
+      7
+    ],
+    [
+      31,
+      28
+    ],
+    [
+      32,
+      32
+    ],
+    [
+      33,
+      33
+    ],
+    [
+      34,
+      34
+    ],
+    [
+      35,
+      35
+    ],
+    [
+      36,
+      36
+    ],
+    [
+      37,
+      37
+    ],
+    [
+      38,
+      38
+    ],
+    [
+      39,
+      39
+    ],
+    [
+      40,
+      40
+    ],
+    [
+      41,
+      41
+    ],
+    [
+      42,
+      42
+    ],
+    [
+      43,
+      43
+    ],
+    [
+      44,
+      44
+    ],
+    [
+      45,
+      45
+    ],
+    [
+      46,
+      46
+    ],
+    [
+      47,
+      47
+    ],
+    [
+      48,
+      48
+    ],
+    [
+      49,
+      49
+    ],
+    [
+      50,
+      50
+    ],
+    [
+      51,
+      51
+    ],
+    [
+      52,
+      52
+    ],
+    [
+      53,
+      53
+    ],
+    [
+      54,
+      54
+    ],
+    [
+      55,
+      55
+    ],
+    [
+      56,
+      56
+    ],
+    [
+      57,
+      57
+    ],
+    [
+      58,
+      58
+    ],
+    [
+      59,
+      59
+    ],
+    [
+      60,
+      60
+    ],
+    [
+      61,
+      61
+    ],
+    [
+      62,
+      62
+    ],
+    [
+      63,
+      63
+    ],
+    [
+      64,
+      64
+    ],
+    [
+      65,
+      65
+    ],
+    [
+      66,
+      66
+    ],
+    [
+      67,
+      67
+    ],
+    [
+      68,
+      68
+    ],
+    [
+      69,
+      69
+    ],
+    [
+      70,
+      70
+    ],
+    [
+      71,
+      71
+    ],
+    [
+      72,
+      72
+    ],
+    [
+      73,
+      73
+    ],
+    [
+      74,
+      74
+    ],
+    [
+      75,
+      75
+    ],
+    [
+      76,
+      76
+    ],
+    [
+      77,
+      77
+    ],
+    [
+      78,
+      78
+    ],
+    [
+      79,
+      79
+    ],
+    [
+      80,
+      80
+    ],
+    [
+      81,
+      81
+    ],
+    [
+      82,
+      82
+    ],
+    [
+      83,
+      83
+    ],
+    [
+      84,
+      84
+    ],
+    [
+      85,
+      85
+    ],
+    [
+      86,
+      86
+    ],
+    [
+      87,
+      87
+    ],
+    [
+      88,
+      88
+    ],
+    [
+      89,
+      89
+    ],
+    [
+      90,
+      90
+    ],
+    [
+      91,
+      91
+    ],
+    [
+      92,
+      92
+    ],
+    [
+      93,
+      93
+    ],
+    [
+      94,
+      94
+    ],
+    [
+      95,
+      95
+    ],
+    [
+      96,
+      96
+    ],
+    [
+      97,
+      97
+    ],
+    [
+      98,
+      98
+    ],
+    [
+      99,
+      99
+    ],
+    [
+      100,
+      100
+    ],
+    [
+      101,
+      101
+    ],
+    [
+      102,
+      102
+    ],
+    [
+      103,
+      103
+    ],
+    [
+      104,
+      104
+    ],
+    [
+      105,
+      105
+    ],
+    [
+      106,
+      106
+    ],
+    [
+      107,
+      107
+    ],
+    [
+      108,
+      108
+    ],
+    [
+      109,
+      109
+    ],
+    [
+      110,
+      110
+    ],
+    [
+      111,
+      111
+    ],
+    [
+      112,
+      112
+    ],
+    [
+      113,
+      113
+    ],
+    [
+      114,
+      114
+    ],
+    [
+      115,
+      115
+    ],
+    [
+      116,
+      116
+    ],
+    [
+      117,
+      117
+    ],
+    [
+      118,
+      118
+    ],
+    [
+      119,
+      119
+    ],
+    [
+      120,
+      120
+    ],
+    [
+      121,
+      121
+    ],
+    [
+      122,
+      122
+    ],
+    [
+      123,
+      123
+    ],
+    [
+      124,
+      124
+    ],
+    [
+      125,
+      125
+    ],
+    [
+      126,
+      126
+    ],
+    [
+      127,
+      127
+    ],
+    [
+      128,
+      128
+    ],
+    [
+      129,
+      129
+    ],
+    [
+      130,
+      130
+    ],
+    [
+      131,
+      131
+    ],
+    [
+      132,
+      132
+    ],
+    [
+      133,
+      133
+    ],
+    [
+      134,
+      134
+    ],
+    [
+      135,
+      135
+    ],
+    [
+      136,
+      136
+    ],
+    [
+      137,
+      137
+    ],
+    [
+      138,
+      138
+    ],
+    [
+      139,
+      139
+    ],
+    [
+      140,
+      140
+    ],
+    [
+      141,
+      141
+    ],
+    [
+      142,
+      142
+    ],
+    [
+      143,
+      143
+    ],
+    [
+      144,
+      144
+    ],
+    [
+      145,
+      145
+    ],
+    [
+      146,
+      146
+    ],
+    [
+      147,
+      147
+    ]
+  ],
+  "base_step": 8651,
+  "baseline": "original",
+  "before": 1408,
+  "changed": 6,
+  "changed_hit_lengths": 6,
+  "changed_width_steps": 5,
+  "condition": "fixed",
+  "error": null,
+  "first_effect": [
+    83,
+    1
+  ],
+  "first_head": {
+    "at": [
+      66,
+      0
+    ],
+    "identity": "g0002-s000",
+    "seed": 8125730,
+    "stage": "take"
+  },
+  "first_linked_take": [
+    67,
+    0
+  ],
+  "first_queue": {
+    "at": [
+      64,
+      5
+    ],
+    "baseline": [
+      113,
+      112,
+      107,
+      106
+    ],
+    "eligible": 39,
+    "identity": "g0000-s000",
+    "position": 26,
+    "seed": 8125726,
+    "stage": "release",
+    "variant": [
+      112,
+      106,
+      32,
+      31
+    ]
+  },
+  "first_take_order": {
+    "at": [
+      65,
+      0
+    ],
+    "identity": "g0002-s000",
+    "seed": 8125730,
+    "stage": "take"
+  },
+  "first_take_set": {
+    "at": [
+      65,
+      0
+    ],
+    "baseline_only": [
+      113
+    ],
+    "identity": "g0002-s000",
+    "seed": 8125730,
+    "stage": "take",
+    "variant_only": [
+      112
+    ]
+  },
+  "first_victims": {
+    "at": [
+      65,
+      0
+    ],
+    "baseline_only": [
+      [
+        113,
+        1,
+        222,
+        8125726,
+        34,
+        [
+          34,
+          0
+        ],
+        [
+          49,
+          1
+        ]
+      ]
+    ],
+    "identity": "g0002-s000",
+    "seed": 8125730,
+    "stage": "take",
+    "variant_only": [
+      [
+        112,
+        1,
+        84,
+        8125727,
+        34,
+        [
+          33,
+          0
+        ],
+        [
+          48,
+          0
+        ]
+      ]
+    ]
+  },
+  "group": 0,
+  "harmed": 3,
+  "harmed_ids": [
+    "g0000-s000",
+    "g0000-s001",
+    "g0003-s001"
+  ],
+  "identities": [
+    {
+      "after": 96,
+      "after_hits": 30,
+      "before": 32,
+      "before_hits": 34,
+      "common": true,
+      "continuous": true,
+      "gap_depth": 30,
+      "identity": "g0000-s001",
+      "lookup": [
+        83,
+        1
+      ],
+      "lost_version": {
+        "born": [
+          0,
+          0
+        ],
+        "depth": 30,
+        "full": [
+          0,
+          0
+        ],
+        "generation": 1,
+        "key": 80,
+        "slot": 30,
+        "writer": 8125727
+      },
+      "missing_copies": [],
+      "missing_side": "stable",
+      "overwrite_identity": "g0002-s001",
+      "overwriter": 8125731,
+      "overwritten_at": [
+        67,
+        0
+      ],
+      "reason": "direct",
+      "replacement": {
+        "born": [
+          67,
+          0
+        ],
+        "depth": 32,
+        "full": [
+          82,
+          1
+        ],
+        "generation": 2,
+        "key": 180,
+        "slot": 30,
+        "writer": 8125731
+      },
+      "retired_slot_taken": true,
+      "saved": -64,
+      "seed": 9125730,
+      "strict": true,
+      "surviving_copies": [
+        [
+          30,
+          1
+        ]
+      ],
+      "surviving_side": "original",
+      "survivor_slot_taken": false,
+      "version": {
+        "born": [
+          0,
+          0
+        ],
+        "depth": 30,
+        "full": [
+          0,
+          0
+        ],
+        "generation": 1,
+        "key": 80,
+        "slot": 30,
+        "writer": 8125727
+      }
+    },
+    {
+      "after": 96,
+      "after_hits": 30,
+      "before": 64,
+      "before_hits": 32,
+      "common": true,
+      "continuous": true,
+      "gap_depth": 30,
+      "identity": "g0000-s000",
+      "lookup": [
+        84,
+        0
+      ],
+      "lost_version": {
+        "born": [
+          1,
+          1
+        ],
+        "depth": 30,
+        "full": [
+          1,
+          1
+        ],
+        "generation": 1,
+        "key": 218,
+        "slot": 33,
+        "writer": 8125726
+      },
+      "missing_copies": [],
+      "missing_side": "stable",
+      "overwrite_identity": "g0000-s001",
+      "overwriter": 9125730,
+      "overwritten_at": [
+        83,
+        1
+      ],
+      "reason": "direct",
+      "replacement": {
+        "born": [
+          83,
+          1
+        ],
+        "depth": 32,
+        "full": [
+          83,
+          2
+        ],
+        "generation": 2,
+        "key": 82,
+        "slot": 33,
+        "writer": 9125730
+      },
+      "retired_slot_taken": true,
+      "saved": -32,
+      "seed": 9125729,
+      "strict": true,
+      "surviving_copies": [
+        [
+          33,
+          1
+        ]
+      ],
+      "surviving_side": "original",
+      "survivor_slot_taken": false,
+      "version": {
+        "born": [
+          1,
+          1
+        ],
+        "depth": 30,
+        "full": [
+          1,
+          1
+        ],
+        "generation": 1,
+        "key": 218,
+        "slot": 33,
+        "writer": 8125726
+      }
+    },
+    {
+      "after": 96,
+      "after_hits": 30,
+      "before": 112,
+      "before_hits": 29,
+      "common": true,
+      "continuous": true,
+      "gap_depth": 29,
+      "identity": "g0001-s000",
+      "lookup": [
+        131,
+        1
+      ],
+      "lost_version": {
+        "born": [
+          1,
+          3
+        ],
+        "depth": 29,
+        "full": [
+          1,
+          3
+        ],
+        "generation": 1,
+        "key": 128,
+        "slot": 94,
+        "writer": 8125728
+      },
+      "missing_copies": [],
+      "missing_side": "original",
+      "overwrite_identity": "g0000-s001",
+      "overwriter": 9125730,
+      "overwritten_at": [
+        115,
+        1
+      ],
+      "reason": "direct",
+      "replacement": {
+        "born": [
+          115,
+          1
+        ],
+        "depth": 40,
+        "full": [
+          130,
+          0
+        ],
+        "generation": 2,
+        "key": 90,
+        "slot": 94,
+        "writer": 9125730
+      },
+      "retired_slot_taken": true,
+      "saved": 16,
+      "seed": 9125731,
+      "strict": true,
+      "surviving_copies": [
+        [
+          94,
+          1
+        ]
+      ],
+      "surviving_side": "stable",
+      "survivor_slot_taken": false,
+      "version": {
+        "born": [
+          1,
+          3
+        ],
+        "depth": 29,
+        "full": [
+          1,
+          3
+        ],
+        "generation": 1,
+        "key": 128,
+        "slot": 94,
+        "writer": 8125728
+      }
+    },
+    {
+      "after": 16,
+      "after_hits": 35,
+      "before": 96,
+      "before_hits": 30,
+      "common": true,
+      "continuous": true,
+      "gap_depth": 30,
+      "identity": "g0001-s001",
+      "lookup": [
+        131,
+        2
+      ],
+      "lost_version": {
+        "born": [
+          1,
+          5
+        ],
+        "depth": 30,
+        "full": [
+          1,
+          5
+        ],
+        "generation": 1,
+        "key": 238,
+        "slot": 99,
+        "writer": 8125729
+      },
+      "missing_copies": [],
+      "missing_side": "original",
+      "overwrite_identity": "g0002-s000",
+      "overwriter": 8125730,
+      "overwritten_at": [
+        114,
+        0
+      ],
+      "reason": "direct",
+      "replacement": {
+        "born": [
+          114,
+          0
+        ],
+        "depth": 35,
+        "full": null,
+        "generation": 2,
+        "key": null,
+        "slot": 99,
+        "writer": 8125730
+      },
+      "retired_slot_taken": true,
+      "saved": 80,
+      "seed": 9125732,
+      "strict": true,
+      "surviving_copies": [
+        [
+          99,
+          1
+        ]
+      ],
+      "surviving_side": "stable",
+      "survivor_slot_taken": false,
+      "version": {
+        "born": [
+          1,
+          5
+        ],
+        "depth": 30,
+        "full": [
+          1,
+          5
+        ],
+        "generation": 1,
+        "key": 238,
+        "slot": 99,
+        "writer": 8125729
+      }
+    },
+    {
+      "after": 560,
+      "after_hits": 1,
+      "before": 448,
+      "before_hits": 8,
+      "common": true,
+      "continuous": true,
+      "gap_depth": 1,
+      "identity": "g0003-s001",
+      "lookup": [
+        277,
+        0
+      ],
+      "lost_version": {
+        "born": [
+          1,
+          2
+        ],
+        "depth": 1,
+        "full": [
+          1,
+          2
+        ],
+        "generation": 1,
+        "key": 2,
+        "slot": 35,
+        "writer": 8125733
+      },
+      "missing_copies": [],
+      "missing_side": "stable",
+      "overwrite_identity": "g0000-s000",
+      "overwriter": 9125729,
+      "overwritten_at": [
+        164,
+        0
+      ],
+      "reason": "direct",
+      "replacement": {
+        "born": [
+          164,
+          0
+        ],
+        "depth": 43,
+        "full": [
+          179,
+          1
+        ],
+        "generation": 2,
+        "key": 231,
+        "slot": 35,
+        "writer": 9125729
+      },
+      "retired_slot_taken": true,
+      "saved": -112,
+      "seed": 9125736,
+      "strict": true,
+      "surviving_copies": [
+        [
+          35,
+          1
+        ]
+      ],
+      "surviving_side": "original",
+      "survivor_slot_taken": false,
+      "version": {
+        "born": [
+          1,
+          2
+        ],
+        "depth": 1,
+        "full": [
+          1,
+          2
+        ],
+        "generation": 1,
+        "key": 2,
+        "slot": 35,
+        "writer": 8125733
+      }
+    },
+    {
+      "after": 96,
+      "after_hits": 30,
+      "before": 96,
+      "before_hits": 30,
+      "identity": "g0003-s000",
+      "lookup": [
+        277,
+        1
+      ],
+      "reason": "unchanged",
+      "saved": 0,
+      "seed": 9125735,
+      "strict": false
+    },
+    {
+      "after": 352,
+      "after_hits": 14,
+      "before": 464,
+      "before_hits": 7,
+      "common": false,
+      "continuous": true,
+      "gap_depth": 7,
+      "identity": "g0002-s000",
+      "lookup": [
+        324,
+        0
+      ],
+      "lost_version": {
+        "born": [
+          65,
+          0
+        ],
+        "depth": 7,
+        "full": [
+          65,
+          0
+        ],
+        "generation": 1,
+        "key": 155,
+        "slot": 130,
+        "writer": 8125730
+      },
+      "missing_copies": [],
+      "missing_side": "original",
+      "overwrite_identity": "g0001-s001",
+      "overwriter": 9125732,
+      "overwritten_at": [
+        262,
+        1
+      ],
+      "reason": "postfork_or_reborn",
+      "replacement": {
+        "born": [
+          262,
+          1
+        ],
+        "depth": 47,
+        "full": [
+          277,
+          1
+        ],
+        "generation": 2,
+        "key": 255,
+        "slot": 130,
+        "writer": 9125732
+      },
+      "retired_slot_taken": true,
+      "saved": 112,
+      "seed": 9125733,
+      "strict": false,
+      "surviving_copies": [
+        [
+          130,
+          1
+        ]
+      ],
+      "surviving_side": "stable",
+      "survivor_slot_taken": false,
+      "version": {
+        "born": [
+          65,
+          0
+        ],
+        "depth": 7,
+        "full": [
+          65,
+          0
+        ],
+        "generation": 1,
+        "key": 155,
+        "slot": 130,
+        "writer": 8125730
+      }
+    },
+    {
+      "after": 96,
+      "after_hits": 30,
+      "before": 96,
+      "before_hits": 30,
+      "identity": "g0002-s001",
+      "lookup": [
+        324,
+        1
+      ],
+      "reason": "unchanged",
+      "saved": 0,
+      "seed": 9125734,
+      "strict": false
+    }
+  ],
+  "index": 57,
+  "linked_C": 208,
+  "linked_G": 96,
+  "linked_gain": 2,
+  "linked_loss": 3,
+  "linked_versions": 5,
+  "max_after": 560,
+  "max_after_ids": [
+    "g0003-s001"
+  ],
+  "max_before": 464,
+  "net": 0,
+  "observed": "original",
+  "ratio": 1.0,
+  "repeat": 813,
+  "salt_sha256": "04b9397bf6b0d111db4fc518393bbdf3a46919251331ad17342b6376c0fbd673",
+  "section": "main",
+  "source": "hard",
+  "source_path": "experiments/round8/dev-03/attempt-000/raw/813-fixed3-hard.json.gz",
+  "variant": "stable",
+  "window": "813-fixed3-hard",
+  "worst": 112,
+  "worst_ids": [
+    "g0003-s001"
+  ]
+}

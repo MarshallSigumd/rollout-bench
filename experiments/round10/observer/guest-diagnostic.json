@@ -1,0 +1,84 @@
+{
+  "calls": [
+    {
+      "diagnostic": false,
+      "end_ns": 94707300,
+      "error": null,
+      "kind": "running",
+      "lines": 3,
+      "number": 1,
+      "raw_digest": "a994d7c2eda984f7d8ec6a8e8ad58b80fd19b1150413f16a10d14cc6eff23f8f",
+      "rc": 0,
+      "running": true,
+      "start_ns": 7965600
+    },
+    {
+      "count": 0,
+      "diagnostic": true,
+      "duplicate_count": 0,
+      "end_ns": 354624600,
+      "error": null,
+      "kind": "owners",
+      "lines": 0,
+      "memory_fields": 0,
+      "missing": {},
+      "number": 2,
+      "parse_error": "diagnostic_text",
+      "raw_digest": "a004f9f3f3e4b3525232717b8c6cdfa7b6a8d592413c3348adc77422b2c86a44",
+      "rc": 0,
+      "start_ns": 103967800
+    },
+    {
+      "diagnostic": false,
+      "end_ns": 486690300,
+      "error": null,
+      "kind": "running",
+      "lines": 3,
+      "number": 3,
+      "raw_digest": "acd16a4e5f3f97188ed4a33281297e9c4273319e20752f0a16432d3a9bd384b9",
+      "rc": 0,
+      "running": true,
+      "start_ns": 400836900
+    },
+    {
+      "count": 0,
+      "diagnostic": true,
+      "duplicate_count": 0,
+      "end_ns": 705199200,
+      "error": null,
+      "kind": "memory",
+      "lines": 0,
+      "memory_fields": 0,
+      "missing": {},
+      "number": 4,
+      "parse_error": "diagnostic_text",
+      "raw_digest": "e8445e80d9bb834e538d5bfadfcec69338faf6a2339c19fe7498938f59ba613d",
+      "rc": 0,
+      "start_ns": 495453900
+    }
+  ],
+  "cost_before_close": {
+    "controller_cpu_ns": 46875000,
+    "elapsed_ns": 716412400,
+    "io_cpu_ns": 46875000,
+    "io_ns": 82671200
+  },
+  "exclusive": null,
+  "independent_domain": false,
+  "journal": {
+    "calls": 4,
+    "digest": "b25ef988ec4f0d0045404b6ca19d52d29838d4f670750982006c6387055fefdf",
+    "errors": [],
+    "events": 17,
+    "passed": false,
+    "reason": "prior-device-diagnostic-and-missing-coverage",
+    "returned": 4,
+    "unknown": [],
+    "valid": true
+  },
+  "new_services": 0,
+  "prior": "9271b6a95a5b1163f68cc9c58c5b0ee27a0e79e270dd459ea107bc6c752d8edf",
+  "selector_matches_stdout_only": true,
+  "source_seal": "267dc3a713096ef6e64adb1cfb4508747f2c943d2fd354183b1e94d0a982a542",
+  "status": "not admitted"
+}

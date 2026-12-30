@@ -1,0 +1,163 @@
+{
+  "all_edges": true,
+  "device_qualified": false,
+  "devices": 0,
+  "edges": [
+    {
+      "distance_ns": 3000000000,
+      "expected": true,
+      "observed": true,
+      "offset_ns": 100000000,
+      "processing_ns": 800000000
+    },
+    {
+      "distance_ns": 3000000000,
+      "expected": false,
+      "observed": false,
+      "offset_ns": 100000001,
+      "processing_ns": 800000000
+    },
+    {
+      "distance_ns": 3000000000,
+      "expected": false,
+      "observed": false,
+      "offset_ns": -1,
+      "processing_ns": 0
+    },
+    {
+      "distance_ns": 3000000000,
+      "expected": false,
+      "observed": false,
+      "offset_ns": 0,
+      "processing_ns": 800000001
+    },
+    {
+      "distance_ns": 3200000000,
+      "expected": true,
+      "observed": true,
+      "offset_ns": 0,
+      "processing_ns": 800000000
+    },
+    {
+      "distance_ns": 3200000001,
+      "expected": false,
+      "observed": false,
+      "offset_ns": 0,
+      "processing_ns": 800000000
+    }
+  ],
+  "expectations": "3193ee5139ce78cb29edb6fa2c06cff48040a205505dc90f24448903d797d2d6",
+  "failed": [],
+  "false_sends": 0,
+  "gpu_services": 0,
+  "groups": {
+    "classification": {
+      "matched": 28,
+      "observed": {
+        "allow": 3,
+        "mark": 2,
+        "stop": 23
+      },
+      "total": 28
+    },
+    "extension": {
+      "matched": 84,
+      "observed": {
+        "allow": 9,
+        "mark": 9,
+        "stop": 66
+      },
+      "total": 84
+    },
+    "identity": {
+      "matched": 7,
+      "observed": {
+        "stop": 7
+      },
+      "total": 7
+    },
+    "receipt": {
+      "matched": 72,
+      "observed": {
+        "stop": 72
+      },
+      "total": 72
+    }
+  },
+  "io_ns": 78154496600,
+  "legacy": [
+    {
+      "new": "allow",
+      "old": "complete",
+      "old_accepted": true,
+      "tested": "complete"
+    },
+    {
+      "new": "mark",
+      "old": "no_mib",
+      "old_accepted": true,
+      "tested": "no_mib"
+    },
+    {
+      "new": "stop",
+      "old": "pid_only",
+      "old_accepted": true,
+      "tested": "fallback_exit"
+    },
+    {
+      "new": "stop",
+      "old": "empty",
+      "old_accepted": false,
+      "tested": "empty"
+    },
+    {
+      "new": "stop",
+      "old": "multiple",
+      "old_accepted": false,
+      "tested": "multiple"
+    },
+    {
+      "new": "stop",
+      "old": "unmapped",
+      "old_accepted": false,
+      "tested": "unmapped"
+    },
+    {
+      "new": "stop",
+      "old": "invalid_pid",
+      "old_accepted": false,
+      "tested": "invalid_pid"
+    },
+    {
+      "new": "stop",
+      "old": "query_error",
+      "old_accepted": false,
+      "tested": "query_error"
+    },
+    {
+      "new": "stop",
+      "old": "broken_tree",
+      "old_accepted": false,
+      "tested": "broken_tree"
+    },
+    {
+      "new": "stop",
+      "old": "start_time_inversion",
+      "old_accepted": false,
+      "tested": "start_time_inversion"
+    }
+  ],
+  "live_cpu": 8,
+  "matched": 191,
+  "portable": "4d1367a7285714c5a530626471441175f0ce05aff51b9ba8ae28faba20dbaa80",
+  "process_cpu_ns": 60296875000,
+  "real_model_calls": 0,
+  "restart_disagreements": 0,
+  "scope": "CPU fixtures only",
+  "source_lock": "c6b6611670a81987585d10427bbaf8442534829646a2a3ecb2a4e523d3284bcc",
+  "total": 191,
+  "trials": 0,
+  "true_interrupts": 24,
+  "uninterrupted_exclusivity": false,
+  "wall_ns": 121242827200
+}

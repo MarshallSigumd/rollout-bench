@@ -4,3 +4,5 @@
 experiments/round8/** -text
 # Keep the R9 raw data and locked evidence byte-exact across platforms.
 experiments/round9/** -text
+# Preserve the sealed CPU replay and redacted observer receipts.
+experiments/round10/** -text

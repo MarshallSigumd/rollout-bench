@@ -1,0 +1,21 @@
+{
+  "base": "1ee021389b9ff29281b7606dd1d2de730f8a8e8b8fe385aa7674ac72ac722523",
+  "counts": {
+    "draws": 0,
+    "independent_bits": 32,
+    "maps": 8,
+    "new_windows": 0,
+    "services": 0,
+    "strata": 1296,
+    "templates": 768,
+    "warmups": 0
+  },
+  "files": {
+    "matrix.json": "1c73708812ed34e05242348cdb1e34c75cf12fbbea33a3fe2ac721f5c5751f8b",
+    "rules.json": "0e1f0949c7ed54926bba2996617756f88d9a5928a976bc7d182eb963a5dde5d2",
+    "work.json": "215e11c8dede758d6e63bdd107e1cba88312e3f7593cda60021adb614bc94830"
+  },
+  "scope": "locked design only, synthetic fixtures, no live assignments or model outputs",
+  "seal": "99cb6d7fe8c5b688fa4c9c3e2ec62519b9d76b58c9ba1f8f5d60595239006ceb",
+  "selected_questions": null
+}

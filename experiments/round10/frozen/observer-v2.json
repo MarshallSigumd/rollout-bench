@@ -1,0 +1,17 @@
+{
+  "base": "1ee021389b9ff29281b7606dd1d2de730f8a8e8b8fe385aa7674ac72ac722523",
+  "change": "Retain the original veto. Validate the exact prefix, missing intent, diagnostic tail, timing, classification and evidence for all cases. No new samples or changed criteria.",
+  "failure": "Original run exited 1 in the portable verifier after publication. Its count assertion compared the 5 contiguous returns to all 9 persisted returns in interrupted intent u118.",
+  "failure_wall_s": 132.6282818,
+  "files": {
+    "experiments/round10/frozen/observer.json": "c6b6611670a81987585d10427bbaf8442534829646a2a3ecb2a4e523d3284bcc",
+    "experiments/round10/observer/verification-v1.json": "d16e6584971bc7e7fd0798aaaa51a13f062283c1dc9de5ed85a8b3729477234b",
+    "rollout_bench/amend10.py": "b0f249724932f9c0d6aa0e3dc568fc3e83ac25eb2718975f475b84e9333b8314",
+    "rollout_bench/observer10_verify.py": "80dcd5e1b88971e01304cf7e7663e61f9bc3afb8076fb4a4063bc5b69bfe1de9",
+    "tests/test_observer10_verify.py": "8f041cb0310cd52804bc7c364de1365d3649ac745d19480c9ec6d9b7899a9c02"
+  },
+  "part": "observer-v2",
+  "previous": "observer",
+  "scope": "cpu-only",
+  "utc": "2026-12-30T03:43:20.090254+00:00"
+}
