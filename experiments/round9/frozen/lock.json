@@ -1,0 +1,10 @@
+{
+  "files": {
+    "draw.json": "450d6d5ad1ca423bc135b9c97b161ff1222bce04c6a0be2cad92eccf63b90736",
+    "protocol.json": "dc8b3dbe60f748f01f18f3da1b475f39c5fcb21855689e21b3a991614a731097",
+    "qwen.json.gz": "58c5ddbc1e65e61376c9e5e9fdd1c78aa59d945653c857bcdabcee05995d95f3",
+    "selection.json": "be577fd2f5b71c8b46ad220585ff59b14396ad3bc574bd0296b558110f386776",
+    "work.json": "d2e78ab84508bcafae8322c782962c5c4d5d87296d4a133fcbbc5c016cbab5d7"
+  },
+  "protocol": "2ec0d0e34978c484bba8c5e2d8d227c1e5fc2a3ea08d4f0cbe07dda8b1101651"
+}

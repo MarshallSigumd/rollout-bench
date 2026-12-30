@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="628" viewBox="0 0 1180 628">
+<title>同一轨迹重放　节省怎样被额外补算抵消</title>
+<rect width="1180" height="628" fill="#f6f7f1"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#132e3b">
+<text x="38" y="43" font-size="26" font-weight="bold">同一轨迹重放 · 保护带来的节省与转移</text>
+<text x="38" y="73" font-size="16" >第八轮真实分配顺序和内容固定，仅重算回收动作。每行一窗，数字为历史位置数。</text>
+<rect x="698" y="35" width="15" height="15" fill="#067962"/>
+<text x="720" y="49" font-size="16" >救回</text>
+<rect x="807" y="35" width="15" height="15" fill="#cf653b"/>
+<text x="829" y="49" font-size="16" >额外补算</text>
+<rect x="950" y="35" width="15" height="15" fill="#162f48"/>
+<text x="972" y="49" font-size="16" >净少补算</text>
+<text x="38" y="123" font-size="19" font-weight="bold">固定等待  /  Affinity 轨迹</text>
+<text x="426" y="123" font-size="17" font-weight="bold">中位 488</text>
+<text x="38" y="160" font-size="15" >810</text>
+<rect x="190.0" y="142" width="117.76" height="20" fill="#067962"/>
+<rect x="145.84" y="142" width="44.160000000000004" height="20" fill="#cf653b"/>
+<path d="M190 138v28" stroke="#132e3b"/>
+<text x="469" y="158" font-size="19" font-weight="bold">160</text>
+<text x="513" y="157" font-size="13" fill="#9e492a">−96</text>
+<text x="38" y="200" font-size="15" >811</text>
+<rect x="190.0" y="182" width="206.08" height="20" fill="#067962"/>
+<rect x="190.0" y="182" width="0.0" height="20" fill="#cf653b"/>
+<path d="M190 178v28" stroke="#132e3b"/>
+<text x="469" y="198" font-size="19" font-weight="bold">448</text>
+<text x="513" y="197" font-size="13" fill="#9e492a">0</text>
+<text x="38" y="240" font-size="15" >812</text>
+<rect x="190.0" y="222" width="257.6" height="20" fill="#067962"/>
+<rect x="190.0" y="222" width="0.0" height="20" fill="#cf653b"/>
+<path d="M190 218v28" stroke="#132e3b"/>
+<text x="469" y="238" font-size="19" font-weight="bold">560</text>
+<text x="513" y="237" font-size="13" fill="#9e492a">0</text>
+<text x="38" y="280" font-size="15" >813</text>
+<rect x="190.0" y="262" width="242.88000000000002" height="20" fill="#067962"/>
+<rect x="190.0" y="262" width="0.0" height="20" fill="#cf653b"/>
+<path d="M190 258v28" stroke="#132e3b"/>
+<text x="469" y="278" font-size="19" font-weight="bold">528</text>
+<text x="513" y="277" font-size="13" fill="#9e492a">0</text>
+<text x="598" y="123" font-size="19" font-weight="bold">固定等待  /  hard 轨迹</text>
+<text x="986" y="123" font-size="17" font-weight="bold">中位 464</text>
+<text x="598" y="160" font-size="15" >810</text>
+<rect x="750.0" y="142" width="250.24" height="20" fill="#067962"/>
+<rect x="750.0" y="142" width="0.0" height="20" fill="#cf653b"/>
+<path d="M750 138v28" stroke="#132e3b"/>
+<text x="1029" y="158" font-size="19" font-weight="bold">544</text>
+<text x="1073" y="157" font-size="13" fill="#9e492a">0</text>
+<text x="598" y="200" font-size="15" >811</text>
+<rect x="750.0" y="182" width="250.24" height="20" fill="#067962"/>
+<rect x="750.0" y="182" width="0.0" height="20" fill="#cf653b"/>
+<path d="M750 178v28" stroke="#132e3b"/>
+<text x="1029" y="198" font-size="19" font-weight="bold">544</text>
+<text x="1073" y="197" font-size="13" fill="#9e492a">0</text>
+<text x="598" y="240" font-size="15" >812</text>
+<rect x="750.0" y="222" width="176.64000000000001" height="20" fill="#067962"/>
+<rect x="750.0" y="222" width="0.0" height="20" fill="#cf653b"/>
+<path d="M750 218v28" stroke="#132e3b"/>
+<text x="1029" y="238" font-size="19" font-weight="bold">384</text>
+<text x="1073" y="237" font-size="13" fill="#9e492a">0</text>
+<text x="598" y="280" font-size="15" >813</text>
+<rect x="750.0" y="262" width="147.20000000000002" height="20" fill="#067962"/>
+<rect x="705.84" y="262" width="44.160000000000004" height="20" fill="#cf653b"/>
+<path d="M750 258v28" stroke="#132e3b"/>
+<text x="1029" y="278" font-size="19" font-weight="bold">224</text>
+<text x="1073" y="277" font-size="13" fill="#9e492a">−96</text>
+<text x="38" y="355" font-size="19" font-weight="bold">轮换等待  /  Affinity 轨迹</text>
+<text x="426" y="355" font-size="17" font-weight="bold">中位 176</text>
+<text x="38" y="392" font-size="15" >810</text>
+<rect x="190.0" y="374" width="242.88000000000002" height="20" fill="#067962"/>
+<rect x="190.0" y="374" width="0.0" height="20" fill="#cf653b"/>
+<path d="M190 370v28" stroke="#132e3b"/>
+<text x="469" y="390" font-size="19" font-weight="bold">528</text>
+<text x="513" y="389" font-size="13" fill="#9e492a">0</text>
+<text x="38" y="432" font-size="15" >811</text>
+<rect x="190.0" y="414" width="110.4" height="20" fill="#067962"/>
+<rect x="94.32" y="414" width="95.68" height="20" fill="#cf653b"/>
+<path d="M190 410v28" stroke="#132e3b"/>
+<text x="469" y="430" font-size="19" font-weight="bold">32</text>
+<text x="513" y="429" font-size="13" fill="#9e492a">−208</text>
+<text x="38" y="472" font-size="15" >812</text>
+<rect x="190.0" y="454" width="132.48000000000002" height="20" fill="#067962"/>
+<rect x="190.0" y="454" width="0.0" height="20" fill="#cf653b"/>
+<path d="M190 450v28" stroke="#132e3b"/>
+<text x="469" y="470" font-size="19" font-weight="bold">288</text>
+<text x="513" y="469" font-size="13" fill="#9e492a">0</text>
+<text x="38" y="512" font-size="15" >813</text>
+<rect x="190.0" y="494" width="110.4" height="20" fill="#067962"/>
+<rect x="109.03999999999999" y="494" width="80.96000000000001" height="20" fill="#cf653b"/>
+<path d="M190 490v28" stroke="#132e3b"/>
+<text x="469" y="510" font-size="19" font-weight="bold">64</text>
+<text x="513" y="509" font-size="13" fill="#9e492a">−176</text>
+<text x="598" y="355" font-size="19" font-weight="bold">轮换等待  /  hard 轨迹</text>
+<text x="986" y="355" font-size="17" font-weight="bold">中位 48</text>
+<text x="598" y="392" font-size="15" >810</text>
+<rect x="750.0" y="374" width="80.96000000000001" height="20" fill="#067962"/>
+<rect x="691.12" y="374" width="58.88" height="20" fill="#cf653b"/>
+<path d="M750 370v28" stroke="#132e3b"/>
+<text x="1029" y="390" font-size="19" font-weight="bold">48</text>
+<text x="1073" y="389" font-size="13" fill="#9e492a">−128</text>
+<text x="598" y="432" font-size="15" >811</text>
+<rect x="750.0" y="414" width="110.4" height="20" fill="#067962"/>
+<rect x="661.68" y="414" width="88.32000000000001" height="20" fill="#cf653b"/>
+<path d="M750 410v28" stroke="#132e3b"/>
+<text x="1029" y="430" font-size="19" font-weight="bold">48</text>
+<text x="1073" y="429" font-size="13" fill="#9e492a">−192</text>
+<text x="598" y="472" font-size="15" >812</text>
+<rect x="750.0" y="454" width="169.28" height="20" fill="#067962"/>
+<rect x="661.68" y="454" width="88.32000000000001" height="20" fill="#cf653b"/>
+<path d="M750 450v28" stroke="#132e3b"/>
+<text x="1029" y="470" font-size="19" font-weight="bold">176</text>
+<text x="1073" y="469" font-size="13" fill="#9e492a">−192</text>
+<text x="598" y="512" font-size="15" >813</text>
+<rect x="750.0" y="494" width="110.4" height="20" fill="#067962"/>
+<rect x="654.3199999999999" y="494" width="95.68" height="20" fill="#cf653b"/>
+<path d="M750 490v28" stroke="#132e3b"/>
+<text x="1029" y="510" font-size="19" font-weight="bold">32</text>
+<text x="1073" y="509" font-size="13" fill="#9e492a">−208</text>
+<text x="38" y="591" font-size="16" >净少补算 = 救回 − 转给其他回访的额外补算。关闭侧和开启侧独立推进，不能据此推算时间。</text>
+<text x="38" y="614" font-size="14" fill="#48616d">R9　/　16 个历史窗口　·　固定条件主比较未获得新的 GPU 测试窗</text>
+</g></svg>

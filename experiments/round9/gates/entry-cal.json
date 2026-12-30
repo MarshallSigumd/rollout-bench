@@ -1,0 +1,8 @@
+{
+  "allowed": true,
+  "denied": [],
+  "requires": {
+    "offline": "50120ec4761744e18572dea649b3fb390fb94f159c86aba0fc79e70d31f14da7"
+  },
+  "stage": "cal"
+}

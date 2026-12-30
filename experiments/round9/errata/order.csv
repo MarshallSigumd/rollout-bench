@@ -1,0 +1,4 @@
+﻿scope,n,hard_refill,affinity_refill,saved,refill_ratio,added_steps,D18_minus_S18,diff_of_medians
+all,4,1408.0,1920.0,504.0,0.7390795094391622,1.0,98.0,512.0
+fixed_and_hard_first,2,1424.0,1712.0,288.0,0.8396892655367232,1.5,0.0,288.0
+rotate_and_affinity_first,2,1392.0,1960.0,568.0,0.710182593629215,0.5,191.0,568.0

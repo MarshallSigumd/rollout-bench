@@ -1,0 +1,5 @@
+﻿repeat,fixed_first,hard_first,hard_pos,affinity_pos,hard_refill,affinity_refill,saved,refill_ratio,hard_steps,affinity_steps,added_steps,S18_first,S18_pos,D18_pos,S18_steps,D18_steps,D18_minus_S18
+810,True,True,7,8,1408,1536,128,0.9166666666666666,516,515,1,True,3,4,847,852,5
+811,True,True,6,7,1440,1888,448,0.7627118644067796,517,515,2,True,2,3,852,847,-5
+812,False,False,11,10,1376,1952,576,0.7049180327868853,516,515,1,False,15,14,852,1043,191
+813,False,False,10,9,1408,1968,560,0.7154471544715447,516,516,0,False,14,13,852,1043,191

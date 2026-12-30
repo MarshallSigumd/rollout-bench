@@ -1,0 +1,9 @@
+{
+  "start_ns": 61165616852635,
+  "ppid": 360235,
+  "scheduler": "rollout_bench.protect9.GuardedScheduler",
+  "pid": 360891,
+  "ready_ns": 61202730188190,
+  "exit_ns": 61204908232662,
+  "returncode": 0
+}

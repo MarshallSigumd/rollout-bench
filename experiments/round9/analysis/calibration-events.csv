@@ -1,0 +1,4 @@
+﻿window,events,requests,steps,versions,waiting_takes,moved,guard_ns
+before-four-affinity,3433,16,516,393,13,0,2248809
+middle-four-affinity,3431,16,515,393,12,0,2181187
+after-four-affinity,3431,16,515,393,13,0,2308182

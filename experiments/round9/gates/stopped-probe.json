@@ -1,0 +1,22 @@
+{
+  "capture_phase": "initial_owner_check_before_first_warmup",
+  "error_class": "ValueError",
+  "evidence": "command exit and empty step logs; no serialized first query",
+  "external_cause_established": false,
+  "local_only": {
+    "live.bin": {
+      "sha256": "9026ce6fd4369f6a52bf6269015e437306d981076ba31a867afd087ad1ce3c99",
+      "size": 65536
+    },
+    "scheduler.jsonl": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "steps.jsonl": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    }
+  },
+  "observed_message": "Invalid capture: CUDA owner unknown or shared",
+  "owners_record": null
+}

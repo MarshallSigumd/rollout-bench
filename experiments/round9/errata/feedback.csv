@@ -1,0 +1,6 @@
+﻿scope,n,questions,first_correct,first_wrong,first_ambiguous,first_at_cap,first_stop_at_cap,first_parsed,first_reward,last_correct,last_wrong,last_ambiguous,last_at_cap,last_stop_at_cap,last_parsed,last_reward,both_known,first_only_known,last_only_known,neither_known,any_unknown,net_correct,wrong_below_cap,wrong_questions,numeric_cue,format_cue,eligible,correct_to_correct,correct_to_wrong,correct_to_ambiguous,wrong_to_correct,wrong_to_wrong,wrong_to_ambiguous,ambiguous_to_correct,ambiguous_to_wrong,ambiguous_to_ambiguous
+all,160,20,17,13,130,156,0,0,0,26,21,113,139,3,1,0,22,8,25,105,138,9,2,6,0,160,0,12,0,5,0,10,3,14,11,105
+new,128,16,11,6,111,125,0,0,0,20,14,94,116,3,1,0,14,3,20,91,114,9,2,5,0,128,0,9,0,2,0,5,1,11,9,91
+old,32,4,6,7,19,31,0,0,0,6,7,19,23,0,0,0,8,5,5,14,24,0,0,1,0,32,0,3,0,3,0,5,2,3,2,14
+O04_only,8,1,0,7,1,7,0,0,0,0,6,2,5,0,0,0,5,2,1,0,3,0,0,1,0,8,0,0,0,0,0,5,2,0,1,0
+without_O04,152,19,17,6,129,149,0,0,0,26,15,111,134,3,1,0,17,6,24,105,135,9,2,5,0,152,0,12,0,5,0,5,1,14,10,105

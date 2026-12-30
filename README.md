@@ -4,6 +4,12 @@
 
 本地使用 **vLLM 0.12.0 V1、Qwen2.5-0.5B-Instruct、SmolLM2-135M-Instruct 和 Qwen2.5-3B-Instruct-AWQ**。单卡同步调度，KV 使用 FP16。所有场景都可固定输入、输出预算和随机种子。服务只监听回环地址，测试结束后自动释放。
 
+## 第九轮 · 空闲块回收的收益与代价
+
+[研究报告](docs/round9.md) · [逐窗交互页](experiments/round9/index.html) · [静态图](experiments/round9/analysis/savings.svg) · [原始收据](experiments/round9/status.md) · [冻结协议](docs/round9-protocol.md) · [离线复核](docs/round9-reproduction.md) · [第八轮勘误](docs/round8-errata.md) · [第十轮建议](docs/round10-plan.md)
+
+已拆开客户端与零引用块回收，记录引擎实际入队、取槽和完整版本。第八轮 80 窗复算中，固定 Affinity 轨迹单换历史保护中位少补 488 个位置，轮换等待少 176。第九轮冷校准仅完成 3 个参照窗，第二次服务未能核实计算进程归属，按协议停止。新正式测试窗为 0，尚无真实 A1/A0 性能结论。运行 `python -B -m rollout_bench.reproduce9 --full` 可离线核对。
+
 ## 第八轮 · 第二条回访怎样影响第四条与末条
 
 [第八轮报告](docs/round8.md) · [离线时间线](experiments/round8/index.html) · [八臂实测图](experiments/round8/analysis/dispatch.svg) · [分段图](experiments/round8/analysis/segments.svg) · [冻结判据](docs/round8-protocol.md) · [复核指南](docs/round8-reproduction.md) · [第九轮任务书](docs/round9-plan.md)

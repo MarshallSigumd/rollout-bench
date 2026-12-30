@@ -1,0 +1,83 @@
+{
+  "A0": {
+    "direct": 4,
+    "first_set_linked": 2,
+    "floor": [
+      1168,
+      1168,
+      1168,
+      1168
+    ],
+    "local_contractions": 1,
+    "local_tokens": 16,
+    "median": 488.0,
+    "off_minus_original": [
+      160,
+      448,
+      560,
+      528
+    ],
+    "windows": [
+      "810-fixed0-affinity",
+      "811-fixed1-affinity",
+      "812-fixed2-affinity",
+      "813-fixed3-affinity"
+    ]
+  },
+  "AS_AD": {
+    "different_order_equal_total": 6,
+    "different_total": 66
+  },
+  "H1": {
+    "direct": 4,
+    "first_set_linked": 2,
+    "floor": [
+      1168,
+      1168,
+      1168,
+      1168
+    ],
+    "local_contractions": 2,
+    "local_tokens": 32,
+    "median": 464.0,
+    "off_minus_original": [
+      544,
+      544,
+      384,
+      224
+    ],
+    "windows": [
+      "810-fixed0-hard",
+      "811-fixed1-hard",
+      "812-fixed2-hard",
+      "813-fixed3-hard"
+    ]
+  },
+  "dev_same_step_contractions": 27,
+  "enumerated": 3402,
+  "long_publications": {
+    "800-long_tool-blind_A": 4,
+    "800-long_tool-blind_B": 4,
+    "801-long_tool-blind_A": 5,
+    "801-long_tool-blind_B": 5,
+    "802-long_tool-blind_A": 4,
+    "802-long_tool-blind_B": 4,
+    "803-long_tool-blind_A": 4,
+    "803-long_tool-blind_B": 4
+  },
+  "long_tool": 8,
+  "max_step": 1600,
+  "minimum_free": 7,
+  "observed_waiter_rosters": 0,
+  "ok": true,
+  "partial": 72,
+  "placebo_success": 0,
+  "posthoc_only": [
+    "reprice",
+    "hold",
+    "mark",
+    "hold_mark",
+    "release_mark"
+  ],
+  "windows": 80
+}

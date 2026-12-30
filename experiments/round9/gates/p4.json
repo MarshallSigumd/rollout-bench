@@ -1,0 +1,12 @@
+{
+  "attempted": 0,
+  "calls": 0,
+  "entry": "3c2db55746562667255a50b80b0016c9cd1ab762a857ff1069e0f37d3e7f6df5",
+  "measured": false,
+  "passed": false,
+  "reason": "calibration_closed",
+  "references": 0,
+  "stage": "p4",
+  "success": null,
+  "tests": 0
+}

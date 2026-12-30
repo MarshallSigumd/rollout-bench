@@ -1,0 +1,19 @@
+{
+  "checks": {
+    "fixed": [
+      210,
+      0,
+      0,
+      5
+    ],
+    "rotate": [
+      226,
+      9,
+      7,
+      3
+    ]
+  },
+  "states": "146fd7da3ce1089cfd7ab91a2317fac118111a169b705aeafc4197e0e4ebf8ab",
+  "version": "718d67af31c55fa1bd2b8adc5df1b9601217747a063d630f1cc83d7fcad09162",
+  "windows": 80
+}

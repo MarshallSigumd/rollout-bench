@@ -1,0 +1,64 @@
+{
+  "attempted": 2,
+  "complete": 1,
+  "elapsed": 134.701943,
+  "elapsed_complete": 93.587816,
+  "elapsed_incomplete": 41.114127,
+  "eligible": 1,
+  "eligible_for_reopen": false,
+  "finished": {
+    "attempt": "attempt-000",
+    "board_flags": "mid",
+    "calls": 0,
+    "checks": 8,
+    "drift": -0.050066343828890525,
+    "duration": 93.587816,
+    "end": "2026-12-30T02:49:31.985207+00:00",
+    "external": 0,
+    "flags": "mid|proc_mib",
+    "job": "cal-00",
+    "max_gap_ms": 201.33095599885564,
+    "mid": -0.10001331533239444,
+    "missing_proc": 3,
+    "output": 0,
+    "pool": 148,
+    "psi_max": 0.0037775455448117077,
+    "ref": [
+      267.557090637191,
+      234.8073568436646,
+      254.16148534349176
+    ],
+    "safe": true,
+    "tests": 0,
+    "unknown": 0,
+    "utc": "2026-12-30T02:47:59.828740+00:00",
+    "wall": 24.434353898002882
+  },
+  "not_started": [
+    "cal-02"
+  ],
+  "passed": false,
+  "planned": 3,
+  "reason": "initial_owner_unverified",
+  "reference_tokens": 6144,
+  "references": 3,
+  "references_calls": 48,
+  "safe": false,
+  "stage": "cal",
+  "stopped": {
+    "attempt": "attempt-000",
+    "attestation": "0dab36618f418218f80d007b25c4fac69107166c4b78722b4775d2d866f50d51",
+    "failure": {
+      "at": "2026-12-30T02:50:22.529970+00:00",
+      "captured": [],
+      "kind": "ValueError"
+    },
+    "job": "cal-01",
+    "pre": "2026-12-30T02:49:41.415843+00:00",
+    "ready_to_exit_s": 2.178044472,
+    "restarted": false
+  },
+  "tests": 0,
+  "warmup_tokens": 96,
+  "warmups": 4
+}

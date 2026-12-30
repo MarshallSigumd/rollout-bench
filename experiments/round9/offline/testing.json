@@ -1,0 +1,204 @@
+{
+  "cpu": true,
+  "cuda_initialized": false,
+  "integration": {
+    "archived_samples": true,
+    "cpu_only": true,
+    "cuda_initialized": false,
+    "model_loaded": false,
+    "records": [
+      {
+        "arm": "A0",
+        "duplicates": 12,
+        "events": 3433,
+        "shadow": false,
+        "source": "before-four-affinity",
+        "steps": 516,
+        "verified": true,
+        "versions": 393,
+        "waiting_takes": 12
+      },
+      {
+        "arm": "A0",
+        "duplicates": 5,
+        "events": 3437,
+        "shadow": true,
+        "source": "801-long_tool-blind_A",
+        "steps": 516,
+        "verified": true,
+        "versions": 370,
+        "waiting_takes": 11
+      },
+      {
+        "arm": "A0",
+        "duplicates": 0,
+        "events": 3437,
+        "shadow": true,
+        "source": "801-partial7-blind_A",
+        "steps": 516,
+        "verified": true,
+        "versions": 391,
+        "waiting_takes": 10
+      },
+      {
+        "arm": "A0",
+        "duplicates": 6,
+        "events": 5432,
+        "shadow": false,
+        "source": "850-p8_n1_0-affinity",
+        "steps": 965,
+        "verified": true,
+        "versions": 516,
+        "waiting_takes": 8
+      },
+      {
+        "arm": "A0",
+        "duplicates": 0,
+        "events": 3435,
+        "shadow": true,
+        "source": "810-fixed0-affinity",
+        "steps": 515,
+        "verified": true,
+        "versions": 377,
+        "waiting_takes": 14
+      },
+      {
+        "arm": "A1",
+        "duplicates": 0,
+        "events": 3435,
+        "shadow": true,
+        "source": "810-fixed0-affinity",
+        "steps": 515,
+        "verified": true,
+        "versions": 367,
+        "waiting_takes": 14
+      },
+      {
+        "arm": "AS",
+        "duplicates": 0,
+        "events": 3435,
+        "shadow": true,
+        "source": "810-fixed0-affinity",
+        "steps": 515,
+        "verified": true,
+        "versions": 364,
+        "waiting_takes": 14
+      },
+      {
+        "arm": "AD",
+        "duplicates": 0,
+        "events": 3435,
+        "shadow": true,
+        "source": "810-fixed0-affinity",
+        "steps": 515,
+        "verified": true,
+        "versions": 368,
+        "waiting_takes": 14
+      },
+      {
+        "arm": "H1",
+        "duplicates": 0,
+        "events": 3437,
+        "shadow": true,
+        "source": "810-fixed0-hard",
+        "steps": 516,
+        "verified": true,
+        "versions": 369,
+        "waiting_takes": 10
+      },
+      {
+        "arm": "H0",
+        "duplicates": 0,
+        "events": 3437,
+        "shadow": true,
+        "source": "810-fixed0-hard",
+        "steps": 516,
+        "verified": true,
+        "versions": 403,
+        "waiting_takes": 10
+      }
+    ]
+  },
+  "passed": true,
+  "smoke": {
+    "columns": [
+      "arm",
+      "requests",
+      "steps",
+      "versions",
+      "waiting_takes",
+      "moved"
+    ],
+    "cpu": true,
+    "cuda_initialized": false,
+    "records": [
+      [
+        "A0",
+        1,
+        24,
+        3,
+        0,
+        0
+      ],
+      [
+        "A0",
+        10,
+        113,
+        198,
+        7,
+        0
+      ],
+      [
+        "A1",
+        10,
+        113,
+        198,
+        7,
+        387
+      ],
+      [
+        "H0",
+        10,
+        113,
+        198,
+        7,
+        0
+      ],
+      [
+        "H1",
+        10,
+        113,
+        198,
+        7,
+        387
+      ],
+      [
+        "AS",
+        10,
+        113,
+        198,
+        7,
+        387
+      ],
+      [
+        "AD",
+        10,
+        113,
+        198,
+        7,
+        387
+      ],
+      [
+        "A0",
+        3,
+        17,
+        144,
+        2,
+        0
+      ]
+    ],
+    "synthetic": true
+  },
+  "tests": 31,
+  "utc": "2026-12-30T02:47:03.139290+00:00"
+}

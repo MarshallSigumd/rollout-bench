@@ -1,0 +1,15 @@
+{
+  "allowed": false,
+  "denied": [
+    "cal",
+    "aa",
+    "dev"
+  ],
+  "requires": {
+    "aa": "5025188a5129e6b130702dbf0a38128573b3fd740d7d04bd7f086a69860d94fe",
+    "cal": "d14df9fc5a21a2330ce9e78b355c642fa63ecf2a2f8795e7c1ae1720ce70c6ac",
+    "dev": "40e04ac7f4f109a69c4dbe084b2ca3e0226aa77699f3f493dfeff247a32c9039",
+    "offline": "50120ec4761744e18572dea649b3fb390fb94f159c86aba0fc79e70d31f14da7"
+  },
+  "stage": "confirm"
+}

@@ -1,0 +1,206 @@
+{
+  "examples": [
+    {
+      "accepted": true,
+      "diagnostic": null,
+      "observed": {
+        "count": 1,
+        "mib": 540,
+        "ns": 21,
+        "path": [
+          [
+            101,
+            100,
+            30
+          ],
+          [
+            100,
+            10,
+            20
+          ]
+        ],
+        "pid": 101,
+        "unit": "MiB",
+        "until": 35,
+        "utc": "synthetic"
+      },
+      "scenario": "complete"
+    },
+    {
+      "accepted": true,
+      "diagnostic": null,
+      "observed": {
+        "count": 1,
+        "mib": null,
+        "ns": 21,
+        "path": [
+          [
+            101,
+            100,
+            30
+          ],
+          [
+            100,
+            10,
+            20
+          ]
+        ],
+        "pid": 101,
+        "unit": "MiB",
+        "until": 35,
+        "utc": "synthetic"
+      },
+      "scenario": "no_mib"
+    },
+    {
+      "accepted": true,
+      "diagnostic": null,
+      "observed": {
+        "count": 1,
+        "mib": null,
+        "ns": 21,
+        "path": [
+          [
+            101,
+            100,
+            30
+          ],
+          [
+            100,
+            10,
+            20
+          ]
+        ],
+        "pid": 101,
+        "unit": "MiB",
+        "until": 35,
+        "utc": "synthetic"
+      },
+      "scenario": "pid_only"
+    },
+    {
+      "accepted": false,
+      "diagnostic": "Invalid capture: CUDA owner unknown or shared",
+      "observed": {
+        "count": 0,
+        "mib": null,
+        "ns": 21,
+        "unit": "MiB",
+        "until": 35,
+        "utc": "synthetic"
+      },
+      "scenario": "empty"
+    },
+    {
+      "accepted": false,
+      "diagnostic": "Invalid capture: CUDA owner unknown or shared",
+      "observed": {
+        "count": 2,
+        "mib": null,
+        "ns": 21,
+        "unit": "MiB",
+        "until": 35,
+        "utc": "synthetic"
+      },
+      "scenario": "multiple"
+    },
+    {
+      "accepted": false,
+      "diagnostic": "Invalid capture: CUDA owner unknown or shared",
+      "observed": {
+        "count": 1,
+        "mib": 540,
+        "ns": 21,
+        "path": [],
+        "pid": 101,
+        "unit": "MiB",
+        "until": 35,
+        "utc": "synthetic"
+      },
+      "scenario": "unmapped"
+    },
+    {
+      "accepted": false,
+      "diagnostic": "Invalid capture: CUDA owner unknown or shared",
+      "observed": {
+        "count": 1,
+        "error": true,
+        "mib": null,
+        "ns": 21,
+        "unit": "MiB",
+        "until": 35,
+        "utc": "synthetic"
+      },
+      "scenario": "invalid_pid"
+    },
+    {
+      "accepted": false,
+      "diagnostic": "Invalid capture: CUDA owner unknown or shared",
+      "observed": {
+        "count": null,
+        "error": true,
+        "mib": null,
+        "ns": 21,
+        "unit": "MiB",
+        "until": 35,
+        "utc": "synthetic"
+      },
+      "scenario": "query_error"
+    },
+    {
+      "accepted": false,
+      "diagnostic": "Invalid capture: CUDA owner unknown or shared",
+      "observed": {
+        "count": 1,
+        "mib": 540,
+        "ns": 21,
+        "path": [
+          [
+            101,
+            102,
+            30
+          ],
+          [
+            100,
+            10,
+            20
+          ]
+        ],
+        "pid": 101,
+        "unit": "MiB",
+        "until": 35,
+        "utc": "synthetic"
+      },
+      "scenario": "broken_tree"
+    },
+    {
+      "accepted": false,
+      "diagnostic": "Invalid capture: CUDA owner unknown or shared",
+      "observed": {
+        "count": 1,
+        "mib": 540,
+        "ns": 21,
+        "path": [
+          [
+            101,
+            100,
+            15
+          ],
+          [
+            100,
+            10,
+            20
+          ]
+        ],
+        "pid": 101,
+        "unit": "MiB",
+        "until": 35,
+        "utc": "synthetic"
+      },
+      "scenario": "start_time_inversion"
+    }
+  ],
+  "historical_replacement": false,
+  "post_stop": true,
+  "synthetic": true
+}

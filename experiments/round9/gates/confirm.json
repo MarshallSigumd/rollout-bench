@@ -1,0 +1,12 @@
+{
+  "attempted": 0,
+  "calls": 0,
+  "entry": "30fe48f632fc506dd5b56047948b3d3c391bf2fdc25f95d6eee1689cccb13c20",
+  "measured": false,
+  "passed": false,
+  "reason": "calibration_closed",
+  "references": 0,
+  "stage": "confirm",
+  "success": null,
+  "tests": 0
+}

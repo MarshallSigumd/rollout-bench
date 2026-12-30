@@ -1,0 +1,70 @@
+{
+  "audit": {
+    "calls": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "content": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "interaction": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "pairs": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "proofs": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "services": "774e6f2bc45c59eb2966cac09111b7da4fd05a82718f206fe7cb9e2927f62f86",
+    "steps": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "windows": "0d18e831dd52251a6e598d7f66d34bf0f240486ecf2247fb7fc40466ce87b1d4"
+  },
+  "decoded": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+  "summary": {
+    "attempt": "attempt-000",
+    "board_flags": "mid",
+    "calls": 0,
+    "checks": 8,
+    "drift": -0.050066343828890525,
+    "duration": 93.587816,
+    "end": "2026-12-30T02:49:31.985207+00:00",
+    "external": 0,
+    "flags": "mid|proc_mib",
+    "job": "cal-00",
+    "max_gap_ms": 201.33095599885564,
+    "mid": -0.10001331533239444,
+    "missing_proc": 3,
+    "output": 0,
+    "pool": 148,
+    "psi_max": 0.0037775455448117077,
+    "ref": [
+      267.557090637191,
+      234.8073568436646,
+      254.16148534349176
+    ],
+    "safe": true,
+    "tests": 0,
+    "unknown": 0,
+    "utc": "2026-12-30T02:47:59.828740+00:00",
+    "wall": 24.434353898002882
+  },
+  "verified": [
+    {
+      "calls": 16,
+      "preemptions": 0,
+      "replay": 0,
+      "safe": true,
+      "steps": 516,
+      "tokens": 2048,
+      "window": "before-four-affinity"
+    },
+    {
+      "calls": 16,
+      "preemptions": 0,
+      "replay": 0,
+      "safe": true,
+      "steps": 515,
+      "tokens": 2048,
+      "window": "middle-four-affinity"
+    },
+    {
+      "calls": 16,
+      "preemptions": 0,
+      "replay": 0,
+      "safe": true,
+      "steps": 515,
+      "tokens": 2048,
+      "window": "after-four-affinity"
+    }
+  ]
+}
